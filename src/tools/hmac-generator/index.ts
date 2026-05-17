@@ -1,14 +1,13 @@
-import { ShortTextRound } from '@vicons/material';
+import { Fingerprint } from '@vicons/tabler';
 import { defineTool } from '../tool';
-import { translate as t } from '@/plugins/i18n.plugin';
 
 export const tool = defineTool({
-  name: t('tools.hmac-generator.title'),
+  name: 'HMAC Generator',
   path: '/hmac-generator',
-  description: t('tools.hmac-generator.description'),
-  keywords: ['hmac', 'generator', 'MD5', 'SHA1', 'SHA256', 'SHA224', 'SHA512', 'SHA384', 'SHA3', 'RIPEMD160'],
+  description: 'Compute an HMAC of text or a file with SHA-1/256/384/512 via Web Crypto.',
+  keywords: ['hmac','mac','signature','sha256','integrity','authentication'],
   component: () => import('./hmac-generator.vue'),
-  icon: ShortTextRound,
-  npmPackages: ['crypto-js'],
+  icon: Fingerprint,
+  createdAt: new Date('2026-05-17'),
   category: 'Crypto/Security',
 });

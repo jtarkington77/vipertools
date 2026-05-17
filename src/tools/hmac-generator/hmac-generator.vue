@@ -1,114 +1,110 @@
 <script setup lang="ts">
-import { useI18n } from 'vue-i18n';
-import type { lib } from 'crypto-js';
-import {
-  HmacMD5,
-  HmacRIPEMD160,
-  HmacSHA1,
-  HmacSHA224,
-  HmacSHA256,
-  HmacSHA3,
-  HmacSHA384,
-  HmacSHA512,
-  enc,
-} from 'crypto-js';
-
-import { convertHexToBin } from '../hash-text/hash-text.service';
+import { ref } from 'vue';
 import { useCopy } from '@/composable/copy';
 
-const { t } = useI18n();
+const { copy } = useCopy();
+const mode = ref<'text' | 'file'>('text');
+const text = ref('');
+const fileData = ref<ArrayBuffer | null>(null);
+const fileName = ref('');
+const keyStr = ref('');
+const algo = ref('SHA-256');
+const outFmt = ref('hex');
+const result = ref('');
+const loading = ref(false);
+const error = ref('');
 
-const algos = {
-  MD5: HmacMD5,
-  RIPEMD160: HmacRIPEMD160,
-  SHA1: HmacSHA1,
-  SHA3: HmacSHA3,
-  SHA224: HmacSHA224,
-  SHA256: HmacSHA256,
-  SHA384: HmacSHA384,
-  SHA512: HmacSHA512,
-} as const;
+const algoOpts = ['SHA-1', 'SHA-256', 'SHA-384', 'SHA-512'].map(v => ({ label: `HMAC-${v.replace('-', '')}`, value: v }));
+const fmtOpts = [{ label: 'Hex', value: 'hex' }, { label: 'Base64', value: 'base64' }];
 
-type Encoding = keyof typeof enc | 'Bin';
-type KeyEncoding = 'Text' | 'Hex';
-
-function formatWithEncoding(words: lib.WordArray, encoding: Encoding) {
-  if (encoding === 'Bin') {
-    return convertHexToBin(words.toString(enc.Hex));
-  }
-  return words.toString(enc[encoding]);
+async function onFile(f: File) {
+  fileName.value = f.name;
+  fileData.value = await f.arrayBuffer();
 }
 
-const plainText = ref('');
-const secret = ref('');
-const hashFunction = ref<keyof typeof algos>('SHA256');
-const encoding = ref<Encoding>('Hex');
-const keyEncoding = ref<KeyEncoding>('Text');
-const hmac = computed(() => {
-  // normalize secret according to the key encoding
-  const key = keyEncoding.value === 'Text' ? secret.value : enc.Hex.parse(secret.value);
-  return formatWithEncoding(algos[hashFunction.value](plainText.value, key), encoding.value);
-});
-const { copy } = useCopy({ source: hmac });
+function toHex(buf: ArrayBuffer) {
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function toB64(buf: ArrayBuffer) {
+  return btoa(String.fromCharCode(...new Uint8Array(buf)));
+}
+
+async function compute() {
+  error.value = '';
+  result.value = '';
+  if (!keyStr.value) {
+    error.value = 'Enter a key.';
+    return;
+  }
+  const data = mode.value === 'file' ? fileData.value : new TextEncoder().encode(text.value).buffer;
+  if (!data) {
+    error.value = mode.value === 'file' ? 'Select a file.' : 'Enter a message.';
+    return;
+  }
+  loading.value = true;
+  try {
+    const key = await crypto.subtle.importKey(
+      'raw', new TextEncoder().encode(keyStr.value),
+      { name: 'HMAC', hash: algo.value }, false, ['sign'],
+    );
+    const sig = await crypto.subtle.sign('HMAC', key, data);
+    result.value = outFmt.value === 'hex' ? toHex(sig) : toB64(sig);
+  }
+  catch (e: any) {
+    error.value = `HMAC failed: ${e?.message ?? e}`;
+  }
+  finally {
+    loading.value = false;
+  }
+}
 </script>
 
 <template>
-  <div flex flex-col gap-4>
-    <c-input-text v-model:value="plainText" multiline raw-text :placeholder="t('tools.hmac-generator.texts.placeholder-plain-text-to-compute-the-hash')" rows="3" autosize autofocus :label="t('tools.hmac-generator.texts.label-plain-text-to-compute-the-hash')" />
-    <div flex gap-2>
-      <c-input-text v-model:value="secret" :placeholder="t('tools.hmac-generator.texts.placeholder-enter-the-secret-key')" :label="t('tools.hmac-generator.texts.label-secret-key')" raw-text clearable flex-1 />
-      <c-select
-        v-model:value="keyEncoding" :label="t('tools.hmac-generator.texts.label-key-encoding')"
-        flex-1
-        :placeholder="t('tools.hmac-generator.texts.placeholder-select-the-key-encoding')"
-        :options="[
-          {
-            label: t('tools.hmac-generator.texts.label-plain-text'),
-            value: 'Text',
-          },
-          {
-            label: t('tools.hmac-generator.texts.label-hexadecimal-text'),
-            value: 'Hex',
-          },
-        ]"
-      />
-    </div>
-    <div flex gap-2>
-      <c-select
-        v-model:value="hashFunction" :label="t('tools.hmac-generator.texts.label-hashing-function')"
-        flex-1
-        :placeholder="t('tools.hmac-generator.texts.placeholder-select-an-hashing-function')"
-        :options="Object.keys(algos).map((label) => ({ label, value: label }))"
-      />
-      <c-select
-        v-model:value="encoding" :label="t('tools.hmac-generator.texts.label-output-encoding')"
-        flex-1
-        :placeholder="t('tools.hmac-generator.texts.placeholder-select-the-result-encoding')"
-        :options="[
-          {
-            label: t('tools.hmac-generator.texts.label-binary-base-2'),
-            value: 'Bin',
-          },
-          {
-            label: t('tools.hmac-generator.texts.label-hexadecimal-base-16'),
-            value: 'Hex',
-          },
-          {
-            label: t('tools.hmac-generator.texts.label-base64-base-64'),
-            value: 'Base64',
-          },
-          {
-            label: t('tools.hmac-generator.texts.label-base64-url-base-64-with-url-safe-chars'),
-            value: 'Base64url',
-          },
-        ]"
-      />
-    </div>
-    <input-copyable v-model:value="hmac" type="textarea" :placeholder="t('tools.hmac-generator.texts.placeholder-the-result-of-the-hmac')" :label="t('tools.hmac-generator.texts.label-hmac-of-your-text')" />
-    <div flex justify-center>
-      <c-button @click="copy()">
-        {{ t('tools.hmac-generator.texts.tag-copy-hmac') }}
+  <div class="tool">
+    <c-alert type="warning" title="Privacy" mb-3>
+      Computed with the Web Crypto API entirely in your browser.
+    </c-alert>
+    <c-card>
+      <div class="tabs">
+        <c-button :variant="mode === 'text' ? 'basic' : 'text'" @click="mode = 'text'">
+          Text
+        </c-button>
+        <c-button :variant="mode === 'file' ? 'basic' : 'text'" @click="mode = 'file'">
+          File
+        </c-button>
+      </div>
+      <c-input-text v-if="mode === 'text'" v-model:value="text" label="Message" multiline :rows="4" placeholder="Message to authenticate…" />
+      <template v-else>
+        <c-file-upload title="Drag &amp; drop a file, or click to select" @file-upload="onFile" />
+        <div v-if="fileName" class="fn">
+          {{ fileName }}
+        </div>
+      </template>
+      <c-input-text v-model:value="keyStr" label="Key" placeholder="Secret key" type="password" mt-3 />
+      <div class="grid">
+        <c-select v-model:value="algo" :options="algoOpts" label="Algorithm" />
+        <c-select v-model:value="outFmt" :options="fmtOpts" label="Output format" />
+      </div>
+      <c-button mt-3 :disabled="loading" @click="compute">
+        {{ loading ? 'Computing…' : 'Compute HMAC' }}
       </c-button>
-    </div>
+      <c-alert v-if="error" type="error" mt-3>
+        {{ error }}
+      </c-alert>
+    </c-card>
+    <c-card v-if="result" mt-4 title="HMAC">
+      <code class="out">{{ result }}</code>
+      <c-button mt-3 @click="copy(result, { notificationMessage: 'HMAC copied' })">
+        Copy
+      </c-button>
+    </c-card>
   </div>
 </template>
+
+<style scoped lang="less">
+.tool { max-width: 760px; margin: 0 auto; width: 100%; }
+.tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+.fn { margin-top: 8px; color: #00d4c8; font-family: 'Courier New', monospace; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.out { display: block; background: #020d0d; border: 1px solid #0a3a3a; border-radius: 4px; padding: 12px; color: #00d4c8; font-family: 'Courier New', monospace; word-break: break-all; }
+</style>

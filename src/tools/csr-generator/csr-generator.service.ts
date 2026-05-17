@@ -1,75 +1,52 @@
-import { pki } from 'node-forge';
-import { generateRSAPairs, getSubjectAlternativeNames } from '@/utils/crypto';
+import { md, pki } from 'node-forge';
+import workerScript from 'node-forge/dist/prime.worker.min?url';
 
-export async function generateCSR(config: {
-  bits?: number
-  password?: string
-  commonName?: string
-  countryName?: string
-  city?: string
-  state?: string
-  organizationName?: string
-  organizationalUnit?: string
-  subjectAlternativeNames?: string
-  contactEmail?: string
-} = {}): Promise<{
-  publicKeyPem: string
-  privateKeyPem: string
-  csrPem: string
-}> {
-  const { privateKey, publicKey } = await generateRSAPairs(config);
+export interface CsrConfig {
+  commonName: string
+  organization: string
+  organizationalUnit: string
+  country: string
+  state: string
+  city: string
+  email: string
+  bits: number
+  sans: string[]
+}
 
-  // create a certification request (CSR)
+function genKeyPair(bits: number) {
+  return new Promise<pki.rsa.KeyPair>((resolve, reject) =>
+    pki.rsa.generateKeyPair({ bits, workerScript }, (err, kp) => (err ? reject(err) : resolve(kp))),
+  );
+}
+
+export async function generateCsr(cfg: CsrConfig) {
+  const keys = await genKeyPair(cfg.bits);
   const csr = pki.createCertificationRequest();
-  csr.publicKey = publicKey;
-  csr.setSubject([{
-    name: 'commonName',
-    value: config.commonName,
-  }, {
-    name: 'countryName',
-    value: config.countryName,
-  }, {
-    name: 'stateOrProvinceName',
-    value: config.state,
-  }, {
-    name: 'localityName',
-    value: config.city,
-  }, {
-    name: 'organizationName',
-    value: config.organizationName,
-  }, {
-    name: 'organizationalUnitName',
-    value: config.organizationalUnit,
-  }, {
-    name: 'emailAddress',
-    value: config.contactEmail,
-  }].filter(attr => attr.value !== null && attr.value?.trim() !== ''));
+  csr.publicKey = keys.publicKey;
+  csr.setSubject([
+    { name: 'commonName', value: cfg.commonName },
+    { name: 'organizationName', value: cfg.organization },
+    { shortName: 'OU', value: cfg.organizationalUnit },
+    { name: 'countryName', value: cfg.country },
+    { shortName: 'ST', value: cfg.state },
+    { name: 'localityName', value: cfg.city },
+    { name: 'emailAddress', value: cfg.email },
+  ].filter(a => a.value));
 
-  const extensions = [];
-  const sanExtension = getSubjectAlternativeNames(config.subjectAlternativeNames);
-  if (sanExtension) {
-    extensions.push(sanExtension);
-  }
-  if (extensions.length) {
+  if (cfg.sans.length) {
     csr.setAttributes([{
       name: 'extensionRequest',
-      extensions,
+      extensions: [{
+        name: 'subjectAltName',
+        altNames: cfg.sans.map(s => (/^\d+\.\d+\.\d+\.\d+$/.test(s) ? { type: 7, ip: s } : { type: 2, value: s })),
+      }],
     }]);
   }
 
-  // sign certification request
-  csr.sign(privateKey);
-
-  // convert certification request to PEM-format
-  const csrPem = pki.certificationRequestToPem(csr);
-
-  const privateUnencryptedKeyPem = pki.privateKeyToPem(privateKey);
+  csr.sign(keys.privateKey, md.sha256.create());
 
   return {
-    csrPem,
-    publicKeyPem: pki.publicKeyToPem(publicKey),
-    privateKeyPem: config?.password
-      ? pki.encryptRsaPrivateKey(privateKey, config?.password)
-      : privateUnencryptedKeyPem,
+    csrPem: pki.certificationRequestToPem(csr),
+    keyPem: pki.privateKeyToPem(keys.privateKey),
   };
 }

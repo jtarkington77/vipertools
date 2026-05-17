@@ -1,127 +1,115 @@
 <script setup lang="ts">
-import { useI18n } from 'vue-i18n';
-import { generateSillyPassword } from 'silly-password-generator';
+import { computed, ref } from 'vue';
+import effWordlist from 'diceware-wordlist-en-eff';
 import { useCopy } from '@/composable/copy';
-import { useQueryParamOrStorage } from '@/composable/queryParams';
-import { computedRefreshable } from '@/composable/computedRefreshable';
-import { randIntFromInterval } from '@/utils/random';
 
-const { t } = useI18n();
+const { copy } = useCopy();
 
-const count = useQueryParamOrStorage({ name: 'count', storageName: 'pass-generator:count', defaultValue: 1 });
-const words = useQueryParamOrStorage({ name: 'words', storageName: 'pass-generator:words', defaultValue: 5 });
-const numbers = useQueryParamOrStorage({ name: 'nums', storageName: 'pass-generator:nums', defaultValue: 0 });
-const capitalize = useQueryParamOrStorage({ name: 'capitalize', storageName: 'pass-generator:capitalize', defaultValue: false });
-const saltChars = useQueryParamOrStorage({ name: 'salt', storageName: 'pass-generator:salt', defaultValue: '' });
-const separator = useQueryParamOrStorage({ name: 'sep', storageName: 'pass-generator:sep', defaultValue: '-' });
-const minLen = useQueryParamOrStorage({ name: 'minlen', storageName: 'pass-generator:minlen', defaultValue: 0 });
-const maxLen = useQueryParamOrStorage({ name: 'maxlen', storageName: 'pass-generator:maxlen', defaultValue: 100 });
+// Embedded EFF large wordlist (bundled at build time — no external fetch).
+const WORDS: string[] = Object.values(effWordlist as Record<string, string>);
 
-const [passphrases, refreshPassphrases] = computedRefreshable(
-  () => Array.from({ length: count.value },
-    () => {
-      const requiredNumbers = Math.min(words.value, numbers.value);
-      const nums: number[] = [];
-      if (words.value === requiredNumbers) {
-        for (let i = 0; i < requiredNumbers; i++) {
-          nums.push(i);
-        }
-      }
-      else {
-        while (nums.length < requiredNumbers) {
-          const rndNumber = randIntFromInterval(0, words.value - 1);
-          if (!nums.includes(rndNumber)) {
-            nums.push(rndNumber);
-          }
-        }
-      }
+const wordCount = ref('5');
+const separator = ref('-');
+const sepOptions = [
+  { label: 'Dash (-)', value: '-' },
+  { label: 'Space ( )', value: ' ' },
+  { label: 'Underscore (_)', value: '_' },
+  { label: 'Dot (.)', value: '.' },
+  { label: 'None', value: '' },
+];
+const capitalize = ref(true);
+const addNumber = ref(true);
+const addSymbol = ref(false);
+const quantity = ref('3');
+const list = ref<string[]>([]);
 
-      let maxIter = 1000;
-      while (maxIter > 0) {
-        const passphrase = generateSillyPassword({
-          capitalize: capitalize.value,
-          wordCount: words.value,
-          salt: saltChars.value,
-        }).split(/\s+/g).map((word, i) => {
-          if (nums.includes(i)) {
-            return word + randIntFromInterval(1, 100);
-          }
-          return word;
-        }).join(separator.value);
-        if (minLen.value < passphrase.length && passphrase.length < maxLen.value) {
-          return passphrase;
-        }
-        maxIter -= 1;
-      }
-      return t('tools.passphrase-generator.texts.cannot-generate-a-passphrase-of-minlen-value-maxlen-value-characters-please-retry',
-        [minLen.value, maxLen.value]);
-    }).join('\n'),
-);
+function rnd(max: number): number {
+  const a = new Uint32Array(1);
+  crypto.getRandomValues(a);
+  return a[0] % max;
+}
 
-const { copy } = useCopy({ source: passphrases, text: t('tools.passphrase-generator.texts.text-passphrase-s-copied-to-clipboard') });
+function makeOne(): string {
+  const n = Math.min(8, Math.max(3, Number(wordCount.value) || 5));
+  let words = Array.from({ length: n }, () => {
+    const w = WORDS[rnd(WORDS.length)];
+    return capitalize.value ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+  });
+  let phrase = words.join(separator.value);
+  if (addNumber.value) {
+    phrase += (separator.value || '') + rnd(100);
+  }
+  if (addSymbol.value) {
+    phrase += '!@#$%&*'[rnd(7)];
+  }
+  return phrase;
+}
+
+function generate() {
+  const q = Math.min(5, Math.max(1, Number(quantity.value) || 1));
+  list.value = Array.from({ length: q }, makeOne);
+}
+
+const entropy = computed(() => {
+  const n = Math.min(8, Math.max(3, Number(wordCount.value) || 5));
+  let bits = n * Math.log2(WORDS.length);
+  if (addNumber.value) {
+    bits += Math.log2(100);
+  }
+  if (addSymbol.value) {
+    bits += Math.log2(7);
+  }
+  return Math.round(bits);
+});
+
+const crack = computed(() => {
+  // Offline, 1e12 guesses/sec
+  const secs = 2 ** entropy.value / 1e12;
+  if (!isFinite(secs)) {
+    return 'effectively forever';
+  }
+  const yrs = secs / 31557600;
+  if (yrs < 1) {
+    return `${Math.max(1, Math.round(secs))} seconds`;
+  }
+  if (yrs > 1e9) {
+    return `${(yrs / 1e9).toExponential(2)} billion years`;
+  }
+  return `${Math.round(yrs).toLocaleString()} years`;
+});
+
+generate();
 </script>
 
 <template>
-  <div>
+  <div class="tool">
+    <c-alert type="warning" title="Privacy" mb-3>
+      Generated client-side from the embedded EFF large wordlist ({{ WORDS.length }} words) using crypto.getRandomValues().
+    </c-alert>
     <c-card>
-      <n-space>
-        <n-form-item :label="t('tools.passphrase-generator.texts.words-words', [words])" label-placement="left">
-          <n-slider v-model:value="words" :step="1" :min="1" :max="512" mr-2 />
-          <n-input-number-i18n v-model:value="words" size="small" />
-        </n-form-item>
-        <n-form-item :label="t('tools.passphrase-generator.texts.label-add-numbers-after-x-words')" label-placement="left">
-          <n-slider v-model:value="numbers" :step="1" :min="1" :max="words" mr-2 />
-          <n-input-number-i18n v-model:value="numbers" :max="words" size="small" />
-        </n-form-item>
-      </n-space>
+      <div class="grid">
+        <c-input-text v-model:value="wordCount" label="Words (3-8)" class="w" />
+        <c-select v-model:value="separator" :options="sepOptions" label="Separator" />
+        <c-input-text v-model:value="quantity" label="How many (1-5)" class="w" />
+      </div>
+      <div class="toggles">
+        <label><input v-model="capitalize" type="checkbox"> Capitalize words</label>
+        <label><input v-model="addNumber" type="checkbox"> Add number</label>
+        <label><input v-model="addSymbol" type="checkbox"> Add symbol</label>
+      </div>
+      <div class="ent">
+        Entropy: <span class="t">{{ entropy }} bits</span> · Offline crack (1e12/s): <span class="t">{{ crack }}</span>
+      </div>
+      <c-button mt-3 @click="generate">
+        Generate
+      </c-button>
+    </c-card>
 
-      <n-space>
-        <n-form-item :label="t('tools.passphrase-generator.texts.label-min-passphrase-len')" label-placement="left">
-          <n-input-number-i18n v-model:value="minLen" :max="maxLen" size="small" />
-        </n-form-item>
-        <n-form-item :label="t('tools.passphrase-generator.texts.label-max-passphrase-len')" label-placement="left">
-          <n-input-number-i18n v-model:value="maxLen" :min="minLen" size="small" />
-        </n-form-item>
-
-        <n-form-item :label="t('tools.passphrase-generator.texts.label-capitalize')" label-placement="left">
-          <n-switch v-model:value="capitalize" />
-        </n-form-item>
-        <n-form-item :label="t('tools.passphrase-generator.texts.label-separator')" label-placement="left">
-          <c-input-text
-            v-model:value="separator"
-            :placeholder="t('tools.passphrase-generator.texts.placeholder-put-separator-char')"
-          />
-        </n-form-item>
-      </n-space>
-
-      <n-form-item :label="t('tools.passphrase-generator.texts.label-ending-salt-chars')" label-placement="left">
-        <c-input-text
-          v-model:value="saltChars"
-          :placeholder="t('tools.passphrase-generator.texts.placeholder-put-characters-to-appended-to-end-of-passphrase')"
-        />
-      </n-form-item>
-
-      <n-form-item :label="t('tools.passphrase-generator.texts.label-number-of-passphrase-to-generate')" label-placement="left">
-        <n-input-number-i18n v-model:value="count" size="small" />
-      </n-form-item>
-
-      <c-input-text
-        v-model:value="passphrases"
-        multiline
-        :placeholder="t('tools.passphrase-generator.texts.placeholder-passphrase')"
-        readonly
-        rows="3"
-        autosize
-        class="passphrase-display"
-        word-wrap
-      />
-
-      <div mt-5 flex justify-center gap-3>
-        <c-button @click="copy()">
-          {{ t('tools.passphrase-generator.texts.tag-copy') }}
-        </c-button>
-        <c-button @click="refreshPassphrases">
-          {{ t('tools.passphrase-generator.texts.tag-refresh') }}
+    <c-card v-if="list.length" mt-4 title="Passphrases">
+      <div v-for="(p, i) in list" :key="i" class="pw">
+        <code>{{ p }}</code>
+        <c-button size="small" variant="text" circle title="Copy" @click="copy(p, { notificationMessage: 'Passphrase copied' })">
+          <icon-mdi-content-copy />
         </c-button>
       </div>
     </c-card>
@@ -129,9 +117,14 @@ const { copy } = useCopy({ source: passphrases, text: t('tools.passphrase-genera
 </template>
 
 <style scoped lang="less">
-::v-deep(.passphrase-display) {
-  textarea {
-    text-align: center;
-  }
-}
+.tool { max-width: 760px; margin: 0 auto; width: 100%; }
+.grid { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.w { width: 150px; flex: none; }
+.toggles { display: flex; gap: 16px; margin-top: 14px; flex-wrap: wrap; }
+.toggles label { color: #e0f0f0; display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.toggles input { accent-color: #00d4c8; }
+.ent { margin-top: 14px; color: #6f9f9b; }
+.ent .t { color: #00d4c8; font-family: 'Courier New', monospace; }
+.pw { display: flex; align-items: center; gap: 12px; padding: 5px 0; }
+.pw code { flex: 1; background: #020d0d; border: 1px solid #0a3a3a; border-radius: 4px; padding: 9px 12px; color: #00d4c8; font-family: 'Courier New', monospace; word-break: break-all; font-size: 15px; }
 </style>
