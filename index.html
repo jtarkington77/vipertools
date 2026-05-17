@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // ViperTools no longer ships a PWA. Tear down any service worker and
+      // caches left over from earlier PWA builds so existing visitors stop
+      // being served the stale old (IT-Tools) bundle/logo.
+      (function () {
+        if (!('serviceWorker' in navigator)) { return; }
+        navigator.serviceWorker.getRegistrations().then(function (regs) {
+          if (!regs.length) { return; }
+          Promise.all(regs.map(function (r) { return r.unregister(); }))
+            .then(function () {
+              if (window.caches && caches.keys) {
+                return caches.keys().then(function (keys) {
+                  return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+                });
+              }
+            })
+            .then(function () {
+              if (!sessionStorage.getItem('vt-sw-purged')) {
+                sessionStorage.setItem('vt-sw-purged', '1');
+                location.reload();
+              }
+            });
+        });
+      })();
+    </script>
+    <link rel="icon" href="favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ViperTools - VenomousViper Labs</title>
+    <link rel="author" href="humans.txt" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="mask-icon" href="safari-pinned-tab.svg" color="#00d4c8" />
+
+    <meta name="msapplication-TileColor" content="#041a1a" />
+    <meta name="theme-color" content="#041a1a" />
+
+    <meta property="og:type" content="website" />
+    <meta name="description" content="ViperTools by VenomousViper Labs" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+    <link rel="preload" href="home.custom.md" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="tools-filter.json" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="external-tools.json" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="tools-settings.json" as="fetch" crossorigin="anonymous" />
+  </body>
+</html>
