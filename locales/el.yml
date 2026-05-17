@@ -129,36 +129,6 @@ home:
         άτομα που εργάζονται στον τομέα της πληροφορικής.
       it-tools-handy-online-tools-for-developers: Εργαλεία IT - Χρήσιμα διαδικτυακά εργαλεία για προγραμματιστές
 tools:
-  chronometer:
-    title: Χρονόμετρο
-    description: >-
-      Παρακολουθήστε τη διάρκεια ενός πράγματος. Ουσιαστικά, ένα χρονόμετρο με
-      απλές λειτουργίες χρονομέτρου.
-    button:
-      start: Αρχή
-      stop: Στάση
-      reset: Επαναφορά
-  token-generator:
-    title: Γεννήτρια διακριτικών
-    description: >-
-      Δημιουργήστε τυχαία συμβολοσειρά με τους χαρακτήρες που θέλετε, κεφαλαία ή
-      πεζά γράμματα, αριθμούς ή/και σύμβολα.
-    uppercase: Κεφαλαία γράμματα (ABC...)
-    lowercase: Πεζά γράμματα (abc...)
-    numbers: Αριθμοί (123...)
-    symbols: Σύμβολα (!-;...)
-    length: Μήκος
-    tokenPlaceholder: Το διακριτικό...
-    copied: Το διακριτικό αντιγράφηκε στο πρόχειρο
-    button:
-      copy: Αντίγραφο
-      refresh: Φρεσκάρω
-    texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: >-
-        Χαρακτήρες που δεν επιτρέπονται (δηλαδή, οπτικά παρόμοιοι {'{'} oO01lI
-        {'}'} ή σημεία στίξης)
-      placeholder-put-characters-to-deny-from-token: Τοποθετήστε χαρακτήρες προς απόρριψη από το διακριτικό
-      label-number-of-token-to-generate: Αριθμός διακριτικών προς δημιουργία
   percentage-calculator:
     title: Υπολογιστής ποσοστού
     description: >-
@@ -357,18 +327,6 @@ tools:
     description: >-
       Το Git είναι ένα αποκεντρωμένο λογισμικό διαχείρισης εκδόσεων. Με αυτό το
       cheatsheet, θα έχετε γρήγορη πρόσβαση στις πιο συνηθισμένες εντολές git.
-  slugify-string:
-    title: Συμβολοσειρά Slugify
-    description: Κάντε μια συμβολοσειρά με url, όνομα αρχείου και αναγνωριστικό ασφαλή.
-    texts:
-      text-slug-copied-to-clipboard: Το Slug αντιγράφηκε στο πρόχειρο
-      placeholder-put-your-string-here-ex-my-file-path: 'Βάλτε εδώ τη συμβολοσειρά σας (π.χ.: Η διαδρομή του αρχείου μου)'
-      label-your-string-to-slugify: Η συμβολοσειρά σας για slugify
-      placeholder-put-separator-char-here: Βάλτε εδώ τον χαρακτήρα διαχωρισμού
-      label-separator-character: Χαρακτήρας διαχωρισμού
-      placeholder-you-slug-will-be-generated-here-ex-my-file-path: 'Το slug σας θα δημιουργηθεί εδώ (π.χ.: my-file-path)'
-      label-your-slug: Το γυμνοσάλιαγκά σου
-      tag-copy-slug: Αντιγραφή σαλιγκαριού
   encryption:
     title: Κρυπτογράφηση / αποκρυπτογράφηση κειμένου
     description: >-
@@ -817,19 +775,6 @@ tools:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: >-
         Τα bits πρέπει να είναι 256 <= bits <= 16384 και να είναι πολλαπλάσιο
         του 8
-  html-wysiwyg-editor:
-    title: Επεξεργαστής HTML WYSIWYG
-    description: >-
-      Διαδικτυακός, πλούσιος σε λειτουργίες επεξεργαστής HTML WYSIWYG που
-      δημιουργεί αμέσως τον πηγαίο κώδικα του περιεχομένου.
-    texts:
-      placeholder-your-html-content: Το περιεχόμενό σας σε μορφή Html...
-      label-your-html-to-convert-can-paste-from-clipboard: 'Το HTML σας για μετατροπή (μπορεί να επικολληθεί από το πρόχειρο):'
-      label-minify: 'Σμίκρυνση:'
-      tag-hey: Γεια!
-      tag-welcome-to-this-html-wysiwyg-editor: Καλώς ορίσατε σε αυτόν τον επεξεργαστή HTML wysiwyg
-      tag-click-here-to-paste-or-edit-raw-html: Κάντε κλικ εδώ για επικόλληση ή επεξεργασία ακατέργαστου html
-      label-xhtmlfy: 'XHtml:'
   yaml-to-toml:
     title: YAML σε TOML
     description: Ανάλυση και μετατροπή YAML σε TOML.
@@ -1266,14 +1211,6 @@ tools:
       tag-download-jpg: Λήψη JPG
       tag-download-png: Λήψη PNG
       tag-download-webp: Λήψη WebP
-  json-to-object:
-    title: JSON για να αντιταχθεί
-    description: Ανάλυση και μετατροπή JSON σε αντικείμενο.
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      input-label-your-json: Το JSON σας
-      input-placeholder-paste-your-json-here: Επικολλήστε το JSON σας εδώ...
-      output-label-object-from-your-json: Αντικείμενο από το JSON σας
   unicode-to-java-entities:
     title: Μετατροπέας χαρακτήρων Unicode σε οντότητες Java
     description: Μετατροπέας χαρακτήρων Unicode σε οντότητες Java και αντίστροφα
@@ -1301,18 +1238,6 @@ tools:
       tag-tab: ΑΥΤΙ
       tag-active-directory-field: Πεδίο Active Directory
       tag-ldap-attribute: Χαρακτηριστικό LDAP
-  ai-prompt-splitter:
-    title: Διαχωριστής προτροπών AI
-    description: >-
-      Διαχωρισμός ενός μεγάλου εγγράφου σε πολλαπλές προτροπές συνομιλίας (π.χ.
-      ChatGPT)
-    texts:
-      message-prompt-must-not-be-empty: Η προτροπή δεν πρέπει να είναι κενή
-      title-prompt-and-options: Προτροπή και επιλογές
-      label-full-prompt: Πλήρης προτροπή
-      placeholder-put-your-full-prompt-here: Βάλτε εδώ ολόκληρη την προτροπή σας...
-      label-character-length-for-each-chunk: Μήκος χαρακτήρα για κάθε κομμάτι
-      title-divided-prompts: Διαιρεμένες προτροπές
   amortization-calculator:
     title: Υπολογιστής Απόσβεσης
     description: >-
@@ -1513,105 +1438,14 @@ tools:
       title-subnets: Υποδίκτυα
       tag-included: Συμπεριλαμβανομένος
       tag-not-included: Δεν περιλαμβάνεται
-  code-highlighter:
-    title: Επισήμανση κώδικα/σεναρίων
-    description: Επισήμανση τμημάτων κώδικα προγραμματισμού
-    texts:
-      label-language: Γλώσσα
-      label-theme: Θέμα
-      label-code-snippet-to-format: 'Απόσπασμα κώδικα για μορφοποίηση:'
-      placeholder-put-your-code-snippet-here: Τοποθετήστε το απόσπασμα κώδικα εδώ
-      label-show-line-numbers: Εμφάνιση αριθμών γραμμών
-      tag-: ''', '''
-      tag-copy-html-formatted: Αντιγραφή σε μορφή HTML
-      tag-copy-code-text: Αντιγραφή κειμένου κώδικα
-      tag-copy-html-word: Αντιγραφή σε HTML/Εμπλουτισμένο κείμενο στο Word
   coin-flipper:
     title: Αναποδογυριστής κερμάτων
     description: Ρίξτε ένα νόμισμα
     texts:
       tag-re-flip: Επαναφορά αναστροφής
-  color-contrast-checker:
-    title: Έλεγχος αντίθεσης χρωμάτων
-    description: Ελέγξτε το επίπεδο αντίθεσης WCAG μεταξύ δύο χρωμάτων
-    texts:
-      text-very-poor: Πάμπτωχος
-      text-poor: Φτωχός
-      text-good: Καλός
-      text-very-good: Πολύ καλό
-      text-super: Σούπερ
-      label-forecolor: 'Πρόχρωμα:'
-      label-backcolor: 'Χρώμα φόντου:'
-      title-wcag-2-1: WCAG 2.1
-      label-wcag-constrast: 'Αντίθεση WCAG:'
-      label-contrast-quality: 'Ποιότητα αντίθεσης:'
-      label-small-texts: 'Μικρά κείμενα:'
-      label-large-texts: 'Μεγάλα κείμενα:'
-      title-normal-text: Κανονικό κείμενο
-      label-wcag-2-1-aa: 'WCAG 2.1 AA:'
-      label-wcag-2-1-aaa: 'WCAG 2.1 AAA:'
-      title-large-text: Μεγάλο κείμενο
-      title-apca: APCA
-      label-apca-constrast: 'Αντίθεση APCA:'
-      tag-text-that-is-14pt-18-67px-and-bold-or-any-text-bigger-than-18pt-24px-is-defined-as-large-scale-text: >-
-        Κείμενο με μέγεθος 14pt (18,67px) και έντονη γραφή ή οποιοδήποτε κείμενο
-        μεγαλύτερο από 18pt (24px) ορίζεται ως κείμενο μεγάλης κλίμακας.
-  color-wheel:
-    title: Τροχός Χρωμάτων
-    description: >-
-      Επιλέξτε μια παλέτα χρωμάτων/θέμα χρησιμοποιώντας έναν τροχό και μια
-      λειτουργία
-    texts:
-      label-monochromatic: Μονόχρωμος
-      label-complementary: Συμπληρωματικός
-      label-analogous: Ανάλογος
-      label-triad: Τριάδα
-      label-split: Σπλιτ
-      label-compound: Χημική ένωση
-      label-tetradic: Τετραδικό
-      label-square: Πλατεία
-      label-double-split: Διπλό Σπλιτ
-      title-pick-a-color: Επιλέξτε ένα χρώμα
-      title-pick-a-palette-type: Επιλέξτε έναν τύπο παλέτας
-      title-wheel: Τροχός
   common-regex-memo:
     title: Κοινό Regex Cheatsheet
     description: Φύλλο οδηγιών για συνηθισμένα μοτίβα regex
-  countdown:
-    title: Αντίστροφη μέτρηση
-    description: Αντίστροφη μέτρηση και συναγερμός στο χρονικό διάστημα που έχει παρέλθει
-    texts:
-      title-countdown-time: Χρόνος αντίστροφης μέτρησης
-      title-timer-finished: Ο χρονοδιακόπτης ολοκληρώθηκε
-      title-history: Ιστορία
-      tag-days: ημέρες
-      tag-hours: ώρες
-      tag-minutes: πρακτικά
-      tag-seconds: δευτερόλεπτα
-      tag-start: Αρχή
-      tag-toggle-fullscreen: Εναλλαγή πλήρους οθόνης
-      tag-timer-ellapsed: Πέρασαν οι ώρες!
-      tag-ok: ΕΝΤΑΞΕΙ
-      tag-stop: Στάση
-  crc-calculator:
-    title: Υπολογιστής CRC
-    description: >-
-      Υπολογισμός κειμένου ή αρχείου CRC (CRC1, CRC8, CRC8 1-Wire, CRC8 DVB-S2,
-      CRC16, CRC16 CCITT, CRC16 Modbus, CRC16 Kermit, CRC16 XModem, CRC24,
-      CRC32, CRC32 MPEG-2, CRCJAM)
-    texts:
-      label-binary-base-2: Δυαδικό (βάση 2)
-      label-hexadecimal-base-16: Δεκαεξαδικό (βάση 16)
-      label-base64-base-64: Βάση64 (βάση64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (base 64 με χαρακτήρες ασφαλούς διεύθυνσης URL)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε ένα αρχείο εδώ ή κάντε κλικ για να επιλέξετε ένα
-        αρχείο
-      placeholder-paste-string-to-crc: Επικόλληση συμβολοσειράς στο CRC...
-      label-your-text-to-crc: 'Το μήνυμά σας προς το CRC:'
-      label-digest-encoding: Κωδικοποίηση σύνοψης
-      tag-or: Ή
-      tag-an-error-occured-hashing-file: Παρουσιάστηκε σφάλμα κατά την κατακερματισμό του αρχείου.
   csr-generator:
     title: Γεννήτρια ΕΚΕ
     description: Γεννήτρια αιτημάτων υπογραφής πιστοποιητικών (μορφή PEM)
@@ -1643,30 +1477,6 @@ tools:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: >-
         Τα bits πρέπει να είναι 256 <= bits <= 16384 και να είναι πολλαπλάσιο
         του 8
-  css-prettifier:
-    title: Βελτιωτής CSS
-    description: CSS Prettify
-    texts:
-      placeholder-your-css-content: Το περιεχόμενό σας CSS...
-      label-your-css-to-format-can-paste-from-clipboard: 'Το CSS σας για μορφοποίηση (μπορεί να επικολληθεί από το πρόχειρο):'
-      label-output-prettified-css: 'Έξοδος με ωραιοποιημένο CSS:'
-  css-selectors-memo:
-    title: Φύλλο ελέγχου επιλογέων CSS
-    description: Φύλλο οδηγιών σύνταξης επιλογέων CSS
-  css-xpath-converter:
-    title: Μετατροπέας CSS XPath
-    description: Μετατροπή επιλογέα CSS σε/από έκφραση XPath
-    texts:
-      title-css-to-xpath: CSS σε XPath
-      placeholder-put-your-css-selector-here: Τοποθετήστε τον επιλογέα CSS εδώ...
-      label-css-selector-to-convert: Επιλογέας CSS για μετατροπή
-      label-xpath-expression: Έκφραση XPath
-      title-xpath-to-css: XPath σε CSS
-      placeholder-put-your-xpath-expression-here: Βάλτε την έκφραση XPath σας εδώ...
-      label-xpath-expression-to-convert: Έκφραση XPath για μετατροπή
-      label-css-selector: Επιλογέας CSS
-      tag-see-css-selectors-cheatsheet: Δείτε το φύλλο ελέγχου CSS Selectors
-      tag-see-xpath-cheatsheet: Δείτε το φύλλο οδηγιών χρήσης του XPath
   curl-converter:
     title: Μετατροπέας μπούκλας
     description: >-
@@ -1677,25 +1487,6 @@ tools:
       label-language: 'Γλώσσα:'
       label-curl-language-equivalent: 'Ισοδύναμο γλώσσας Curl:'
       label-warnings: 'Προειδοποιήσεις:'
-  currency-converter:
-    title: Μετατροπέας νομισμάτων
-    description: >-
-      Μετατρέψτε τιμές νομισμάτων χρησιμοποιώντας
-      https://github.com/fawazahmed0/exchange-api
-    texts:
-      title-currency-converter: Μετατροπέας νομισμάτων
-      label-from: Από
-      label-amount: 'Ποσό:'
-      label-for-date: 'Για την ημερομηνία:'
-      title-converted-currencies: Μετατρεπόμενα νομίσματα
-      placeholder-please-select-a-currency: Επιλέξτε ένα νόμισμα
-      title-country-to-currencies: Χώρα σε Νομίσματα
-      label-country: Χώρα
-      title-currencies-to-countries: Νομίσματα προς Χώρες
-      label-currency: Νόμισμα
-    externalAccess: >-
-      Αυτό το εργαλείο κατεβάζει νέα δεδομένα νομίσματος από τη διεύθυνση
-      https://cdn.jsdelivr.net/npm/{'@'}fawazahmed0/currency-api
   data-storage-unit-converter:
     title: Μετατροπέας μονάδων αποθήκευσης δεδομένων
     description: >-
@@ -1793,77 +1584,6 @@ tools:
       placeholder-amount-transferable-will-be-here: Το μεταβιβάσιμο ποσό θα είναι εδώ...
       tag-1mib-1024kib-1mb-1000kb-1gib-1024mib-1gb-1000mb: 1MiB = 1024KiB; 1MB = 1000kB; 1GiB = 1024MiB; 1GB = 1000MB;
       tag-see-here-for-details: δείτε εδώ για λεπτομέρειες
-  date-duration-calculator:
-    title: Υπολογιστής Ημερομηνίας+Διάρκειας
-    description: Προσθήκη/αφαίρεση διαρκειών από μια συγκεκριμένη ημερομηνία
-    texts:
-      title-date-duration-calculator: Υπολογιστής Ημερομηνίας + Διάρκειας
-      label-reference-date: 'Ημερομηνία Αναφοράς:'
-      label-duration-s: Διάρκεια(-ες)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: Παρακαλώ εισάγετε τη διάρκεια, μία ανά γραμμή με προαιρετικό σύμβολο
-      title-lines-errors: Σφάλματα γραμμών
-      label-result-date: 'Ημερομηνία Αποτελέσματος:'
-      label-result-iso-date: 'Ημερομηνία ISO αποτελέσματος:'
-      label-duration-seconds: 'Διάρκεια (δευτερόλεπτα):'
-      label-duration: 'Διάρκεια:'
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: >-
-        Υποστηρίζει: σχόλιο (# γραμμή), ΩΩ:ΛΛ:ΔΣ.FFF, 3η 1ω 3δ...,
-        P4DT12H20M20.3S..
-  days-calculator:
-    title: Υπολογιστής ημερών
-    description: >-
-      Υπολογίστε το διάστημα ημερών, τις αργίες, τη διαφορά, το ωράριο
-      λειτουργίας
-    texts:
-      title-dates-interval: Διάστημα ημερομηνιών
-      label-date-range: 'Εύρος ημερομηνιών:'
-      label-country: 'Χώρα:'
-      label-state: 'Κατάσταση:'
-      placeholder-select-a-specific-state-or-let-empty-for-general-info: Επιλέξτε μια συγκεκριμένη πολιτεία ή αφήστε κενό για γενικές πληροφορίες
-      label-region: 'Περιοχή:'
-      label-timezone: 'Ζώνη ώρας:'
-      label-business-start-hour: 'Ώρα Έναρξης Λειτουργίας:'
-      label-business-end-hour: 'Ώρα Λήξης Λειτουργίας:'
-      title-weekdays: Εργάσιμες
-      label-monday: Δευτέρα
-      label-tuesday: Τρίτη
-      label-wednesday: Τετάρτη
-      label-thursday: Πέμπτη
-      label-friday: Παρασκευή
-      label-saturday: Σάββατο
-      label-sunday: Κυριακή
-      title-result: Αποτέλεσμα
-      label-start-date: Ημερομηνία έναρξης
-      label-start-date-iso: Ημερομηνία έναρξης (ISO)
-      label-end-date: Ημερομηνία λήξης
-      label-end-date-iso: Ημερομηνία λήξης (ISO)
-      label-total-difference-seconds: Συνολική Διαφορά Δευτερόλεπτων
-      label-total-difference-minutes: Συνολική Διαφορά Λεπτών
-      label-total-difference-hours: Συνολική Διαφορά Ωρών
-      label-total-difference-days: Συνολική Διαφορά Ημερών
-      label-total-difference-weeks: Συνολική Διαφορά Εβδομάδων
-      label-total-difference-months: Συνολική Διαφορά Μήνες
-      label-total-difference-years: Συνολική Διαφορά Χρόνων
-      label-total-difference: Συνολική Διαφορά
-      label-difference-seconds: Διαφορά δευτερολέπτων
-      label-difference: Διαφορά
-      label-business-seconds: Επιχειρηματικά Δευτερόλεπτα
-      label-business-time: Ώρα Εργασίας
-      label-business-hours: Ωρες λειτουργίας
-      label-business-days: Εργάσιμες Ημέρες
-      placeholder-none: Κανένας
-      label-mondays: Δευτέρες
-      label-tuesdays: Τρίτες
-      label-wednesdays: Τετάρτες
-      label-thursdays: Πέμπτες
-      label-fridays: Παρασκευές
-      label-saturdays: Σάββατα
-      label-sundays: Κυριακές
-      label-weekend-days: Ημέρες Σαββατοκύριακου
-      label-full-weekends: Ολοκληρωμένα Σαββατοκύριακα
-      title-holidays-in-period: Διακοπές στην περίοδο
-      tag-include-holidays: Συμπεριλάβετε αργίες
-      tag-include-end-date: Συμπερίληψη ημερομηνίας λήξης
   dice-roller:
     title: Ρόλερ ζαριών
     description: RPG Dice Roller χρησιμοποιώντας σημειογραφία ζαριών
@@ -1972,13 +1692,6 @@ tools:
   docker-memo:
     title: Docker Cheatsheet
     description: Υπόμνημα εντολών Docker
-  docker-run-to-kubernetes:
-    title: Το Docker εκτελείται στο kubernetes
-    description: Εντολή(ές) εκτέλεσης Docker σε μανιφέστα Kubernetes
-    texts:
-      label-your-docker-run-command-s: 'Η εντολή/εντολές εκτέλεσης του docker σας:'
-      placeholder-your-docker-run-command-s-to-convert: Οι εντολές εκτέλεσης του docker σας για μετατροπή...
-      title-the-following-errors-occured: Παρουσιάστηκαν τα ακόλουθα σφάλματα
   duplicate-line-finder:
     title: Εύρεση διπλότυπων γραμμών
     description: Εύρεση και καταγραφή διπλότυπων γραμμών
@@ -1989,75 +1702,6 @@ tools:
       placeholder-your-cleaning-regex: Η κανονική σας καθαριότητα...
       label-cleaning-regex: 'Κανονική έκφραση καθαρισμού:'
       label-duplicated-lines: 'Διπλότυπες γραμμές:'
-  duration-calculator:
-    title: Υπολογιστής Διάρκειας
-    description: Υπολογισμός/ανάλυση διαρκειών
-    texts:
-      label-duration-s: Διάρκεια(-ες)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: Παρακαλώ εισάγετε τη διάρκεια, μία ανά γραμμή με προαιρετικό σύμβολο
-      title-total: Σύνολο
-      label-prettified: Όμορφο
-      label-prettified-full: Όμορφο (πλήρες)
-      label-prettified-colon: Προωρισμένο (άνω και κάτω τελεία)
-      label-prettified-days: Ομορφωμένο (ημέρες)
-      label-prettified-hours: Ωραιοποιημένο (ώρες)
-      label-prettified-iso8601: Ωραιοποιημένο (ISO8601)
-      label-milliseconds: Χιλιοστά του δευτερολέπτου
-      label-seconds: Δευτερόλεπτα
-      label-minutes: Πρακτικά
-      label-hours: Ώρες
-      label-days: Ημέρες
-      label-weeks: Εβδομάδες
-      label-years: Χρόνια
-      title-lines-errors: Σφάλματα γραμμών
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: >-
-        Υποστηρίζει: σχόλιο (# γραμμή), ΩΩ:ΛΛ:ΔΣ.FFF, 3η 1ω 3δ...,
-        P4DT12H20M20.3S..
-  ecdsa-key-pair-generator:
-    title: Γεννήτρια ζεύγους κλειδιών ECDSA
-    description: >-
-      Δημιουργήστε νέα τυχαία ιδιωτικά και δημόσια κλειδιά ECDSA (με ή χωρίς
-      φράση πρόσβασης).
-    texts:
-      label-nistp256: nistp256
-      label-nistp384: nistp384
-      label-nistp521: nistp521
-      label-pem: ΠΕΝΤΕ
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: Πρότυπο OpenSSH
-      label-openssh-new: Νέο OpenSSH
-      label-putty: Στόκος
-      label-format: 'Σχήμα και διάταξις βιβλίου:'
-      placeholder-select-a-key-format: Επιλέξτε μια μορφή κλειδιού
-      label-curve: 'Καμπύλη:'
-      placeholder-select-a-curve-type: Επιλέξτε έναν τύπο καμπύλης
-      label-passphrase: 'Κωδικό πρόσβασης:'
-      placeholder-passphrase: Φράση πρόσβασης
-      label-comment: 'Σχόλιο:'
-      placeholder-comment: Σχόλιο
-      tag-refresh-key-pair: Ανανέωση ζεύγους κλειδιών
-      tag-public-key: Δημόσιο κλειδί
-      tag-private-key: Ιδιωτικό κλειδί
-  ed25519-key-pair-generator:
-    title: Γεννήτρια ζεύγους κλειδιών Ed25519
-    description: >-
-      Δημιουργήστε νέα τυχαία ιδιωτικά και δημόσια κλειδιά Ed25519 (με ή χωρίς
-      φράση πρόσβασης).
-    texts:
-      label-pem: ΠΕΝΤΕ
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: Πρότυπο OpenSSH
-      label-openssh-new: Νέο OpenSSH
-      label-putty: Στόκος
-      label-format: 'Σχήμα και διάταξις βιβλίου:'
-      placeholder-select-a-key-format: Επιλέξτε μια μορφή κλειδιού
-      label-passphrase: 'Κωδικό πρόσβασης:'
-      placeholder-passphrase: Φράση πρόσβασης
-      label-comment: 'Σχόλιο:'
-      placeholder-comment: Σχόλιο
-      tag-refresh-key-pair: Ανανέωση ζεύγους κλειδιών
-      tag-public-key: Δημόσιο κλειδί
-      tag-private-key: Ιδιωτικό κλειδί
   energy-computer:
     title: Υπολογιστής Κατανάλωσης και Εξόδων Ενέργειας
     description: Υπολογισμός κατανάλωσης ενέργειας και εξόδων
@@ -2069,42 +1713,6 @@ tools:
   energy-converter:
     title: Μετατροπέας Μονάδων Ενέργειας
     description: Μετατροπή τιμών μεταξύ μονάδων ενέργειας
-  file-hasher:
-    title: Αρχείο Hasher
-    description: Υπολογισμός κατακερματισμού αρχείων
-    texts:
-      label-binary-base-2: Δυαδικό (βάση 2)
-      label-hexadecimal-base-16: Δεκαεξαδικό (βάση 16)
-      label-base64-base-64: Βάση64 (βάση64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (base 64 με χαρακτήρες ασφαλούς διεύθυνσης URL)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε ένα αρχείο εδώ ή κάντε κλικ για να επιλέξετε ένα
-        αρχείο
-      label-digest-encoding: Κωδικοποίηση σύνοψης
-      tag-createblake2b-bits-number-key-idatatype-promise: 'createBLAKE2b, // (bits?: αριθμός, κλειδί?: IDataType): Υπόσχεση'
-      tag-createmd5-promise: 'createMD5, // (): Υπόσχεση'
-      tag-createripemd160-promise: 'createRIPEMD160, // (): Υπόσχεση'
-      tag-createsha1-promise: 'createSHA1, // (): Υπόσχεση'
-      tag-createsha224-promise: 'createSHA224, // (): Υπόσχεση'
-      tag-createsha256-promise: 'createSHA256, // (): Υπόσχεση'
-      tag-createsha512-promise: 'createSHA512, // (): Υπόσχεση'
-      tag-createsm3-promise: 'createSM3, // (): Υπόσχεση'
-      tag-createwhirlpool-promise: 'createWhirlpool, // (): Υπόσχεση'
-      tag-createxxhash32-seed-number-promise: '// createXXHash32, //(seed: αριθμός): Υπόσχεση'
-      tag-createxxhash64-seedlow-number-seedhigh-number-promise: '// createXXHash64, //(seedLow: αριθμός, seedHigh: αριθμός): Υπόσχεση'
-      tag-createxxhash3-seedlow-number-seedhigh-number-promise: '// createXXHash3, //(seedLow: αριθμός, seedHigh: αριθμός): Υπόσχεση'
-      tag-createxxhash128-seedlow-number-seedhigh-number-promise: '// createXXHash128, //(seedLow: αριθμός, seedHigh: αριθμός): Υπόσχεση'
-      tag-blake2b-await-createblake2b-bits-number-key-idatatype-promise: >-
-        BLAKE2b: wait createBLAKE2b(), // (bits?: αριθμός, κλειδί?: IDataType):
-        Promise
-      tag-md5-await-createmd5-promise: 'MD5: αναμονή δημιουργίαςMD5(), // (): Υπόσχεση'
-      tag-ripemd160-await-createripemd160-promise: 'RIPEMD160: αναμονή createRIPEMD160(), // (): Υπόσχεση'
-      tag-sha1-await-createsha1-promise: 'SHA1: αναμονή δημιουργίαςSHA1(), // (): Υπόσχεση'
-      tag-sha224-await-createsha224-promise: 'SHA224: αναμονή δημιουργίαςSHA224(), // (): Υπόσχεση'
-      tag-sha256-await-createsha256-promise: 'SHA256: αναμονή δημιουργίαςSHA256(), // (): Υπόσχεση'
-      tag-sha512-await-createsha512-promise: 'SHA512: αναμονή δημιουργίαςSHA512(), // (): Υπόσχεση'
-      tag-sm3-await-createsm3-promise: 'SM3: αναμονή δημιουργίαςSM3(), // (): Υπόσχεση'
-      tag-whirlpool-await-createwhirlpool-promise: 'Whirlpool: αναμονή δημιουργίαςWhirlpool(), // (): Υπόσχεση'
   file-type:
     title: Ανιχνευτής τύπου αρχείου
     description: Προσδιορίστε τον τύπο ενός αρχείου
@@ -2152,30 +1760,6 @@ tools:
       label-heading: 'Επικεφαλίδα:'
       label-speed: 'Ταχύτητα:'
       label-accuracy: 'Ακρίβεια:'
-  gpt-token-estimator:
-    title: Εκτιμητής διακριτικών GPT
-    description: Εκτιμητής διακριτικών OpenAI GPT
-    texts:
-      message-invalid-messages-array: Μη έγκυρος πίνακας "μηνυμάτων"
-      message-invalid-tools-array: Μη έγκυρος πίνακας "εργαλεία"
-      label-model: 'Μοντέλο:'
-      placeholder-select-gpt-model: Επιλέξτε μοντέλο GPT
-      label-advanded-json-mode: Προηγμένη λειτουργία JSON
-      title-prompts: Προτροπές
-      placeholder-your-messages-json-array: Ο πίνακας JSON σας 'messages'...
-      label-your-messages-json-array: 'Ο πίνακας JSON σας ''messages'':'
-      placeholder-your-tools-json-array: Ο πίνακας JSON σας με τα «εργαλεία»...
-      label-your-tools-json-array: 'Ο πίνακας JSON σας με τα «εργαλεία»:'
-      title-input-json-s: Εισαγωγή JSON(s)
-      placeholder-your-system-prompt-content: Το περιεχόμενο της προτροπής συστήματος...
-      label-your-system-prompt-content: 'Περιεχόμενο της προτροπής συστήματος:'
-      placeholder-your-user-prompt-content: Το περιεχόμενο της προτροπής χρήστη σας...
-      label-your-user-prompt-content: 'Το περιεχόμενο της προτροπής χρήστη σας:'
-      label-used-tokens: 'Χρησιμοποιημένα Tokens:'
-      label-prompt-tokens: 'Μάρκες προτροπής:'
-      label-completion-tokens: 'Διακριτικά Ολοκλήρωσης:'
-      label-used-usd: 'Χρησιμοποιημένα USD:'
-      tag-see-openapi-pricings: Δείτε τις τιμές του OpenAPI
   gzip-converter:
     title: Μετατροπέας GZip/Deflate
     description: Μετατροπή κειμένου από/σε gzip/deflate
@@ -2292,18 +1876,6 @@ tools:
       label-asterisk: Αστερίσκος (*)
       label-underscore: Υπογράμμιση (_)
       label-tilde: Τίλντα (~)
-  ical-parser:
-    title: Αναλυτής αρχείων ICAL
-    description: Ανάλυση αρχείου ICAL/ICS για εμφάνιση συμβάντος
-    texts:
-      label-file: Αρχείο
-      label-content: Περιεχόμενο
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε εδώ το αρχείο iCal ή κάντε κλικ για να επιλέξετε ένα
-        αρχείο
-      label-ical-content: Περιεχόμενο iCal
-      placeholder-paste-your-ical-content-here: Επικολλήστε εδώ το περιεχόμενό σας στο iCal
-      label-parsed-ical: Αναλυμένο iCal
   ico-converter:
     title: Μετατροπέας ICO/PNG
     description: Μετατροπή από PNG/JPEG σε/από ICO
@@ -2353,35 +1925,6 @@ tools:
       tag-no-gps-information: Δεν υπάρχουν πληροφορίες GPS
       tag-made-with: Φτιαγμένο με
       tag-exifreader: ExifReader
-  image-to-ascii-art:
-    title: Εικόνα σε ASCII Art
-    description: Γεννήτρια εικόνων σε ASCII
-    texts:
-      title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε ένα αρχείο εικόνας εδώ ή κάντε κλικ για να επιλέξετε
-        ένα αρχείο
-      label-output-scale: Κλίμακα εξόδου
-      label-ascii-art-text: 'Κείμενο Ascii Art:'
-      tag-processing: Επεξεργασία...
-      tag-current-settings-resulted-in-error: Οι τρέχουσες ρυθμίσεις οδήγησαν σε σφάλμα.
-  image-to-css:
-    title: Εικόνα σε CSS
-    description: Μετατροπή εικόνας σε CSS (url, φόντο, ...)
-    texts:
-      label-background: Φόντο
-      label-border: Σύνορο
-      label-listitem-bullet: Κουκκίδα στοιχείων λίστας
-      label-css-data-url: URL δεδομένων CSS
-      label-file: Αρχείο
-      label-content: Περιεχόμενο
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε μια εικόνα εδώ ή κάντε κλικ για να επιλέξετε ένα
-        αρχείο
-      label-svg-content: Περιεχόμενο SVG
-      placeholder-paste-your-svg-content-here: Επικολλήστε εδώ το περιεχόμενό σας SVG
-      label-css-type: 'Τύπος CSS:'
-      placeholder-select-css-type: Επιλέξτε τύπο CSS
-      tag-css-code: Κώδικας CSS
   integers-to-ip:
     title: Ακέραιοι αριθμοί σε IPv4/IPv6
     description: Μετατροπή ακεραίων σε IP
@@ -2508,59 +2051,6 @@ tools:
       label-type: Τύπος
       label-an-ipv6-address-with-or-without-mask: Μια διεύθυνση IPv6 με ή χωρίς μάσκα
       placeholder-the-ipv6-address: Η διεύθυνση IPv6...
-  isbn-validator-and-parser:
-    title: Επικυρωτής και αναλυτής ISBN
-    description: Ανάλυση, επικύρωση, μορφοποίηση και λήψη πληροφοριών για ένα ISBN
-    texts:
-      label-is-isbn-valid: Είναι έγκυρο το ISBN;
-      label-country: Χώρα
-      label-isbn-13: ISBN 13
-      label-isbn-13-formatted: ISBN 13 σε μορφή
-      label-isbn-10: ISBN 10
-      label-isbn-10-formatted: ISBN 10 σε μορφή
-      placeholder-enter-an-isbn-to-check-for-validity: Εισαγάγετε ένα ISBN για να ελέγξετε την εγκυρότητα...
-      label-probably-correct: Πιθανώς σωστό
-      title-isbn-infos: Πληροφορίες ISBN
-      title-isbn-audit-infos: Πληροφορίες Ελέγχου ISBN
-      tag-invalid-isbn: Μη έγκυρο ISBN.
-  iso-3166-searcher:
-    title: Αναζήτηση κωδικών χωρών ISO 3166
-    description: Επιτρέψτε την αναζήτηση για Κωδικό Χώρας (ISO 3166) και πληροφορίες
-    texts:
-      placeholder-search-countries-by-name-iso2-iso3: Αναζήτηση χωρών με όνομα, iso2, iso3...
-      label-max-results: 'Μέγιστο αποτέλεσμα:'
-      label-name: Ονομα
-      label-official-name: Επίσημο όνομα
-      label-domain: Πεδίο ορισμού
-      label-emoji: Emoji
-      label-iso-num: ISO αρ.
-      label-continent: Ήπειρος
-      label-elevation-m: Υψόμετρο (μ.)
-      label-population: Πληθυσμός
-      label-area-km²: Έκταση (km²)
-      label-timezones: Ζώνες ώρας
-      label-currency: Νόμισμα
-      label-postal-code: Ταχυδρομικός Κώδικας
-      label-phone-code: Κωδικός τηλεφώνου
-      label-neighbor-countries: Γειτονικές χώρες
-      label-languages: Γλώσσες
-      label-locales: Τοπικός
-      tag-no-results: Δεν υπάρχουν αποτελέσματα
-      tag-search-result: Αποτέλεσμα αναζήτησης
-      tag-iso2-iso3: Iso2/Iso3
-      tag-name-and-info: Όνομα και Πληροφορίες
-      tag-gt-see-on-openstreetmap: '> Δείτε στο OpenStreetMap'
-      loading-more-results: Φόρτωση περισσότερων αποτελεσμάτων...
-  javascript-prettifier:
-    title: Προγραμματιστής Javascript
-    description: JS/Javascript Prettifier
-    texts:
-      placeholder-your-js-content: Το περιεχόμενό σας στο JS...
-      label-your-js-to-format-can-paste-from-clipboard: 'Το JS σας προς μορφοποίηση (μπορεί να επικολληθεί από το πρόχειρο):'
-      label-output-prettified-js: 'Έξοδος με ωραιοποιημένο JS:'
-  jq-memo:
-    title: Jq Cheatsheet
-    description: Φύλλο ελέγχου εντολών JQ
   jq-tester:
     title: Δοκιμαστής Jq/JSONPath
     description: Δοκιμή έκφρασης jq/JSONPath σε σχέση με περιεχόμενο JSON
@@ -2578,19 +2068,6 @@ tools:
       tag-jq: jq
       tag-cheatsheet: Φύλλο με υπονοούμενα
       tag-see-jsonpath-cheatsheet: Δείτε το JSONPath Cheatsheet
-  js-unobfuscator:
-    title: Αποσυμπιεστής/Αποσυσκευαστής Javascript
-    description: >-
-      Το webcrack είναι ένα εργαλείο για αντίστροφη μηχανική javascript. Μπορεί
-      να απενεργοποιήσει το obfuscator.io, να καταργήσει το minify, να
-      μετατοπίσει το αρχείο webpack/browserify και να αποσυμπιέσει το αρχείο,
-      ώστε να μοιάζει όσο το δυνατόν περισσότερο με τον αρχικό πηγαίο κώδικα.
-    texts:
-      title-sandbox: sandbox
-      placeholder-your-obfuscate-javascript-code: Ο ασαφής κώδικας Javascript σας
-      label-obfuscate-javascript-code: 'Αποκρύψτε τον κώδικα Javascript:'
-      label-deobfuscated-code: 'Αποκρυπτογραφημένος κώδικας:'
-      label-bundle: 'Δέσμη:'
   json-editor:
     title: Επεξεργαστής JSON
     description: Επεξεργασία περιεχομένου JSON
@@ -2656,26 +2133,6 @@ tools:
       placeholder-where-to-start-the-analyze-ie-a-0-b-c: Πού να ξεκινήσει η ανάλυση (δηλαδή, a[0].b.c)
       title-analysis: Ανάλυση
       placeholder-search-in-result: Αναζήτηση στο αποτέλεσμα
-  json-to-csharp:
-    title: JSON σε C#
-    description: Μετατροπή δεδομένων JSON σε ορισμό τύπου C#
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      title-json-to-c: JSON σε C#
-      placeholder-put-your-json-string-here: Βάλτε εδώ τη συμβολοσειρά json σας...
-      label-json-to-c: JSON σε C#
-      label-root-type-name: Όνομα τύπου ρίζας
-      placeholder-your-root-type-name: Το όνομα του τύπου root σας...
-      title-your-c-code: Ο κώδικας C# σας
-      tag-use-pascal-case: Χρησιμοποιήστε την περίπτωση Pascal
-      tag-use-record-types: Χρήση τύπων εγγραφών
-      tag-generate-immutable-classes: Δημιουργία αμετάβλητων κλάσεων
-      tag-use-fields: Χρήση πεδίων
-      tag-add-jsonproperty-attributes: Προσθήκη χαρακτηριστικών JsonProperty
-      tag-use-nullvaluehandling-ignore: Χρήση NullValueHandling.Ignore
-      tag-add-jsonpropertyname-attributes: Προσθήκη χαρακτηριστικών JsonPropertyName
-      tag-use-nullable-types: Χρήση τύπων με δυνατότητα null
-      tag-use-readonly-lists: Χρήση λιστών μόνο για ανάγνωση
   json-to-go:
     title: JSON για χρήση
     description: Μετατροπή JSON σε δομή Go
@@ -2692,74 +2149,6 @@ tools:
       tag-plain-types-with-package-only: Απλοί τύποι μόνο με συσκευασία
       tag-omit-empty: Παράλειψη κενού
       tag-make-all-properties-optional: Ορίστε όλες τις ιδιότητες ως προαιρετικές
-  json-to-java:
-    title: JSON σε οντότητα Java
-    description: Μετατροπή JSON σε οντότητες Java
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      title-json-to-java-entity: JSON σε οντότητα Java
-      placeholder-custom-class-name: Προσαρμοσμένο όνομα κλάσης
-      label-classname: όνομα κλάσης
-      placeholder-put-your-josn-string-here: Βάλε το josn string σου εδώ...
-      label-json-to-java: JSON σε Java
-      title-you-java-string: Συμβολοσειρά Java You
-  json-to-php-array:
-    title: Json σε PHP-Array
-    description: Μετατροπή JSON σε πίνακα PHP
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      input-label-your-json: Το JSON σας
-      input-placeholder-paste-your-json-here: Επικολλήστε το JSON σας εδώ...
-      output-label-php-array-version: Έκδοση πίνακα PHP
-  json-to-schema:
-    title: Json σε Σχήμα
-    description: >-
-      Μετατροπή δεδομένων JSON σε JSON Schema, MySQL DDL, Mongoose Schema,
-      Google BigQuery schema ή ClickHouse Table Schema
-    texts:
-      label-generic: Γενικός
-      label-json-schema: Σχήμα JSON
-      label-mysql-table-schema: Σχήμα πίνακα MySQL
-      label-mongoose-schema: Σχήμα Μαγκούστας
-      label-google-bigquery-schema: Σχήμα Google BigQuery
-      label-clickhouse-table-schema: Σχήμα πίνακα ClickHouse
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      placeholder-target-schema-format: Μορφή σχήματος στόχου
-      label-table-name: Όνομα πίνακα
-      placeholder-table-name: Όνομα πίνακα
-      input-label-your-json: Το JSON σας
-      input-placeholder-paste-your-json-here: Επικολλήστε το JSON σας εδώ...
-      output-label-your-schema: Το σχήμά σας
-  jsonpath-memo:
-    title: Φύλλο οδηγιών σύνταξης JSONPath
-    description: Φύλλο οδηγιών σύνταξης JSONPath
-  jwt-generator:
-    title: Γεννήτρια JWT
-    description: Γεννήτρια και επεξεργαστής διακριτικών JWT
-    texts:
-      message-invalid-json-string: Μη έγκυρη συμβολοσειρά JSON
-      placeholder-algorithms: Αλγόριθμοι
-      label-description: 'Περιγραφή:'
-      title-token-content: Περιεχόμενο διακριτικού
-      label-header: 'Επί κεφαλής:'
-      label-payload: 'Φορτίο επί πληρωμή:'
-      placeholder-json-payload: Ωφέλιμο φορτίο JSON
-      label-public-key-pem: 'Δημόσιο Κλειδί (PEM):'
-      label-private-key-pem: 'Ιδιωτικό Κλειδί (PEM):'
-      label-public-key-jwk: 'Δημόσιο Κλειδί (JWK):'
-      label-private-key-jwk: 'Ιδιωτικό Κλειδί (JWK):'
-      title-generated-jwt-token: 'Δημιουργημένο διακριτικό JWT:'
-      label-secret-encoding: 'Μυστική Κωδικοποίηση:'
-      label-raw-text: Ακατέργαστο κείμενο
-      label-hex-array: Δεκαεξαδικός πίνακας
-      verify-description: '{0}: {1} (επαλήθευση με {2})'
-      token-secret: Μυστικό διακριτικού
-      token-keys: Κλειδιά διακριτικών
-      cannot-parse-secret-as-encoding: 'Δεν είναι δυνατή η ανάλυση του ''{0}'' ως ''{1}'': {2}'
-      invalid-base64-string: Μη έγκυρη συμβολοσειρά Base64
-      placeholder-input-token: Επικολλήστε το διακριτικό JWT για επεξεργασία...
-      click-to-input-a-existing-jwt-token-to-modify: Κάντε κλικ για να εισαγάγετε ένα υπάρχον διακριτικό JWT για τροποποίηση
-      label-base64: Βάση64
   length-converter:
     title: Μετατροπέας μονάδων μήκους
     description: Μετατροπή τιμών από μονάδες μήκους
@@ -2776,19 +2165,6 @@ tools:
       title-items-in-both-lists: Στοιχεία και στις δύο λίστες
       title-items-in-list-1-but-not-in-list-2: Στοιχεία στη Λίστα 1 αλλά όχι στη Λίστα 2
       title-items-in-list-2-but-not-in-list-1: Στοιχεία στη Λίστα 2 αλλά όχι στη Λίστα 1
-  luhn-validator:
-    title: Επικυρωτής Luhn
-    description: >-
-      Έλεγχος και δημιουργία κλειδιού για αναγνωριστικό που επικυρώθηκε από
-      αριθμό ελέγχου Luhn
-    texts:
-      label-is-valid: Ισχύει;
-      label-luhn-key: Λουν Κι
-      label-value-with-luhn-key: Αξία με το κλειδί Luhn
-      placeholder-enter-a-luhn-validated-value: Εισαγάγετε μια τιμή «Luhn επικυρωμένη»...
-      label-probably-correct: Πιθανώς σωστό
-      title-infos: Πληροφορίες
-      tag-invalid-luhn-key: Μη έγκυρο κλειδί Luhn.
   mac-address-converter:
     title: Μετατροπέας διευθύνσεων MAC
     description: >-
@@ -2857,41 +2233,6 @@ tools:
   mass-converter:
     title: Μετατροπέας Μονάδων Μάζας
     description: Μετατροπή τιμών μεταξύ μονάδων μάζας
-  math-formats-converter:
-    title: Μετατροπέας Μαθηματικών Μορφών
-    description: Μετατροπή μαθηματικής έκφρασης μεταξύ μορφών
-    texts:
-      label-asciimath: AsciiMath
-      label-latex: Κόμμι
-      label-mathml: MathML
-      label-html: Html
-      label-ooml: OOML
-      label-typst: Δακτυλογράφηση
-      placeholder-put-your-math-expression-here: Βάλτε εδώ την μαθηματική σας έκφραση...
-      label-mathematical-expression-to-convert: Μαθηματική έκφραση για μετατροπή
-      label-source-format: 'Μορφή πηγής:'
-      placeholder-source-format: Μορφή πηγής
-      label-target-format: 'Μορφή στόχου:'
-      placeholder-target-format: Μορφή στόχου
-      title-converted-expression: 'Μετατρεπόμενη έκφραση:'
-  math-ocr:
-    title: Μαθηματικά OCR
-    description: Μετατροπή εικόνων μαθηματικών τύπων σε Latex
-    texts:
-      title-drag-and-drop-a-image-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε μια εικόνα εδώ ή κάντε κλικ για να επιλέξετε ένα
-        αρχείο
-      tag-nb-processing-is-done-in-your-browser-so-be-patient-processing-can-take-a-while: >-
-        Σημείωση: Η επεξεργασία γίνεται στο πρόγραμμα περιήγησής σας, οπότε να
-        είστε υπομονετικοί, η επεξεργασία μπορεί να διαρκέσει λίγο.
-      tag-this-tool-required-internet-connection-to-access-models: >-
-        Αυτό το εργαλείο απαιτούσε σύνδεση στο διαδίκτυο (για πρόσβαση σε
-        μοντέλα)
-      tag-latex-result: Αποτέλεσμα λάτεξ
-    externalAccess: >-
-      Αυτό το εργαλείο κατεβάζει το MathJaX από τη διεύθυνση
-      https://cdnjs.cloudflare.com και κατεβάζει το μοντέλο αναγνώρισης Latex
-      OCR (Xenova/texify) από τη διεύθυνση https://huggingface.co/
   mermaid-exporter:
     title: Εξαγωγέας γοργόνας
     description: >-
@@ -2924,30 +2265,6 @@ tools:
       tag-quotted-printable-encoded-string: Εκτυπώσιμη κωδικοποιημένη συμβολοσειρά σε εισαγωγικά
       tag-base64-encoded-string: Κωδικοποιημένη συμβολοσειρά Base64
       tag-decoded-string: Αποκωδικοποιημένη συμβολοσειρά
-  mongo-objectid-converter:
-    title: Μετατροπέας ObjectId MongoDB
-    description: Μετατροπή μεταξύ MongoDB ObjectId και εσωτερικής χρονικής σήμανσης
-    texts:
-      placeholder-put-your-objectid-here: Βάλτε το ObjectId σας εδώ...
-      label-objectid-to-encode: Αναγνωριστικό αντικειμένου για κωδικοποίηση
-      label-date-and-time: Ημερομηνία και ώρα
-      placeholder-put-your-table-name-here: Βάλτε εδώ το όνομα του πίνακα σας...
-      label-table-name: Όνομα πίνακα
-  morse-converter:
-    title: Μετατροπέας κώδικα Μορς
-    description: Κωδικοποίηση/Αποκωδικοποίηση σε κώδικα Μορς
-    texts:
-      title-encode: Κωδικοποίηση
-      label-your-text: 'Το κείμενό σας:'
-      placeholder-the-string-to-encode: Η συμβολοσειρά προς κωδικοποίηση
-      label-your-text-encoded-to-morse-code: 'Το κείμενό σας κωδικοποιημένο σε κώδικα Μορς:'
-      placeholder-your-string-encoded: Η συμβολοσειρά σας κωδικοποιήθηκε
-      title-decode: Αποκρυπτογραφώ
-      label-your-morse-encoded-text: 'Το κείμενό σας με κωδικοποίηση Μορς:'
-      placeholder-the-string-to-decode: Η συμβολοσειρά προς αποκωδικοποίηση
-      title-error-while-decoding: Σφάλμα κατά την αποκωδικοποίηση
-      label-your-decoded-text: 'Το αποκωδικοποιημένο κείμενό σας:'
-      placeholder-your-string-decoded: Η συμβολοσειρά σας αποκωδικοποιήθηκε
   my-ip:
     title: Η διεύθυνση IP μου
     description: >-
@@ -2967,9 +2284,6 @@ tools:
       Αυτό το εργαλείο αποκτά IPv4/6 χρησιμοποιώντας το API του
       https://www.ipify.org/ και κατεβάζει δεδομένα πληροφοριών IP από το
       https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/
-  nano-memo:
-    title: Νανο Φύλλο Εξαρτήσεων
-    description: Φύλλο ελέγχου Nano Editor
   nginx-formatter:
     title: Μορφοποιητής Nginx
     description: Μορφοποίηση/ομορφοποίηση αρχείων διαμόρφωσης Nginx
@@ -3218,16 +2532,6 @@ tools:
       input-label-your-php-array: Ο πίνακας PHP σας
       input-placeholder-paste-your-php-array-here: Επικολλήστε τον πίνακα PHP σας εδώ...
       output-label-json-version: Έκδοση JSON
-  pin-code-generator:
-    title: Γεννήτρια Ταχυδρομικού Κώδικα
-    description: Δημιουργήστε μοναδικούς κωδικούς PIN (ψηφία)
-    texts:
-      text-pin-code-copied-to-clipboard: Ο ταχυδρομικός κώδικας αντιγράφηκε στο πρόχειρο!
-      label-allow-repeated-digits: Επιτρέπονται επαναλαμβανόμενα ψηφία
-      label-number-of-pin-codes-to-generate: Αριθμός κωδικών PIN προς δημιουργία
-      placeholder-pin-codes: Κωδικοί PIN...
-      tag-copy: Αντίγραφο
-      tag-refresh: Φρεσκάρω
   port-numbers:
     title: Αριθμοί θυρών
     description: Αναζήτηση για εκχωρημένη χρήση μιας δεδομένης θύρας και πρωτοκόλλου
@@ -3239,15 +2543,6 @@ tools:
       label-protocol: Πρωτόκολλο
       label-type: Τύπος
       label-description: Περιγραφή
-  potrace:
-    title: Εικόνα σε SVG (προβολή εικόνας)
-    description: Μετατροπή μιας εικόνας ράστερ σε διανυσματικό SVG
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε μια εικόνα εδώ ή κάντε κλικ για να επιλέξετε ένα
-        αρχείο
-      tag-posterize: Αφισοκόμιση;
-      tag-potrace-result: Αποτέλεσμα αναζήτησης
   power-converter:
     title: Μετατροπέας ισχύος
     description: Μετατροπή τιμών μεταξύ μονάδων ισχύος
@@ -3257,16 +2552,6 @@ tools:
   properties-to-yaml:
     title: Ιδιότητες σε YAML
     description: Μετατροπή περιεχομένου Java .properties σε Yaml
-  rem-px-converter:
-    title: Μετατροπέας εικονοστοιχείων REM
-    description: Μετατροπή px σε rem και αντίστροφα
-    texts:
-      title-px-to-rem: px σε rem
-      label-pixel-value-px: 'Τιμή pixel (px):'
-      label-corresponding-rem-value: 'Αντίστοιχη αξία υπολοίπου:'
-      title-rem-to-px: rem σε px
-      label-rem-value-rem: 'Αξία υπολοίπου (υπολοίπο):'
-      label-corresponding-px-value: 'Αντίστοιχη τιμή px:'
   remove-exif:
     title: Αφαίρεση EXIF
     description: Αφαίρεση Exif από αρχεία JPEG
@@ -3274,91 +2559,6 @@ tools:
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: >-
         Σύρετε και αποθέστε ένα αρχείο εικόνας εδώ ή κάντε κλικ για να επιλέξετε
         ένα αρχείο
-  rmb-numbers:
-    title: Μετατροπέας Κεφαλαίων RMB
-    description: Εργαλείο μετατροπής κεφαλαιοποίησης RMB/Renminbi
-    texts:
-      title-lower-case-amount: Ποσό με πεζά γράμματα
-      placeholder-enter-the-amount-in-lowercase-example-1314-52: 'Εισαγάγετε το ποσό με πεζά γράμματα (παράδειγμα: 1314,52)'
-      title-amount-in-capital-letters: Ποσό με κεφαλαία γράμματα
-  rsa-ecdsa-signing:
-    title: Υπογράφων και Επαληθευτών RSA/DSA/ECDSA
-    description: >-
-      Υπογραφή δεδομένων και επαλήθευση υπογραφής χρησιμοποιώντας κλειδιά
-      RSA/DSA/ECDSA
-    texts:
-      title-sign: Σημείο
-      label-your-text: 'Το κείμενό σας:'
-      placeholder-the-string-to-sign: Η συμβολοσειρά προς υπογραφή
-      label-hash-type: 'Τύπος κατακερματισμού:'
-      placeholder-select-the-hashing-algorithm: Επιλέξτε τον αλγόριθμο κατακερματισμού
-      label-your-private-key: 'Το ιδιωτικό σας κλειδί:'
-      placeholder-the-private-key-to-use-to-sign-message: Το ιδιωτικό κλειδί που θα χρησιμοποιηθεί για την υπογραφή μηνύματος
-      label-your-private-key-password: 'Ο κωδικός πρόσβασης του ιδιωτικού σας κλειδιού:'
-      title-error-while-signing: Σφάλμα κατά την υπογραφή
-      label-asn1-signature: 'Υπογραφή ASN1:'
-      placeholder-asn1-signature: Υπογραφή ASN1
-      label-ssh-signature: 'Υπογραφή SSH:'
-      placeholder-ssg-signature: Υπογραφή SSG
-      title-verify: Επαληθεύω
-      label-your-text-to-verify: 'Το κείμενό σας προς επαλήθευση:'
-      placeholder-the-string-to-verify: Η συμβολοσειρά προς επαλήθευση
-      label-associated-signature: 'Σχετική υπογραφή:'
-      placeholder-text-signature: Υπογραφή κειμένου
-      label-public-key: 'Δημόσιο κλειδί:'
-      placeholder-public-key: Δημόσιο κλειδί
-      title-error-while-verifying: Σφάλμα κατά την επαλήθευση
-      title-signature-failed: Η υπογραφή απέτυχε
-      title-signature-verified: Η υπογραφή επαληθεύτηκε
-      tag-signature-is-not-valid-for-the-given-text: Η υπογραφή ΔΕΝ είναι έγκυρη για το δεδομένο κείμενο
-      tag-signature-is-valid-for-the-given-text: Η υπογραφή είναι έγκυρη για το δεδομένο κείμενο
-  rsa-encryption:
-    title: Κρυπτογράφηση RSA
-    description: Κρυπτογράφηση και αποκρυπτογράφηση κειμένου με χρήση κλειδιών RSA.
-    texts:
-      label-rsaes-pkcs-1-v1-5: RSAES PKCS#1 v1.5
-      label-rsaes-oaep: RSAES-OAEP
-      label-rsaes-oaep-sha-256: RSAES-OAEP/SHA-256
-      label-rsaes-oaep-sha-256-mgf1-sha-1-rsa-ecb-oaepwithsha-256andmgf1padding: RSAES-OAEP/SHA-256/MGF1-SHA-1 (RSA/ECB/OAEPΜε SHA-256ΚαιMGF1Επένδυση)
-      title-encrypt: Κρυπτογράφηση
-      label-your-text: 'Το κείμενό σας:'
-      placeholder-the-string-to-encrypt: Η συμβολοσειρά για κρυπτογράφηση
-      label-scheme: 'Σχέδιο:'
-      placeholder-select-the-encryption-scheme: Επιλέξτε το σχήμα κρυπτογράφησης
-      label-target-public-key: 'Δημόσιο κλειδί προορισμού:'
-      placeholder-target-public-key: Δημόσιο κλειδί στόχου
-      title-error-while-encrypting: Σφάλμα κατά την κρυπτογράφηση
-      label-your-text-encrypted: 'Το κείμενό σας κρυπτογραφήθηκε:'
-      placeholder-your-string-encrypted: Η συμβολοσειρά σας κρυπτογραφήθηκε
-      title-decrypt: Αποκρυπτογράφηση
-      label-your-pgp-message-to-decrypt: 'Το μήνυμά σας PGP προς αποκρυπτογράφηση:'
-      placeholder-the-string-to-decrypt: Η συμβολοσειρά προς αποκρυπτογράφηση
-      label-your-private-key: 'Το ιδιωτικό σας κλειδί:'
-      placeholder-the-private-key-to-use-to-decrypt-message: >-
-        Το ιδιωτικό κλειδί που θα χρησιμοποιηθεί για την αποκρυπτογράφηση
-        μηνύματος
-      label-your-private-key-password: 'Ο κωδικός πρόσβασης του ιδιωτικού σας κλειδιού:'
-      title-error-while-decrypting: Σφάλμα κατά την αποκρυπτογράφηση
-      label-your-text-decrypted: 'Το κείμενό σας αποκρυπτογραφήθηκε:'
-      placeholder-your-string-decrypted: Η συμβολοσειρά σας αποκρυπτογραφήθηκε
-  rune-converter:
-    title: Μετατροπέας ρούνων
-    description: Μετατροπή κειμένου σε ρούνους και αντίστροφα
-    texts:
-      label-rune-type: 'Τύπος Ρούνου:'
-      placeholder-rune-type: 'Τύπος Ρούνου:'
-      title-text-to-runes: Κείμενο σε Ρούνους
-      placeholder-e-g-hello-avengers: π.χ. «Γεια σας Εκδικητές»
-      label-enter-text-to-convert-to-runes: Εισαγάγετε κείμενο για μετατροπή σε ρούνους
-      label-runes-from-your-text: Ρούνοι από το κείμενό σας
-      placeholder-the-runes-representation-of-your-text-will-be-here: Η αναπαράσταση των ρούνων του κειμένου σας θα είναι εδώ
-      title-runes-to-text: Ρούνοι σε κείμενο
-      placeholder-input-runes: Εισαγωγή Ρούνων
-      label-enter-runes-to-convert-to-text: Εισαγάγετε ρούνους για μετατροπή σε κείμενο
-      label-text-from-your-runes: Κείμενο από τους Ρούνους σας
-      placeholder-the-text-representation-of-your-runes-will-be-here: Η κειμενική αναπαράσταση των ρούνων σας θα βρίσκεται εδώ
-      tag-copy-runes-to-clipboard: Αντιγραφή ρούνων στο πρόχειρο
-      tag-copy-text-to-clipboard: Αντιγραφή κειμένου στο πρόχειρο
   sensitive-data-masker:
     title: Αποκρυπτογράφος ευαίσθητων δεδομένων
     description: >-
@@ -3373,34 +2573,6 @@ tools:
       input-label-your-log-textual-data: 'Τα δεδομένα καταγραφής/κειμένου σας:'
       input-placeholder-paste-your-log-textual-data-here: Επικολλήστε εδώ τα δεδομένα καταγραφής/κειμένου σας...
       output-label-cleaned-version: 'Καθαρισμένη έκδοση:'
-  sla-calculator:
-    title: Υπολογιστής SLA
-    description: Υπολογιστής Συμφωνίας Επιπέδου Υπηρεσιών
-    texts:
-      message-invalid-duration: Μη έγκυρη διάρκεια
-      title-sla-to-downtimes: SLA σε χρόνους διακοπής λειτουργίας
-      label-agreed-sla: Συμφωνημένο SLA
-      label-daily-downtime: Καθημερινός χρόνος διακοπής λειτουργίας
-      label-weekly-downtime: Εβδομαδιαίος χρόνος διακοπής λειτουργίας
-      label-monthly-downtime: Μηνιαίος χρόνος διακοπής λειτουργίας
-      label-quarterly-downtime: Τριμηνιαίος χρόνος διακοπής λειτουργίας
-      label-yearly-downtime: Ετήσιος χρόνος διακοπής λειτουργίας
-      title-downtime-to-sla: Χρόνος διακοπής λειτουργίας για SLA
-      label-downtime-duration: Διάρκεια διακοπής λειτουργίας
-      placeholder-put-downtime-duration-here: Καταχωρίστε εδώ τη διάρκεια του χρόνου διακοπής λειτουργίας...
-      label-daily-sla: Ημερήσιο SLA
-      label-weekly-sla: Εβδομαδιαίο SLA
-      label-monthly-sla: Μηνιαίο SLA
-      label-quarterly-sla: Τριμηνιαία SLA
-      label-yearly-sla: Ετήσιο SLA
-      title-weekdays-hours: Ώρες λειτουργίας καθημερινών
-      label-monday: Δευτέρα
-      label-tuesday: Τρίτη
-      label-wednesday: Τετάρτη
-      label-thursday: Πέμπτη
-      label-friday: Παρασκευή
-      label-saturday: Σάββατο
-      label-sunday: Κυριακή
   smart-raw-converter:
     title: Μετατροπέας SMART Raw
     description: Μετατρέψτε τιμές SMART Raw σε αναγνώσιμες από τον άνθρωπο
@@ -3432,54 +2604,6 @@ tools:
       tag-replace-all: Αντικατάσταση όλων
       tag-match-case: Ταίριασμα περίπτωσης
       tag-keep-linebreaks: Διατήρηση αλλαγών γραμμής
-  snowflake-id-extractor:
-    title: Εξολκέας ταυτότητας Snowflake
-    description: >-
-      Εξαγωγή χρονικής σήμανσης, αναγνωριστικού μηχανήματος και αριθμού
-      ακολουθίας από ένα αναγνωριστικό Snowflake
-    texts:
-      label-snowflake-id: Αναγνωριστικό Χιονονιφάδας
-      placeholder-put-snowflake-id-here-eg-1263785187301658678: Βάλτε εδώ το Snowflake ID (π.χ. 1263785187301658678)
-      label-epoch: Εποχή
-      placeholder-put-epoch-timestamp-here-optional-eg-1420070400000: >-
-        Τοποθετήστε εδώ τη χρονική σήμανση εποχής (προαιρετικά, π.χ.
-        1420070400000)
-      label-local-date: Τοπική ημερομηνία
-      placeholder-epoch-timestamp-will-be-here: Το Epoch Timestamp θα είναι εδώ...
-      label-timestamp: Χρονική σήμανση
-      label-machine-id: Αναγνωριστικό μηχανήματος
-      placeholder-machine-id-will-be-here: Το αναγνωριστικό μηχανής θα είναι εδώ...
-      label-sequence: Αλληλουχία
-      placeholder-sequence-number-will-be-here: Ο αριθμός σειράς θα είναι εδώ...
-  software-licence-compatibility:
-    title: Συμβατότητα με άδειες χρήσης λογισμικού
-    description: Έλεγχος συμβατότητας άδειας χρήσης λογισμικού και πληροφορίες
-    texts:
-      title-software-licences-compatibility: Συμβατότητα αδειών χρήσης λογισμικού
-      label-first-license-spdx: 'Πρώτη Άδεια (SPDX):'
-      placeholder-put-your-first-licence-spdx-licence: Βάλτε την πρώτη σας άδεια SPDX...
-      label-second-license-spdx: 'Δεύτερη Άδεια (SPDX):'
-      placeholder-put-your-second-licence-spdx-licence: Βάλτε τη δεύτερη άδεια SPDX...
-      label-licence-infos: Πληροφορίες άδειας
-      label-allowed-permission-s: 'Επιτρεπόμενα δικαιώματα:'
-      label-disallowed-permission-s: 'Μη επιτρεπόμενα δικαιώματα:'
-      label-allowed-condition-s: 'Επιτρεπόμενες συνθήκες:'
-      label-disallowed-condition-s: 'Μη επιτρεπόμενες συνθήκες:'
-      label-allowed-limitation-s: 'Επιτρεπόμενοι περιορισμοί:'
-      label-disallowed-limitation-s: 'Μη επιτρεπόμενοι περιορισμοί:'
-      label-select-a-licence: 'Επιλέξτε μια άδεια χρήσης:'
-      placeholder-select-a-licence: Επιλέξτε μια άδεια χρήσης
-      label-id: 'Ταυτότητα:'
-      label-title: 'Τίτλος:'
-      label-description: 'Περιγραφή:'
-      label-how: 'Πως:'
-      label-used-by: 'Χρησιμοποιείται από:'
-      title-permissions: Δικαιώματα
-      title-conditions: Συνθήκες
-      title-limitations: Περιορισμοί
-      label-content: 'Περιεχόμενο:'
-      tag-compatible: Σύμφωνος
-      tag-not-compatible: Δεν είναι συμβατό
   stacktrace-prettier:
     title: Stacktrace πιο όμορφο
     description: Επισήμανση ιχνών στοίβας .Net και JS
@@ -3526,18 +2650,6 @@ tools:
       placeholder-paste-your-torrent-magnet-content-here: Επικολλήστε εδώ το περιεχόμενο του Torrent/Magnet σας
       label-magnet-uri: URI μαγνήτη
       placeholder-please-use-a-correct-torrent: Παρακαλώ χρησιμοποιήστε ένα σωστό torrent
-  ttl-calculator:
-    title: Υπολογιστής TTL
-    description: Μετατροπέας TTL σε ώρα
-    texts:
-      title-time-to-ttl: Ώρα για TTL
-      label-days: Ημέρες
-      label-hours: Ώρες
-      label-minutes: Πρακτικά
-      label-seconds: Δευτερόλεπτα
-      label-ttl: TTL
-      title-ttl-to-time: TTL σε χρόνο
-      label-time: Φορά
   unicode-search:
     title: Αναζήτηση Unicode
     description: Αναζήτηση σε χαρακτήρες Unicode
@@ -3565,85 +2677,6 @@ tools:
       placeholder-the-cleaned-url-will-be-here: Η καθαρισμένη διεύθυνση URL θα βρίσκεται εδώ
       tag-is-clean: Είναι καθαρό
       tag-was-not-clean: Δεν ήταν καθαρό
-  url-fanger:
-    title: Καταγραφή URL
-    description: Απομάκρυνση/Επαναφορά μιας διεύθυνσης URL ή email
-    texts:
-      title-refang-string: Συμβολοσειρά Refang
-      placeholder-put-your-string-here: Βάλε το κορδόνι σου εδώ...
-      label-string-to-refang: Συμβολοσειρά για επαναφορά
-      label-string-fanged: Σειρά με δόντια
-      placeholder-the-refang-encoding-of-your-string-will-be-here: Η κωδικοποίηση refang της συμβολοσειράς σας θα είναι εδώ
-      title-defang-string: Κορδόνι Defang
-      placeholder-your-fanged-string: Η οδοντωτή χορδή σου...
-      label-fanged-string-to-decode: Συμβολοσειρά Fanged για αποκωδικοποίηση
-      label-defanged-string: Αποσυμπιεσμένη συμβολοσειρά
-      placeholder-the-defanged-string-will-be-here: Η αποσυνδεδεμένη συμβολοσειρά θα είναι εδώ
-  url-text-fragment-maker:
-    title: Δημιουργός τμημάτων αναζήτησης κειμένου URL
-    description: >-
-      Δημιουργήστε μια διεύθυνση URL που επιτρέπει την άμεση σύνδεση με ένα
-      συγκεκριμένο τμήμα κειμένου σε ένα έγγραφο ιστού
-    texts:
-      label-base-url: 'Βασική διεύθυνση URL:'
-      placeholder-base-url: Βασική διεύθυνση URL...
-      label-start-search-es-comma-separated: Έναρξη αναζήτησης (διαχωρισμένα με κόμμα)
-      placeholder-start-search-es-comma-separated: Έναρξη αναζήτησης(-εων) (διαχωρισμένα με κόμμα)...
-      label-stop-search: Διακοπή αναζήτησης
-      placeholder-stop-search-text: Διακοπή αναζήτησης κειμένου...
-      label-prefix: Πρόθεμα
-      placeholder-prefix-search: Αναζήτηση προθέματος
-      label-suffix: Κατάληξη
-      placeholder-suffix-search: Αναζήτηση επιθημάτων
-      label-searchable-url: 'URL με δυνατότητα αναζήτησης:'
-      tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id: >-
-        Η διεύθυνση URL με τμήματα κειμένου επιτρέπει τη δημιουργία συνδέσμου
-        προς περιεχόμενο που δεν έχει άγκυρα ή {'@'}id.
-      tag-see-mdn-for-more-info: Δείτε το MDN για περισσότερες πληροφορίες.
-      tag-test-searchable-url: Δοκιμή URL με δυνατότητα αναζήτησης
-  utm-url-generator:
-    title: Γεννήτρια URL UTM
-    description: Δημιουργήστε μια διεύθυνση URL με παραμέτρους utm_
-    texts:
-      message-invalid-url-string: Μη έγκυρη συμβολοσειρά URL
-      message-utm-medium-is-required: Απαιτείται UTM Medium
-      message-utm-source-is-required: Απαιτείται πηγή UTM
-      message-utm-campaign-is-required: Απαιτείται καμπάνια UTM
-      text-utmified-url-copied: Η διεύθυνση URL με UTM αντιγράφηκε.
-      label-website-url: URL ιστότοπου
-      placeholder-put-your-website-url-here: Βάλτε εδώ τη διεύθυνση URL του ιστότοπού σας...
-      label-utm-source-identifies-which-site-sent-the-traffic: Πηγή UTM (Προσδιορίζει ποιος ιστότοπος έστειλε την επισκεψιμότητα)
-      placeholder-put-your-utm-source-here: Βάλτε εδώ την πηγή UTM σας...
-      label-utm-medium-identifies-what-type-of-link-was-used: UTM Medium (Προσδιορίζει τον τύπο συνδέσμου που χρησιμοποιήθηκε)
-      placeholder-put-your-utm-medium-here: Βάλτε το UTM Medium σας εδώ...
-      label-utm-campaign-identifies-a-specific-product-promotion-or-strategic-campaign: >-
-        Καμπάνια UTM (Προσδιορίζει μια συγκεκριμένη προώθηση προϊόντος ή μια
-        στρατηγική καμπάνια)
-      placeholder-put-your-utm-campaign-here: Τοποθετήστε την καμπάνια UTM σας εδώ...
-      label-utm-content-identifies-search-terms: Περιεχόμενο UTM (Προσδιορίζει όρους αναζήτησης)
-      placeholder-put-your-utm-content-here: Τοποθετήστε το περιεχόμενό σας UTM εδώ...
-      label-utm-term-identifies-what-specifically-was-clicked-to-bring-the-user-to-the-site: >-
-        Όρος UTM (Προσδιορίζει σε τι ακριβώς έγινε κλικ για να μεταφερθεί ο
-        χρήστης στον ιστότοπο)
-      placeholder-put-your-utm-term-here: Βάλτε τον UTM όρο σας εδώ...
-      tag-for-more-info-about-utm-see: Για περισσότερες πληροφορίες σχετικά με το UTM, βλ.
-      tag-utm-parameters: Παράμετροι UTM
-      tag-your-url-with-utm-parameters-added: Η διεύθυνση URL σας με προσθήκες παραμέτρων UTM
-      tag-copy-url: Αντιγραφή διεύθυνσης URL
-  vat-validator:
-    title: Επικυρωτής Αριθμών ΦΠΑ
-    description: Επικύρωση Αριθμών ΦΠΑ
-    texts:
-      label-is-vat-number-valid: Είναι έγκυρος ο ΑΦΜ;
-      label-is-vat-number-valid-format: Είναι έγκυρη η μορφή του ΑΦΜ;
-      label-cleaned-vat-number: Καθαρισμένος ΑΦΜ
-      label-country-name: Χώρα (όνομα)
-      label-country-iso2: Χώρα (ISO2)
-      label-country-iso3: Χώρα (ISO3)
-      label-country-iso-num: Χώρα (Αριθμός ISO)
-      placeholder-enter-a-vat-number-to-check-for-validity: Εισαγάγετε έναν ΑΦΜ για να ελέγξετε την εγκυρότητα...
-      title-vat-number-infos: Πληροφορίες ΑΦΜ
-      tag-invalid-vat-number: Μη έγκυρος ΑΦΜ.
   volume-converter:
     title: Μετατροπέας μονάδων όγκου
     description: Μετατροπή τιμών από μονάδες όγκου
@@ -3685,39 +2718,6 @@ tools:
       label-encoded-x-vr-spamcause: 'Κωδικοποιημένο X-VR-SPAMCAUSE:'
       placeholder-your-x-vr-spamcause-header-value: Η τιμή κεφαλίδας X-VR-SPAMCAUSE...
       label-decoded: Αποκωδικοποιημένο
-  x509-certificate-generator:
-    title: Γεννήτρια πιστοποιητικών X509
-    description: Δημιουργήστε ένα αυτο-υπογεγραμμένο πιστοποιητικό SSL/x509
-    texts:
-      message-common-name-domain-name-must-not-be-empty: Το Κοινό Όνομα/Όνομα Τομέα δεν πρέπει να είναι κενό
-      label-common-name-domain-name: 'Κοινό όνομα/όνομα τομέα:'
-      placeholder-common-domain-name: Κοινό/Όνομα Τομέα
-      label-duration-days: 'Διάρκεια (ημέρες):'
-      placeholder-duration-days: Διάρκεια (ημέρες)
-      label-organization-name: 'Όνομα Οργανισμού:'
-      placeholder-organization-name: Όνομα οργανισμού
-      label-organizational-unit: 'Οργανωτική Μονάδα:'
-      placeholder-organization-unit: Μονάδα οργάνωσης
-      label-state: 'Κατάσταση:'
-      placeholder-state: Κατάσταση
-      label-city: 'Πόλη:'
-      placeholder-city: Πόλη
-      label-country: 'Χώρα:'
-      placeholder-country: Χώρα
-      label-contact-email: 'Email επικοινωνίας:'
-      placeholder-contact-email: Ηλεκτρονικό ταχυδρομείο επικοινωνίας
-      label-subject-alternative-names: 'Εναλλακτικά ονόματα θεμάτων:'
-      placeholder-dns-names-emails-ip-uri: Ονόματα DNS, email, IP, URI...
-      label-private-key-passphrase: 'Φράση πρόσβασης ιδιωτικού κλειδιού:'
-      placeholder-passphrase: Φράση πρόσβασης
-      tag-refresh-certificate: Ανανέωση πιστοποιητικού
-      tag-certificate-pem: Πιστοποιητικό (PEM)
-      tag-fingerprint: 'Δακτυλικό αποτύπωμα:'
-      tag-public-key: Δημόσιο κλειδί
-      tag-private-key: Ιδιωτικό κλειδί
-  xpath-memo:
-    title: Φύλλο οδηγιών σύνταξης XPath
-    description: Φύλλο οδηγιών σύνταξης XPath
   xpath-tester:
     title: Ελεγκτής XPath
     description: Δοκιμή έκφρασης XPath σε περιεχόμενο XML
@@ -3809,45 +2809,6 @@ tools:
   regex-memo:
     title: Φύλλο ελέγχου Regex
     description: Φύλλο ελέγχου Javascript Regex/Κανονικής Έκφρασης
-  age-crypto:
-    title: Κρυπτογραφία AGE
-    description: >-
-      Παρέχει ένα απλό και εύχρηστο εργαλείο ανοιχτού κώδικα Age για τη
-      δημιουργία κλειδιών, την κρυπτογράφηση και την αποκρυπτογράφηση μηνυμάτων.
-    texts:
-      title-private-key: Ιδιωτικό Κλειδί
-      placeholder-your-private-key-will-be-generated-here: Το ιδιωτικό σας κλειδί θα δημιουργηθεί εδώ.
-      title-public-key: Δημόσιο Κλειδί
-      placeholder-your-public-key-will-be-generated-here: Το δημόσιο κλειδί σας θα δημιουργηθεί εδώ.
-      title-public-keys: Δημόσια Κλειδιά
-      placeholder-recipient-key-or-keys-one-per-line: Κλειδί ή κλειδιά παραλήπτη, ένα ανά γραμμή
-      title-message: Μήνυμα
-      placeholder-message-to-encrypt: Μήνυμα προς κρυπτογράφηση
-      title-output: Παραγωγή
-      placeholder-encrypted-output-will-be-generated-here: Κρυπτογραφημένη έξοδος θα δημιουργηθεί εδώ.
-      title-files: Αρχεία
-      title-drag-and-drop-files-here-or-click-to-select-some-files: >-
-        Σύρετε και αποθέστε αρχεία εδώ ή κάντε κλικ για να επιλέξετε ορισμένα
-        αρχεία
-      title-private-keys: Ιδιωτικά Κλειδιά
-      placeholder-identity-key-or-keys-one-per-line: Κλειδί ή κλειδιά αναγνώρισης, ένα ανά γραμμή
-      title-encrypted-text: Κρυπτογραφημένο κείμενο
-      placeholder-paste-here-encrypted-text: Επικόλληση εδώ κρυπτογραφημένου κειμένου
-      placeholder-decrypted-output-will-be-generated-here: Αποκρυπτογραφημένη έξοδος θα δημιουργηθεί εδώ.
-      title-encrypted-files: Κρυπτογραφημένα αρχεία
-      tag-generate-keys: Δημιουργία κλειδιών
-      tag-encrypt: Κρυπτογράφηση
-      tag-the-encrypted-files-will-be-downloaded: Τα κρυπτογραφημένα αρχεία θα ληφθούν.
-      tag-encrypt-binary: Κρυπτογράφηση δυαδικού αρχείου
-      tag-decrypt: Αποκρυπτογράφηση
-      tag-the-decrypted-files-will-be-downloaded: Τα αποκρυπτογραφημένα αρχεία θα ληφθούν.
-      tag-decrypt-binary: Αποκρυπτογράφηση δυαδικού αρχείου
-    text:
-      generate-keys: Δημιουργία κλειδιών
-      encrypt: Κρυπτογράφηση
-      encrypt-binary: Κρυπτογράφηση δυαδικού αρχείου
-      decrypt: Αποκρυπτογράφηση
-      decrypt-binary: Αποκρυπτογράφηση δυαδικού αρχείου
   ansi-escape-tester:
     title: Δοκιμαστής διαφυγής ANSI
     description: Δημιουργία και δοκιμή ακολουθιών διαφυγής κονσόλας ANSI
@@ -3889,38 +2850,6 @@ tools:
       label-vmc-certificate-url: 'URL πιστοποιητικού VMC:'
       placeholder-https-example-com-vmc-pem: https://example.com/vmc.pem
       title-generated-bimi-record: Δημιουργήθηκε εγγραφή BIMI
-  bmi-calculator:
-    title: Υπολογιστής ΔΜΣ
-    description: Υπολογιστής Δείκτη Μάζας Σώματος (μονάδες ΗΠΑ ή μετρικές μονάδες)
-    texts:
-      label-metric-kg-m: Μετρικό (kg, m)
-      label-us-lbs-in: ΗΠΑ (λίβρες, ίντσες)
-      title-bmi-calculator: Υπολογιστής ΔΜΣ
-      label-select-units: 'Επιλέξτε Μονάδες:'
-      placeholder-enter-weight: Εισαγάγετε βάρος
-      placeholder-enter-height: Εισαγάγετε ύψος
-      title-result: Αποτέλεσμα
-      label-bmi: 'ΔΜΣ:'
-      label-category: 'Κατηγορία:'
-  citation-generator:
-    title: Γεννήτρια παραπομπών
-    description: Δημιουργήστε παραπομπές σε άρθρα/βιβλία σε μορφή MLA ή APA
-    texts:
-      label-apa: ΤΙ
-      label-mla: Βουλευτής
-      title-citation-generator: Γεννήτρια παραπομπών
-      label-authors-in-last-name-first-name-format: 'Συγγραφείς (σε μορφή Επώνυμου, Ονόματος):'
-      placeholder-enter-author-name: Εισαγάγετε το όνομα του συγγραφέα
-      label-title: 'Τίτλος:'
-      placeholder-e-g-introduction-to-vue-3: π.χ. Εισαγωγή στο Vue 3
-      label-publisher: 'Εκδότης:'
-      placeholder-e-g-o-reilly-media: π.χ. O'Reilly Media
-      label-publication-year: 'Έτος δημοσίευσης:'
-      label-url-optional: 'URL (προαιρετικό):'
-      placeholder-e-g-https-example-com: π.χ. https://example.com
-      label-citation-style: Στυλ παραπομπής
-      title-generated-citation: Δημιουργήθηκε αναφορά
-      label-vancouver: Βανκούβερ
   cookies-parser:
     title: Αναλυτής Cookies
     description: Ανάλυση κεφαλίδας HTTP cookie
@@ -3938,26 +2867,6 @@ tools:
       tag-name: Ονομα
       tag-value: Αξία
       tag-no-cookies-found: Δεν βρέθηκαν cookies
-  cron-alarm:
-    title: Συναγερμός Cron/Εβδομαδιαίας Ημέρας
-    description: Ξυπνητήρι με βάση την ώρα και την έκφραση των εργάσιμων ημερών
-    texts:
-      title-alarm: Τρομάζω
-      label-alarm-at: 'Συναγερμός στις:'
-      label-monday: Δευτέρα
-      label-tuesday: Τρίτη
-      label-wednesday: Τετάρτη
-      label-thursday: Πέμπτη
-      label-friday: Παρασκευή
-      label-saturday: Σάββατο
-      label-sunday: Κυριακή
-      title-timer-finished: Ο χρονοδιακόπτης ολοκληρώθηκε
-      title-history: Ιστορία
-      tag-start: Αρχή
-      tag-toggle-fullscreen: Εναλλαγή πλήρους οθόνης
-      tag-stop: Στάση
-      tag-timer-elapsed: Ο χρονοδιακόπτης παρήλθε!
-      tag-ok: ΕΝΤΑΞΕΙ
   csv-to-data:
     title: CSV σε δεδομένα
     description: Μετατροπή αρχείου CSV σε JSON, YAML, CSV, SQL INSERT, XML, Markdown ή XLSX
@@ -4193,9 +3102,6 @@ tools:
       placeholder-password: Σύνθημα
       label-password: 'Σύνθημα:'
       title-generated-etc-fstab-line: Δημιουργήθηκε η γραμμή /etc/fstab
-  git-semantic-commit-memo:
-    title: Φύλλο οδηγιών χρήσης σημασιολογικής υποβολής Git
-    description: Cheatsheet για την υποβολή χρησιμοποιώντας σημασιολογικά προθέματα
   htaccess-generator:
     title: Γεννήτρια HTAccess
     description: Δημιουργία αρχείου .htaccess
@@ -4318,30 +3224,6 @@ tools:
       placeholder-put-your-json-here: Βάλτε το JSON σας εδώ...
       title-result: Αποτέλεσμα
       tag-see-json-query-lang-documentation: Δείτε την τεκμηρίωση γλώσσας JSON Query
-  json-to-php:
-    title: Κώδικας Json σε PHP
-    description: Δημιουργία κλάσεων PHP από JSON
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      title-json-to-php: JSON σε PHP
-      placeholder-put-your-json-string-here: Βάλτε εδώ τη συμβολοσειρά json σας...
-      label-your-json-object: 'Το αντικείμενό σας JSON:'
-      label-root-name: 'Όνομα ρίζας:'
-      title-your-php-code: Ο κώδικας PHP σας
-      tag-create-getter: Δημιουργία Getter
-      tag-getter-without-validation: Λήπτης χωρίς επικύρωση
-      tag-create-setter: Δημιουργία Setter
-      tag-php-closing-tag: Ετικέτα κλεισίματος PHP
-      tag-make-all-properties-optional: Ορίστε όλες τις ιδιότητες ως προαιρετικές
-  json-to-protobuf:
-    title: Json προς Protobuf
-    description: Δημιουργία δήλωσης Protobuf από αντικείμενα JSON
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      label-root-name: 'Όνομα ρίζας:'
-      input-label-your-json: Το JSON σας
-      input-placeholder-paste-your-json-here: Επικολλήστε το JSON σας εδώ...
-      output-label-protobuf-version-of-your-json-objects: 'Έκδοση ProtoBuf των αντικειμένων JSON σας:'
   json-to-python:
     title: Json σε Python
     description: Μετατροπή κλάσεων JSON σε Python
@@ -4368,91 +3250,9 @@ tools:
       input-label-your-json: Το JSON σας
       input-placeholder-paste-your-json-here: Επικολλήστε το JSON σας εδώ...
       output-label-your-sql-ddl: Το SQL DDL σας
-  json-to-sql-insert:
-    title: Εισαγωγή από Json σε SQL
-    description: Μετατροπή πίνακα JSON σε INSERT INTO
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      title-json-to-sql-insert: Εισαγωγή JSON σε SQL
-      label-table-name: 'Όνομα πίνακα:'
-      placeholder-put-your-json-string-here: Βάλτε εδώ τη συμβολοσειρά json σας...
-      label-json: 'JSON:'
-      title-your-sql-insert-code: Ο κώδικας SQL INSERT σας
-  json-to-typescript:
-    title: Json σε Typescript
-    description: Μετατροπή κώδικα JSON σε Typescript
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      title-json-to-typescript: JSON σε Typescript
-      placeholder-put-your-json-string-here: Βάλτε εδώ τη συμβολοσειρά json σας...
-      label-json-to-typescript: JSON σε Typescript
-      label-root-name: Όνομα ρίζας
-      title-your-typescript-code: Ο κώδικας Typescript σας
-      tag-use-interfaces-only: Χρήση μόνο διεπαφών
-      tag-transform-property-names-to-javascripty: Μετατροπή ονομάτων ιδιοτήτων σε JavaScripty
-      tag-explicitly-name-unions: Ονομάστε ρητά τα συνδικάτα
-      tag-verify-json-parse-results-at-runtime: Επαλήθευση αποτελεσμάτων JSON.parse κατά τον χρόνο εκτέλεσης
-      tag-use-union-type-instead-of-enum: Χρήση τύπου ένωσης αντί για απαρίθμηση
-      tag-use-types-instead-of-interfaces: Χρήση τύπων αντί για διεπαφές
-      tag-use-string-instead-of-enum-for-single-value-enums: Χρήση συμβολοσειράς αντί για απαρίθμηση για απαρίθμηση μίας τιμής
-      tag-use-readonly-type-members: Χρήση μελών τύπου μόνο για ανάγνωση
-      tag-make-all-properties-optional: Ορισμός όλων των ιδιοτήτων ως προαιρετικών
-  k8s-memo:
-    title: Φυλλάδιο με συμβουλές για το K8s
-    description: Χρήσιμες εντολές Kubernetes
   nginx-memo:
     title: Φύλλο οδηγιών χρήσης Nginx
     description: Ρύθμιση παραμέτρων Nginx και χρήσιμες εντολές
-  paseto-encryption:
-    title: Paseto/PASERK Τοπικό
-    description: >-
-      Δημιουργήστε τοπικά κλειδιά και κρυπτογραφήστε/αποκρυπτογραφήστε ωφέλιμα
-      φορτία
-    texts:
-      message-invalid-json-string: Μη έγκυρη συμβολοσειρά JSON
-      title-local-key: Τοπικό Κλειδί
-      label-local-key: 'Τοπικό κλειδί:'
-      placeholder-paserk-local-key-k4-local-xxxx: Τοπικό κλειδί PASERK k4.local.xxxx
-      title-encryption: Κρυπτογράφηση
-      label-payload: 'Φορτίο επί πληρωμή:'
-      placeholder-json-payload: Ωφέλιμο φορτίο JSON
-      label-validate-payload: Επικύρωση ωφέλιμου φορτίου
-      label-add-exp: Προσθήκη εμπειρίας
-      label-add-iat: Προσθήκη IAT
-      label-footer: 'Υποσέλιδο:'
-      placeholder-json-footer: Υποσέλιδο JSON
-      title-generated-paserk-token: 'Δημιουργημένο διακριτικό PASERK:'
-      title-decryption: Αποκρυπτογράφηση
-      label-token: 'Ενδειξη:'
-      placeholder-paserk-token: διακριτικό PASERK
-      title-decoded-paserk: 'Αποκωδικοποιημένο PASERK:'
-      tag-refresh-key: Κλειδί ανανέωσης
-  paseto-signing:
-    title: Paseto/PASERK Δημόσιο/Ιδιωτικό
-    description: >-
-      Δημιουργήστε ζεύγη δημόσιου/ιδιωτικού κλειδιού και υπογράψτε/επαληθεύστε
-      το ωφέλιμο φορτίο
-    texts:
-      message-invalid-json-string: Μη έγκυρη συμβολοσειρά JSON
-      title-key-pairs: Ζεύγη κλειδιών
-      label-secret-key: 'Μυστικό Κλειδί:'
-      placeholder-paserk-secret-key-k4-secret-xxxx: Μυστικό κλειδί PASERK k4.secret.xxxx
-      label-public-key: 'Δημόσιο Κλειδί:'
-      placeholder-paserk-public-key-k4-public-xxxx: Δημόσιο κλειδί PASERK k4.public.xxxx
-      title-signing: Υπογραφή
-      label-payload: 'Φορτίο επί πληρωμή:'
-      placeholder-json-payload: Ωφέλιμο φορτίο JSON
-      label-validate-payload: Επικύρωση ωφέλιμου φορτίου
-      label-add-exp: Προσθήκη εμπειρίας
-      label-add-iat: Προσθήκη IAT
-      label-footer: 'Υποσέλιδο:'
-      placeholder-json-footer: Υποσέλιδο JSON
-      title-signed-paserk-token: 'Υπογεγραμμένο διακριτικό PASERK:'
-      title-verifying: Επαλήθευση
-      label-token: 'Ενδειξη:'
-      placeholder-paserk-token: διακριτικό PASERK
-      title-verification-result: 'Αποτέλεσμα επαλήθευσης:'
-      tag-refresh-key: Κλειδί ανανέωσης
   pdf-concat:
     title: Συνδετήρας PDF
     description: Συγχώνευση PDF σε ένα μόνο
@@ -4498,34 +3298,6 @@ tools:
       label-text: 'Κείμενο:'
       label-total-pages: 'Σύνολο σελίδων:'
       tag-extract-text: Εξαγωγή κειμένου
-  pgp-keygen:
-    title: PGP keygen
-    description: >-
-      Δημιουργήστε νέα τυχαία ιδιωτικά και δημόσια κλειδιά PGP (με ή χωρίς φράση
-      πρόσβασης).
-    texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: >-
-        Τα bits πρέπει να είναι 256 <= bits <= 16384 και να είναι πολλαπλάσιο
-        του 8
-      label-format: 'Σχήμα και διάταξις βιβλίου:'
-      placeholder-select-a-key-format: Επιλέξτε μια μορφή κλειδιού
-      label-rsa-bits: 'RSA Bits:'
-      label-user-name: 'Όνομα χρήστη:'
-      placeholder-user-name: Ονομα χρήστη
-      label-user-email: 'Ηλεκτρονική διεύθυνση χρήστη:'
-      placeholder-user-email: Ηλεκτρονικό ταχυδρομείο χρήστη
-      label-passphrase: 'Κωδικό πρόσβασης:'
-      placeholder-passphrase: Φράση πρόσβασης
-      tag-256-value: '= 256 && τιμή'
-      tag-your-browser-is-not-in: Το πρόγραμμα περιήγησής σας δεν είναι ενεργοποιημένο
-      tag-secure-context-https: '"Ασφαλές περιβάλλον" (HTTPS)'
-      tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: >-
-        Αυτό το εργαλείο ενδέχεται να μην λειτουργεί σωστά και να απαιτεί HTTPS
-        για να λειτουργήσει πλήρως.
-      tag-refresh-key-pair: Ανανέωση ζεύγους κλειδιών
-      tag-public-key: Δημόσιο κλειδί
-      tag-private-key: Ιδιωτικό κλειδί
-      tag-revocation-certificate: Πιστοποιητικό ανάκλησης
   properties-converter:
     title: Μετατροπέας ιδιοτήτων
     description: Μετατροπή αρχείου Java .properties από/σε YAML
@@ -4551,18 +3323,6 @@ tools:
       title-international-to-punycode: Διεθνές σε Punycode
       placeholder-put-your-international-domain-or-email-name-here: Εισαγάγετε εδώ το διεθνές σας όνομα τομέα ή email...
       label-domain-name-or-email-to-encode: Όνομα τομέα ή email για κωδικοποίηση
-  quote-converter:
-    title: Μετατροπέας Προσφορών
-    description: Μετατροπή συμβολοσειράς σε εισαγωγικά από/σε \
-    texts:
-      title-single-quotes-to-double-quotes: Μονά εισαγωγικά σε διπλά εισαγωγικά
-      input-label-single-quoted-string: Συμβολοσειρά με μονά εισαγωγικά
-      input-placeholder-paste-your-single-quoted-string-here: Επικολλήστε εδώ τη συμβολοσειρά σας σε μονά εισαγωγικά...
-      output-label-double-quoted-string: Συμβολοσειρά διπλών εισαγωγικών
-      title-double-quotes-to-single-quotes: Διπλά εισαγωγικά σε μονά εισαγωγικά
-      input-label-double-quoted-string: Συμβολοσειρά διπλών εισαγωγικών
-      input-placeholder-paste-your-double-quoted-string-here: Επικολλήστε εδώ τη συμβολοσειρά σας σε διπλά εισαγωγικά...
-      output-label-single-quoted-string: Συμβολοσειρά με μονά εισαγωγικά
   rsync-generator:
     title: Γεννήτρια Rsync
     description: Γεννήτρια εντολών Rsync
@@ -4596,14 +3356,6 @@ tools:
       title-generated-rsync-command: Δημιουργήθηκε εντολή rsync
       tag-local: Τοπικός
       tag-remote: Μακρινός
-  sql-minifier:
-    title: SQL Minifier
-    description: Ελαχιστοποίηση ερωτημάτων SQL
-    texts:
-      title-sql-minifier: SQL Minifier
-      label-sql-query: 'Ερώτημα SQL:'
-      placeholder-enter-sql-query: Εισαγάγετε ερώτημα SQL...
-      title-minified-sql-query: Ελάχιστη αναζήτηση SQL
   string-escaper:
     title: Διαφυγέας χορδών
     description: Συμβολοσειρά διαφυγής στην έκδοση γλώσσας κώδικα
@@ -4708,47 +3460,6 @@ tools:
       label-enter-text-to-convert-to-unicode-names: Εισαγάγετε κείμενο για μετατροπή σε ονόματα Unicode
       label-unicode-names-from-your-text: Ονόματα Unicode από το κείμενό σας
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: Η αναπαράσταση του κειμένου σας σε ονόματα Unicode θα βρίσκεται εδώ
-  time-alarm:
-    title: Ξυπνητήρι ώρας
-    description: Ξυπνητήρι σε συγκεκριμένη ημερομηνία και ώρα
-    texts:
-      title-alarm: Τρομάζω
-      label-alarm-at: 'Συναγερμός στις:'
-      title-timer-finished: Ο χρονοδιακόπτης ολοκληρώθηκε
-      title-history: Ιστορία
-      tag-start: Αρχή
-      tag-toggle-fullscreen: Εναλλαγή πλήρους οθόνης
-      tag-timer-ellapsed: Πέρασαν οι ώρες!
-      tag-ok: ΕΝΤΑΞΕΙ
-      tag-stop: Στάση
-  traefik-compose-maker:
-    title: Δημιουργός σύνθεσης Traefik Docker
-    description: >-
-      Δημιουργήστε μια σύνθεση docker με ετικέτες Traefik έτοιμη για μια
-      δεδομένη υπηρεσία και επιλογές
-    texts:
-      title-traefik-docker-compose-generator: Γεννήτρια σύνθεσης Traefik Docker
-      label-proxied-service-name: 'Όνομα υπηρεσίας μεσολάβησης:'
-      placeholder-enter-service-name: Εισαγάγετε το όνομα της υπηρεσίας
-      label-proxied-service-image: 'Εικόνα υπηρεσίας μεσολάβησης:'
-      placeholder-enter-image-name: Εισαγάγετε όνομα εικόνας
-      label-proxied-service-host-name: 'Όνομα κεντρικού υπολογιστή υπηρεσίας μεσολάβησης:'
-      placeholder-enter-service-hostname: Εισαγάγετε το όνομα κεντρικού υπολογιστή υπηρεσίας
-      label-proxied-service-load-balancer-port: 'Θύρα εξισορρόπησης φόρτου υπηρεσίας μεσολάβησης:'
-      placeholder-enter-port: Εισαγωγή θύρας
-      label-enable-load-balancer: Ενεργοποίηση εξισορροπητή φορτίου
-      label-cert-resolver-name: 'Όνομα Επιλυτή Πιστοποιητικών:'
-      placeholder-enter-cert-resolver-name: Εισαγάγετε το όνομα του αναλυτή πιστοποιητικού
-      label-postmaster-email: 'Email Διευθυντή Ταχυδρομείου:'
-      placeholder-enter-email: Εισαγάγετε email
-      label-let-s-encrypt-test-mode: Ας κρυπτογραφήσουμε τη δοκιμαστική λειτουργία
-      label-enable-dashboard: Ενεργοποίηση Πίνακα Ελέγχου
-      label-log-level-debug: Επίπεδο καταγραφής (DEBUG)
-      label-traefik-dashboard-host-name: 'Όνομα κεντρικού υπολογιστή πίνακα ελέγχου Traefik:'
-      placeholder-enter-dashboard-host-name: Εισαγάγετε το όνομα κεντρικού υπολογιστή του πίνακα ελέγχου
-      label-dashboard-user-and-password: 'Χρήστης και κωδικός πρόσβασης πίνακα ελέγχου:'
-      placeholder-user-password: Χρήστης:Κωδικός πρόσβασης
-      title-generated-compose-entry: Δημιουργημένη καταχώρηση σύνθεσης
   vim-memo:
     title: Φύλλο οδηγιών χρήσης VIM
     description: Εντολές επεξεργασίας κειμένου Vim
@@ -5105,7 +3816,6 @@ tools:
         otpmigration: Μετεγκατάσταση OTP
   SplashScreen:
     text:
-      pomodoro-timer: Χρονοδιακόπτης Pomodoro
       loading: Φόρτωση...
   watermarker:
     title: Υδατόσημο
@@ -5138,74 +3848,6 @@ tools:
       tag-png: PNG
       tag-jpeg: JPEG
       title-settings: Ρυθμίσεις
-  pomodoro-timer:
-    title: Χρονοδιακόπτης Pomodoro
-    description: Βασικός χρονοδιακόπτης Pomodoro
-    texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: εισαγωγή του PomodoroApp από το './app/PomodoroApp.vue';
-    SplashScreen:
-      text:
-        pomodoro-timer-0: Χρονοδιακόπτης Pomodoro
-        loading-0: Φόρτωση...
-    PomodoroAbout:
-      text:
-        source-wikipedia: 'Πηγή: Wikipedia'
-        once-the-long-break-is-finished-return-to-step-1: Μόλις τελειώσει το μεγάλο διάλειμμα, επιστρέψτε στο Βήμα 1.
-        keep-repeating-steps-1-3-but-after-your-4th-task-take-a-long-break-instead-of-a-short-break-20-30-minutes-is-common: >-
-          Συνεχίστε να επαναλαμβάνετε τα βήματα 1-3, αλλά μετά την 4η εργασία
-          σας, κάντε ένα μεγάλο διάλειμμα αντί για ένα σύντομο διάλειμμα
-          (συνήθως 20-30 λεπτά).
-        when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: >-
-          Όταν χτυπήσει το χρονόμετρο, κάντε ένα σύντομο διάλειμμα (5-10 λεπτά
-          είναι το συνηθισμένο).
-        work-on-the-task-during-that-time: Δουλέψτε πάνω στην εργασία κατά τη διάρκεια αυτού του χρόνου.
-        decide-on-a-task-and-set-the-timer-25-minutes-is-common: >-
-          Αποφασίστε για μια εργασία και ρυθμίστε το χρονόμετρο (συνήθως 25
-          λεπτά).
-        five-steps-of-the-pomodoro-technique: Πέντε βήματα της τεχνικής Pomodoro
-        the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student: >-
-          Η Τεχνική Pomodoro είναι μια μέθοδος διαχείρισης χρόνου που
-          αναπτύχθηκε από τον Francesco Cirillo τη δεκαετία του 1980.
-          Χρησιμοποιεί ένα χρονόμετρο για να χωρίσει την εργασία σε διαστήματα,
-          συνήθως 25 λεπτών, χωρισμένα από σύντομα διαλείμματα. Κάθε διάστημα
-          είναι γνωστό ως pomodoro, από την ιταλική λέξη για την ντομάτα, από το
-          χρονόμετρο κουζίνας σε σχήμα ντομάτας που χρησιμοποιούσε ο Cirillo ως
-          φοιτητής στο πανεπιστήμιο.
-        the-pomodoro-technique: Η Τεχνική Πομοντόρο
-    Home:
-      text:
-        to-get-started: για να ξεκινήσετε.
-        go-to: Μετάβαση σε
-        welcome: Καλωσόρισμα!
-    Settings:
-      text:
-        restore-defaults: ΕΠΑΝΑΦΟΡΑ ΠΡΟΕΠΙΛΟΓΩΝ
-        lets-go: ΠΑΜΕ!
-        app-color: Χρώμα εφαρμογής
-        alarm-sound: Ήχος συναγερμού
-        long-break: Μεγάλο διάλειμμα
-        short-break-count: Σύντομο διάλειμμα
-        short-break: Σύντομο διάλειμμα
-        work-interval: Διάστημα εργασίας
-        min: λεπτά
-        breaks: διαλείμματα
-    ResetDropup:
-      text:
-        reset: ΕΠΑΝΑΦΟΡΑ
-        reset-current: Επαναφορά ρεύματος
-        reset-all: Επαναφορά όλων
-    Header:
-      text:
-        picture-of-a-stopwatch: Εικόνα ενός χρονόμετρου
-    FinishedPopup:
-      text:
-        timer-finished: Ο χρονοδιακόπτης ολοκληρώθηκε
-        ok: ΕΝΤΑΞΕΙ
-    PomodoroApp:
-      text:
-        timer: Μετρών την ώραν
-        about: Για
-        settings: Ρυθμίσεις
   phone-parser-and-formatter:
     title: Αναλυτής και μορφοποιητής τηλεφώνου
     description: >-
@@ -5245,21 +3887,6 @@ tools:
         fixed-line-or-mobile: Σταθερή γραμμή ή κινητό
         fixed-line: Σταθερή γραμμή
         mobile: Κινητός
-  ical-generator:
-    title: Γεννήτρια ICAL
-    description: Δημιουργία αρχείου ICAL/ICS από πληροφορίες συμβάντος
-    texts:
-      placeholder-generated-if-empty: Δημιουργείται εάν είναι κενό
-      label-output-filename: 'Όνομα αρχείου εξόδου:'
-      label-title: 'Τίτλος:'
-      label-dates-and-hours: 'Ημερομηνίες και ώρες:'
-      placeholder-put-a-description-here: Βάλτε μια περιγραφή εδώ
-      label-url: 'URL:'
-      placeholder-put-an-url-here: Βάλτε μια διεύθυνση URL εδώ
-      tag-download-ics: Λήψη ICS
-      tag-delete: Διαγράφω
-      tag-add-event: Προσθήκη συμβάντος
-      label-description: Περιγραφή
   xslt-tester:
     title: Δοκιμαστής XSLT
     description: Επιτρέπει τη δοκιμή μετασχηματισμού XML χρησιμοποιώντας φύλλα στυλ XSLT
@@ -5512,24 +4139,6 @@ tools:
     texts:
       label-authorization-header: 'Κεφαλίδα εξουσιοδότησης:'
     username: Όνομα χρήστη
-  ies-lighting-guidelines:
-    title: Οδηγίες φωτισμού IES
-    description: >-
-      Αναζητήστε στις τρέχουσες συστάσεις φωτισμού της Εταιρείας Μηχανικών
-      Φωτισμού (IES).
-    texts:
-      placeholder-search-ies-recommendation-by-industry-or-application: Αναζήτηση προτάσεων IES ανά κλάδο ή εφαρμογή
-      tag-individual-applications-will-determine-exact-foot-candle-levels-please-refer-to-the: >-
-        Οι μεμονωμένες εφαρμογές θα καθορίσουν τα ακριβή επίπεδα κεριού στο
-        πόδι. Ανατρέξτε στο
-      tag-ies-lighting-handbook: Εγχειρίδιο φωτισμού IES
-      tag-for-a-more-detailed-evaluation: για μια πιο λεπτομερή αξιολόγηση
-      tag-no-results: Δεν υπάρχουν αποτελέσματα
-      tag-search-result: Αποτέλεσμα αναζήτησης
-      tag-industry: Βιομηχανία
-      tag-foot-candles: Κεριά ποδιών
-      tag-lighting-type: Τύπος φωτισμού
-      tag-application: Εφαρμογή
   meta-tag-generator:
     texts:
       label-your-meta-tags: Οι μεταετικέτες σας
@@ -5738,6 +4347,8 @@ tools:
       Αναλύστε και αποκωδικοποιήστε το JSON Web Token (jwt) σας και εμφανίστε το
       περιεχόμενό του.
     texts:
+      invalid-base64-string: Μη έγκυρη συμβολοσειρά Base64
+      cannot-parse-secret-as-encoding: 'Δεν είναι δυνατή η ανάλυση του ''{0}'' ως ''{1}'': {2}'
       message-invalid-jwt: Μη έγκυρο JWT
       label-jwt-to-decode: JWT για αποκωδικοποίηση
       placeholder-put-your-token-here: Βάλε το κουπόνι σου εδώ...
@@ -5894,28 +4505,6 @@ tools:
         wrong-bban-length: Λάθος μήκος BBAN
         no-iban-country: Δεν υπάρχει χώρα IBAN
         no-iban-provided: Δεν παρέχεται IBAN
-  ical-merger:
-    title: Συγχώνευση iCal
-    description: Συγχώνευση πολλών αρχείων iCal σε ένα μόνο
-    texts:
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε εδώ το αρχείο iCal ή κάντε κλικ για να επιλέξετε ένα
-        αρχείο
-      label-title: 'Τίτλος:'
-      placeholder-please-input-merge-calendar-title: Παρακαλώ εισάγετε τον τίτλο του ημερολογίου συγχώνευσης...
-      label-description: 'Περιγραφή:'
-      placeholder-please-input-merged-calendar-description: Παρακαλώ εισάγετε την περιγραφή του συγχωνευμένου ημερολογίου...
-      label-merged-ical: Συγχωνευμένο ICAL
-      tag-delete: Διαγράφω
-      tag-merge-ical-files: Συγχώνευση αρχείων iCal
-      file-to-merge-file-name: 'Αρχείο προς συγχώνευση: {0}'
-      download-merged-ical: Λήψη συγχωνευμένου iCal
-    service:
-      text:
-        no-icals-parsed-successfully: Δεν αναλύθηκαν με επιτυχία οι icals
-        failed-to-merge-e-n-nwith-input-input: 'Αποτυχία συγχώνευσης: {0}\n\nΜε εισαγωγή: {1}'
-    text:
-      regenerate-uids: Αναγέννηση UID
   integer-base-converter:
     texts:
       label-input-number: Εισαγωγή αριθμού
@@ -6229,77 +4818,6 @@ tools:
       label-allowed-ipv4s: 'Επιτρεπόμενα IPv4:'
       label-allowed-domains: 'Επιτρεπόμενοι τομείς:'
       title-spf-record-generator: Γεννήτρια εγγραφών SPF
-  certificate-key-parser:
-    title: Αναλυτής πιστοποιητικών/κλειδιών
-    description: Ανάλυση κλειδιού και πιστοποιητικού
-    texts:
-      label-parsing-error: Σφάλμα ανάλυσης
-      label-file: Αρχείο
-      label-content: Περιεχόμενο
-      title-drag-and-drop-a-certificate-file-here-or-click-to-select-a-certificate-file: >-
-        Σύρετε και αποθέστε ένα αρχείο πιστοποιητικού εδώ ή κάντε κλικ για να
-        επιλέξετε ένα αρχείο πιστοποιητικού
-      label-paste-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Επικολλήστε το Δημόσιο Κλειδί / Ιδιωτικό Κλειδί / Υπογραφή / Δακτυλικό
-        Αποτύπωμα / Πιστοποιητικό σας:
-      placeholder-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Το Δημόσιο Κλειδί / Ιδιωτικό Κλειδί / Υπογραφή / Δακτυλικό Αποτύπωμα /
-        Πιστοποιητικό σας...
-      label-passphrase-for-encrypted-keys: 'Φράση πρόσβασης (για κρυπτογραφημένα κλειδιά):'
-      placeholder-passphrase-for-encrypted-keys: Φράση πρόσβασης (για κρυπτογραφημένα κλειδιά)...
-      placeholder-not-set: Δεν έχει οριστεί
-      tag-download-x509-der-certificate: Λήψη πιστοποιητικού X509 DER
-      label-key-type: 'Τύπος κλειδιού:'
-      label-size: 'Μέγεθος:'
-      label-comment: 'Σχόλιο:'
-      label-curve: 'Καμπύλη:'
-      label-fingerprint-sha256: 'Δακτυλικό αποτύπωμα (sha256):'
-      label-fingerprint-sha512: 'Δακτυλικό αποτύπωμα (sha512):'
-      label-key-pem: 'Κλειδί (PEM):'
-      label-type: 'Τύπος:'
-      label-subjects: 'Θέματα:'
-      label-valid-from: 'Ισχύει από:'
-      label-valid-until: 'Ισχύει μέχρι:'
-      label-issuer: 'Εκδότης:'
-      label-subject-key: 'Κλειδί θέματος:'
-      label-subject-key-type: 'Τύπος κλειδιού θέματος:'
-      label-subject-size: 'Μέγεθος θέματος:'
-      label-subject-comment: 'Σχόλιο θέματος:'
-      label-subject-curve: 'Καμπύλη θέματος:'
-      label-issuer-key: 'Κλειδί Εκδότη:'
-      label-serial: 'Σειράς:'
-      label-purposes: 'Σκοποί:'
-      label-extensions-parsed: 'Επεκτάσεις (αναλυμένες):'
-      label-extensions-raw: 'Επεκτάσεις (ακατέργαστες):'
-      label-certificate-pem: 'Πιστοποιητικό (pem):'
-      label-creation-time: 'Χρόνος Δημιουργίας:'
-      label-expiration-time: 'Χρόνος λήξης:'
-      label-algorithm-info: 'Πληροφορίες αλγορίθμου:'
-      label-fingerprint: 'Δακτυλικό αποτύπωμα:'
-      label-user-id-s: 'Αναγνωριστικό(-τα) χρήστη(-ων):'
-      label-key-id-s: 'Αναγνωριστικό(-α) κλειδιού:'
-      label-subject: 'Θέμα:'
-      label-request-info: 'Αίτημα πληροφοριών:'
-      label-signature: 'Υπογραφή:'
-      label-signature-oid: 'Υπογραφή Oid:'
-      label-signature-parameters: 'Παράμετροι υπογραφής:'
-      label-signing-info: 'Πληροφορίες υπογραφής:'
-      label-extensions: 'Επεκτάσεις:'
-      label-public-key: 'Δημόσιο Κλειδί:'
-      label-public-key-fingerprint: 'Δακτυλικό αποτύπωμα δημόσιου κλειδιού:'
-      label-fingerprint-hex: 'Δακτυλικό αποτύπωμα (δεκαεξαδικό):'
-      label-fingerprint-base64: 'Δακτυλικό αποτύπωμα (βάση64):'
-      label-fingerprint-asn1: 'Δακτυλικό αποτύπωμα (asn1):'
-      label-fingerprint-ssh: 'Δακτυλικό αποτύπωμα (ssh):'
-    service:
-      text:
-        type: 'Τύπος:'
-        unknown-format-or-invalid-passphrase: Άγνωστη μορφή ή μη έγκυρη φράση πρόσβασης
-        error: 'Σφάλμα:'
-    infos:
-      text:
-        type: 'Τύπος:'
-        public-key: Δημόσιο Κλειδί
   http-status-codes:
     title: Κωδικοί κατάστασης HTTP
     description: >-
@@ -6608,20 +5126,6 @@ tools:
       title-your-second-json-content: 'Το δεύτερο περιεχόμενό σας JSON:'
       title-merged-json: 'Συγχωνευμένο JSON:'
       placeholder-your-merged-json-will-be-here: Το συγχωνευμένο JSON σας θα βρίσκεται εδώ.
-  levenshtein-calculator:
-    title: Υπολογιστής Levenshtein
-    description: >-
-      Υπολογίστε την απόσταση Levenshtein και τις βαθμολογίες μεταξύ των
-      συμβολοσειρών
-    texts:
-      label-first-string: 'Πρώτη συμβολοσειρά:'
-      placeholder-enter-first-string: Εισαγάγετε την πρώτη συμβολοσειρά
-      label-second-string: 'Δεύτερη συμβολοσειρά:'
-      placeholder-enter-second-string: Εισαγάγετε τη δεύτερη συμβολοσειρά
-      title-results: Αποτελέσματα
-      label-distance: Απόσταση
-      label-relative-distance: Σχετική Απόσταση
-      label-similarity: Ομοιότητα
   swagger-ui-tester:
     title: Δοκιμαστής UI Swagger
     description: Δοκιμαστικό Μανιφέστο Swagger
@@ -6663,23 +5167,6 @@ tools:
       placeholder-your-json: Το JSON σας
     title: JSON σε δεδομένα
     description: Μετατροπή JSON σε CSV, SQL Insert, YAML, Markdown, XML και XLSX
-  random-numbers-generator:
-    button:
-      refresh: Φρεσκάρω
-      copy: Αντίγραφο
-    numberPlaceholder: Δημιουργήθηκαν τυχαίοι αριθμοί...
-    texts:
-      label-number-of-number-to-generate: 'Αριθμός αριθμού προς δημιουργία:'
-      placeholder-put-characters-to-deny-from-number: Τοποθετήστε εδώ τους χαρακτήρες που απορρίφθηκαν...
-      label-denied-characters: 'Χαρακτήρες που απορρίφθηκαν:'
-      label-toupper: Σε κεφαλαία ψηφία
-      tag-hexadecimal: Δεκαεξαδικό
-      tag-decimal: Δεκαδικός
-    copied: Οι αριθμοί αντιγράφηκαν στο πρόχειρο!
-    title: Γεννήτρια τυχαίων αριθμών
-    description: >-
-      Δημιουργήστε τυχαίους αριθμούς (δεκαδικούς, δεκαεξαδικούς). Με τους
-      χαρακτήρες που δεν επιτρέπονται, μπορείτε να δημιουργήσετε άλλες βάσεις.
   charset-detector:
     title: Ανιχνευτής/Αποκωδικοποιητής συνόλου χαρακτήρων κειμένου
     description: >-
@@ -6700,17 +5187,6 @@ tools:
       tag-name: Ονομα
       tag-lang: Μόλις
       tag-decode: Αποκρυπτογραφώ
-  django-secret-generator:
-    title: Γεννήτρια μυστικών Django
-    description: Δημιουργήστε ένα μυστικό κλειδί Django
-    texts:
-      text-django-secret-key-copied-to-clipboard: Το μυστικό κλειδί του Django αντιγράφηκε στο πρόχειρο
-      label-django-secret-key: 'Μυστικό κλειδί Django:'
-      tag-copy: Αντίγραφο
-      tag-regenerate: Αναγεννηθείς
-    service:
-      texts:
-        generating-range-is-too-large: Η εμβέλεια παραγωγής είναι πολύ μεγάλη
   dnsbl-checker:
     title: Έλεγχος DNSBL
     description: >-
@@ -6765,156 +5241,6 @@ tools:
       tag-upload-png-image: Μεταφόρτωση εικόνας PNG
       tag-download-zip: 📦 Λήψη ZIP
       invalid-png-file: Μη έγκυρο αρχείο PNG!
-  font-compare:
-    title: Σύγκριση γραμματοσειρών
-    description: Σύγκριση με γραμματοσειρές σε ένα δεδομένο κείμενο
-    texts:
-      label-arial: Arial
-      label-verdana: Βερντάνα
-      label-helvetica: Ελβέτικα
-      label-tahoma: Ταχόμα
-      label-trebuchet-ms: Trebuchet MS
-      label-times-new-roman: Times New Roman
-      label-georgia: Γεωργία
-      label-garamond: Γκάραμοντ
-      label-courier-new: Νέος Ταχυμεταφορέας
-      label-lucida-console: Κονσόλα Lucida
-      label-lucida-sans-unicode: Lucida Sans Unicode
-      label-palatino-linotype: Λινοτυπία Παλατίνο
-      label-segoe-ui: Segoe UI
-      label-impact: Σύγκρουση
-      label-comic-sans-ms: Comic Sans MS
-      label-century-gothic: Γοτθική εποχή του αιώνα
-      label-franklin-gothic-medium: Γοτθικό Μέσο του Φράνκλιν
-      label-candara: Καντάρα
-      label-calibri: Διαμέτρημα
-      label-cambria: Κάμπρια
-      label-constantia: Κωνσταντία
-      label-corbel: Κάνιστρο
-      label-book-antiqua: Αρχαίο Βιβλίο
-      label-monaco: Μονακό
-      label-andale-mono: Πολιτικοί εδώ
-      label-optima: Όπτιμα
-      label-futura: Μελλοντικός
-      label-rockwell: Ρόκγουελ
-      label-baskerville: Μπάσκερβιλ
-      label-didot: Διδότ
-      label-geneva: Γενεύη
-      label-symbol: Σύμβολο
-      label-webdings: Ιστοσελίδες
-      label-wingdings: Γουίνγκντινγκς
-      label-roboto: Ρομπότ
-      label-open-sans: Άνοιγμα Sans
-      label-lato: Πλευρά
-      label-montserrat: Μοντσεράτ
-      label-oswald: Όσβαλντ
-      label-raleway: Σιδηρόδρομος
-      label-poppins: Πόπινς
-      label-merriweather: Μέριγουέδερ
-      label-inter: Ενταφιάζω
-      label-noto-sans: Νότο Σανς
-      label-playfair-display: Οθόνη Playfair
-      label-source-sans-pro: Πηγή Sans Pro
-      label-ubuntu: Ubuntu
-      label-nunito: Νουνίτο
-      label-pt-sans: PT Χωρίς
-      label-quicksand: Βούρκος
-      label-work-sans: Εργασία χωρίς
-      label-rubik: Ρούμπικ
-      label-dm-sans: DM Χωρίς
-      placeholder-enter-sample-text: Εισαγάγετε δείγμα κειμένου...
-      placeholder-select-font-name: Επιλέξτε όνομα γραμματοσειράς
-      placeholder-enter-font-url: Εισαγάγετε τη διεύθυνση URL της γραμματοσειράς
-      placeholder-paste-font-face-css-here: Επικολλήστε εδώ το {'@'}font-face CSS
-      placeholder-font-family-name-from-css: Όνομα οικογένειας γραμματοσειρών από το CSS
-      placeholder-enter-css-url-e-g-https-example-com-fonts-css: Εισαγάγετε τη διεύθυνση URL CSS (π.χ. https://example.com/fonts.css)
-      placeholder-font-family-name-from-imported-css: Όνομα οικογένειας γραμματοσειρών από εισαγόμενο CSS
-      tag-upload-font-file: Μεταφόρτωση αρχείου γραμματοσειράς
-      label-normal: Κανονικός
-      label-bold: Τολμηρός
-      label-lighter: Αναπτήρας
-      label-100: '100'
-      label-400: '400'
-      label-700: '700'
-      label-italic: Πλάγια γραφή
-      label-oblique: Πλάγιος
-      label-sans-serif: Σανς-σερίφ
-      label-serif: Ελαφρή γραμμή
-      label-monospace: Μίνι βαν
-      label-cursive: Ρέων
-      label-fantasy: Φαντασία
-      label-weight: 'Βάρος:'
-      placeholder-font-weight: Πάχος γραμματοσειράς
-      label-style: 'Στυλ:'
-      placeholder-font-style: Στυλ γραμματοσειράς
-      label-fallback: 'Εφεδρικό:'
-      placeholder-fallback-font: Εφεδρική γραμματοσειρά
-      tag-defineprops: ορισμόςΠροσθετών
-    text:
-      by-font-name: Με όνομα γραμματοσειράς
-      by-font-url: Ανά URL γραμματοσειράς
-      by-font-file: Ανά αρχείο γραμματοσειράς
-      by-inline-css: Με ενσωματωμένο CSS
-      by-css-url: Ανά CSS URL
-  gpt-token-encoder:
-    title: Κωδικοποιητής/Αποκωδικοποιητής διακριτικών GPT
-    description: >-
-      Κωδικοποίηση κειμένου σε διακριτικά GPT και αποκωδικοποίηση διακριτικών
-      GPT ξανά σε κείμενο
-    texts:
-      label-gpt-ia-model: Μοντέλο GPT IA
-      title-encode-text-to-gpt-tokens: Κωδικοποίηση κειμένου σε GPT Tokens
-      placeholder-put-your-text-to-encode-here: Βάλτε εδώ το κείμενό σας για κωδικοποίηση...
-      label-text-to-encode: Κείμενο προς κωδικοποίηση
-      label-encoded-tokens: Κωδικοποιημένα διακριτικά
-      title-decode-gpt-tokens-to-text: Αποκωδικοποίηση διακριτικών GPT σε κείμενο
-      placeholder-put-your-encoded-tokens-here: Βάλτε τα κωδικοποιημένα σας διακριτικά εδώ...
-      label-tokens-to-decode: Διακριτικά για αποκωδικοποίηση
-      label-decoded-text: Αποκωδικοποιημένο κείμενο
-  image-color-inverter:
-    title: Μετατροπέας χρώματος εικόνας
-    description: >-
-      Αντιστρέψτε τα χρώματα μιας εικόνας για να δημιουργήσετε ένα αρνητικό εφέ.
-      Ανεβάστε οποιαδήποτε εικόνα και λάβετε αμέσως την αντιστραφείσα έκδοση.
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select: Σύρετε και αποθέστε μια εικόνα εδώ ή κάντε κλικ για να την επιλέξετε
-      label-original-image: Αρχική εικόνα
-      label-inverted-image: Ανεστραμμένη εικόνα
-      tag-download-png: Λήψη PNG
-      tag-copy-base64: Αντιγραφή Base64
-      tag-clear-and-upload-new: Εκκαθάριση & Μεταφόρτωση Νέου
-      error-file-must-be-an-image: Το αρχείο πρέπει να είναι εικόνα
-      error-image-file-size-must-be-less-than-10mb: Το μέγεθος του αρχείου εικόνας πρέπει να είναι μικρότερο από 10MB
-      error-failed-to-get-canvas-context: Αποτυχία λήψης περιβάλλοντος καμβά
-      error-failed-to-process-image: Αποτυχία επεξεργασίας εικόνας
-      error-failed-to-load-image: Αποτυχία φόρτωσης εικόνας
-      error-failed-to-read-file: Αποτυχία ανάγνωσης αρχείου
-      success-inverted-image-base64-copied-to-clipboard: Η ανεστραμμένη εικόνα base64 αντιγράφηκε στο πρόχειρο
-      text-inverted-image-base64-copied-to-clipboard: Η ανεστραμμένη εικόνα base64 αντιγράφηκε στο πρόχειρο
-      tag-original-image: Αρχική εικόνα
-      tag-inverted-image: Ανεστραμμένη εικόνα
-      tag-clear-upload-new: Εκκαθάριση & Μεταφόρτωση Νέου
-    service:
-      texts:
-        file-must-be-an-image: Το αρχείο πρέπει να είναι εικόνα
-        failed-to-process-image-err: 'Αποτυχία επεξεργασίας εικόνας:'
-  image-comparer:
-    title: Σύγκριση εικόνων
-    description: Ένα εργαλείο για οπτική σύγκριση εικόνων
-    texts:
-      title-image-compare-viewer: Προβολή σύγκρισης εικόνων
-      label-left-image-url: 'URL αριστερής εικόνας:'
-      placeholder-enter-left-image-url: Εισαγάγετε τη διεύθυνση URL της αριστερής εικόνας
-      label-right-image-url: 'URL δεξιάς εικόνας:'
-      placeholder-enter-right-image-url: Εισαγάγετε τη διεύθυνση URL της σωστής εικόνας
-      label-upload-left-image: 'Μεταφόρτωση αριστερής εικόνας:'
-      label-upload-right-image: 'Μεταφόρτωση δεξιάς εικόνας:'
-      tag-compare: Συγκρίνω
-      tag-upload-left: Μεταφόρτωση αριστερά
-      tag-upload-right: Μεταφόρτωση δεξιά
-    text:
-      compare-by-url: Σύγκριση με βάση τη διεύθυνση URL
-      compare-by-upload: Σύγκριση με μεταφόρτωση
   logrotate-generator:
     title: Γεννήτρια Apache LogRotate
     description: Δημιουργία διαμόρφωσης εναλλαγής Apache .log
@@ -6990,23 +5316,6 @@ tools:
       preRotate: Σκριπτ που θα εκτελεστεί πριν από την περιστροφή κάθε αρχείου.
       postRotate: Σκριπτ που θα εκτελεστεί μετά την περιστροφή κάθε αρχείου.
       lastAction: Σενάριο που θα εκτελεστεί μετά το τέλος της περιστροφής.
-  mailto-generator:
-    title: Γεννήτρια αλληλογραφίας
-    description: 'Δημιουργήστε ένα mailto: σύνδεσμος href'
-    texts:
-      title-mailto-link-generator: Γεννήτρια συνδέσμων Mailto
-      label-to: 'Να:'
-      placeholder-recipient-example-com: παραλήπτης{'@'}example.com
-      label-cc: 'Κοινοποίηση:'
-      placeholder-cc-example-com: cc{'@'}example.com
-      label-bcc: 'Ιδιωτική κοινοποίηση:'
-      placeholder-bcc-example-com: κρυφή κοινοποίηση{'@'}example.com
-      label-subject: 'Θέμα:'
-      placeholder-email-subject: Θέμα ηλεκτρονικού ταχυδρομείου
-      label-body: 'Σώμα:'
-      placeholder-email-body: Σώμα μηνύματος ηλεκτρονικού ταχυδρομείου
-      title-generated-link: Δημιουργημένος σύνδεσμος
-      tag-open-mail-client: Άνοιγμα προγράμματος-πελάτη αλληλογραφίας
   markdown-table-prettifier:
     title: Βελτιωτής πίνακα Markdown
     description: Βελτιώστε τους πίνακες μειώσεων
@@ -7152,61 +5461,6 @@ tools:
         Η πιθανότητα το σύστημα RAID να υποστεί απώλεια δεδομένων σε μια
         δεδομένη χρονική περίοδο (π.χ., 5 έτη). Υπολογίζεται με χρήση μοντέλων
         MTTDL και εκθετικών μοντέλων αστοχίας.
-  pack-files-for-ai:
-    title: Συσκευασία αρχείων για AI
-    description: >-
-      Συσκευάστε έναν κατάλογο αρχείων πηγαίου κώδικα σε μία μόνο μορφή με
-      δυνατότητα ανάλυσης AI (όπως repomix)
-    texts:
-      title-repomix-like-ai-pack-generator: Repomix όπως η γεννήτρια πακέτων AI
-      label-directory-structure: 'Δομή καταλόγου:'
-      label-include-files-regexp: 'Συμπερίληψη αρχείων (RegExp):'
-      placeholder-include-pattern-regexp: Συμπερίληψη μοτίβου (RegExp)
-      label-exclude-files-regexp: 'Εξαίρεση αρχείων (RegExp):'
-      placeholder-exclude-pattern-regexp: Εξαίρεση μοτίβου (RegExp)
-      title-options: Επιλογές
-      label-output-format: 'Μορφή εξόδου:'
-      label-xml: XML
-      label-markdown: Χαμήλωση τιμής
-      label-output-preview: 'Προεπισκόπηση εξόδου:'
-      tag-this-section-contains-a-summary-of-this-file: Αυτή η ενότητα περιέχει μια σύνοψη αυτού του αρχείου.
-      tag-click-or-drag-code-source-files-or-folder-to-this-area-to-add-to-package: >-
-        Κάντε κλικ ή σύρετε τα αρχεία πηγαίου κώδικα ή τον φάκελο σε αυτήν την
-        περιοχή για να τα προσθέσετε στο πακέτο
-      tag-show-uploaded-files: Εμφάνιση μεταφορτωμένων αρχείων
-      tag-include-file-summary: Συμπερίληψη σύνοψης αρχείου
-      tag-include-directory-structure: Συμπερίληψη δομής καταλόγου
-      tag-show-line-numbers: Εμφάνιση αριθμών γραμμών
-      tag-remove-empty-lines: Αφαίρεση κενών γραμμών
-      tag-remove-comments: Κατάργηση σχολίων
-  resistor-calculator:
-    title: Υπολογιστής αντίστασης
-    description: Υπολογισμός τιμών αντίστασης από/προς χρώματα ζώνης
-    texts:
-      label-4-band: 4-ζώνη
-      label-5-band: 5-ζώνη
-      label-6-band: 6-ζώνη
-      label-1: ±1%
-      label-2: ±2%
-      label-5: ±5%
-      label-10: ±10%
-      title-resistor-converter: Μετατροπέας αντίστασης
-      label-band-count: Αριθμός ζωνών
-      placeholder-e-g-red-violet-brown-gold: π.χ. κόκκινο, βιολετί, καφέ, χρυσό
-      title-standard-notation: Τυπική σημειογραφία
-      placeholder-e-g-2k7ω-5-or-2k7-5: π.χ. 2k7Ω ±5% ή 2k7 5%
-      title-resistor-bands: Ζώνες αντίστασης
-      placeholder-e-g-2700: π.χ. 2700
-      label-tolerance: Ανοχή
-      title-numeric-value: Αριθμητική τιμή
-      tag-convert: Μετατρέπω
-      tag-axial: Αξονικός
-      tag-radial: Ακτινικός
-    text:
-      bands-notation: Ζώνες → Σημειογραφία
-      notation-bands: Σημειογραφία → Ζώνες
-      number-notation: Αριθμός → Σημειογραφία
-      notation-number: Σημειογραφία → Αριθμός
   sed-command-generator:
     title: Γεννήτρια εντολών Sed
     description: Δημιουργία εντολών sed σε unix
@@ -7237,51 +5491,6 @@ tools:
       tag-in-place-editing-i: Επεξεργασία επί τόπου (-i)
       tag-extended-regex-e: Εκτεταμένο Regex (-E)
       tag-suppress-automatic-printing-n: Καταστολή αυτόματης εκτύπωσης (-n)
-  sed-memo:
-    title: Φύλλο ελέγχου Sed
-    description: φύλλο ελέγχου εντολών sed unix
-  social-link-sharer:
-    title: Κοινή χρήση συνδέσμων κοινωνικής δικτύωσης
-    description: Δημιουργήστε σύνδεσμο κοινής χρήσης href για κοινά κοινωνικά δίκτυα
-    texts:
-      label-facebook: Facebook
-      label-twitter: Κελάδημα
-      label-linkedin: LinkedIn
-      label-reddit: Reddit
-      label-whatsapp: WhatsApp
-      label-telegram: Τηλεγράφημα
-      label-email: E-mail
-      title-share-link-generator: 🔗 Γεννήτρια συνδέσμων κοινής χρήσης
-      label-page-url: URL σελίδας
-      placeholder-https-example-com: https://example.com
-      label-page-title: Τίτλος σελίδας
-      placeholder-amazing-page-title: Καταπληκτικός τίτλος σελίδας
-      label-page-description: Περιγραφή σελίδας
-      placeholder-brief-description-of-the-page: Σύντομη περιγραφή της σελίδας
-      label-platform: Πλατφόρμα
-      placeholder-choose-a-platform: Επιλέξτε μια πλατφόρμα
-      label-generated-share-link: Δημιουργήθηκε σύνδεσμος κοινής χρήσης
-      tag-copy-all-links: 📋 Αντιγραφή όλων των συνδέσμων
-      tag-all-platforms: 🔗 Όλες οι πλατφόρμες
-  sql-parameters:
-    title: Γεννήτρια παραμέτρων SQL
-    description: >-
-      Προετοιμασία πρότασης SQL από ένα δεδομένο παραμετροποιημένο ερώτημα SQL
-      και παραμέτρους
-    texts:
-      title-sql-generator: Γεννήτρια SQL
-      label-parameterized-sql-statement: 'Παραμετροποιημένη πρόταση SQL:'
-      placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
-        π.χ. SELECT * FROM users WHERE name = :name AND age > ? AND type =
-        {'@'}type
-      title-parameters: Παράμετροι
-      placeholder-name-e-g-name-or-type: Όνομα (π.χ. όνομα ή τύπος)
-      placeholder-value-e-g-alice-or-42-or-1-3: Τιμή (π.χ. Alice ή 42 ή 1.3)
-      label-generated-sql: 'Δημιουργήθηκε SQL:'
-      tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix: >-
-        Για παραμέτρους θέσης, αφήστε το Όνομα κενό. Για παραμέτρους με όνομα,
-        εισαγάγετε το Όνομα χωρίς το πρόθεμα '?' ή '{'@'}'
-      tag-generate-sql: Δημιουργία SQL
   toml-linter:
     title: TOML Linter
     description: Χνούδι και έλεγχος περιεχομένου TOML
@@ -7290,115 +5499,6 @@ tools:
       title-linting-error: Σφάλμα δημιουργίας χνουδιών
       title-valid-toml: Έγκυρο TOML
       tag-no-errors-found-your-toml-is-valid: Δεν βρέθηκαν σφάλματα. Το TOML σας είναι έγκυρο!
-  translator:
-    title: Μεταφραστής κειμένου
-    description: >-
-      Μετάφραση κειμένου από τη μία γλώσσα στην άλλη (χρησιμοποιώντας το
-      opus-mt)
-    texts:
-      label-afrikaans: αφρικανός
-      label-amharic: Αμχαρικά
-      label-arabic: αραβικός
-      label-azerbaijani: Αζερμπαϊτζάν
-      label-basque: Βάσκων
-      label-belarusian: Λευκορωσικά
-      label-bengali: Μπενγκάλι
-      label-bulgarian: Βούλγαρος
-      label-catalan: Καταλανικά
-      label-chinese: κινέζικα
-      label-croatian: Κροατία
-      label-czech: Τσέχος
-      label-danish: δανικός
-      label-dutch: Ολλανδός
-      label-english: αγγλικός
-      label-estonian: Εσθονικά
-      label-finnish: φινλανδικός
-      label-french: Γάλλος
-      label-galician: Γαλικιανά
-      label-georgian: Γεωργιανό
-      label-german: Γερμανός
-      label-greek: ελληνικά
-      label-hebrew: Εβραϊκά
-      label-hindi: Οχι
-      label-hungarian: ουγγρικός
-      label-icelandic: ισλανδικός
-      label-indonesian: Ινδονησιακά
-      label-irish: ιρλανδικός
-      label-italian: ιταλικά
-      label-japanese: Ιαπωνικά
-      label-kazakh: Καζακστάν
-      label-korean: κορεάτης
-      label-latvian: Λετονικά
-      label-lithuanian: Λιθουανικά
-      label-macedonian: Μακεδόνας
-      label-malay: Μαλαισιανά
-      label-norwegian: Νορβηγός
-      label-persian: περσικός
-      label-polish: Στίλβωση
-      label-portuguese: Πορτογάλος
-      label-romanian: ρουμανικός
-      label-russian: ρωσικός
-      label-serbian: Σέρβος
-      label-slovak: Σλοβάκος
-      label-slovenian: Σλοβενικά
-      label-spanish: ισπανικά
-      label-swahili: Σουαχίλι
-      label-swedish: σουηδικά
-      label-tamil: Ταμίλ
-      label-telugu: Τελούγκου
-      label-thai: Ταϊλανδέζικα
-      label-turkish: τούρκικος
-      label-ukrainian: Ουκρανός
-      label-urdu: Ουρντού
-      label-vietnamese: Βιετναμέζικα
-      label-welsh: Δεν πληρώνω τα οφειλόμενα
-      title-text-translator: Μεταφραστής κειμένου
-      placeholder-enter-text-to-translate: Εισαγάγετε κείμενο προς μετάφραση...
-      label-from: 'Από:'
-      placeholder-from: Από
-      label-to: 'Να:'
-      placeholder-to: Να
-      placeholder-translation-will-appear-here: Η μετάφραση θα εμφανιστεί εδώ...
-      tag-translate: Μεταφράζω
-    externalAccess: >-
-      Αυτό το εργαλείο κατεβάζει μοντέλα μετάφρασης
-      (Xenova/opus-mt-[source]-[target]) από τη διεύθυνση
-      https://huggingface.co/
-  unicode-to-gsm7:
-    title: Unicode σε GSM-7
-    description: >-
-      Κωδικοποίηση κειμένου unicode σε SMS GSM-7 και εμφάνιση πληροφοριών
-      αποστολής SMS που σχετίζονται με αυτό
-    texts:
-      input-label-your-text-to-encode-to-gsm-7: Το κείμενό σας για κωδικοποίηση σε GSM-7
-      input-placeholder-put-your-text-here: Βάλτε το κείμενό σας εδώ...
-      output-label-gsm-7-encoded-version: 'Έκδοση με κωδικοποίηση GSM-7:'
-      title-sms-info: Πληροφορίες SMS
-      label-encoding: 'Κωδικοποίηση:'
-      label-message-size: 'Μέγεθος μηνύματος:'
-      label-total-size: 'Συνολικό μέγεθος:'
-      label-segments-count: 'Αριθμός τμημάτων:'
-      label-non-gsm-7-characters: 'Χαρακτήρες εκτός GSM-7:'
-  which-day:
-    title: Ποια μέρα;
-    description: >-
-      Δεδομένου μιας ημέρας και ενός μήνα, και ενός εύρους ετών, καταγράψτε όλες
-      τις ημέρες της εβδομάδας σε μια δεδομένη ημερομηνία.
-    texts:
-      label-day-in-month: 'Ημέρα του μήνα:'
-      label-month: 'Μήνας:'
-      label-start-year: Έτος έναρξης
-      label-end-year: Τέλος έτους
-    text:
-      sunday: Κυριακή
-      monday: Δευτέρα
-      tuesday: Τρίτη
-      wednesday: Τετάρτη
-      thursday: Πέμπτη
-      friday: Παρασκευή
-      saturday: Σάββατο
-      year: Ετος
-      weekday: Καθημερινή
   wireguard-config-generator:
     title: Γεννήτρια ρυθμίσεων Wireguard
     description: Δημιουργία αρχείων διαμόρφωσης διακομιστή και πελατών Wireguard
@@ -7538,20 +5638,6 @@ tools:
       tag-estimated-slow-offline-crack-time-1e4-s: 'Εκτιμώμενος αργός χρόνος crack εκτός σύνδεσης (1e4/s):'
       tag-estimated-online-throttling-crack-time-10-s: 'Εκτιμώμενος χρόνος ρωγμής online περιορισμού (10/δευτ.):'
       tag-estimated-online-no-throttling-crack-time-10-s: 'Εκτιμώμενος χρόνος ρωγμής χωρίς στραγγαλισμό στο διαδίκτυο (10/s):'
-  credit-card-checker:
-    title: Έλεγχος πιστωτικών καρτών
-    description: Ελέγξτε την εγκυρότητα του αριθμού πιστωτικής κάρτας
-    texts:
-      label-credit-card-number: 'Αριθμός Πιστωτικής Κάρτας:'
-      placeholder-e-g-4111-1111-1111-1111: π.χ. 4111 1111 1111 1111
-      title-credit-card-number-info: Πληροφορίες αριθμού πιστωτικής κάρτας
-      label-formatted: 'Μορφοποιημένο:'
-      label-pan-truncated: 'Περικοπή PAN:'
-      label-scheme: 'Σχέδιο:'
-      label-major-industry-identifier: 'Κύριος αναγνωριστικός κωδικός κλάδου:'
-      label-issuer-identifier-number: 'Αριθμός Αναγνώρισης Εκδότη:'
-      label-cvv-length: 'Μήκος CVV:'
-      tag-invlid-credit-card-number: Αριθμός Μη έγκυρης Πιστωτικής Κάρτας
   database-connection-string-builder:
     title: Εργαλείο δημιουργίας συμβολοσειρών σύνδεσης βάσης δεδομένων
     description: Δημιουργία συμβολοσειράς σύνδεσης για κοινή βάση δεδομένων
@@ -7605,23 +5691,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Η ισχύς σε milliwatt πρέπει να είναι μεγαλύτερη από 0
-  diceware-generator:
-    title: Γεννήτρια κωδικών πρόσβασης Diceware
-    description: Δημιουργήστε τυχαίο κωδικό πρόσβασης χρησιμοποιώντας τη μέθοδο Diceware
-    texts:
-      label-english: αγγλικός
-      label-english-eff: Αγγλικά EFF
-      label-spanish: ισπανικά
-      label-japanese: Ιαπωνικά
-      label-swedish: σουηδικά
-      text-diceward-passwords-copied-to-clipboard: Οι κωδικοί πρόσβασης Diceward αντιγράφηκαν στο πρόχειρο!
-      label-number-of-diceware-passwords-to-generate: 'Αριθμός κωδικών πρόσβασης Diceware προς δημιουργία:'
-      label-languages: 'Γλώσσες:'
-      label-generated-passwords: 'Δημιουργημένοι κωδικοί πρόσβασης:'
-      placeholder-diceware-passwords: Κωδικοί πρόσβασης Diceware...
-      tag-copy: Αντίγραφο
-      tag-refresh: Φρεσκάρω
-      label-russian: ρωσικός
   gtin-validator:
     title: Επικυρωτής GTIN
     description: >-
@@ -7647,119 +5716,7 @@ tools:
     externalAccess: >-
       Αυτό το εργαλείο ανοίγει μια νέα καρτέλα με τομέα για έλεγχο στη διεύθυνση
       https://www.iana.org/whois
-  keyboard-layout-converter:
-    title: Μετατροπέας διάταξης πληκτρολογίου
-    description: Μετατροπή ακολουθίας πλήκτρων από μια διάταξη πληκτρολογίου σε μια άλλη
-    texts:
-      label-arabic-ar-arabic-keyboard: Αραβικά (ar) – Αραβικό πληκτρολόγιο
-      label-belarusian-by-cyrillic-qwerty: Λευκορωσικά (από) – Κυριλλικά QWERTY
-      label-colemak-colemak-colemak-layout: Colemak (colemak) – Διάταξη Colemak
-      label-czech-cs-qwertz: Τσεχικά (cs) – QWERTZ
-      label-dvorak-dvorak-dvorak-layout: Ντβόρζακ (ντβόρζακ) – Διάταξη Ντβόρζακ
-      label-english-en-qwerty: Αγγλικά (en) – QWERTY
-      label-french-fr-azerty: Γαλλικά (fr) – AZERTY
-      label-german-de-qwertz: Γερμανικά (de) – QWERTZ
-      label-greek-gr-greek-keyboard: Ελληνικά (gr) – Ελληνικό πληκτρολόγιο
-      label-hebrew-he-hebrew-keyboard: Εβραϊκά (αυτός) – Εβραϊκό πληκτρολόγιο
-      label-italian-it-qwerty: Ιταλικά (it) – QWERTY
-      label-kazakh-kk-cyrillic-qwerty: Καζακικά (kk) – Κυριλλικό QWERTY
-      label-korean-kr-hangul-keyboard: Κορεάτικα (kr) – Πληκτρολόγιο Χανγκούλ
-      label-persian-fa-persian-keyboard: Περσικά (φα) – Περσικό πληκτρολόγιο
-      label-russian-ru-cyrillic-jcuken: Ρωσικά (ru) – Κυριλλικά JCUKEN
-      label-spanish-es-qwerty-spanish-iso: Ισπανικά (es) – QWERTY (ισπανικό ISO)
-      label-swedish-sv-qwerty-nordic: Σουηδικά (sv) – QWERTY (Nordic)
-      label-turkish-tr-turkish-qwerty-q: Τουρκικά (tr) – Τουρκικά QWERTY (Q)
-      label-ukrainian-uk-cyrillic-jcuken: Ουκρανικά (ΗΒ) – Κυριλλικά JCUKEN
-      title-keyboard-layout-converter: Μετατροπέας διάταξης πληκτρολογίου
-      placeholder-source-layout: Διάταξη πηγής
-      placeholder-target-layout: Διάταξη στόχου
-      placeholder-type-here: Πληκτρολογήστε εδώ…
-      label-input-value: 'Τιμή εισόδου:'
-      title-converted-to-target-keyboard-layout: Μετατράπηκε σε διάταξη πληκτρολογίου προορισμού
-      placeholder-converted-output: Μετατρεπόμενη έξοδος
-  niceware-bytes-to-passphrase:
-    title: Niceware Bytes σε Passphrase
-    description: Μετατροπή πίνακα bytes σε φράση πρόσβασης και αντίστροφα
-    texts:
-      title-hex-array-to-niceware-passphrase: Από δεκαεξαδικό πίνακα σε φράση πρόσβασης Niceware
-      placeholder-put-your-hex-array-here: Βάλτε τον δεκαεξαδικό σας πίνακα εδώ...
-      label-hex-array-to-encode: 'Δεκαεξαδικός πίνακας για κωδικοποίηση:'
-      label-converted-niceware-passphrase: 'Μετατρεπόμενη φράση πρόσβασης Niceware:'
-      title-niceware-passphrase-to-hex-array: Φράση πρόσβασης Niceware για τον δεκαεξαδικό πίνακα
-      label-uppercase: Κεφαλαία γράμματα
-      label-group-by: Ομαδοποίηση κατά
-      label-split-as-row-by: Διαίρεση ως γραμμή κατά
-      placeholder-put-your-niceware-passphrase-here: Βάλτε εδώ τη φράση πρόσβασής σας για το Niceware...
-      label-niceware-passphrase-to-decode: 'Συνθηματικό Niceware για αποκωδικοποίηση:'
-      label-converted-to-hex-array: 'Μετατράπηκε σε πίνακα Hex:'
-      tag-digit-0-no-grouping: (Ψηφίο 0 = Χωρίς ομαδοποίηση)
-      tag-digit-0-no-row: (Ψηφίο 0 = Καμία γραμμή)
-  toon-to-json:
-    texts:
-      message-provided-json-is-not-valid: Το παρεχόμενο TOON δεν είναι έγκυρο
-      output-label-json-version: 'Έκδοση JSON του περιεχομένου TOON σας:'
-      input-placeholder-paste-your-raw-toon-here: Επικολλήστε εδώ το ακατέργαστο περιεχόμενό σας στο TOON...
-      input-label-your-raw-toon: 'Το ακατέργαστο περιεχόμενό σας στο TOON:'
-    title: TOON σε JSON
-    description: Μετατροπή αναπαράστασης TOON σε αντικείμενο JSON για χρήση LLM
-  json-to-toon:
-    texts:
-      message-provided-json-is-not-valid: Υπό την προϋπόθεση ότι το JSON δεν είναι έγκυρο.
-      input-placeholder-paste-your-raw-json-here: Επικολλήστε εδώ το ακατέργαστο JSON σας...
-      input-label-your-raw-json: 'Το ακατέργαστο JSON σας:'
-      output-label-toon-version-of-your-json: 'Έκδοση TOON του JSON σας:'
-    title: JSON σε TOON
-    description: Μετατροπή αντικειμένου JSON σε αναπαράσταση TOON για χρήση LLM/GPT
   external-link-goto: 'Για να ανοίξετε αυτό το εργαλείο, ακολουθήστε αυτόν τον σύνδεσμο:'
-  argon2-hash:
-    title: Argon2 Hasher
-    description: Υπολογισμός κατακερματισμών Argon2 με παραμέτρους
-    texts:
-      label-argon2id: Argon2id
-      label-argon2i: Argon2i
-      label-argon2d: Argon2d
-      label-hex: Γοητεύω
-      label-encoded: Κωδικοποιημένο
-      label-binary: Δυάδικος
-      label-algorithm: 'Αλγόριθμος:'
-      label-password: 'Σύνθημα:'
-      placeholder-enter-password: Εισαγάγετε τον κωδικό πρόσβασης
-      label-salt-hex: 'Αλάτι (εξαδ.):'
-      placeholder-optional-hex-salt: Προαιρετικό εξανικό άλας
-      label-iterations: 'Επαναλήψεις:'
-      label-memory-kib: 'Μνήμη (KiB):'
-      label-parallelism: 'Παραλληλισμός:'
-      label-hash-length: 'Μήκος κατακερματισμού:'
-      label-output-type: 'Τύπος εξόδου:'
-      title-argon2-hash: Argon2 Hash
-      tag-generate: Παράγω
-  binary-calculator:
-    title: Δυαδική Αριθμομηχανή
-    description: >-
-      Υπολογισμός πράξεων bitwise/δυαδικών (AND, OR, XOR, NOT, μετατοπίσεις)
-      μεταξύ δύο αριθμών
-    texts:
-      label-decimal: Δεκαδικός
-      label-hexadecimal: 'Δεκαεξαδικό:'
-      label-octal: 'Οκτάεδρος:'
-      label-binary: 'Δυάδικος:'
-      label-a-and-b: Α ΚΑΙ Β
-      label-a-or-b: Α Ή Β
-      label-a-xor-b: Α ΧΟΡ Β
-      label-not-a: ΔΕΝ ΕΙΝΑΙ
-      label-a-b-left-shift: A << B (Αριστερή μετατόπιση)
-      label-a-b-right-shift: A >> B (Δεξιά μετατόπιση)
-      message-number-is-invalid: Ο αριθμός δεν είναι έγκυρος
-      label-a: Α=
-      placeholder-enter-a: Εισαγάγετε Α
-      label-b: Β=
-      placeholder-enter-b: Εισάγετε Β
-      label-operation: 'Λειτουργία:'
-      placeholder-select-operation: Επιλογή Λειτουργίας
-      title-result: Αποτέλεσμα
-      label-decimal-signed: 'Δεκαδικό (με υπογραφή):'
-      label-decimal-unigned: 'Δεκαδικός (χωρίς υπογραφή):'
-      title-bitmask: Μάσκα bit
   chmod-memo:
     title: Φύλλο οδηγιών για την εντολή chmod
     description: Αλλαγές στα Cheatsheets για δικαιώματα Linux
@@ -7778,24 +5735,6 @@ tools:
       tag-radial: Ακτινικός
       tag-remove: Αφαιρώ
       tag-add-color-stop: Προσθήκη χρώματος
-  css-units-converter:
-    title: Μετατροπέας μονάδων CSS
-    description: Μετατροπή τιμών από κοινές μονάδες CSS (em, rem, px, vw, vh, %)
-    texts:
-      label-pixels-px: Εικονοστοιχεία (px)
-      label-ems-em: Εμ (εμ)
-      label-rems-rem: Ρεμς (rem)
-      label-percent: Ποσοστό (%)
-      label-viewport-width-vw: Πλάτος παραθύρου προβολής (vw)
-      label-viewport-height-vh: Ύψος παραθύρου προβολής (vh)
-      label-value-to-convert: 'Τιμή προς μετατροπή:'
-      label-from-unit: 'Από τη Μονάδα:'
-      label-to-unit: 'Προς Μονάδα:'
-      label-base-font-size-px: Βασικό μέγεθος γραμματοσειράς (px)
-      label-viewport-width-px: Πλάτος παραθύρου προβολής (px)
-      label-viewport-height-px: Ύψος παραθύρου προβολής (px)
-      title-conversion: Μετατροπή
-      label-converted-value: 'Μετατρεπόμενη τιμή:'
   docker-compose-to-env-file:
     title: Σύνταξη Docker σε αρχείο .env
     description: Εξαγωγή αρχείου .env από ένα υπάρχον αρχείο Docker Compose
@@ -7803,70 +5742,6 @@ tools:
       label-docker-compose-file: 'Αρχείο Docker Compose:'
       placeholder-paste-your-docker-compose-yaml-here: Επικολλήστε το docker-compose YAML σας εδώ...
       title-extract-env: Εξαγωγή .env
-  emv-tlv-decoder:
-    title: Αποκωδικοποιητής EMV TLV
-    description: >-
-      Αποκωδικοποιεί τα δεδομένα EMV TLV (ετικέτα-μήκος-τιμή) και τις
-      μεμονωμένες ετικέτες τους που έχουν εκτεταμένη σημασία (όπως TVR (Ετικέτα
-      95), Δυνατότητες τερματικού (Ετικέτα 9F33) κ.λπ.)
-    texts:
-      tag-: —
-      tag-tag: Ετικέτα
-      tag-length: Μήκος
-      tag-value: Αξία
-      tag-description: Περιγραφή
-      tag-bit-level-interpretation: Ερμηνεία σε επίπεδο bit
-      label-tlv-hex-input: Εξαγωνική είσοδος TLV
-      placeholder-paste-emv-tlv-hex-string-e-g-6f1a8407a0000000031010a50f500b5649534120435245444954: >-
-        Επικόλληση δεκαεξαδικής συμβολοσειράς EMV TLV (π.χ.
-        6F1A8407A0000000031010A50F500B5649534120435245444954)
-      label-kernel-type: 'Τύπος πυρήνα:'
-      title-decoded-emv-tags: Αποκωδικοποιημένες ετικέτες EMV
-      tag-parse-tlv: Ανάλυση TLV
-  eth-transaction-decoder:
-    title: Αποκωδικοποιητής συναλλαγών ETH
-    description: Αποκωδικοποιητής συναλλαγών Ethereum με Smart Contract ABI
-    texts:
-      label-smart-contract-abi: 'Έξυπνο Συμβόλαιο ABI:'
-      placeholder-paste-abi-json-here: Επικολλήστε εδώ το ABI JSON
-      label-raw-transaction-0x-or-json-transaction: 'Ακατέργαστη συναλλαγή (0x...) ή συναλλαγή JSON:'
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: '{''{''}"προς":"0x...","δεδομένα":"0x..."{''}''} ή ακατέργαστα 0x....'
-      title-decoded-transaction: Αποκωδικοποιημένη Συναλλαγή
-      label-from: Από
-      label-to: Να
-      label-value: Αξία
-      label-gas: Αέριο
-      label-gas-price: Τιμή βενζίνης
-      label-nonce: Μηδέν
-      label-method: Μέθοδος
-      label-signature: Υπογραφή
-      label-arguments: Επιχειρήματα
-      title-structured-output-json: Δομημένη έξοδος JSON
-    service:
-      texts:
-        transaction-data-must-start-with-0x: Τα δεδομένα συναλλαγής πρέπει να ξεκινούν με 0x
-  file-splitter:
-    title: Διαχωριστής αρχείων
-    description: >-
-      Διαχωρισμός αρχείου JSON, XML ή κειμένου είτε ανά ομάδα κόμβων είτε ανά
-      ομάδα γραμμών
-    texts:
-      placeholder-strategy-value: Στρατηγική αξία...
-      title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε εδώ ένα αρχείο TXT, JSON ή XML ή κάντε κλικ για να
-        επιλέξετε ένα αρχείο
-      tag-split-by-lines: Διαίρεση με γραμμές
-      tag-split-by-nodes: Διαχωρισμός ανά κόμβους
-      tag-max-chunk-size-kb: 'Μέγιστο μέγεθος κομματιού (KB):'
-      tag-fixed-count: 'Σταθερός αριθμός:'
-      tag-chunk-count: 'Αριθμός κομματιών:'
-      tag-preview-chunks: Προεπισκόπηση τμημάτων;
-      tag-process-chunks: Τμήματα διεργασίας
-      tag-download-all: Λήψη όλων
-      tag-download: Λήψη
-    service:
-      texts:
-        unsupported-format-or-invalid-content: Μη υποστηριζόμενη μορφή ή μη έγκυρο περιεχόμενο
   gitignore-generator:
     title: Γεννήτρια GitIgnore
     description: Δημιουργήστε το .gitignore για ένα σύνολο κοινών προτύπων
@@ -7877,23 +5752,6 @@ tools:
     externalAccess: >-
       Αυτό το εργαλείο κατεβάζει το .gitignore από τη διεύθυνση
       https://github.com/github/gitignore χρησιμοποιώντας το Github API.
-  i-and-l-checker:
-    title: I και L Checker
-    description: Ελέγξτε έναν κωδικό πρόσβασης ή κείμενο με επισήμανση 1, l, I, 0, O
-    texts:
-      label-text-to-check: 'Κείμενο προς έλεγχο:'
-      placeholder-paste-your-text-here: Επικολλήστε το κείμενό σας εδώ...
-      title-legend: Θρύλος
-      tag-i: εγώ
-      tag-uppercase-letter-i: '- Κεφαλαίο γράμμα i'
-      tag-l: μεγάλο
-      tag-lowercase-letter-l: '- Πεζό γράμμα L'
-      tag-1: '1'
-      tag-number-1: '- Αριθμός 1'
-      tag-0: '0'
-      tag-number-0: '- Αριθμός 0'
-      tag-o: Ο
-      tag-uppercase-letter-o: '- Κεφαλαίο γράμμα O'
   ipv4-subnets-list:
     title: Λίστα υποδικτύων IPv4
     description: Καταγράψτε όλα τα πιθανά υποδίκτυα ενός δεδομένου CIDR
@@ -7907,63 +5765,6 @@ tools:
       tag-first-ip: Πρώτη Πνευματική Ιδιοκτησία
       tag-last-ip: Τελευταία IP
       tag-broadcast: Αναμετάδοση
-  json-to-msgpack:
-    title: JSON σε MessagePack
-    description: Μετατροπή JSON σε MessagePack
-    texts:
-      message-json-is-invalid: Το JSON δεν είναι έγκυρο
-      label-output-filename: 'Όνομα αρχείου εξόδου:'
-      placeholder-enter-output-filename: Εισαγάγετε το όνομα αρχείου εξόδου
-      label-json-to-convert: 'JSON για μετατροπή:'
-      placeholder-enter-json-to-convert: Εισαγάγετε JSON για να μετατρέψετε...
-      title-msgpack-binary: 'Δυαδικό αρχείο MsgPack:'
-      tag-convert: Μετατρέπω
-      tag-download-msgpack-file: Λήψη αρχείου MsgPack
-  markdown-lorem-ipsum:
-    title: Markdown Lorem Ipsum
-    description: Δημιουργήστε Lorem Ipsum σε μαρκάρισμα
-    texts:
-      label-atx: 'ATX (#, ##, ###)'
-      label-setext: Σύνθετο κείμενο (====, ----)
-      label-unordered: Χωρίς ταξινόμηση (-, *, +)
-      label-ordered-1-2-3: Ταξινομημένο (1., 2., 3.)
-      label-language: 'Γλώσσα:'
-      label-blocks: 'Μπλοκ:'
-      label-sentences-per-paragraph: 'Προτάσεις ανά παράγραφο:'
-      title-styles: Στυλ
-      label-block-types: 'Τύποι μπλοκ:'
-      label-inline-styles: Ενσωματωμένα στυλ
-      label-header-style: 'Στυλ κεφαλίδας:'
-      label-list-style: 'Στυλ λίστας:'
-      title-block-frequencies: Συχνότητες μπλοκ
-      label-headers: 'Επικεφαλίδες:'
-      label-lists: 'Κονίστρα:'
-      label-code: 'Κώδικας:'
-      label-quotes: 'Αποσπάσματα:'
-      title-generated-markdown: Δημιουργήθηκε Markdown
-      tag-headers: Κεφαλίδες
-      tag-lists: Κονίστρα
-      tag-code: Κώδικας
-      tag-quotes: Αποσπάσματα
-      tag-emphasis: Εμφαση
-      tag-strong: Ισχυρός
-      tag-links: Εδαφος διά παιγνίδι γκολφ
-      tag-inline-code: Ενσωματωμένος κώδικας
-      tag-generate: Παράγω
-      tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: >-
-        Εκτύπωση (δηλαδή, χρησιμοποιήστε έναν εκτυπωτή PDF για να λάβετε ένα
-        αρχείο PDF)
-  msgpack-to-json:
-    title: Πακέτο μηνυμάτων σε JSON
-    description: Μετατροπή αρχείου MessagePack σε JSON
-    texts:
-      title-input-message-pack-file-or-content: Εισαγωγή αρχείου ή περιεχομένου πακέτου μηνυμάτων
-      label-file: Αρχείο
-      label-hex-content: 'Δεκαεξαδικό περιεχόμενο:'
-      title-drag-and-drop-msgpack-file-here-or-click-to-select-a-file: >-
-        Σύρετε και αποθέστε το αρχείο MsgPack εδώ ή κάντε κλικ για να επιλέξετε
-        ένα αρχείο
-      title-json-content: Περιεχόμενο JSON
   pdf-compressor:
     title: Συμπιεστής PDF
     description: Βελτιστοποίηση και συμπίεση PDF χρησιμοποιώντας Ghostscript
@@ -8007,28 +5808,6 @@ tools:
       tag-connect: Συνδέω
       tag-disconnect: Αποσυνδέω
       tag-send: Στέλνω
-  shamirs-secret-sharing:
-    title: Μυστική Κοινοποίηση του Shamir
-    description: >-
-      Επιτρέψτε την κοινοποίηση και την ανασύνθεση ενός μυστικού χρησιμοποιώντας
-      το Shamir\
-    texts:
-      label-text: Κείμενο
-      label-hexadecimal: Δεκαεξαδικό
-      label-base64: Βάση64
-      label-secret-mode: 'Μυστική λειτουργία:'
-      title-share-a-secret-split: Μοιραστείτε ένα μυστικό (χωρίστε)
-      label-secret: 'Μυστικό:'
-      placeholder-enter-secret-text: Εισαγάγετε μυστικό κείμενο
-      label-threshold-minimum-shares-to-recover: 'Κατώφλι (ελάχιστα μερίδια προς ανάκτηση):'
-      label-number-of-shares: 'Αριθμός μετοχών:'
-      title-generated-shares: Δημιουργημένες Μετοχές
-      title-recombine-a-secret: Ανασυνδυάστε ένα μυστικό
-      label-your-shares: 'Οι μετοχές σας:'
-      placeholder-paste-your-shares-here: Επικολλήστε τις κοινοποιήσεις σας εδώ...
-      title-recombined-secret: Ανασυνδυασμένο μυστικό
-      tag-split-secret: Διαχωρισμένο μυστικό
-      tag-recombine: Ανασυνδυασμός
   short-urls-expander:
     title: Επεκτατήρας σύντομων URL
     description: >-
@@ -8142,61 +5921,12 @@ tools:
       Αυτό το εργαλείο κατεβάζει το αρχείο .gitattributes από τη διεύθυνση
       https://github.com/gitattributes/gitattributes χρησιμοποιώντας το Github
       API.
-  html-to-xhtml:
-    title: HTML σε XHTML
-    description: >-
-      Μετατροπή HTML σε αυστηρή XHTML (αναλύσιμη XML, ετικέτες
-      αυτοκλεισίματος...)
-    texts:
-      placeholder-your-html-content: Το περιεχόμενό σας HTML...
-      label-your-html-to-convert-to-xhtml: 'Η HTML σας για μετατροπή σε XHTML:'
-      label-add-xhtml-xmlns: 'Προσθήκη XMLNS XHTML:'
-      label-indentation: 'Οδόντωση:'
-      title-output-xhtml: 'Έξοδος XHTML:'
-  javascript-obfuscator:
-    title: Αποκρυπτογράφος Javascript
-    description: >-
-      Αποκρυπτογράφος κώδικα Javascript που χρησιμοποιεί κωδικοποίηση base64 ή
-      rot13
-    texts:
-      label-base-64: Βάση 64
-      label-rot-13: ΣΠΙΤΙ 13
-      label-obfuscator-io: Obfuscator.io
-      label-your-javascript-code-to-obfuscate: 'Ο κώδικας JavaScript που θέλετε να αποκρύψετε:'
-      placeholder-enter-your-javascript-code-here: // Εισαγάγετε εδώ τον κώδικα JavaScript σας
-      label-obfuscation-method: 'Μέθοδος συσκότισης:'
-      title-obfuscted-js-code: Αποκρυπτογραφημένος κώδικας JS
-  online-wiktionary:
-    title: Ηλεκτρονικό Λεξικό
-    description: Αναζήτηση λέξεων στο Βικιλεξικό
-    texts:
-      label-english: αγγλικός
-      label-french: Γάλλος
-      label-german: Γερμανός
-      label-spanish: ισπανικά
-      label-italian: ιταλικά
-      label-russian: ρωσικός
-      label-chinese: κινέζικα
-      label-japanese: Ιαπωνικά
-      label-arabic: αραβικός
-      placeholder-enter-a-word: Εισαγάγετε μια λέξη…
-      placeholder-select-a-language: Επιλέξτε μια γλώσσα
-      tag-search-on-wiktionary: Αναζήτηση στο Βικιλεξικό
-      tag-enter-a-word-and-select-a-language-to-load-wiktionary: >-
-        Εισαγάγετε μια λέξη και επιλέξτε μια γλώσσα για να φορτώσετε το
-        Βικιλεξικό
-    externalAccess: >-
-      Αυτό το εργαλείο αναζητά ορισμούς λέξεων στο https://www.wiktionary.org/
-      (ανά γλώσσα) σε ένα iframe.
   ptr-dns-generator:
     title: Γεννήτρια DNS PTR
     description: Δημιουργία εγγραφών DNS PTR
     texts:
       label-ip-address-ipv4-or-ipv6: 'Διεύθυνση IP (IPv4 ή IPv6):'
       placeholder-e-g-192-168-1-10-or-2001-db8-1: π.χ. 192.168.1.10 ή 2001:db8::1
-  screen-memo:
-    title: Φύλλο οδηγιών εντολών οθόνης
-    description: Υπόμνημα εντολών οθόνης linux
   svg-previewer:
     title: Προεπισκόπηση SVG
     description: Προεπισκόπηση αρχείων SVG
@@ -8210,33 +5940,6 @@ tools:
   tmux-memo:
     title: Φύλλο οδηγιών για τις εντολές Tmux
     description: Υπόμνημα εντολών Tmux linux
-  trigo-viewer:
-    title: Οπτικοποιητής Τριγωνομετρικών/Εξισώσεων Καμπυλών
-    description: Οπτικοποιήστε τριγωνομετρικές εξισώσεις ή εξισώσεις ανάλογα με το x
-    texts:
-      text-degrees: Μοίρες (°)
-      text-value: Αξία
-      placeholder-enter-equation-in-terms-of-x-e-g-sin-x-cos-2-x: Εισαγάγετε την εξίσωση ως προς το x (π.χ. sin(x) + cos(2*x))
-      label-equation-in-term-of-x: 'Εξίσωση ως προς το x:'
-      label-domain: 'Πεδίο ορισμού:'
-      tag-reset-zoom: Επαναφορά ζουμ
-  zellij-memo:
-    title: Φύλλο οδηγιών χρήσης της εντολής Zellij
-    description: Υπόμνημα εντολών Zellij linux
-  dead-pixel:
-    texts:
-      title-dead-pixel-iframe: iframe-dead-pixel
-      tag-: '`;'
-      tag-keyboard-shortcuts: 'Συντομεύσεις πληκτρολογίου:'
-      tag-arrow-right-arrow-down-space: Βέλος δεξιά, Βέλος κάτω, Διάστημα
-      tag-next-color: ': Επόμενο χρώμα'
-      tag-arrow-left-arrow-up: Βέλος αριστερά, Βέλος πάνω
-      tag-previous-color: ': Προηγούμενο χρώμα'
-      tag-esc: ΟΚΕ
-      tag-exit-dead-pixel-mode: ': Έξοδος από τη λειτουργία Dead Pixel'
-      tag-start-dead-pixel: Έναρξη νεκρού εικονοστοιχείου
-    title: Δοκιμαστής νεκρών εικονοστοιχείων
-    description: Εργαλείο για να ελέγξετε αν ένα pixel στην οθόνη σας είναι νεκρό ή όχι.
   UnitsConverter:
     texts:
       exclude-si-prefixes: Εξαιρούνται τα προθέματα SI
@@ -8348,24 +6051,6 @@ tools:
         Δείτε:
       tag-docker-image-download-service-install: Εγκατάσταση υπηρεσίας λήψης εικόνων Docker
       tag-download-image: Λήψη εικόνας
-  epub-to-markdown:
-    title: Από Epub σε Markdown
-    description: Μετατροπή αρχείου EPUB σε πλήρες περιεχόμενο markdown
-    externalAccess: άκυρος
-    texts:
-      label-markdown: Χαμήλωση τιμής
-      label-plain-text: Απλό κείμενο
-      label-format: 'Σχήμα και διάταξις βιβλίου:'
-      title-drop-an-epub-file-here-or-click-to-select-a-file: Αποθέστε ένα αρχείο EPUB εδώ ή κάντε κλικ για να επιλέξετε ένα αρχείο
-      title-metadata: Μεταδεδομένα
-      label-title: 'Τίτλος:'
-      label-creator: 'Δημιουργός:'
-      label-language: 'Γλώσσα:'
-      label-publisher: 'Εκδότης:'
-      label-identifier: 'Αναγνωριστικό:'
-      label-rights: 'Δικαιώματα:'
-      label-description: 'Περιγραφή:'
-      title-epub-content: Περιεχόμενο Epub
   explainshell:
     title: Εξηγήστε την εντολή Shell
     description: >-
@@ -8402,66 +6087,6 @@ tools:
     title: Φυλλάδιο με οδηγίες για την καλωδίωση RJ45 Cat6
     description: Πλήρες φύλλο οδηγιών χρήσης καλωδίωσης RJ45 Cat6
     externalAccess: άκυρος
-  rsvp-reader:
-    title: Αναγνώστης RSVP
-    description: >-
-      Ένα εργαλείο ταχείας σειριακής οπτικής παρουσίασης (RSVP) που σας
-      επιτρέπει να επικολλάτε κείμενο και να εμφανίζετε τις λέξεις μία κάθε φορά
-      με ρυθμιζόμενη τιμή λέξεων ανά λεπτό (WPM).
-    externalAccess: άκυρος
-    texts:
-      label-text-to-read: 'Κείμενο προς ανάγνωση:'
-      placeholder-paste-or-type-your-text-here: Επικολλήστε ή πληκτρολογήστε το κείμενό σας εδώ...
-      title-drop-an-pdf-epub-or-txt-file-here-or-click-to-select-a-file: >-
-        Αποθέστε εδώ ένα αρχείο PDF, EPUB ή txt ή κάντε κλικ για να επιλέξετε
-        ένα αρχείο
-      label-word-per-minute: 'Λέξη ανά λεπτό:'
-      label-chunk-size: 'Μέγεθος κομματιού:'
-      label-large-chunk-slowdown: Μεγάλο κομμάτι επιβράδυνσης (%)
-      title-pauses: Παύσεις (%)
-      label-sentence-end: Τέλος πρότασης
-      label-paragraph-end: Τέλος παραγράφου
-      label-punctuation: Στίξη
-      title-appearance: Εμφάνιση
-      label-font-size: 'Μέγεθος γραμματοσειράς:'
-      label-font-color: 'Χρώμα γραμματοσειράς:'
-      label-background: 'Φόντο:'
-      tag-no-text-to-read-please-input-some-text-in-text-tab: >-
-        Δεν υπάρχει κείμενο προς ανάγνωση. Παρακαλώ εισάγετε κείμενο στην
-        καρτέλα Κείμενο.
-      tag-play-space: Παιχνίδι (χώρος)
-      tag-pause-space: Παύση (διάστημα)
-      tag-back: Πίσω (←)
-      tag-next: Επόμενο (→)
-      tag-reset: Επαναφορά
-      tag-or: '- Ή -'
-      tag-control-playback-and-navigation-without-touching-the-mouse: Ελέγξτε την αναπαραγωγή και την πλοήγηση χωρίς να αγγίξετε το ποντίκι.
-      tag-shortcut: Συντομότερος τρόπος
-      tag-action: Δράση
-      tag-space: Χώρος
-      tag-play-pause: Αναπαραγωγή / Παύση
-      tag-right-arrow: (Δεξί βέλος)
-      tag-skip-forward-one-chunk: Παράλειψη ενός κομματιού προς τα εμπρός
-      tag-left-arrow: (Αριστερό βέλος)
-      tag-skip-backward-one-chunk: Παράλειψη ενός κομματιού προς τα πίσω
-      tag-up-arrow: (Πάνω βέλος)
-      tag-increase-wpm: Αύξηση WPM
-      tag-down-arrow: (Κάτω βέλος)
-      tag-decrease-wpm: Μείωση WPM
-      tag-home: Σπίτι
-      tag-jump-to-start: Μετάβαση στην αρχή
-      tag-end: Τέλος
-      tag-jump-to-end: Μετάβαση στο τέλος
-    text:
-      please-provide-some-text-first: Παρακαλώ δώστε πρώτα κάποιο κείμενο.
-      unsupported-file-type: Μη υποστηριζόμενος τύπος αρχείου.
-      display: Επίδειξη
-      text: Κείμενο
-      settings: Ρυθμίσεις
-      keyboard-shortcuts: Συντομεύσεις πληκτρολογίου
-      ready: Ετοιμος
-      words: λόγια
-      wpm: WPM
   speed-converter:
     title: Μετατροπέας ταχύτητας
     description: Μετατροπή τιμών μεταξύ μονάδων ταχύτητας
@@ -8533,26 +6158,6 @@ tools:
     title: Μετατροπέας ρυθμού ροής όγκου
     description: Μετατροπή τιμών μεταξύ μονάδων ογκομετρικής ροής
     externalAccess: άκυρος
-  tip-calculator:
-    title: Υπολογιστής φιλοδωρήματος
-    description: >-
-      Υπολογίστε το φιλοδώρημα για έναν λογαριασμό και μοιράστε το σε πολλά
-      άτομα.
-    texts:
-      title-bill-details: Λεπτομέρειες Λογαριασμού
-      label-bill-amount: 'Ποσό Λογαριασμού:'
-      placeholder-total-bill: Συνολικός λογαριασμός
-      label-tip-percentage: 'Ποσοστό φιλοδωρήματος:'
-      placeholder-tip: '% φιλοδωρήματος'
-      label-number-of-person: 'Αριθμός ατόμων:'
-      placeholder-people: Ανθρωποι
-      title-results: Αποτελέσματα
-      label-tip-amount: 'Ποσό φιλοδωρήματος:'
-      label-total-bill: 'Συνολικός Λογαριασμός:'
-      label-amount-per-person: 'Ποσό ανά άτομο:'
-      title-quick-tip: Γρήγορη συμβουλή %
-      tag-const-billamount-ref: const billAmount = αναφ.
-      tag-: '%'
   json-to-env:
     title: JSON σε .env
     description: >-
@@ -8565,205 +6170,6 @@ tools:
       input-label-your-json: Το JSON σας
       input-placeholder-paste-your-json-here: Επικολλήστε το JSON σας εδώ...
       output-label-env-from-your-json: .env από το JSON σας
-  calendar-converter:
-    service:
-      text:
-        sunday: Κυριακή
-        wednesday: Τετάρτη
-        tuesday: Τρίτη
-        monday: Δευτέρα
-        thursday: Πέμπτη
-        friday: Παρασκευή
-        saturday: Σάββατο
-        invalid-year-length-hebrew_year_days-hebcal-0-days: 'Μη έγκυρο μήκος έτους: {0} ημέρες.'
-        common-deficient-353-days: Συχνή ανεπάρκεια (353 ημέρες)
-        common-regular-354-days: Κοινή τακτική (354 ημέρες)
-        common-complete-355-days: Κοινή πλήρης (355 ημέρες)
-        embolismic-deficient-383-days: Εμβολική ανεπάρκεια (383 ημέρες)
-        embolismic-regular-384-days: Τακτικό εμβολικό (384 ημέρες)
-        embolismic-complete-385-days: Πλήρης εμβολική επέμβαση (385 ημέρες)
-        normal-year: Κανονικό έτος
-        leap-year: Δίσεκτος χρόνος
-    title: Μετατροπέας ημερολογίου
-    description: >-
-      Μετατροπή ημερομηνιών και ωρών μεταξύ Γρηγοριανού, Ιουλιανού, Εβραϊκού,
-      Ισλαμικού, Περσικού, Μάγια, Ινδικού, Γαλλικού Ρεπουμπλικανικού, ISO‑8601,
-      ώρας Unix και σειριακών μορφών Excel
-    externalAccess: άκυρος
-    texts:
-      label-january: Ιανουάριος
-      label-february: Φεβρουάριος
-      label-march: Πορεία
-      label-april: Απρίλιος
-      label-may: Μάιος
-      label-june: Ιούνιος
-      label-july: Ιούλιος
-      label-august: Αύγουστος
-      label-september: Σεπτέμβριος
-      label-october: Οκτώβριος
-      label-november: Νοέμβριος
-      label-december: Δεκέμβριος
-      label-nisan-נִיסָן: Νισάν
-      label-iyyar-אִיָּר: Ιγιάρ (Ιγιάρ)
-      label-sivan-סִיוָן: Σιβάν
-      label-tammuz-תַּמּוּז: Ταμούζ
-      label-av-אָב: Μέσος όρος (Μέσος όρος)
-      label-elul-אֱלוּל: Ελούλ
-      label-tishri-תִּשְׁרֵי: Τισρί
-      label-heshvan-חֶשְׁוָן: Χεσβάν (Χεσβάν)
-      label-kislev-כִּסְלֵו: Κισλέβ
-      label-teveth-טֵבֵת: Τεβέθ
-      label-shevat-שְׁבָט: Σεβάτ (שאבט)
-      label-adar-adar-i-אֲדָר: Αντάρ/Αντάρ Ι (Αντάρ)
-      label-veadar-adar-ii-אֲדָר-שֵׁנִי: Βεαντάρ/Αντάρ II (Δεύτερο Αντάρ)
-      label-muharram-مُحَرَّم: Μουχάραμ (مُحَرَّم)
-      label-safar-صَفَر: Σαφάρ (صَفَر)
-      label-rabiʿ-al-awwal-رَبيع-الأوّل: Rabiʿ al-Awwal (رَبيع الأأول)
-      label-rabiʿ-ath-thani-رَبيع-الثاني: Rabiʿ ath-Thani (رَبي الثاني)
-      label-jumada-al-ula-جُمادى-الأولى: Jumada al-Ula (جُمادى الأولى)
-      label-jumada-ath-thania-جُمادى-الآخرة: Jumada ath-Thania (جُمادى الآخرة)
-      label-rajab-رَجَب: Ρατζάμπ (رجب)
-      label-shaʿban-شَعْبان: Σαμπάν (شعبان)
-      label-ramadan-رَمَضان: Ραμαζάνι
-      label-shawwal-شَوّال: Σαουάλ
-      label-dhu-al-qaʿda-ذو-القَعْدة: Dhu al-Qaʿda (ذو القَعْدة)
-      label-dhu-al-hijja-ذو-الحِجّة: Dhu al-Hijja (ذو الحِجّة)
-      label-farvardin-فروردین: Φαρβαρντίν (Φαρβαρντίν)
-      label-ordibehesht-اردیبهشت: Ορντιμπεχέστ (Ορντιμπεχέστ)
-      label-khordad-خرداد: Χορντάντ (Χορντάντ)
-      label-tir-تیر: Τιρ (Τιρ)
-      label-mordad-مرداد: Μορντάντ (Μορντάντ)
-      label-shahrivar-شهریور: Σαχριβάρ (Σαχριβάρ)
-      label-mehr-مهر: Μεχρ (Μεχρ)
-      label-aban-آبان: Αμπάν (Νοέμβριος)
-      label-azar-آذر: Αζάρ (Αζάρ)
-      label-dey-دی: Ντέι (Το)
-      label-bahman-بهمن: Μπαχμάν (Μπαχμάν)
-      label-esfand-اسفند: Εσφάντ (Μάρτιος)
-      label-caitra-चैत्र: Κάιτρα (Τσάιτρα)
-      label-vaisakha-वैशाख: Βαϊσάχα (Βαϊσάχ)
-      label-jyaistha-ज्येष्ठ: Τζάιστα (Πρεσβύτερος)
-      label-asadha-आषाढ़: Ασάντα
-      label-sravana-श्रावण: Σραβάνα
-      label-bhadra-भाद्रपद: Μπάντρα (Μπαδραπάντα)
-      label-asvina-आश्विन: Ασβίνα (Άσουιν)
-      label-kartika-कार्तिक: Καρτίκα
-      label-agrahayana-अग्रहायण: Αγκραταγιάνα (Ακραταγιάνα)
-      label-pausa-पौष: Παύση
-      label-magha-माघ: Μάγκα
-      label-phalguna-फाल्गुन: Φαλγκούνα
-      label-vendémiaire: Βεντεμιέρ
-      label-brumaire: Μπρυμαίρ
-      label-frimaire: Φριμαίρ
-      label-nivôse: Νιβόζ
-      label-pluviôse: Πλουβιόζε
-      label-ventôse: Βεντόζε
-      label-germinal: Σπερματικός
-      label-floréal: Φλορεάλ
-      label-prairial: Πραιρία
-      label-messidor: Μεσσιδόρ
-      label-thermidor: Θερμιδώρ
-      label-fructidor: Φρουκτιδόρ
-      label-sans-culottides: Σανς-κουλοτίδες
-      label-i: εγώ
-      label-ii: II
-      label-iii: III
-      label-primidi-1: Πριμίντι (1)
-      label-duodi-2: Δώστε (2)
-      label-tridi-3: Τρία (3)
-      label-quartidi-4: Τεταρτημόρια (4)
-      label-quintidi-5: Κοϊντίδιος (5)
-      label-sextidi-6: Σεξτίντι (6)
-      label-septidi-7: Septidi (7)
-      label-octidi-8: Οκτίδιο (8)
-      label-nonidi-9: Πράγματι (9)
-      label-décadi-10: Δεκαδικά (10)
-      label-vertu-1: Αρετή (1)
-      label-génie-2: Ιδιοφυΐα (2)
-      label-travail-3: Εργασία (3)
-      label-opinion-4: Γνώμη (4)
-      label-récompenses-5: Ανταμοιβές (5)
-      label-révolution-6: Επανάσταση (6)
-      tab-gregorian: γρηγοριανός
-      label-date: Ημερομηνία
-      label-leap: 'Πήδημα:'
-      label-time: 'Φορά:'
-      label-weekday: 'Καθημερινή:'
-      tab-julian-day: Τζούλιαν Ντέι
-      label-julian-day: 'Τζούλιαν Ντέι:'
-      tab-modified-julian: Τροποποιημένος Ιουλιανός
-      label-modified-julian-day: 'Τροποποιημένη Ημέρα Ιουλιανού:'
-      tab-julian-calendar: Ιουλιανό ημερολόγιο
-      tab-gregorian-serial: Γρηγοριανό Σειρά
-      label-gregorian-serial-day: 'Ημέρα Γρηγοριανού Σειριακού:'
-      tab-hebrew: Εβραϊκά
-      tab-islamic: Ισλαμική
-      tab-persian: περσικός
-      tab-persian-algorithmic: Περσικός Αλγοριθμικός
-      tab-mayan: Μάγια
-      label-long-count: 'Μεγάλη μέτρηση:'
-      label-haab: Ελπίδα
-      label-tzolkin: Tzolkin
-      tab-indian-civil: Ινδικό Πολιτικό
-      tab-french-republican: Γάλλος Ρεπουμπλικάνος
-      label-day: 'Ημέρα:'
-      label-month: 'Μήνας:'
-      label-décade: 'Δεκαετία:'
-      label-year: 'Ετος:'
-      tab-iso-8601: ISO‑8601
-      label-day-of-week: 'Ημέρα της εβδομάδας:'
-      label-week: 'Εβδομάδα:'
-      label-day-of-year: 'Ημέρα του έτους:'
-      tab-unix-time: Ώρα Unix()
-      label-unix-time: 'Ώρα Unix():'
-      tab-excel-1900-windows: Excel 1900 (Windows)
-      label-excel-serial-day-1900: 'Ημέρα Σειράς Excel (1900):'
-      tab-excel-1904-macintosh: Excel 1904 (Macintosh)
-      label-excel-serial-day-1904: 'Ημέρα Σειράς Excel (1904):'
-      tag-this-is-a-port-of-wonderful: Αυτό είναι ένα υπέροχο λιμάνι
-      tag-fourmilab-ch-calendar-converter: Μετατροπέας ημερολογίου Fourmilab.ch
-      tag-by-john-walker: από τον Τζον Γουόκερ
-      tag-xa0-xa0: ​
-      tag-update-other-calendars: Ενημέρωση άλλων ημερολογίων
-      tag-today: Σήμερα
-  bech32:
-    title: Κωδικοποιητής/Αποκωδικοποιητής Bech32
-    description: Κωδικοποίηση/Αποκωδικοποίηση/Επικύρωση betch32(m)
-    externalAccess: άκυρος
-    texts:
-      label-bech32: Μπεχ32
-      label-bech32m: Μπιτς32μ
-      tab-decode: Αποκρυπτογραφώ
-      label-bech32-m-string: 'Bech32(m) χορδή:'
-      placeholder-bech32-bech32m-string: Χορδή Bech32 / Bech32m
-      label-variant: 'Παραλαγή:'
-      label-hrp: 'HRP:'
-      placeholder-hrp: HRP
-      label-payload: 'Φορτίο επί πληρωμή:'
-      placeholder-hex-payload: Εξαγωνικό ωφέλιμο φορτίο
-      placeholder-variant: Παραλαγή
-      tab-encode: Κωδικοποίηση
-      label-encoded-bech32-string: 'Κωδικοποιημένη συμβολοσειρά bech32:'
-      placeholder-bech32-string: bech32 συμβολοσειρά
-      tab-batch: Σύνολο παραγωγής
-      label-bech32-strings-one-per-line: 'Bech32 χορδές (μία ανά γραμμή):'
-      placeholder-one-bech32-string-per-line: Μία συμβολοσειρά Bech32 ανά γραμμή
-      title-results: Αποτελέσματα
-      tag-auto-detect: Αυτόματη ανίχνευση
-      tag-manual: Εγχειρίδιο
-      tag-checksum-only: Μόνο άθροισμα ελέγχου
-      tag-full-decode: Πλήρης αποκωδικοποίηση
-      tag-checksum-valid: Έγκυρο άθροισμα ελέγχου
-      tag-checksum-invalid: Μη έγκυρο άθροισμα ελέγχου
-      tag-encode: Κωδικοποίηση
-      tag-convert: Μετατρέπω
-      tag-export-csv: Εξαγωγή CSV
-      invalid-hex-payload: Μη έγκυρο εξαγωνικό ωφέλιμο φορτίο
-      input: Εισαγωγή
-      variant: Παραλαγή
-      status: Κατάσταση
-      hex: Γοητεύω
-      hrp: HRP
   docker-pangolin-labels:
     title: Ετικέτες Docker Pangolin
     description: Μετατρέψτε τις ετικέτες Docker Compose Pangolin σε σχέδια και αντίστροφα
@@ -8836,113 +6242,6 @@ tools:
     title: Μετατροπέας Ενέργειας Τροφίμων
     description: Μετατροπή μεταξύ τροφίμων (τζάουλ, θερμίδες)
     externalAccess: άκυρος
-  iso-639-searcher:
-    title: Αναζήτηση ISO 639
-    description: Αναζήτηση σε κωδικούς γλώσσας ISO 639-1/2T/2B/3
-    externalAccess: άκυρος
-    texts:
-      placeholder-search-iso-639-language-code-by-iso-1-iso-2t-2b-iso-3-name: >-
-        Αναζήτηση κωδικού γλώσσας iso-639 με βάση iso-1, iso-2T/2B, iso-3,
-        όνομα...
-      label-max-results: 'Μέγιστο αποτέλεσμα:'
-      label-2b: '2Β:'
-      label-2t: '2T:'
-      label-eng: 'ΑΓΓΛΙΚΟΣ:'
-      tag-no-results: Δεν υπάρχουν αποτελέσματα
-      tag-search-results: Αποτελέσματα αναζήτησης
-      tag-iso-639-1: ισο-639-1
-      tag-iso-639-2t-2b: iso-639-2T/2B
-      tag-iso-639-3: ισο-639-3
-      tag-english-and-local-name: Αγγλική και τοπική ονομασία
-      loading-more-results: Φόρτωση περισσότερων αποτελεσμάτων...
-  jasypt-string-encryption:
-    title: Κρυπτογράφηση συμβολοσειρών Jasypt
-    description: >-
-      Κρυπτογράφηση και αποκρυπτογράφηση συμβολοσειρών χρησιμοποιώντας το
-      πρότυπο Jasypt (Απλοποιημένη Κρυπτογράφηση Java).
-    externalAccess: άκυρος
-    texts:
-      label-mode: 'Τρόπος:'
-      label-password-secret-key: 'Κωδικός πρόσβασης (Μυστικό κλειδί):'
-      placeholder-enter-jasypt-password-salt-secret-key: Εισαγάγετε τον κωδικό πρόσβασης Jasypt (salt / μυστικό κλειδί)
-      title-results: Αποτελέσματα
-      label-decoded: 'Αποκωδικοποιημένο:'
-      label-raw: 'Ακατέργαστος:'
-      label-enc-form: 'Έντυπο ENC:'
-      tag-encrypt: Κρυπτογράφηση
-      tag-decrypt: Αποκρυπτογράφηση
-      plain-text: 'Απλό κείμενο:'
-      jasypt-encrypted-string: 'Κρυπτογραφημένη συμβολοσειρά Jasypt:'
-      text-to-encrypt-e-g-db-password: Κείμενο προς κρυπτογράφηση (π.χ. κωδικός πρόσβασης βάσης δεδομένων)
-      encrypted-value-e-g-enc-or-raw-jasypt-string: Κρυπτογραφημένη τιμή (π.χ. ENC(...)) ή ακατέργαστη συμβολοσειρά Jasypt
-  k8s-rbac-generator:
-    title: Γεννήτρια RBAC Kubernetes
-    description: Δημιουργία πολιτικής k8s RBAC YAML
-    externalAccess: άκυρος
-    texts:
-      label-user: Μεταχειριζόμενος
-      label-group: Ομάδα
-      label-serviceaccount: Λογαριασμός Υπηρεσίας
-      label-role-name: 'Όνομα Ρόλου:'
-      label-role-type: Τύπος ρόλου
-      label-namespace: Χώρος ονομάτων
-      title-rules: Κανόνες
-      label-resources: Πόροι
-      placeholder-select-resources-supports: Επιλογή πόρων (υποστηρίζει *)
-      label-resource-names-optional: Ονόματα Πόρων (προαιρετικά)
-      placeholder-specific-resources-names: Ονόματα συγκεκριμένων πόρων
-      label-verbs: Ρήματα
-      placeholder-select-verbs-supports: Επιλογή ρημάτων (υποστηρίζει *)
-      title-subjects: Θέματα
-      label-kind: Είδος
-      label-name: Ονομα
-      title-output-yaml: Έξοδος YAML
-      tab-role-yaml: Ρόλος YAML
-      tab-rolebinding-yaml: RoleBinding YAML
-      tag-clusterrole-global: ClusterRole (Καθολικός)
-      tag-role-namespaced: Ρόλος (με ονοματοδιάστημα)
-      tag-add-rule: + Προσθήκη κανόνα
-      tag-remove-rule: Κατάργηση κανόνα
-      tag-add-subject: + Προσθήκη θέματος
-      tag-remove-subject: Αφαίρεση θέματος
-  objgen-html:
-    title: ObjGen σε HTML
-    description: Δημιουργία HTML xomplex από σύνταξη τύπου TOML
-    externalAccess: άκυρος
-    texts:
-      input-label-objgen-html-definition: Ορισμός HTML ObjGen
-      input-placeholder-put-your-objgen-html-definition-here: Βάλτε εδώ τον ορισμό HTML του ObjGen...
-      output-label-generated-html: Δημιουργήθηκε HTML
-      tag-documentation: Απόδειξη με έγγραφα
-  objgen-json:
-    title: ObjGen σε JSON
-    description: Δημιουργήστε xomplex JSON από σύνταξη τύπου TOML
-    externalAccess: άκυρος
-    texts:
-      input-label-objgen-json-definition: Ορισμός JSON ObjGen
-      input-placeholder-put-your-objgen-json-definition-here: Βάλτε εδώ τον ορισμό του JSON του ObjGen...
-      output-label-generated-json: Δημιουργημένο JSON
-      tag-documentation: Απόδειξη με έγγραφα
-  pgp-file-encryption:
-    title: Κρυπτογράφηση αρχείων PGP
-    description: Κρυπτογράφηση και αποκρυπτογράφηση αρχείων χρησιμοποιώντας PGP
-    externalAccess: άκυρος
-    texts:
-      title-1-select-a-file: 1. Επιλέξτε ένα αρχείο
-      title-drag-and-drop-a-file-or-click-to-select: Σύρετε και αποθέστε ένα αρχείο ή κάντε κλικ για να το επιλέξετε
-      title-2-public-key-for-encryption: 2. Δημόσιο κλειδί (για κρυπτογράφηση)
-      title-3-private-key-passphrase-for-decryption: 3. Ιδιωτικό κλειδί + φράση πρόσβασης (για αποκρυπτογράφηση)
-      label-passphrase: 'Κωδικό πρόσβασης:'
-      placeholder-passphrase: Φράση πρόσβασης
-      tag-selected-file: 'Επιλεγμένο αρχείο:'
-      tag-encrypt-stream: Κρυπτογράφηση (ροή)
-      tag-decrypt-stream: Αποκρυπτογράφηση (ροή)
-      tag-encrypting: Κρυπτογράφηση…
-      tag-decrypting: Αποκρυπτογράφηση…
-      tag-encrypted-file-ready: Κρυπτογραφημένο αρχείο έτοιμο.
-      tag-download-encrypted: Λήψη κρυπτογραφημένου
-      tag-decrypted-file-ready: Το αποκρυπτογραφημένο αρχείο είναι έτοιμο.
-      tag-download-decrypted: Λήψη αποκρυπτογραφημένου
   remove-background:
     title: Αφαίρεση φόντου εικόνας
     description: Αφαίρεση φόντου από μια εικόνα χρησιμοποιώντας τεχνητή νοημοσύνη
@@ -9026,42 +6325,11 @@ tools:
       σχεδιασμό με άλλους. Εστιάζει στην επιτάχυνση της εργασίας των
       διαχειριστών δικτύων και όχι στα ακαδημαϊκά μαθηματικά υποδικτύων.
     externalAccess: άκυρος
-  zalgo:
-    title: Γεννήτρια/Banner Zalgo
-    description: >-
-      Δημιουργήστε κείμενο Zalgo και καθαρίστε κείμενο που δημιουργείται από
-      Zalgo
-    externalAccess: άκυρος
-    texts:
-      text-zalgo-text-copied: Το κείμενο του Zalgo αντιγράφηκε!
-      title-zalgo-text-generation: Δημιουργία κειμένου Zalgo
-      placeholder-put-your-string-here: Βάλε το κορδόνι σου εδώ...
-      label-text-to-decorate-with-zalgo: Κείμενο για διακόσμηση με Zalgo
-      label-intensity: 'Ενταση:'
-      title-zalgo-text: Κείμενο Zalgo
-      title-zalgo-cleaner: Καθαριστικό Zalgo
-      placeholder-put-zalgo-text-to-clean-here: Βάλτε κείμενο zalgo για καθαρισμό εδώ...
-      label-zalgo-text-to-clean: Κείμενο Zalgo για καθαρισμό
-      label-cleaned-text: Καθαρισμένο κείμενο
-      placeholder-clean-zalgo-text-will-appear-here: Θα εμφανιστεί εδώ καθαρό κείμενο zalgo...
-      tag-generate: Παράγω
-      tag-copy: Αντίγραφο
-      tag-clean: Καθαρός
   gpt-tokens:
     service:
       texts:
         must-set-one-of-messages-or-function: Πρέπει να οριστεί ένα από τα μηνύματα | συνάρτηση
         function-must-set-messages: Η συνάρτηση πρέπει να ορίζει μηνύματα
-  dead-pixel-tester:
-    title: Δοκιμαστής νεκρών εικονοστοιχείων
-  gif-to-mp4:
-    title: GIF σε MP4
-    description: Μετατροπή GIF σε MP4 χρησιμοποιώντας ffmpeg
-    externalAccess: άκυρος
-    texts:
-      label-stream-loop: 'Βρόχος ροής:'
-      title-drag-and-drop-gif-here-or-click-to-select-a-file: Σύρετε και αποθέστε το GIF εδώ ή κάντε κλικ για να επιλέξετε ένα αρχείο.
-      title-logs: Αρχεία καταγραφής
   html-to-pdf:
     title: HTML σε PDF
     description: >-

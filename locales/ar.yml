@@ -175,34 +175,6 @@ tools:
         hour: ساعة
         minute: دقيقة
         second: ثانية
-  chronometer:
-    title: مقياس الزمن
-    description: مراقبة مدة حدوث شيء ما. عبارة عن مقياس زمني بميزات أساسية.
-    button:
-      start: يبدأ
-      stop: قف
-      reset: إعادة ضبط
-  token-generator:
-    title: مولد الرموز
-    description: >-
-      توليد سلسلة عشوائية بالأحرف التي تريدها بأحرف كبيرة أو صغيرة أو أرقام أو
-      رموز.
-    uppercase: أحرف كبيرة (ABC...)
-    lowercase: أحرف صغيرة (abc...)
-    numbers: أرقام (123...)
-    symbols: رموز (!-;...)
-    length: الطول
-    tokenPlaceholder: الرمز...
-    copied: تم نسخ الرمز إلى الحافظة
-    button:
-      copy: نسخ
-      refresh: تحديث
-    texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: >-
-        الأحرف المرفوضة (أي الأحرف المتشابهة بصريًا { oO01lI } أو علامات
-        الترقيم)
-      placeholder-put-characters-to-deny-from-token: ضع الأحرف للرفض من الرمز
-      label-number-of-token-to-generate: عدد الرموز المراد إنشاؤها
   percentage-calculator:
     title: حاسبة النسب المئوية
     description: احسب النسب المئوية بسهولة بين قيمتين أو من نسبة إلى قيمة.
@@ -614,18 +586,6 @@ tools:
     description: >-
       Git هو برمجية لا مركزية لإدارة الإصدارات. باستخدام هذا الملخص، سوف يكون
       لديك وصول سريع إلى أوامر git الأكثر شيوعًا.
-  slugify-string:
-    title: تهيئة سلسلة نصية كـ Slug
-    description: جعل سلسلة نصية لرابط أو اسم ملف أو معرف آمنة.
-    texts:
-      text-slug-copied-to-clipboard: تم نسخ Slug إلى الحافظة
-      placeholder-put-your-string-here-ex-my-file-path: 'ضع السلسلة الخاصة بك هنا (على سبيل المثال: مسار الملف الخاص بي)'
-      label-your-string-to-slugify: سلسلتك للتسلخ
-      placeholder-put-separator-char-here: ضع حرف الفاصل هنا
-      label-separator-character: حرف فاصل
-      placeholder-you-slug-will-be-generated-here-ex-my-file-path: 'سيتم إنشاء slug الخاص بك هنا (على سبيل المثال: my-file-path)'
-      label-your-slug: الحلزون الخاص بك
-      tag-copy-slug: نسخ الحلزون
   encryption:
     title: تشفير / فك تشفير النص
     description: >-
@@ -1146,19 +1106,6 @@ tools:
       tag-private-key: مفتاح خاص
     text:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: يجب أن يكون عدد البتات 256 ≤ بتات ≤ 16384 وأن يكون من مضاعفات العدد 8
-  html-wysiwyg-editor:
-    title: محرر HTML مرئي
-    description: >-
-      محرر ويب لصفحات HTML (ما تراه هو ما تحصل عليه WYSIWYG). يتيح لك هذ المحرر
-      الحصول على الكود المصدري للمحتوى على الفور.
-    texts:
-      placeholder-your-html-content: محتوى HTML الخاص بك...
-      label-your-html-to-convert-can-paste-from-clipboard: 'ملف HTML الذي تريد تحويله (يمكنك لصقه من الحافظة):'
-      label-minify: 'تصغير:'
-      tag-hey: يا!
-      tag-welcome-to-this-html-wysiwyg-editor: مرحبًا بك في محرر HTML wysiwyg هذا
-      tag-click-here-to-paste-or-edit-raw-html: انقر هنا للصق أو تحرير HTML الخام
-      label-xhtmlfy: 'XHtml:'
   yaml-to-toml:
     title: YAML إلى TOML
     description: تحليل YAML وتحويله إلى TOML.
@@ -1200,6 +1147,8 @@ tools:
       تحليل وفك تشفير رمز JSON Web Token (الذي يُعرف اختصارًا بـ JWT) ثم عرض
       محتواه.
     texts:
+      invalid-base64-string: سلسلة Base64 غير صالحة
+      cannot-parse-secret-as-encoding: 'لا يمكن تحليل ''{0}'' كـ ''{1}'': {2}'
       message-invalid-jwt: JWT غير صالح
       label-jwt-to-decode: JWT لفك التشفير
       placeholder-put-your-token-here: ضع الرمز الخاص بك هنا...
@@ -1768,14 +1717,6 @@ tools:
       tag-download-jpg: تنزيل JPG
       tag-download-png: تنزيل PNG
       tag-download-webp: تنزيل WebP
-  json-to-object:
-    title: JSON إلى object
-    description: تحليل JSON وتحويله إلى كائن.
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      input-label-your-json: ملف JSON الخاص بك
-      input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
-      output-label-object-from-your-json: كائن من JSON الخاص بك
   multi-link-downloader:
     title: أداة تنزيل الروابط المتعددة
     description: >-
@@ -1828,16 +1769,6 @@ tools:
       tag-tab: فاتورة غير مدفوعة
       tag-active-directory-field: حقل Active Directory
       tag-ldap-attribute: سمة LDAP
-  ai-prompt-splitter:
-    title: مقسم مطالبات الذكاء الاصطناعي
-    description: تقسيم مستند طويل إلى مطالبات دردشة متعددة (أي ChatGPT)
-    texts:
-      message-prompt-must-not-be-empty: يجب ألا يكون الموجه فارغًا
-      title-prompt-and-options: المطالبة والخيارات
-      label-full-prompt: موجه كامل
-      placeholder-put-your-full-prompt-here: ضع مطالبتك الكاملة هنا...
-      label-character-length-for-each-chunk: طول الحرف لكل جزء
-      title-divided-prompts: مطالبات مقسمة
   angle-converter:
     title: محول وحدات الزاوية
     description: تحويل القيم بين وحدات الزاوية
@@ -2005,101 +1936,14 @@ tools:
       title-subnets: الشبكات الفرعية
       tag-included: متضمن
       tag-not-included: غير مشمول
-  code-highlighter:
-    title: تمييز الأكواد/البرامج النصية
-    description: تسليط الضوء على أجزاء من التعليمات البرمجية
-    texts:
-      label-language: لغة
-      label-theme: سمة
-      label-code-snippet-to-format: 'مقتطف من التعليمات البرمجية للتنسيق:'
-      placeholder-put-your-code-snippet-here: ضع مقتطف الكود الخاص بك هنا
-      label-show-line-numbers: إظهار أرقام الأسطر
-      tag-: '&#39;, &#39;'
-      tag-copy-html-formatted: نسخ بتنسيق HTML
-      tag-copy-code-text: نسخ نص الكود
-      tag-copy-html-word: انسخ إلى HTML/نص منسق في برنامج Word
   coin-flipper:
     title: قاذفة العملة
     description: اقلب العملة المعدنية
     texts:
       tag-re-flip: إعادة قلب
-  color-contrast-checker:
-    title: مدقق تباين الألوان
-    description: التحقق من مستوى تباين WCAG بين لونين
-    texts:
-      text-very-poor: سيء للغاية
-      text-poor: فقير
-      text-good: جيد
-      text-very-good: جيد جدًا
-      text-super: ممتاز
-      label-forecolor: 'اللون الأمامي:'
-      label-backcolor: 'اللون الخلفي:'
-      title-wcag-2-1: WCAG 2.1
-      label-wcag-constrast: 'تباين WCAG:'
-      label-contrast-quality: 'جودة التباين:'
-      label-small-texts: 'النصوص الصغيرة:'
-      label-large-texts: 'النصوص الكبيرة:'
-      title-normal-text: نص عادي
-      label-wcag-2-1-aa: 'WCAG 2.1 AA:'
-      label-wcag-2-1-aaa: 'WCAG 2.1 AAA:'
-      title-large-text: نص كبير
-      title-apca: أبكا
-      label-apca-constrast: 'تباين APCA:'
-      tag-text-that-is-14pt-18-67px-and-bold-or-any-text-bigger-than-18pt-24px-is-defined-as-large-scale-text: >-
-        يُعرَّف النص الذي يبلغ حجمه 14 نقطة (18.67 بكسل) وبخط غامق أو أي نص أكبر
-        من 18 نقطة (24 بكسل) بأنه نص كبير الحجم.
-  color-wheel:
-    title: عجلة الألوان
-    description: اختر لوحة الألوان/الموضوع باستخدام العجلة والوضع
-    texts:
-      label-monochromatic: أحادي اللون
-      label-complementary: مكمل
-      label-analogous: مماثل
-      label-triad: ثلاثية
-      label-split: ينقسم
-      label-compound: مُجَمَّع
-      label-tetradic: رباعي
-      label-square: مربع
-      label-double-split: انقسام مزدوج
-      title-pick-a-color: اختر لونًا
-      title-pick-a-palette-type: اختر نوع اللوحة
-      title-wheel: عجلة
   common-regex-memo:
     title: ورقة غش تعبيرات عادية شائعة
     description: ورقة الغش لأنماط التعبيرات العادية الشائعة
-  countdown:
-    title: العد التنازلي
-    description: العد التنازلي والتنبيه عند انقضاء المدة
-    texts:
-      title-countdown-time: وقت العد التنازلي
-      title-timer-finished: انتهى المؤقت
-      title-history: تاريخ
-      tag-days: أيام
-      tag-hours: ساعات
-      tag-minutes: دقائق
-      tag-seconds: ثواني
-      tag-start: يبدأ
-      tag-toggle-fullscreen: تبديل ملء الشاشة
-      tag-timer-ellapsed: لقد مرت الساعات!
-      tag-ok: نعم
-      tag-stop: قف
-  crc-calculator:
-    title: حاسبة CRC
-    description: >-
-      حساب CRC للنصوص أو الملفات (CRC1، CRC8، CRC8 1-Wire، CRC8 DVB-S2، CRC16،
-      CRC16 CCITT، CRC16 Modbus، CRC16 Kermit، CRC16 XModem، CRC24، CRC32، CRC32
-      MPEG-2، CRCJAM)
-    texts:
-      label-binary-base-2: ثنائي (القاعدة 2)
-      label-hexadecimal-base-16: النظام السداسي عشر (القاعدة 16)
-      label-base64-base-64: قاعدة 64 (قاعدة 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (الأساس 64 مع أحرف آمنة لعناوين URL)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: اسحب وأفلِت ملفًا هنا، أو انقر لتحديد ملف
-      placeholder-paste-string-to-crc: لصق السلسلة إلى CRC...
-      label-your-text-to-crc: 'نصك إلى CRC:'
-      label-digest-encoding: ترميز الملخص
-      tag-or: أو
-      tag-an-error-occured-hashing-file: حدث خطأ أثناء تجزئة الملف.
   csr-generator:
     title: مولد المسؤولية الاجتماعية للشركات
     description: منشئ طلب توقيع الشهادة (تنسيق PEM)
@@ -2129,30 +1973,6 @@ tools:
       tag-private-key: مفتاح خاص
       label-rsa-bits: 'بتات RSA:'
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: يجب أن يكون عدد البتات 256 ≤ بتات ≤ 16384 وأن يكون من مضاعفات العدد 8
-  css-prettifier:
-    title: مُجمِّل CSS
-    description: تجميل CSS
-    texts:
-      placeholder-your-css-content: محتوى CSS الخاص بك...
-      label-your-css-to-format-can-paste-from-clipboard: 'ملف CSS الخاص بك للتنسيق (يمكنك لصقه من الحافظة):'
-      label-output-prettified-css: 'إخراج CSS المحسن:'
-  css-selectors-memo:
-    title: ورقة غش لمحددات CSS
-    description: ورقة غش حول قواعد اختيار CSS
-  css-xpath-converter:
-    title: محول CSS XPath
-    description: تحويل محدد CSS إلى/من تعبير XPath
-    texts:
-      title-css-to-xpath: CSS إلى XPath
-      placeholder-put-your-css-selector-here: ضع محدد CSS الخاص بك هنا...
-      label-css-selector-to-convert: محدد CSS للتحويل
-      label-xpath-expression: تعبير XPath
-      title-xpath-to-css: XPath إلى CSS
-      placeholder-put-your-xpath-expression-here: ضع تعبير XPath الخاص بك هنا...
-      label-xpath-expression-to-convert: تعبير XPath للتحويل
-      label-css-selector: محدد CSS
-      tag-see-css-selectors-cheatsheet: راجع ورقة الغش الخاصة بمحددات CSS
-      tag-see-xpath-cheatsheet: انظر ورقة الغش XPath
   curl-converter:
     title: محول التجعيد
     description: إنشاء نسخة من لغات الترميز الشائعة لسطر أوامر curl المقدم
@@ -2161,23 +1981,6 @@ tools:
       label-language: 'لغة:'
       label-curl-language-equivalent: 'المعادل اللغوي لـ Curl:'
       label-warnings: 'تحذيرات:'
-  currency-converter:
-    title: محول العملات
-    description: تحويل قيم العملات باستخدام https://github.com/fawazahmed0/exchange-api
-    texts:
-      title-currency-converter: محول العملات
-      label-from: من
-      label-amount: 'كمية:'
-      label-for-date: 'للتاريخ:'
-      title-converted-currencies: العملات المحولة
-      placeholder-please-select-a-currency: الرجاء اختيار العملة
-      title-country-to-currencies: البلد إلى العملات
-      label-country: دولة
-      title-currencies-to-countries: العملات إلى البلدان
-      label-currency: عملة
-    externalAccess: >-
-      تقوم هذه الأداة بتنزيل بيانات العملات الحديثة من
-      https://cdn.jsdelivr.net/npm/{'@'}fawazahmed0/currency-api
   data-storage-unit-converter:
     title: محول وحدة تخزين البيانات
     description: تحويل وحدات تخزين البيانات أو نقلها (بايت، بيبيت، بت، كيلوبايت...)
@@ -2277,73 +2080,6 @@ tools:
         1 ميجا بايت = 1024 كيلوبايت؛ 1 ميجا بايت = 1000 كيلوبايت؛ 1 جيجابايت =
         1024 ميجا بايت؛ 1 جيجابايت = 1000 ميجا بايت؛
       tag-see-here-for-details: انظر هنا للمزيد من التفاصيل
-  date-duration-calculator:
-    title: حاسبة التاريخ والمدة
-    description: إضافة/طرح مدد زمنية من تاريخ محدد
-    texts:
-      title-date-duration-calculator: حاسبة التاريخ والمدة
-      label-reference-date: 'تاريخ المرجع:'
-      label-duration-s: المدة
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: الرجاء إدخال المدة، مرة واحدة لكل سطر مع علامة اختيارية
-      title-lines-errors: أخطاء الخطوط
-      label-result-date: 'تاريخ النتيجة:'
-      label-result-iso-date: 'نتيجة ISO التاريخ:'
-      label-duration-seconds: 'المدة (بالثواني):'
-      label-duration: 'مدة:'
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: 'يدعم: التعليق (# السطر)، HH:MM:SS.FFF، 3d 1h 3s...، P4DT12H20M20.3S..'
-  days-calculator:
-    title: حاسبة الأيام
-    description: حساب فترة الأيام والعطلات والفرق وأوقات العمل
-    texts:
-      title-dates-interval: تواريخ الفاصل الزمني
-      label-date-range: 'نطاق التاريخ:'
-      label-country: 'دولة:'
-      label-state: 'ولاية:'
-      placeholder-select-a-specific-state-or-let-empty-for-general-info: حدد ولاية معينة أو اتركها فارغة للحصول على معلومات عامة
-      label-region: 'منطقة:'
-      label-timezone: 'المنطقة الزمنية:'
-      label-business-start-hour: 'ساعة بدء العمل:'
-      label-business-end-hour: 'ساعة نهاية العمل:'
-      title-weekdays: أيام الأسبوع
-      label-monday: الاثنين
-      label-tuesday: يوم الثلاثاء
-      label-wednesday: الأربعاء
-      label-thursday: يوم الخميس
-      label-friday: جمعة
-      label-saturday: السبت
-      label-sunday: الأحد
-      title-result: نتيجة
-      label-start-date: تاريخ البدء
-      label-start-date-iso: تاريخ البدء (ISO)
-      label-end-date: تاريخ الانتهاء
-      label-end-date-iso: تاريخ الانتهاء (ISO)
-      label-total-difference-seconds: الفرق الإجمالي بالثواني
-      label-total-difference-minutes: إجمالي دقائق الفرق
-      label-total-difference-hours: إجمالي ساعات الفرق
-      label-total-difference-days: إجمالي أيام الفرق
-      label-total-difference-weeks: إجمالي أسابيع الفرق
-      label-total-difference-months: إجمالي الفرق بالأشهر
-      label-total-difference-years: إجمالي الفرق بالسنوات
-      label-total-difference: الفرق الإجمالي
-      label-difference-seconds: فرق الثواني
-      label-difference: 'اختلاف '
-      label-business-seconds: ثواني الأعمال
-      label-business-time: وقت العمل
-      label-business-hours: ساعات العمل
-      label-business-days: أيام العمل
-      placeholder-none: لا أحد
-      label-mondays: أيام الاثنين
-      label-tuesdays: الثلاثاء
-      label-wednesdays: الأربعاء
-      label-thursdays: الخميس
-      label-fridays: أيام الجمعة
-      label-saturdays: أيام السبت
-      label-sundays: أيام الأحد
-      label-weekend-days: أيام عطلة نهاية الأسبوع
-      label-full-weekends: عطلات نهاية الأسبوع الكاملة
-      title-holidays-in-period: العطلات في الفترة
-      tag-include-holidays: تضمين العطلات
-      tag-include-end-date: تضمين تاريخ الانتهاء
   dice-roller:
     title: رمي النرد
     description: لعبة RPG Dice Roller باستخدام تدوين النرد
@@ -2449,13 +2185,6 @@ tools:
   docker-memo:
     title: ورقة الغش الخاصة بـ Docker
     description: مذكرة أوامر Docker
-  docker-run-to-kubernetes:
-    title: تشغيل Docker إلى Kubernetes
-    description: أوامر تشغيل Docker إلى بيانات Kubernetes
-    texts:
-      label-your-docker-run-command-s: 'أوامر تشغيل docker الخاصة بك:'
-      placeholder-your-docker-run-command-s-to-convert: أوامر تشغيل docker الخاصة بك لتحويل...
-      title-the-following-errors-occured: لقد حدثت الأخطاء التالية
   duplicate-line-finder:
     title: أداة البحث عن الخطوط المكررة
     description: البحث عن الأسطر المكررة وإدراجها في قائمة
@@ -2466,69 +2195,6 @@ tools:
       placeholder-your-cleaning-regex: تعبير التنظيف الخاص بك...
       label-cleaning-regex: 'تنظيف التعابير العادية: '
       label-duplicated-lines: 'الخطوط المكررة:'
-  duration-calculator:
-    title: حاسبة المدة
-    description: حساب/تحليل المدة
-    texts:
-      label-duration-s: المدة
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: الرجاء إدخال المدة، مرة واحدة لكل سطر مع علامة اختيارية
-      title-total: المجموع
-      label-prettified: مُجمّل
-      label-prettified-full: مُجمّل (كامل)
-      label-prettified-colon: مُجمّل (قولون)
-      label-prettified-days: مُجمّل (أيام)
-      label-prettified-hours: مُجمّل (ساعات)
-      label-prettified-iso8601: مُجمّل (ISO8601)
-      label-milliseconds: ميلي ثانية
-      label-seconds: ثواني
-      label-minutes: دقائق
-      label-hours: ساعات
-      label-days: أيام
-      label-weeks: أسابيع
-      label-years: سنين
-      title-lines-errors: أخطاء الخطوط
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: 'يدعم: التعليق (# السطر)، HH:MM:SS.FFF، 3d 1h 3s...، P4DT12H20M20.3S..'
-  ecdsa-key-pair-generator:
-    title: مولد زوج مفاتيح ECDSA
-    description: إنشاء مفاتيح ECDSA خاصة وعامة جديدة عشوائية (مع أو بدون عبارة مرور).
-    texts:
-      label-nistp256: نيستب256
-      label-nistp384: نيستب384
-      label-nistp521: نيستب521
-      label-pem: خمسة
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: معيار OpenSSH
-      label-openssh-new: OpenSSH جديد
-      label-putty: المعجون
-      label-format: 'شكل:'
-      placeholder-select-a-key-format: حدد تنسيق المفتاح
-      label-curve: 'منحنى:'
-      placeholder-select-a-curve-type: حدد نوع المنحنى
-      label-passphrase: 'عبارة المرور :'
-      placeholder-passphrase: عبارة المرور
-      label-comment: 'تعليق :'
-      placeholder-comment: تعليق
-      tag-refresh-key-pair: تحديث زوج المفاتيح
-      tag-public-key: المفتاح العام
-      tag-private-key: مفتاح خاص
-  ed25519-key-pair-generator:
-    title: مولد زوج المفاتيح Ed25519
-    description: إنشاء مفاتيح خاصة وعامة جديدة عشوائية Ed25519 (مع أو بدون عبارة مرور).
-    texts:
-      label-pem: خمسة
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: معيار OpenSSH
-      label-openssh-new: OpenSSH جديد
-      label-putty: المعجون
-      label-format: 'شكل:'
-      placeholder-select-a-key-format: حدد تنسيق المفتاح
-      label-passphrase: 'عبارة المرور :'
-      placeholder-passphrase: عبارة المرور
-      label-comment: 'تعليق :'
-      placeholder-comment: تعليق
-      tag-refresh-key-pair: تحديث زوج المفاتيح
-      tag-public-key: المفتاح العام
-      tag-private-key: مفتاح خاص
   energy-computer:
     title: استهلاك الطاقة ونفقاتها في الكمبيوتر
     description: حساب استهلاك الطاقة والنفقات
@@ -2540,40 +2206,6 @@ tools:
   energy-converter:
     title: محول وحدات الطاقة
     description: تحويل القيم بين وحدات الطاقة
-  file-hasher:
-    title: هاشر الملفات
-    description: حساب تجزئة الملفات
-    texts:
-      label-binary-base-2: ثنائي (القاعدة 2)
-      label-hexadecimal-base-16: النظام السداسي عشر (القاعدة 16)
-      label-base64-base-64: قاعدة 64 (قاعدة 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (الأساس 64 مع أحرف آمنة لعناوين URL)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: اسحب وأفلِت ملفًا هنا، أو انقر لتحديد ملف
-      label-digest-encoding: ترميز الملخص
-      tag-createblake2b-bits-number-key-idatatype-promise: 'createBLAKE2b، // (البتات؟: رقم، المفتاح؟: نوع بيانات المعرف): وعد'
-      tag-createmd5-promise: 'createMD5، // (): وعد'
-      tag-createripemd160-promise: 'createRIPEMD160، // (): وعد'
-      tag-createsha1-promise: 'createSHA1، // (): الوعد'
-      tag-createsha224-promise: 'createSHA224، // (): الوعد'
-      tag-createsha256-promise: 'createSHA256، // (): الوعد'
-      tag-createsha512-promise: 'createSHA512، // (): الوعد'
-      tag-createsm3-promise: 'createSM3، // (): وعد'
-      tag-createwhirlpool-promise: 'createWhirlpool, // (): وعد'
-      tag-createxxhash32-seed-number-promise: '// createXXHash32، //(البذرة: الرقم): وعد'
-      tag-createxxhash64-seedlow-number-seedhigh-number-promise: '// createXXHash64، //(seedLow: رقم، seedHigh: رقم): وعد'
-      tag-createxxhash3-seedlow-number-seedhigh-number-promise: '// createXXHash3، //(seedLow: رقم، seedHigh: رقم): وعد'
-      tag-createxxhash128-seedlow-number-seedhigh-number-promise: '// createXXHash128، //(seedLow: رقم، seedHigh: رقم): وعد'
-      tag-blake2b-await-createblake2b-bits-number-key-idatatype-promise: >-
-        BLAKE2b: انتظر createBLAKE2b()، // (البتات؟: رقم، المفتاح؟: نوع بيانات
-        المعرف): وعد
-      tag-md5-await-createmd5-promise: 'MD5: انتظر createMD5()، // (): وعد'
-      tag-ripemd160-await-createripemd160-promise: 'RIPEMD160: انتظر createRIPEMD160()، // (): وعد'
-      tag-sha1-await-createsha1-promise: 'SHA1: انتظر createSHA1()، // (): وعد'
-      tag-sha224-await-createsha224-promise: 'SHA224: انتظر createSHA224()، // (): وعد'
-      tag-sha256-await-createsha256-promise: 'SHA256: انتظر createSHA256()، // (): وعد'
-      tag-sha512-await-createsha512-promise: 'SHA512: انتظر createSHA512()، // (): وعد'
-      tag-sm3-await-createsm3-promise: 'SM3: انتظر createSM3()، // (): وعد'
-      tag-whirlpool-await-createwhirlpool-promise: 'Whirlpool: await createWhirlpool(), // (): Promise'
   file-type:
     title: كاشف نوع الملف
     description: تحديد نوع الملف
@@ -2615,30 +2247,6 @@ tools:
       label-heading: 'عنوان:'
       label-speed: 'سرعة:'
       label-accuracy: 'دقة:'
-  gpt-token-estimator:
-    title: مقدر رمز GPT
-    description: مقدّر رمز OpenAI GPT
-    texts:
-      message-invalid-messages-array: مجموعة &quot;الرسائل&quot; غير صالحة
-      message-invalid-tools-array: مجموعة &quot;أدوات&quot; غير صالحة
-      label-model: 'نموذج:'
-      placeholder-select-gpt-model: حدد نموذج GPT
-      label-advanded-json-mode: وضع JSON المتقدم
-      title-prompts: المطالبات
-      placeholder-your-messages-json-array: مجموعة JSON الخاصة بـ &quot;رسائلك&quot;
-      label-your-messages-json-array: 'مجموعة JSON الخاصة بـ &quot;الرسائل&quot; الخاصة بك:'
-      placeholder-your-tools-json-array: مجموعة JSON &quot;أدواتك&quot;
-      label-your-tools-json-array: 'مجموعة JSON الخاصة بـ &quot;أدواتك&quot;:'
-      title-input-json-s: إدخال JSON(s)
-      placeholder-your-system-prompt-content: محتوى موجه النظام الخاص بك...
-      label-your-system-prompt-content: 'محتوى موجه النظام الخاص بك:'
-      placeholder-your-user-prompt-content: محتوى مطالبة المستخدم الخاص بك...
-      label-your-user-prompt-content: 'محتوى مطالبة المستخدم الخاص بك:'
-      label-used-tokens: 'الرموز المستخدمة:'
-      label-prompt-tokens: 'رموز المطالبة:'
-      label-completion-tokens: 'رموز الإكمال:'
-      label-used-usd: 'الدولار الأمريكي المستعمل:'
-      tag-see-openapi-pricings: انظر أسعار OpenAPI
   gzip-converter:
     title: محول GZip/Deflate
     description: تحويل النص من/إلى gzip/deflate
@@ -2748,16 +2356,6 @@ tools:
       label-asterisk: علامة النجمة (*)
       label-underscore: الشرطة السفلية (_)
       label-tilde: تيلدا (~)
-  ical-parser:
-    title: محلل ملفات ICAL
-    description: تحليل ملف ICAL/ICS لعرض الحدث
-    texts:
-      label-file: ملف
-      label-content: محتوى
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف iCal هنا، أو انقر لتحديد ملف
-      label-ical-content: محتوى iCal
-      placeholder-paste-your-ical-content-here: الصق محتوى iCal الخاص بك هنا
-      label-parsed-ical: iCal مُحلل
   ico-converter:
     title: محول ICO/PNG
     description: التحويل من PNG/JPEG إلى/من ICO
@@ -2799,31 +2397,6 @@ tools:
       tag-no-gps-information: لا يوجد معلومات GPS
       tag-made-with: مصنوع من
       tag-exifreader: قارئ إكسيف
-  image-to-ascii-art:
-    title: الصورة إلى فن ASCII
-    description: مولد تحويل الصور إلى فن ASCII
-    texts:
-      title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف الصورة هنا، أو انقر لتحديد ملف
-      label-output-scale: مقياس الإخراج
-      label-ascii-art-text: 'نص فن الآسكي:'
-      tag-processing: يعالج...
-      tag-current-settings-resulted-in-error: الإعدادات الحالية أدت إلى حدوث خطأ.
-  image-to-css:
-    title: الصورة إلى CSS
-    description: تحويل الصورة إلى CSS (url، الخلفية، ...)
-    texts:
-      label-background: خلفية
-      label-border: حدود
-      label-listitem-bullet: قائمة العناصر النقطية
-      label-css-data-url: عنوان URL لبيانات CSS
-      label-file: ملف
-      label-content: محتوى
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: اسحب وأفلِت صورة هنا، أو انقر لتحديد ملف
-      label-svg-content: محتوى SVG
-      placeholder-paste-your-svg-content-here: قم بلصق محتوى SVG الخاص بك هنا
-      label-css-type: 'نوع CSS:'
-      placeholder-select-css-type: حدد نوع CSS
-      tag-css-code: كود CSS
   integers-to-ip:
     title: الأعداد الصحيحة إلى IPv4/IPv6
     description: تحويل الأعداد الصحيحة إلى IP
@@ -2946,59 +2519,6 @@ tools:
       label-type: يكتب
       label-an-ipv6-address-with-or-without-mask: عنوان IPv6 مع أو بدون قناع
       placeholder-the-ipv6-address: عنوان IPv6...
-  isbn-validator-and-parser:
-    title: مُحقق ومحلل ISBN
-    description: تحليل رقم ISBN والتحقق منه وتنسيقه والحصول على معلومات عنه
-    texts:
-      label-is-isbn-valid: هل رقم ISBN صالح؟
-      label-country: دولة
-      label-isbn-13: رقم ISBN 13
-      label-isbn-13-formatted: تنسيق ISBN 13
-      label-isbn-10: رقم ISBN 10
-      label-isbn-10-formatted: تنسيق ISBN 10
-      placeholder-enter-an-isbn-to-check-for-validity: أدخل رقم ISBN للتحقق من صحته...
-      label-probably-correct: ربما صحيح
-      title-isbn-infos: معلومات رقم ISBN
-      title-isbn-audit-infos: معلومات تدقيق ISBN
-      tag-invalid-isbn: رقم ISBN غير صالح.
-  iso-3166-searcher:
-    title: أداة البحث عن رموز البلدان وفقًا لمعيار ISO 3166
-    description: السماح بالبحث عن رمز الدولة (ISO 3166) والمعلومات
-    texts:
-      placeholder-search-countries-by-name-iso2-iso3: البحث عن البلدان حسب الاسم، iso2، iso3...
-      label-max-results: 'النتائج القصوى:'
-      label-name: اسم
-      label-official-name: الاسم الرسمي
-      label-domain: اِختِصاص
-      label-emoji: الرموز التعبيرية
-      label-iso-num: رقم الايزو
-      label-continent: القارة
-      label-elevation-m: الارتفاع (م)
-      label-population: سكان
-      label-area-km²: المساحة (كم²)
-      label-timezones: المناطق الزمنية
-      label-currency: عملة
-      label-postal-code: رمز بريدي
-      label-phone-code: رمز الهاتف
-      label-neighbor-countries: الدول المجاورة
-      label-languages: اللغات
-      label-locales: السكان المحليين
-      tag-no-results: لا توجد نتائج
-      tag-search-result: نتيجة البحث
-      tag-iso2-iso3: ايزو2/ايزو3
-      tag-name-and-info: الاسم والمعلومات
-      tag-gt-see-on-openstreetmap: '&gt; انظر على OpenStreetMap'
-      loading-more-results: جارٍ تحميل المزيد من النتائج...
-  javascript-prettifier:
-    title: مُحسِّن جافا سكريبت
-    description: مُحسِّن JS/Javascript
-    texts:
-      placeholder-your-js-content: محتوى JS الخاص بك...
-      label-your-js-to-format-can-paste-from-clipboard: 'ملف JS الخاص بك لتنسيقه (يمكنك لصقه من الحافظة):'
-      label-output-prettified-js: 'إخراج JS المجمّل:'
-  jq-memo:
-    title: ورقة الغش Jq
-    description: ورقة الغش لأوامر JQ
   jq-tester:
     title: مُختبر Jq/JSONPath
     description: اختبار تعبير jq/JSONPath مقابل محتوى JSON
@@ -3016,18 +2536,6 @@ tools:
       tag-jq: جك
       tag-cheatsheet: ورقة الغش
       tag-see-jsonpath-cheatsheet: انظر ورقة الغش الخاصة بـ JSONPath
-  js-unobfuscator:
-    title: أداة فك تشفير/فك حزم JavaScript
-    description: >-
-      webcrack أداةٌ للهندسة العكسية لجافا سكريبت. تُزيل هذه الأداة تشويش ملف
-      obfuscator.io، وتُقلل حجمه، وتُترجمه، وتُفكّك حزمه، لتشبه شفرة المصدر
-      الأصلية قدر الإمكان.
-    texts:
-      title-sandbox: صندوق الرمل
-      placeholder-your-obfuscate-javascript-code: كود JavaScript الخاص بك غامض
-      label-obfuscate-javascript-code: 'إخفاء كود Javascript:'
-      label-deobfuscated-code: 'الكود الذي تم إزالة التعتيم عنه:'
-      label-bundle: 'باقة:'
   json-editor:
     title: محرر JSON
     description: تعديل محتوى JSON
@@ -3091,26 +2599,6 @@ tools:
       placeholder-where-to-start-the-analyze-ie-a-0-b-c: من أين نبدأ التحليل (أي، a[0].bc)
       title-analysis: تحليل
       placeholder-search-in-result: البحث في النتيجة
-  json-to-csharp:
-    title: JSON إلى C#
-    description: تحويل بيانات JSON إلى تعريف نوع C#
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      title-json-to-c: JSON إلى C#
-      placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
-      label-json-to-c: JSON إلى C#
-      label-root-type-name: اسم نوع الجذر
-      placeholder-your-root-type-name: اسم نوع الجذر الخاص بك...
-      title-your-c-code: كود C# الخاص بك
-      tag-use-pascal-case: استخدم حالة باسكال
-      tag-use-record-types: استخدام أنواع السجلات
-      tag-generate-immutable-classes: إنشاء فئات غير قابلة للتغيير
-      tag-use-fields: استخدم الحقول
-      tag-add-jsonproperty-attributes: إضافة سمات JsonProperty
-      tag-use-nullvaluehandling-ignore: استخدم NullValueHandling.Ignore
-      tag-add-jsonpropertyname-attributes: إضافة سمات JsonPropertyName
-      tag-use-nullable-types: استخدم الأنواع القابلة للعدم
-      tag-use-readonly-lists: استخدام قوائم القراءة فقط
   json-to-go:
     title: JSON إلى Go
     description: تحويل JSON إلى هيكل Go
@@ -3127,74 +2615,6 @@ tools:
       tag-plain-types-with-package-only: أنواع عادية مع الحزمة فقط
       tag-omit-empty: حذف فارغ
       tag-make-all-properties-optional: جعل جميع الخصائص اختيارية
-  json-to-java:
-    title: JSON إلى كيان Java
-    description: تحويل JSON إلى كيانات Java
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      title-json-to-java-entity: كيان JSON إلى Java
-      placeholder-custom-class-name: اسم الفصل المخصص
-      label-classname: اسم الفصل
-      placeholder-put-your-josn-string-here: ضع سلسلة josn الخاصة بك هنا...
-      label-json-to-java: JSON إلى Java
-      title-you-java-string: سلسلة جافا الخاصة بك
-  json-to-php-array:
-    title: Json إلى PHP-Array
-    description: تحويل JSON إلى مصفوفة PHP
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      input-label-your-json: ملف JSON الخاص بك
-      input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
-      output-label-php-array-version: إصدار PHP Array
-  json-to-schema:
-    title: Json إلى مخطط
-    description: >-
-      تحويل بيانات JSON إلى مخطط JSON أو MySQL DDL أو مخطط Mongoose أو مخطط
-      Google BigQuery أو مخطط ClickHouse Table
-    texts:
-      label-generic: نوعي
-      label-json-schema: مخطط JSON
-      label-mysql-table-schema: مخطط جدول MySQL
-      label-mongoose-schema: مخطط النمس
-      label-google-bigquery-schema: مخطط Google BigQuery
-      label-clickhouse-table-schema: مخطط جدول ClickHouse
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      placeholder-target-schema-format: تنسيق مخطط الهدف
-      label-table-name: اسم الجدول
-      placeholder-table-name: اسم الجدول
-      input-label-your-json: ملف JSON الخاص بك
-      input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
-      output-label-your-schema: مخططك
-  jsonpath-memo:
-    title: ورقة الغش لقواعد بناء جملة JSONPath
-    description: ورقة الغش لقواعد بناء جملة JSONPath
-  jwt-generator:
-    title: مولد JWT
-    description: مولد ومحرر رمز JWT
-    texts:
-      message-invalid-json-string: سلسلة JSON غير صالحة
-      placeholder-algorithms: الخوارزميات
-      label-description: 'وصف:'
-      title-token-content: محتوى الرمز
-      label-header: 'العنوان:'
-      label-payload: 'الحمولة:'
-      placeholder-json-payload: حمولة JSON
-      label-public-key-pem: 'المفتاح العام (PEM):'
-      label-private-key-pem: 'المفتاح الخاص (PEM):'
-      label-public-key-jwk: 'المفتاح العام (JWK):'
-      label-private-key-jwk: 'المفتاح الخاص (JWK):'
-      title-generated-jwt-token: 'رمز JWT المُولَّد:'
-      label-secret-encoding: 'التشفير السري:'
-      label-raw-text: النص الخام
-      label-hex-array: مصفوفة سداسية
-      verify-description: '{0}: {1} (تحقق باستخدام {2})'
-      token-secret: سر الرمز
-      token-keys: مفاتيح الرمز
-      cannot-parse-secret-as-encoding: 'لا يمكن تحليل ''{0}'' كـ ''{1}'': {2}'
-      invalid-base64-string: سلسلة Base64 غير صالحة
-      placeholder-input-token: قم بلصق رمز JWT الخاص بك لتحريره...
-      click-to-input-a-existing-jwt-token-to-modify: انقر هنا لإدخال رمز JWT الحالي لتعديله
-      label-base64: قاعدة 64
   length-converter:
     title: محول وحدات الطول
     description: تحويل القيم من وحدات الطول
@@ -3211,19 +2631,6 @@ tools:
       title-items-in-both-lists: العناصر في كلتا القائمتين
       title-items-in-list-1-but-not-in-list-2: العناصر الموجودة في القائمة 1 ولكنها غير موجودة في القائمة 2
       title-items-in-list-2-but-not-in-list-1: العناصر الموجودة في القائمة 2 ولكن ليست في القائمة 1
-  luhn-validator:
-    title: محقق لوهن
-    description: >-
-      التحقق من مفتاح وتوليده للمعرف الذي تم التحقق من صحته بواسطة رقم التحقق
-      Luhn
-    texts:
-      label-is-valid: هل هو صحيح ؟
-      label-luhn-key: مفتاح لوهن
-      label-value-with-luhn-key: القيمة مع مفتاح لوهن
-      placeholder-enter-a-luhn-validated-value: أدخل قيمة &#39;تم التحقق من صحة Luhn&#39;...
-      label-probably-correct: ربما صحيح
-      title-infos: معلومات
-      tag-invalid-luhn-key: مفتاح Luhn غير صالح.
   mac-address-converter:
     title: محول عنوان MAC
     description: >-
@@ -3291,37 +2698,6 @@ tools:
   mass-converter:
     title: محول وحدات الكتلة
     description: تحويل القيم بين وحدات الكتلة
-  math-formats-converter:
-    title: محول صيغ الرياضيات
-    description: تحويل التعبيرات الرياضية بين الصيغ
-    texts:
-      label-asciimath: أسكي ماث
-      label-latex: مطاط
-      label-mathml: ماثمل
-      label-html: HTML
-      label-ooml: أومل
-      label-typst: تيبست
-      placeholder-put-your-math-expression-here: ضع تعبيرك الرياضي هنا...
-      label-mathematical-expression-to-convert: تعبير رياضي للتحويل
-      label-source-format: 'تنسيق المصدر:'
-      placeholder-source-format: تنسيق المصدر
-      label-target-format: 'تنسيق الهدف:'
-      placeholder-target-format: تنسيق الهدف
-      title-converted-expression: 'التعبير المحول:'
-  math-ocr:
-    title: التعرف الضوئي على الحروف في الرياضيات
-    description: تحويل صور صيغ الرياضيات إلى لاتكس
-    texts:
-      title-drag-and-drop-a-image-here-or-click-to-select-a-file: اسحب وأفلِت صورة هنا، أو انقر لتحديد ملف
-      tag-nb-processing-is-done-in-your-browser-so-be-patient-processing-can-take-a-while: >-
-        ملاحظة: تتم المعالجة في متصفحك، لذا كن صبورًا، فقد تستغرق المعالجة بعض
-        الوقت
-      tag-this-tool-required-internet-connection-to-access-models: تتطلب هذه الأداة اتصالاً بالإنترنت (للوصول إلى النماذج)
-      tag-latex-result: نتيجة اللاتكس
-    externalAccess: >-
-      تقوم هذه الأداة بتنزيل MathJaX من https://cdnjs.cloudflare.com وتنزيل
-      نموذج التعرف الضوئي على الأحرف (OCR) لـ LaTeX (Xenova/texify) من
-      https://huggingface.co/
   mermaid-exporter:
     title: مصدر حورية البحر
     description: تحويل Markdown (حورية البحر) إلى صورة والسماح بالتصدير إلى PNG و JPG و SVG
@@ -3350,30 +2726,6 @@ tools:
       tag-quotted-printable-encoded-string: سلسلة مشفرة قابلة للطباعة ومقتبسة
       tag-base64-encoded-string: سلسلة مشفرة بتنسيق Base64
       tag-decoded-string: سلسلة مفككة
-  mongo-objectid-converter:
-    title: محول معرف كائن MongoDB
-    description: التحويل بين MongoDB ObjectId والطابع الزمني الداخلي
-    texts:
-      placeholder-put-your-objectid-here: ضع معرف الكائن الخاص بك هنا...
-      label-objectid-to-encode: معرف الكائن المراد ترميزه
-      label-date-and-time: التاريخ والوقت
-      placeholder-put-your-table-name-here: ضع اسم الجدول الخاص بك هنا...
-      label-table-name: اسم الجدول
-  morse-converter:
-    title: محول شفرة مورس
-    description: تشفير/فك تشفير إلى شفرة مورس
-    texts:
-      title-encode: ترميز
-      label-your-text: 'نصك:'
-      placeholder-the-string-to-encode: السلسلة المراد ترميزها
-      label-your-text-encoded-to-morse-code: 'تم ترميز النص الخاص بك إلى شفرة مورس:'
-      placeholder-your-string-encoded: تم ترميز السلسلة الخاصة بك
-      title-decode: فك التشفير
-      label-your-morse-encoded-text: 'نصك المشفر بطريقة مورس:'
-      placeholder-the-string-to-decode: السلسلة المراد فك تشفيرها
-      title-error-while-decoding: خطأ أثناء فك التشفير
-      label-your-decoded-text: 'نصك المفكوك:'
-      placeholder-your-string-decoded: تم فك تشفير سلسلتك
   my-ip:
     title: عنوان IP الخاص بي
     description: احصل على عنوان IP الخاص بالعميل (IPv4/6) باستخدام https://www.ipify.org/
@@ -3391,9 +2743,6 @@ tools:
       تستخدم هذه الأداة واجهة برمجة تطبيقات IPv4/6 من https://www.ipify.org/
       لتنزيل بيانات IP Info من
       https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/
-  nano-memo:
-    title: ورقة الغش نانو
-    description: ورقة الغش لمحرر نانو
   nginx-formatter:
     title: مُنسّق Nginx
     description: تنسيق/تجميل ملفات تكوين Nginx
@@ -3614,16 +2963,6 @@ tools:
       input-label-your-php-array: مصفوفة PHP الخاصة بك
       input-placeholder-paste-your-php-array-here: قم بلصق مجموعة PHP الخاصة بك هنا...
       output-label-json-version: نسخة JSON
-  pin-code-generator:
-    title: مولد الرمز البريدي
-    description: إنشاء رموز PIN فريدة (أرقام)
-    texts:
-      text-pin-code-copied-to-clipboard: تم نسخ الرمز البريدي إلى الحافظة!
-      label-allow-repeated-digits: السماح بالأرقام المتكررة
-      label-number-of-pin-codes-to-generate: عدد رموز PIN المراد إنشاؤها
-      placeholder-pin-codes: رموز PIN...
-      tag-copy: ينسخ
-      tag-refresh: ينعش
   port-numbers:
     title: أرقام المنافذ
     description: البحث عن الاستخدام المخصص لمنفذ وبروتوكول معين
@@ -3635,13 +2974,6 @@ tools:
       label-protocol: بروتوكول
       label-type: يكتب
       label-description: وصف
-  potrace:
-    title: تحويل الصورة إلى SVG (potrace)
-    description: تحويل صورة نقطية إلى SVG متجهي
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: اسحب وأفلِت صورة هنا، أو انقر لتحديد ملف
-      tag-posterize: ملصق؟
-      tag-potrace-result: نتيجة البحث
   power-converter:
     title: محول الطاقة
     description: تحويل القيم بين وحدات القدرة
@@ -3651,102 +2983,11 @@ tools:
   properties-to-yaml:
     title: خصائص YAML
     description: تحويل محتوى Java .propries إلى Yaml
-  rem-px-converter:
-    title: محول بكسل REM
-    description: تحويل px إلى rem والعكس
-    texts:
-      title-px-to-rem: بكسل إلى ريم
-      label-pixel-value-px: 'قيمة البكسل (بكسل):'
-      label-corresponding-rem-value: 'قيمة rem المقابلة:'
-      title-rem-to-px: rem إلى px
-      label-rem-value-rem: 'قيمة ريم (rem):'
-      label-corresponding-px-value: 'قيمة البكسل المقابلة:'
   remove-exif:
     title: إزالة EXIF
     description: إزالة Exif من ملفات JPEG
     texts:
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف الصورة هنا، أو انقر لتحديد ملف
-  rmb-numbers:
-    title: محول الأحرف الكبيرة من RMB
-    description: أداة تحويل رأس المال من الرنمينبي إلى الرنمينبي
-    texts:
-      title-lower-case-amount: المبلغ بأحرف صغيرة
-      placeholder-enter-the-amount-in-lowercase-example-1314-52: 'أدخل المبلغ بأحرف صغيرة (مثال: 1314.52)'
-      title-amount-in-capital-letters: المبلغ بالأحرف الكبيرة
-  rsa-ecdsa-signing:
-    title: مُوقِّع ومُتحقق RSA/DSA/ECDSA
-    description: توقيع البيانات والتحقق من التوقيع باستخدام مفاتيح RSA/DSA/ECDSA
-    texts:
-      title-sign: لافتة
-      label-your-text: 'نصك:'
-      placeholder-the-string-to-sign: السلسلة للتوقيع
-      label-hash-type: 'نوع التجزئة:'
-      placeholder-select-the-hashing-algorithm: حدد خوارزمية التجزئة
-      label-your-private-key: 'مفتاحك الخاص:'
-      placeholder-the-private-key-to-use-to-sign-message: المفتاح الخاص المستخدم لتوقيع الرسالة
-      label-your-private-key-password: 'كلمة المرور الخاصة بك:'
-      title-error-while-signing: خطأ أثناء التوقيع
-      label-asn1-signature: 'توقيع ASN1:'
-      placeholder-asn1-signature: توقيع ASN1
-      label-ssh-signature: 'توقيع SSH:'
-      placeholder-ssg-signature: توقيع SSG
-      title-verify: يؤكد
-      label-your-text-to-verify: 'نصك للتحقق:'
-      placeholder-the-string-to-verify: السلسلة للتحقق
-      label-associated-signature: 'التوقيع المرتبط:'
-      placeholder-text-signature: توقيع النص
-      label-public-key: 'المفتاح العام:'
-      placeholder-public-key: المفتاح العام
-      title-error-while-verifying: حدث خطأ أثناء التحقق
-      title-signature-failed: فشل التوقيع
-      title-signature-verified: تم التحقق من التوقيع
-      tag-signature-is-not-valid-for-the-given-text: التوقيع غير صالح للنص المذكور
-      tag-signature-is-valid-for-the-given-text: التوقيع صالح للنص المذكور
-  rsa-encryption:
-    title: تشفير RSA
-    description: تشفير وفك تشفير النص العادي باستخدام مفاتيح RSA.
-    texts:
-      label-rsaes-pkcs-1-v1-5: RSAES PKCS#1 الإصدار 1.5
-      label-rsaes-oaep: RSAES-OAEP
-      label-rsaes-oaep-sha-256: RSAES-OAEP/SHA-256
-      label-rsaes-oaep-sha-256-mgf1-sha-1-rsa-ecb-oaepwithsha-256andmgf1padding: RSAES-OAEP/SHA-256/MGF1-SHA-1 (RSA/ECB/OAEP مع SHA-256 وMGF1)
-      title-encrypt: تشفير
-      label-your-text: 'نصك:'
-      placeholder-the-string-to-encrypt: السلسلة المراد تشفيرها
-      label-scheme: 'مخطط:'
-      placeholder-select-the-encryption-scheme: حدد مخطط التشفير
-      label-target-public-key: 'المفتاح العام المستهدف:'
-      placeholder-target-public-key: المفتاح العام المستهدف
-      title-error-while-encrypting: خطأ أثناء التشفير
-      label-your-text-encrypted: 'تم تشفير النص الخاص بك:'
-      placeholder-your-string-encrypted: تم تشفير سلسلتك
-      title-decrypt: فك التشفير
-      label-your-pgp-message-to-decrypt: 'رسالة PGP الخاصة بك لفك تشفيرها:'
-      placeholder-the-string-to-decrypt: السلسلة المراد فك تشفيرها
-      label-your-private-key: 'مفتاحك الخاص:'
-      placeholder-the-private-key-to-use-to-decrypt-message: المفتاح الخاص المستخدم لفك تشفير الرسالة
-      label-your-private-key-password: 'كلمة المرور الخاصة بك:'
-      title-error-while-decrypting: خطأ أثناء فك التشفير
-      label-your-text-decrypted: 'تم فك تشفير النص الخاص بك:'
-      placeholder-your-string-decrypted: تم فك تشفير سلسلتك
-  rune-converter:
-    title: محول الرونية
-    description: تحويل النص إلى أحرف رونية والعكس
-    texts:
-      label-rune-type: 'نوع الرونية:'
-      placeholder-rune-type: 'نوع الرونية:'
-      title-text-to-runes: النص إلى الأحرف الرونية
-      placeholder-e-g-hello-avengers: على سبيل المثال &quot;مرحبا المنتقمون&quot;
-      label-enter-text-to-convert-to-runes: أدخل النص لتحويله إلى الأحرف الرونية
-      label-runes-from-your-text: الأحرف الرونية من النص الخاص بك
-      placeholder-the-runes-representation-of-your-text-will-be-here: سيكون تمثيل الأحرف الرونية للنص الخاص بك هنا
-      title-runes-to-text: الأحرف الرونية إلى نص
-      placeholder-input-runes: إدخال الأحرف الرونية
-      label-enter-runes-to-convert-to-text: أدخل الأحرف الرونية لتحويلها إلى نص
-      label-text-from-your-runes: نص من الأحرف الرونية الخاصة بك
-      placeholder-the-text-representation-of-your-runes-will-be-here: سيكون التمثيل النصي للرونية الخاصة بك هنا
-      tag-copy-runes-to-clipboard: نسخ الأحرف الرونية إلى الحافظة
-      tag-copy-text-to-clipboard: نسخ النص إلى الحافظة
   sensitive-data-masker:
     title: قناع البيانات الحساسة
     description: تنظيف البيانات الحساسة من المحتوى النصي (أي السجلات)
@@ -3757,34 +2998,6 @@ tools:
       input-label-your-log-textual-data: 'بيانات السجل/النصية الخاصة بك:'
       input-placeholder-paste-your-log-textual-data-here: قم بلصق بيانات السجل/النص الخاصة بك هنا...
       output-label-cleaned-version: 'النسخة المنظفة:'
-  sla-calculator:
-    title: حاسبة اتفاقية مستوى الخدمة
-    description: حاسبة اتفاقية مستوى الخدمة
-    texts:
-      message-invalid-duration: مدة غير صالحة
-      title-sla-to-downtimes: اتفاقية مستوى الخدمة (SLA) إلى أوقات التوقف
-      label-agreed-sla: اتفاقية مستوى الخدمة المتفق عليها
-      label-daily-downtime: التوقف اليومي
-      label-weekly-downtime: فترة التوقف الأسبوعية
-      label-monthly-downtime: فترة التوقف الشهرية
-      label-quarterly-downtime: فترة توقف ربع سنوية
-      label-yearly-downtime: التوقف السنوي
-      title-downtime-to-sla: وقت التوقف عن العمل بسبب اتفاقية مستوى الخدمة
-      label-downtime-duration: مدة التوقف
-      placeholder-put-downtime-duration-here: ضع مدة التوقف هنا...
-      label-daily-sla: اتفاقية مستوى الخدمة اليومية
-      label-weekly-sla: اتفاقية مستوى الخدمة الأسبوعية
-      label-monthly-sla: اتفاقية مستوى الخدمة الشهرية
-      label-quarterly-sla: اتفاقية مستوى الخدمة ربع السنوية
-      label-yearly-sla: اتفاقية مستوى الخدمة السنوية
-      title-weekdays-hours: ساعات العمل في أيام الأسبوع
-      label-monday: الاثنين
-      label-tuesday: يوم الثلاثاء
-      label-wednesday: الأربعاء
-      label-thursday: يوم الخميس
-      label-friday: جمعة
-      label-saturday: السبت
-      label-sunday: الأحد
   smart-raw-converter:
     title: محول SMART Raw
     description: تحويل قيم SMART Raw إلى قيم قابلة للقراءة من قبل البشر
@@ -3815,50 +3028,6 @@ tools:
       tag-replace-all: استبدال الكل
       tag-match-case: حالة المباراة
       tag-keep-linebreaks: الحفاظ على فواصل الأسطر
-  snowflake-id-extractor:
-    title: مستخرج هوية ندفة الثلج
-    description: استخراج الطابع الزمني ومعرف الجهاز ورقم التسلسل من معرف Snowflake
-    texts:
-      label-snowflake-id: معرف ندفة الثلج
-      placeholder-put-snowflake-id-here-eg-1263785187301658678: ضع معرف ندفة الثلج هنا (على سبيل المثال 1263785187301658678)
-      label-epoch: العصر
-      placeholder-put-epoch-timestamp-here-optional-eg-1420070400000: ضع علامة زمنية للعصر هنا (اختياري، على سبيل المثال 1420070400000)
-      label-local-date: التاريخ المحلي
-      placeholder-epoch-timestamp-will-be-here: سيكون ختم العصر هنا...
-      label-timestamp: الطابع الزمني
-      label-machine-id: معرف الجهاز
-      placeholder-machine-id-will-be-here: معرف الجهاز سيكون هنا...
-      label-sequence: تسلسل
-      placeholder-sequence-number-will-be-here: رقم التسلسل سيكون هنا...
-  software-licence-compatibility:
-    title: توافق ترخيص البرنامج
-    description: أداة التحقق من توافق تراخيص البرامج والمعلومات
-    texts:
-      title-software-licences-compatibility: توافق تراخيص البرامج
-      label-first-license-spdx: 'الرخصة الأولى (SPDX):'
-      placeholder-put-your-first-licence-spdx-licence: ضع رخصتك الأولى رخصة SPDX...
-      label-second-license-spdx: 'الرخصة الثانية (SPDX):'
-      placeholder-put-your-second-licence-spdx-licence: ضع رخصتك الثانية رخصة SPDX...
-      label-licence-infos: معلومات الترخيص
-      label-allowed-permission-s: 'الأذونات المسموح بها:'
-      label-disallowed-permission-s: 'الأذونات غير المسموح بها:'
-      label-allowed-condition-s: 'الشروط المسموح بها:'
-      label-disallowed-condition-s: 'الشروط غير المسموح بها:'
-      label-allowed-limitation-s: 'القيود المسموح بها:'
-      label-disallowed-limitation-s: 'القيود غير المسموح بها:'
-      label-select-a-licence: 'حدد الترخيص:'
-      placeholder-select-a-licence: اختر الترخيص
-      label-id: 'بطاقة تعريف:'
-      label-title: 'عنوان:'
-      label-description: 'وصف:'
-      label-how: 'كيف:'
-      label-used-by: 'مستخدم بواسطة:'
-      title-permissions: الأذونات
-      title-conditions: شروط
-      title-limitations: القيود
-      label-content: 'محتوى:'
-      tag-compatible: متناسق
-      tag-not-compatible: غير متوافق
   stacktrace-prettier:
     title: Stacktrace أجمل
     description: تسليط الضوء على تتبعات .Net وJS
@@ -3903,18 +3072,6 @@ tools:
       placeholder-paste-your-torrent-magnet-content-here: قم بلصق محتوى Torrent/Magnet الخاص بك هنا
       label-magnet-uri: عنوان URI المغناطيسي
       placeholder-please-use-a-correct-torrent: الرجاء استخدام التورنت الصحيح
-  ttl-calculator:
-    title: حاسبة TTL
-    description: محول TTL إلى الوقت
-    texts:
-      title-time-to-ttl: الوقت المستغرق للوصول إلى TTL
-      label-days: أيام
-      label-hours: ساعات
-      label-minutes: دقائق
-      label-seconds: ثواني
-      label-ttl: مدة البقاء
-      title-ttl-to-time: TTL إلى الوقت
-      label-time: وقت
   unicode-search:
     title: بحث يونيكود
     description: البحث في أحرف Unicode
@@ -3944,81 +3101,6 @@ tools:
       placeholder-the-cleaned-url-will-be-here: سيكون عنوان URL المنظف هنا
       tag-is-clean: هل هو نظيف
       tag-was-not-clean: لم يكن نظيفا
-  url-fanger:
-    title: صائد عناوين URL
-    description: إلغاء/إعادة تعيين عنوان URL أو عنوان البريد الإلكتروني
-    texts:
-      title-refang-string: سلسلة ريفانغ
-      placeholder-put-your-string-here: ضع خيطك هنا...
-      label-string-to-refang: سلسلة لإعادة التعليق
-      label-string-fanged: سلسلة ذات أنياب
-      placeholder-the-refang-encoding-of-your-string-will-be-here: سيكون ترميز refang لسلسلتك هنا
-      title-defang-string: سلسلة ديفانج
-      placeholder-your-fanged-string: خيطك ذو الأنياب...
-      label-fanged-string-to-decode: سلسلة ذات أنياب لفك التشفير
-      label-defanged-string: سلسلة منزوعة الأنياب
-      placeholder-the-defanged-string-will-be-here: السلسلة التي تم نزع أنيابها ستكون هنا
-  url-text-fragment-maker:
-    title: صانع شظايا بحث نص URL
-    description: إنشاء عنوان URL يسمح بالارتباط مباشرة بجزء معين من النص في مستند ويب
-    texts:
-      label-base-url: 'عنوان URL الأساسي:'
-      placeholder-base-url: عنوان URL الأساسي...
-      label-start-search-es-comma-separated: بدء البحث (مفصولة بفاصلة)
-      placeholder-start-search-es-comma-separated: ابدأ البحث (بفاصلة)...
-      label-stop-search: إيقاف البحث
-      placeholder-stop-search-text: إيقاف البحث عن النص...
-      label-prefix: بادئة
-      placeholder-prefix-search: البحث عن البادئة
-      label-suffix: اللاحقة
-      placeholder-suffix-search: البحث عن اللواحق
-      label-searchable-url: 'عنوان URL قابل للبحث:'
-      tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id: >-
-        يتيح لك عنوان URL مع أجزاء النص إنشاء رابط إلى محتوى ليس له مرساة أو
-        معرف {'@'}.
-      tag-see-mdn-for-more-info: راجع MDN لمزيد من المعلومات
-      tag-test-searchable-url: اختبار عنوان URL القابل للبحث
-  utm-url-generator:
-    title: مولد عنوان URL لـ UTM
-    description: إنشاء عنوان URL باستخدام معلمات utm_
-    texts:
-      message-invalid-url-string: سلسلة عنوان URL غير صالحة
-      message-utm-medium-is-required: يجب أن يكون متوسط UTM
-      message-utm-source-is-required: مصدر UTM مطلوب
-      message-utm-campaign-is-required: حملة UTM مطلوبة
-      text-utmified-url-copied: تم نسخ عنوان URL المتوافق مع UTM.
-      label-website-url: عنوان موقع الويب
-      placeholder-put-your-website-url-here: ضع رابط موقعك هنا...
-      label-utm-source-identifies-which-site-sent-the-traffic: مصدر UTM (يحدد الموقع الذي أرسل حركة المرور)
-      placeholder-put-your-utm-source-here: ضع مصدر UTM الخاص بك هنا...
-      label-utm-medium-identifies-what-type-of-link-was-used: UTM Medium (يحدد نوع الرابط الذي تم استخدامه)
-      placeholder-put-your-utm-medium-here: ضع UTM Medium الخاص بك هنا...
-      label-utm-campaign-identifies-a-specific-product-promotion-or-strategic-campaign: حملة UTM (تحدد حملة ترويجية أو استراتيجية محددة للمنتج)
-      placeholder-put-your-utm-campaign-here: ضع حملة UTM الخاصة بك هنا...
-      label-utm-content-identifies-search-terms: محتوى UTM (يحدد مصطلحات البحث)
-      placeholder-put-your-utm-content-here: ضع محتوى UTM الخاص بك هنا...
-      label-utm-term-identifies-what-specifically-was-clicked-to-bring-the-user-to-the-site: >-
-        مصطلح UTM (يحدد ما تم النقر عليه على وجه التحديد لجلب المستخدم إلى
-        الموقع)
-      placeholder-put-your-utm-term-here: ضع مصطلح UTM الخاص بك هنا...
-      tag-for-more-info-about-utm-see: لمزيد من المعلومات حول UTM، راجع
-      tag-utm-parameters: معلمات UTM
-      tag-your-url-with-utm-parameters-added: عنوان URL الخاص بك مع معلمات UTM المضافة
-      tag-copy-url: نسخ عنوان URL
-  vat-validator:
-    title: محقق أرقام ضريبة القيمة المضافة
-    description: التحقق من صحة أرقام ضريبة القيمة المضافة
-    texts:
-      label-is-vat-number-valid: هل رقم ضريبة القيمة المضافة صحيح؟
-      label-is-vat-number-valid-format: هل صيغة رقم ضريبة القيمة المضافة صحيحة؟
-      label-cleaned-vat-number: رقم ضريبة القيمة المضافة المنظف
-      label-country-name: البلد (الاسم)
-      label-country-iso2: البلد (ISO2)
-      label-country-iso3: البلد (ISO3)
-      label-country-iso-num: الدولة (رقم ISO)
-      placeholder-enter-a-vat-number-to-check-for-validity: أدخل رقم ضريبة القيمة المضافة للتحقق من صحتها...
-      title-vat-number-infos: معلومات رقم ضريبة القيمة المضافة
-      tag-invalid-vat-number: رقم ضريبة القيمة المضافة غير صالح.
   volume-converter:
     title: محول وحدات الحجم
     description: تحويل القيم من وحدات الحجم
@@ -4058,39 +3140,6 @@ tools:
       label-encoded-x-vr-spamcause: 'تم ترميز X-VR-SPAMCAUSE:'
       placeholder-your-x-vr-spamcause-header-value: قيمة رأس X-VR-SPAMCAUSE الخاصة بك...
       label-decoded: فك الشفرة
-  x509-certificate-generator:
-    title: مولد شهادة X509
-    description: إنشاء شهادة SSL/x509 موقعة ذاتيًا
-    texts:
-      message-common-name-domain-name-must-not-be-empty: الاسم الشائع/اسم المجال لا يجب أن يكون فارغًا
-      label-common-name-domain-name: 'الاسم الشائع/اسم المجال:'
-      placeholder-common-domain-name: الاسم الشائع/الاسم النطاق
-      label-duration-days: 'المدة (أيام):'
-      placeholder-duration-days: المدة (أيام)
-      label-organization-name: 'اسم المنظمة:'
-      placeholder-organization-name: اسم المنظمة
-      label-organizational-unit: 'الوحدة التنظيمية:'
-      placeholder-organization-unit: وحدة تنظيمية
-      label-state: 'ولاية:'
-      placeholder-state: ولاية
-      label-city: 'مدينة:'
-      placeholder-city: مدينة
-      label-country: 'دولة:'
-      placeholder-country: دولة
-      label-contact-email: 'البريد الإلكتروني للتواصل:'
-      placeholder-contact-email: البريد الإلكتروني للاتصال
-      label-subject-alternative-names: 'أسماء بديلة للموضوع:'
-      placeholder-dns-names-emails-ip-uri: أسماء DNS، رسائل البريد الإلكتروني، IP، URI...
-      label-private-key-passphrase: 'عبارة المرور للمفتاح الخاص:'
-      placeholder-passphrase: عبارة المرور
-      tag-refresh-certificate: تحديث الشهادة
-      tag-certificate-pem: شهادة (PEM)
-      tag-fingerprint: 'بصمة:'
-      tag-public-key: المفتاح العام
-      tag-private-key: مفتاح خاص
-  xpath-memo:
-    title: ورقة غش لقواعد XPath
-    description: ورقة غش لقواعد XPath
   xpath-tester:
     title: مُختبر XPath
     description: اختبار تعبير XPath مقابل محتوى XML
@@ -4176,43 +3225,6 @@ tools:
   regex-memo:
     title: ورقة الغش الخاصة بـ Regex
     description: ورقة غش حول التعابير العادية/التعابير العادية في JavaScript
-  age-crypto:
-    title: تشفير AGE
-    description: >-
-      توفر أداة Age مفتوحة المصدر بسيطة وسهلة الاستخدام لتوليد المفاتيح وتشفير
-      وفك تشفير الرسائل.
-    texts:
-      title-private-key: مفتاح خاص
-      placeholder-your-private-key-will-be-generated-here: سيتم إنشاء مفتاحك الخاص هنا.
-      title-public-key: المفتاح العام
-      placeholder-your-public-key-will-be-generated-here: سيتم إنشاء المفتاح العام الخاص بك هنا.
-      title-public-keys: المفاتيح العامة
-      placeholder-recipient-key-or-keys-one-per-line: مفتاح المستلم أو المفاتيح واحد لكل سطر
-      title-message: رسالة
-      placeholder-message-to-encrypt: رسالة للتشفير
-      title-output: الناتج
-      placeholder-encrypted-output-will-be-generated-here: سيتم إنشاء الإخراج المشفر هنا.
-      title-files: الملفات
-      title-drag-and-drop-files-here-or-click-to-select-some-files: اسحب وأفلِت الملفات هنا، أو انقر لتحديد بعض الملفات
-      title-private-keys: المفاتيح الخاصة
-      placeholder-identity-key-or-keys-one-per-line: مفتاح الهوية أو المفاتيح واحد لكل سطر
-      title-encrypted-text: نص مشفر
-      placeholder-paste-here-encrypted-text: ألصق هنا النص المشفر
-      placeholder-decrypted-output-will-be-generated-here: سيتم إنشاء الناتج المشفر هنا.
-      title-encrypted-files: الملفات المشفرة
-      tag-generate-keys: توليد المفاتيح
-      tag-encrypt: تشفير
-      tag-the-encrypted-files-will-be-downloaded: سيتم تنزيل الملفات المشفرة.
-      tag-encrypt-binary: تشفير ثنائي
-      tag-decrypt: فك التشفير
-      tag-the-decrypted-files-will-be-downloaded: سيتم تنزيل الملفات التي تم فك تشفيرها.
-      tag-decrypt-binary: فك تشفير الثنائي
-    text:
-      generate-keys: توليد المفاتيح
-      encrypt: تشفير
-      encrypt-binary: تشفير ثنائي
-      decrypt: فك التشفير
-      decrypt-binary: فك تشفير الثنائي
   ansi-escape-tester:
     title: جهاز اختبار الهروب ANSI
     description: إنشاء واختبار تسلسلات الهروب من وحدة التحكم ANSI
@@ -4254,38 +3266,6 @@ tools:
       label-vmc-certificate-url: 'عنوان URL لشهادة VMC:'
       placeholder-https-example-com-vmc-pem: https://example.com/vmc.pem
       title-generated-bimi-record: سجل BIMI المُولّد
-  bmi-calculator:
-    title: حاسبة مؤشر كتلة الجسم
-    description: حاسبة مؤشر كتلة الجسم (وحدات أمريكية أو مترية)
-    texts:
-      label-metric-kg-m: متري (كجم، م)
-      label-us-lbs-in: الولايات المتحدة (رطل، بوصة)
-      title-bmi-calculator: حاسبة مؤشر كتلة الجسم
-      label-select-units: 'اختر الوحدات:'
-      placeholder-enter-weight: أدخل الوزن
-      placeholder-enter-height: أدخل الارتفاع
-      title-result: نتيجة
-      label-bmi: 'مؤشر كتلة الجسم:'
-      label-category: 'فئة:'
-  citation-generator:
-    title: مولد الاستشهادات
-    description: إنشاء الاستشهادات للأوراق/الكتب بتنسيق MLA أو APA
-    texts:
-      label-apa: ماذا
-      label-mla: الجمعية التشريعية
-      title-citation-generator: مولد الاستشهادات
-      label-authors-in-last-name-first-name-format: 'المؤلفون (بتنسيق الاسم الأخير والاسم الأول):'
-      placeholder-enter-author-name: أدخل اسم المؤلف
-      label-title: 'عنوان:'
-      placeholder-e-g-introduction-to-vue-3: على سبيل المثال مقدمة إلى Vue 3
-      label-publisher: 'الناشر:'
-      placeholder-e-g-o-reilly-media: على سبيل المثال، O&#39;Reilly Media
-      label-publication-year: 'سنة النشر:'
-      label-url-optional: 'عنوان URL (اختياري):'
-      placeholder-e-g-https-example-com: على سبيل المثال https://example.com
-      label-citation-style: أسلوب الاستشهاد
-      title-generated-citation: الاستشهاد المُولّد
-      label-vancouver: فانكوفر
   cookies-parser:
     title: محلل ملفات تعريف الارتباط
     description: تحليل رأس HTTP لملف تعريف الارتباط
@@ -4301,26 +3281,6 @@ tools:
       tag-name: اسم
       tag-value: قيمة
       tag-no-cookies-found: لم يتم العثور على ملفات تعريف الارتباط
-  cron-alarm:
-    title: إنذار كرون/أيام الأسبوع
-    description: تنبيه يعتمد على الوقت وأيام الأسبوع
-    texts:
-      title-alarm: إنذار
-      label-alarm-at: 'إنذار في:'
-      label-monday: الاثنين
-      label-tuesday: يوم الثلاثاء
-      label-wednesday: الأربعاء
-      label-thursday: يوم الخميس
-      label-friday: جمعة
-      label-saturday: السبت
-      label-sunday: الأحد
-      title-timer-finished: انتهى المؤقت
-      title-history: تاريخ
-      tag-start: يبدأ
-      tag-toggle-fullscreen: تبديل ملء الشاشة
-      tag-stop: قف
-      tag-timer-elapsed: لقد انتهى الوقت!
-      tag-ok: نعم
   csv-to-data:
     title: تحويل CSV إلى بيانات
     description: >-
@@ -4542,9 +3502,6 @@ tools:
       placeholder-password: كلمة المرور
       label-password: 'كلمة المرور:'
       title-generated-etc-fstab-line: تم إنشاء سطر /etc/fstab
-  git-semantic-commit-memo:
-    title: ورقة غش Git Semantic Commit
-    description: ورقة الغش للالتزام باستخدام البادئات الدلالية
   htaccess-generator:
     title: مولد HTAccess
     description: إنشاء ملف .htaccess
@@ -4665,30 +3622,6 @@ tools:
       placeholder-put-your-json-here: ضع JSON الخاص بك هنا...
       title-result: نتيجة
       tag-see-json-query-lang-documentation: راجع وثائق لغة استعلام JSON
-  json-to-php:
-    title: تحويل Json إلى كود PHP
-    description: إنشاء فئات PHP من JSON
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      title-json-to-php: JSON إلى PHP
-      placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
-      label-your-json-object: 'كائن JSON الخاص بك:'
-      label-root-name: 'اسم الجذر:'
-      title-your-php-code: كود PHP الخاص بك
-      tag-create-getter: إنشاء Getter
-      tag-getter-without-validation: مُستخدِم بدون التحقق من الصحة
-      tag-create-setter: إنشاء مُحدد
-      tag-php-closing-tag: علامة إغلاق PHP
-      tag-make-all-properties-optional: جعل جميع الخصائص اختيارية
-  json-to-protobuf:
-    title: Json إلى Protobuf
-    description: إنشاء إعلان Protobuf من كائنات JSON
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      label-root-name: 'اسم الجذر:'
-      input-label-your-json: ملف JSON الخاص بك
-      input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
-      output-label-protobuf-version-of-your-json-objects: 'إصدار ProtoBuf لكائنات JSON الخاصة بك:'
   json-to-python:
     title: Json إلى Python
     description: تحويل JSON إلى فئات Python
@@ -4715,87 +3648,9 @@ tools:
       input-label-your-json: ملف JSON الخاص بك
       input-placeholder-paste-your-json-here: قم بلصق ملف JSON الخاص بك هنا...
       output-label-your-sql-ddl: SQL DDL الخاص بك
-  json-to-sql-insert:
-    title: Json إلى SQL INSERT
-    description: تحويل مجموعة JSON إلى INSERT INTO
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      title-json-to-sql-insert: إدراج JSON إلى SQL
-      label-table-name: 'اسم الجدول:'
-      placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
-      label-json: 'JSON:'
-      title-your-sql-insert-code: كود SQL INSERT الخاص بك
-  json-to-typescript:
-    title: تحويل Json إلى TypeScript
-    description: تحويل JSON إلى كود Typescript
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      title-json-to-typescript: JSON إلى TypeScript
-      placeholder-put-your-json-string-here: ضع سلسلة json الخاصة بك هنا...
-      label-json-to-typescript: JSON إلى TypeScript
-      label-root-name: اسم الجذر
-      title-your-typescript-code: كود TypeScript الخاص بك
-      tag-use-interfaces-only: استخدم الواجهات فقط
-      tag-transform-property-names-to-javascripty: تحويل أسماء الخصائص إلى JavaScripty
-      tag-explicitly-name-unions: تسمية النقابات صراحةً
-      tag-verify-json-parse-results-at-runtime: التحقق من نتائج JSON.parse في وقت التشغيل
-      tag-use-union-type-instead-of-enum: استخدم نوع الاتحاد بدلاً من التعداد
-      tag-use-types-instead-of-interfaces: استخدم الأنواع بدلاً من الواجهات
-      tag-use-string-instead-of-enum-for-single-value-enums: استخدام السلسلة بدلاً من التعداد لقيم التعداد الفردية
-      tag-use-readonly-type-members: استخدام أعضاء النوع للقراءة فقط
-      tag-make-all-properties-optional: جعل جميع الخصائص اختيارية
-  k8s-memo:
-    title: ورقة غش K8s
-    description: أوامر مفيدة في Kubernetes
   nginx-memo:
     title: ورقة الغش Nginx
     description: تكوين Nginx والأوامر المفيدة
-  paseto-encryption:
-    title: باسيتو/باسرك المحلية
-    description: إنشاء مفاتيح محلية وتشفير/فك تشفير الحمولات
-    texts:
-      message-invalid-json-string: سلسلة JSON غير صالحة
-      title-local-key: المفتاح المحلي
-      label-local-key: 'المفتاح المحلي:'
-      placeholder-paserk-local-key-k4-local-xxxx: مفتاح PASERK المحلي k4.local.xxxx
-      title-encryption: التشفير
-      label-payload: 'الحمولة:'
-      placeholder-json-payload: حمولة JSON
-      label-validate-payload: التحقق من صحة الحمولة
-      label-add-exp: إضافة خبرة
-      label-add-iat: إضافة IAT
-      label-footer: 'التذييل:'
-      placeholder-json-footer: تذييل JSON
-      title-generated-paserk-token: 'رمز PASERK المُولَّد:'
-      title-decryption: فك التشفير
-      label-token: 'الرمز:'
-      placeholder-paserk-token: رمز PASERK
-      title-decoded-paserk: 'فك تشفير PASERK:'
-      tag-refresh-key: مفتاح التحديث
-  paseto-signing:
-    title: باسيتو/باسرك عام/خاص
-    description: إنشاء أزواج مفاتيح عامة/خاصة وتوقيع/التحقق من الحمولة
-    texts:
-      message-invalid-json-string: سلسلة JSON غير صالحة
-      title-key-pairs: أزواج المفاتيح
-      label-secret-key: 'المفتاح السري:'
-      placeholder-paserk-secret-key-k4-secret-xxxx: مفتاح PASERK السري k4.secret.xxxx
-      label-public-key: 'المفتاح العام:'
-      placeholder-paserk-public-key-k4-public-xxxx: مفتاح PASERK العام k4.public.xxxx
-      title-signing: التوقيع
-      label-payload: 'الحمولة:'
-      placeholder-json-payload: حمولة JSON
-      label-validate-payload: التحقق من صحة الحمولة
-      label-add-exp: إضافة خبرة
-      label-add-iat: إضافة IAT
-      label-footer: 'التذييل:'
-      placeholder-json-footer: تذييل JSON
-      title-signed-paserk-token: 'رمز PASERK الموقّع:'
-      title-verifying: التحقق
-      label-token: 'الرمز:'
-      placeholder-paserk-token: رمز PASERK
-      title-verification-result: 'نتيجة التحقق:'
-      tag-refresh-key: مفتاح التحديث
   pdf-concat:
     title: مُجمّع ملفات PDF
     description: ربط ملفات PDF في ملف واحد
@@ -4835,28 +3690,6 @@ tools:
       label-text: 'نص:'
       label-total-pages: 'إجمالي الصفحات:'
       tag-extract-text: استخراج النص
-  pgp-keygen:
-    title: مولد مفاتيح PGP
-    description: إنشاء مفاتيح PGP خاصة وعامة جديدة عشوائية (مع أو بدون عبارة مرور).
-    texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: يجب أن تكون البتات 256 &lt;= بت &lt;= 16384 وأن تكون مضاعفًا لـ 8
-      label-format: 'شكل:'
-      placeholder-select-a-key-format: حدد تنسيق المفتاح
-      label-rsa-bits: 'بتات RSA:'
-      label-user-name: 'اسم المستخدم :'
-      placeholder-user-name: اسم المستخدم
-      label-user-email: 'بريد المستخدم الإلكتروني :'
-      placeholder-user-email: البريد الإلكتروني للمستخدم
-      label-passphrase: 'عبارة المرور :'
-      placeholder-passphrase: عبارة المرور
-      tag-256-value: '= 256 &amp;&amp; القيمة'
-      tag-your-browser-is-not-in: متصفحك ليس في
-      tag-secure-context-https: '&quot;السياق الآمن&quot; (HTTPS)'
-      tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: قد لا تعمل هذه الأداة بشكل صحيح وتتطلب HTTPS للعمل بشكل كامل.
-      tag-refresh-key-pair: تحديث زوج المفاتيح
-      tag-public-key: المفتاح العام
-      tag-private-key: مفتاح خاص
-      tag-revocation-certificate: شهادة الإلغاء
   properties-converter:
     title: محول الخصائص
     description: تحويل ملف Java .properties من/إلى YAML
@@ -4882,18 +3715,6 @@ tools:
       title-international-to-punycode: دولي إلى Punycode
       placeholder-put-your-international-domain-or-email-name-here: ضع اسم النطاق الدولي الخاص بك أو اسم البريد الإلكتروني هنا...
       label-domain-name-or-email-to-encode: اسم النطاق أو البريد الإلكتروني للترميز
-  quote-converter:
-    title: محول الاقتباس
-    description: تحويل السلسلة المقتبسة من/إلى \
-    texts:
-      title-single-quotes-to-double-quotes: علامات الاقتباس المفردة إلى علامات الاقتباس المزدوجة
-      input-label-single-quoted-string: سلسلة مقتبسة مفردة
-      input-placeholder-paste-your-single-quoted-string-here: قم بلصق السلسلة المقتبسة الفردية هنا...
-      output-label-double-quoted-string: سلسلة مقتبسة مزدوجة
-      title-double-quotes-to-single-quotes: علامات الاقتباس المزدوجة إلى علامات الاقتباس المفردة
-      input-label-double-quoted-string: سلسلة مقتبسة مزدوجة
-      input-placeholder-paste-your-double-quoted-string-here: قم بلصق السلسلة المزدوجة المقتبسة هنا...
-      output-label-single-quoted-string: سلسلة مقتبسة مفردة
   rsync-generator:
     title: مولد Rsync
     description: مولد أوامر Rsync
@@ -4927,14 +3748,6 @@ tools:
       title-generated-rsync-command: أمر rsync المُولَّد
       tag-local: محلي
       tag-remote: بعيد
-  sql-minifier:
-    title: مُصغّر SQL
-    description: تصغير استعلامات SQL
-    texts:
-      title-sql-minifier: مُصغّر SQL
-      label-sql-query: 'استعلام SQL:'
-      placeholder-enter-sql-query: أدخل استعلام SQL...
-      title-minified-sql-query: استعلام SQL المصغر
   string-escaper:
     title: هارب الخيط
     description: سلسلة الهروب إلى إصدار لغة الكود
@@ -5027,45 +3840,6 @@ tools:
       label-enter-text-to-convert-to-unicode-names: أدخل النص لتحويله إلى أسماء Unicode
       label-unicode-names-from-your-text: أسماء Unicode من النص الخاص بك
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: سيتم عرض أسماء Unicode الخاصة بنصك هنا
-  time-alarm:
-    title: إنذار الوقت
-    description: التنبيه في تاريخ ووقت محددين
-    texts:
-      title-alarm: إنذار
-      label-alarm-at: 'إنذار في:'
-      title-timer-finished: انتهى المؤقت
-      title-history: تاريخ
-      tag-start: يبدأ
-      tag-toggle-fullscreen: تبديل ملء الشاشة
-      tag-timer-ellapsed: لقد مرت الساعات!
-      tag-ok: نعم
-      tag-stop: قف
-  traefik-compose-maker:
-    title: برنامج Traefik Docker Compose Maker
-    description: إنشاء Docker Compose باستخدام علامات Traefik جاهزة لخدمة وخيارات معينة
-    texts:
-      title-traefik-docker-compose-generator: مولد Traefik Docker Compose
-      label-proxied-service-name: 'اسم الخدمة بالوكالة:'
-      placeholder-enter-service-name: أدخل اسم الخدمة
-      label-proxied-service-image: 'صورة الخدمة بالوكالة:'
-      placeholder-enter-image-name: أدخل اسم الصورة
-      label-proxied-service-host-name: 'اسم مضيف الخدمة الوكيلة:'
-      placeholder-enter-service-hostname: أدخل اسم مضيف الخدمة
-      label-proxied-service-load-balancer-port: 'منفذ موازن تحميل الخدمة بالوكالة:'
-      placeholder-enter-port: أدخل المنفذ
-      label-enable-load-balancer: تمكين موازن التحميل
-      label-cert-resolver-name: 'اسم محلل الشهادة:'
-      placeholder-enter-cert-resolver-name: أدخل اسم محلل الشهادة
-      label-postmaster-email: 'البريد الإلكتروني لمدير مكتب البريد:'
-      placeholder-enter-email: أدخل البريد الإلكتروني
-      label-let-s-encrypt-test-mode: دعونا نقوم بتشفير وضع الاختبار
-      label-enable-dashboard: تمكين لوحة المعلومات
-      label-log-level-debug: مستوى السجل (DEBUG)
-      label-traefik-dashboard-host-name: 'اسم المضيف للوحة معلومات Traefik:'
-      placeholder-enter-dashboard-host-name: أدخل اسم مضيف لوحة المعلومات
-      label-dashboard-user-and-password: 'اسم المستخدم وكلمة المرور في لوحة التحكم:'
-      placeholder-user-password: المستخدم:كلمة المرور
-      title-generated-compose-entry: إدخال التأليف المُولَّد
   vim-memo:
     title: ورقة الغش VIM
     description: أوامر محرر النصوص Vim
@@ -5307,7 +4081,6 @@ tools:
         otpmigration: هجرة كلمة المرور لمرة واحدة
   SplashScreen:
     text:
-      pomodoro-timer: مؤقت بومودورو
       loading: تحميل...
   watermarker:
     title: علامة مائية
@@ -5338,83 +4111,6 @@ tools:
       tag-png: PNG
       tag-jpeg: JPEG
       title-settings: إعدادات
-  pomodoro-timer:
-    title: مؤقت بومودورو
-    description: مؤقت بومودورو الأساسي
-    texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: استيراد PomodoroApp من &#39;./app/PomodoroApp.vue&#39;؛
-    SplashScreen:
-      text:
-        pomodoro-timer-0: مؤقت بومودورو
-        loading-0: تحميل...
-    PomodoroAbout:
-      text:
-        source-wikipedia: 'المصدر: ويكيبيديا'
-        once-the-long-break-is-finished-return-to-step-1: بمجرد انتهاء الاستراحة الطويلة، عد إلى الخطوة 1.
-        keep-repeating-steps-1-3-but-after-your-4th-task-take-a-long-break-instead-of-a-short-break-20-30-minutes-is-common: >-
-          استمر في تكرار الخطوات من 1 إلى 3، ولكن بعد مهمتك الرابعة، خذ استراحة
-          طويلة بدلاً من استراحة قصيرة (20-30 دقيقة أمر شائع).
-        when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: عندما يرن المنبه، خذ استراحة قصيرة (عادةً ما تكون من 5 إلى 10 دقائق).
-        work-on-the-task-during-that-time: العمل على المهمة خلال ذلك الوقت.
-        decide-on-a-task-and-set-the-timer-25-minutes-is-common: حدد مهمة ما واضبط المؤقت (25 دقيقة في العادة).
-        five-steps-of-the-pomodoro-technique: خمس خطوات لتقنية بومودورو
-        the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student: >-
-          تقنية بومودورو هي أسلوب لإدارة الوقت طوره فرانشيسكو سيريلو في
-          ثمانينيات القرن الماضي. تستخدم هذه التقنية مؤقتًا لتقسيم العمل إلى
-          فترات، عادةً ما تكون مدتها 25 دقيقة، تفصل بينها فترات راحة قصيرة.
-          تُعرف كل فترة باسم بومودورو، وهي كلمة إيطالية تعني طماطم، نسبةً إلى
-          مؤقت المطبخ على شكل طماطم الذي استخدمه سيريلو عندما كان طالبًا
-          جامعيًا.
-        the-pomodoro-technique: تقنية بومودورو
-    Home:
-      text:
-        to-get-started: للبدء.
-        go-to: اذهب الى
-        welcome: مرحباً!
-    Settings:
-      text:
-        restore-defaults: استعادة الإعدادات الافتراضية
-        lets-go: دعنا نذهب!
-        app-color: لون التطبيق
-        alarm-sound: صوت الإنذار
-        long-break: استراحة طويلة
-        short-break-count: عدد فترات الراحة القصيرة
-        short-break: استراحة قصيرة
-        work-interval: فترة العمل
-        min: دقيقة
-        breaks: فترات راحة
-    ResetDropup:
-      text:
-        reset: إعادة ضبط
-        reset-current: إعادة تعيين الحالي
-        reset-all: إعادة تعيين الكل
-    Header:
-      text:
-        picture-of-a-stopwatch: صورة لساعة توقيت
-    FinishedPopup:
-      text:
-        timer-finished: انتهى المؤقت
-        ok: نعم
-    PomodoroApp:
-      text:
-        timer: المؤقت
-        about: عن
-        settings: إعدادات
-  ical-generator:
-    title: مولد ICAL
-    description: إنشاء ملف ICAL/ICS من معلومات الحدث
-    texts:
-      placeholder-generated-if-empty: يتم إنشاؤه إذا كان فارغًا
-      label-output-filename: 'اسم ملف الإخراج:'
-      label-title: 'عنوان:'
-      label-dates-and-hours: 'التواريخ والساعات:'
-      placeholder-put-a-description-here: ضع وصفا هنا
-      label-url: 'الرابط:'
-      placeholder-put-an-url-here: ضع عنوان URL هنا
-      tag-download-ics: تنزيل ICS
-      tag-delete: يمسح
-      tag-add-event: إضافة حدث
-      label-description: وصف
   xslt-tester:
     title: مُختبر XSLT
     description: يسمح باختبار تحويل XML باستخدام أوراق أنماط XSLT
@@ -5507,20 +4203,6 @@ tools:
       tag-corners-square-options: خيارات الزوايا المربعة
       tag-small-terminal: محطة صغيرة
       title-image: صورة
-  ies-lighting-guidelines:
-    title: إرشادات الإضاءة من IES
-    description: ابحث في توصيات الإضاءة الحالية لجمعية الهندسة المضيئة (IES).
-    texts:
-      placeholder-search-ies-recommendation-by-industry-or-application: ابحث عن توصيات IES حسب الصناعة أو التطبيق
-      tag-individual-applications-will-determine-exact-foot-candle-levels-please-refer-to-the: ستحدد التطبيقات الفردية مستويات شمعة القدم الدقيقة. يرجى الرجوع إلى
-      tag-ies-lighting-handbook: دليل الإضاءة IES
-      tag-for-a-more-detailed-evaluation: لتقييم أكثر تفصيلا
-      tag-no-results: لا توجد نتائج
-      tag-search-result: نتيجة البحث
-      tag-industry: صناعة
-      tag-foot-candles: شموع القدم
-      tag-lighting-type: نوع الإضاءة
-      tag-application: طلب
   meta-tag-generator:
     texts:
       label-your-meta-tags: علامات التعريف الخاصة بك
@@ -5720,26 +4402,6 @@ tools:
         unsupported-algorithm: خوارزمية غير مدعومة
         md5-does-not-currently-support-non-ascii-characters-0: لا يدعم MD5 حاليًا الأحرف غير ASCII
         md5-does-not-currently-support-non-ascii-characters: لا يدعم MD5 حاليًا الأحرف غير ASCII
-  ical-merger:
-    title: دمج iCal
-    description: دمج العديد من ملفات iCal في ملف واحد
-    texts:
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف iCal هنا، أو انقر لتحديد ملف
-      label-title: 'عنوان:'
-      placeholder-please-input-merge-calendar-title: الرجاء إدخال عنوان تقويم الدمج...
-      label-description: 'وصف:'
-      placeholder-please-input-merged-calendar-description: الرجاء إدخال وصف التقويم المدمج...
-      label-merged-ical: تم دمج ICAL
-      tag-delete: يمسح
-      tag-merge-ical-files: دمج ملفات iCal
-      file-to-merge-file-name: 'الملف المراد دمجه: {0}'
-      download-merged-ical: تنزيل ملف iCal المدمج
-    service:
-      text:
-        no-icals-parsed-successfully: لم يتم تحليل أي ملفات ical بنجاح
-        failed-to-merge-e-n-nwith-input-input: 'فشل الدمج: {0}\n\nمع الإدخال: {1}'
-    text:
-      regenerate-uids: تجديد معرفات المستخدم الفريدة
   integer-base-converter:
     texts:
       label-input-number: رقم الإدخال
@@ -6026,71 +4688,6 @@ tools:
       label-allowed-ipv4s: 'عناوين IPv4 المسموح بها:'
       label-allowed-domains: 'المجالات المسموح بها:'
       title-spf-record-generator: مولد سجلات SPF
-  certificate-key-parser:
-    title: محلل الشهادة/المفتاح
-    description: تحليل المفتاح والشهادة
-    texts:
-      label-parsing-error: خطأ في التحليل
-      label-file: ملف
-      label-content: محتوى
-      title-drag-and-drop-a-certificate-file-here-or-click-to-select-a-certificate-file: اسحب وأفلِت ملف الشهادة هنا، أو انقر لتحديد ملف الشهادة
-      label-paste-your-public-key-private-key-signature-fingerprint-certificate: 'قم بلصق المفتاح العام / المفتاح الخاص / التوقيع / بصمة الإصبع / الشهادة:'
-      placeholder-your-public-key-private-key-signature-fingerprint-certificate: مفتاحك العام / مفتاحك الخاص / توقيعك / بصمة إصبعك / شهادتك...
-      label-passphrase-for-encrypted-keys: 'عبارة المرور (للمفاتيح المشفرة):'
-      placeholder-passphrase-for-encrypted-keys: عبارة المرور (للمفاتيح المشفرة)...
-      placeholder-not-set: غير محدد
-      tag-download-x509-der-certificate: تنزيل شهادة X509 DER
-      label-key-type: 'نوع المفتاح:'
-      label-size: 'مقاس:'
-      label-comment: 'تعليق:'
-      label-curve: 'منحنى:'
-      label-fingerprint-sha256: 'بصمة الإصبع (sha256):'
-      label-fingerprint-sha512: 'بصمة الإصبع (sha512):'
-      label-key-pem: 'المفتاح (PEM):'
-      label-type: 'يكتب:'
-      label-subjects: 'المواضيع:'
-      label-valid-from: 'صالحة من:'
-      label-valid-until: 'صالحة حتى:'
-      label-issuer: 'المُصدر:'
-      label-subject-key: 'مفتاح الموضوع:'
-      label-subject-key-type: 'نوع مفتاح الموضوع:'
-      label-subject-size: 'حجم الموضوع:'
-      label-subject-comment: 'تعليق الموضوع:'
-      label-subject-curve: 'منحنى الموضوع:'
-      label-issuer-key: 'مفتاح المُصدر:'
-      label-serial: 'مسلسل:'
-      label-purposes: 'الأغراض:'
-      label-extensions-parsed: 'الامتدادات (محللة):'
-      label-extensions-raw: 'الإضافات (الخام):'
-      label-certificate-pem: 'الشهادة (pem):'
-      label-creation-time: 'وقت الإنشاء:'
-      label-expiration-time: 'وقت انتهاء الصلاحية:'
-      label-algorithm-info: 'معلومات الخوارزمية:'
-      label-fingerprint: 'بصمة:'
-      label-user-id-s: 'معرف المستخدم:'
-      label-key-id-s: 'معرفات المفتاح:'
-      label-subject: 'موضوع:'
-      label-request-info: 'طلب معلومات:'
-      label-signature: 'إمضاء:'
-      label-signature-oid: 'معرف التوقيع:'
-      label-signature-parameters: 'معلمات التوقيع:'
-      label-signing-info: 'معلومات التوقيع:'
-      label-extensions: 'الإضافات:'
-      label-public-key: 'المفتاح العام:'
-      label-public-key-fingerprint: 'بصمة المفتاح العام:'
-      label-fingerprint-hex: 'بصمة الإصبع (سداسية):'
-      label-fingerprint-base64: 'بصمة الإصبع (base64):'
-      label-fingerprint-asn1: 'بصمة الإصبع (asn1):'
-      label-fingerprint-ssh: 'بصمة الإصبع (ssh):'
-    service:
-      text:
-        type: 'يكتب:'
-        unknown-format-or-invalid-passphrase: تنسيق غير معروف أو عبارة مرور غير صالحة
-        error: 'خطأ:'
-    infos:
-      text:
-        type: 'يكتب:'
-        public-key: المفتاح العام
   docker-compose-to-quadlets:
     title: Docker Compose إلى Quadlets
     description: تحويل محتوى ملف Docker compose إلى Podman Quadlets
@@ -6146,18 +4743,6 @@ tools:
       title-your-second-json-content: 'محتوى JSON الثاني الخاص بك:'
       title-merged-json: 'تم دمج JSON:'
       placeholder-your-merged-json-will-be-here: سيكون ملف JSON المدمج الخاص بك هنا
-  levenshtein-calculator:
-    title: حاسبة ليفينشتاين
-    description: حساب مسافة ليفينشتاين والنتائج بين سلسلتين
-    texts:
-      label-first-string: 'السلسلة الأولى:'
-      placeholder-enter-first-string: أدخل السلسلة الأولى
-      label-second-string: 'السلسلة الثانية:'
-      placeholder-enter-second-string: أدخل السلسلة الثانية
-      title-results: نتائج
-      label-distance: مسافة
-      label-relative-distance: المسافة النسبية
-      label-similarity: تشابه
   swagger-ui-tester:
     title: اختبار واجهة المستخدم Swagger
     description: اختبار بيان التباهي
@@ -6195,23 +4780,6 @@ tools:
       placeholder-your-json: ملف JSON الخاص بك
     title: JSON إلى البيانات
     description: تحويل JSON إلى CSV، وSQL Insert، وYAML، وMarkdown، وXML، وXLSX
-  random-numbers-generator:
-    button:
-      refresh: ينعش
-      copy: ينسخ
-    numberPlaceholder: أرقام عشوائية تم إنشاؤها...
-    texts:
-      label-number-of-number-to-generate: 'عدد الأرقام المراد توليدها:'
-      placeholder-put-characters-to-deny-from-number: ضع الأحرف المرفوضة هنا...
-      label-denied-characters: 'الشخصيات المرفوضة:'
-      label-toupper: إلى الأرقام الكبيرة
-      tag-hexadecimal: سداسي عشري
-      tag-decimal: عشري
-    copied: تم نسخ الأرقام إلى الحافظة!
-    title: مولد الأرقام العشوائية
-    description: >-
-      إنشاء أرقام عشوائية (عشرية، سداسية عشرية). باستخدام الأحرف الممنوعة، يمكنك
-      إنشاء قواعد أخرى.
   charset-detector:
     title: كاشف/فك تشفير مجموعة أحرف النص
     description: >-
@@ -6230,17 +4798,6 @@ tools:
       tag-name: اسم
       tag-lang: فقط
       tag-decode: فك التشفير
-  django-secret-generator:
-    title: مولد أسرار جانجو
-    description: إنشاء مفتاح سري لـ Django
-    texts:
-      text-django-secret-key-copied-to-clipboard: تم نسخ المفتاح السري لـ Django إلى الحافظة
-      label-django-secret-key: 'المفتاح السري لـ Django:'
-      tag-copy: ينسخ
-      tag-regenerate: تجدد
-    service:
-      texts:
-        generating-range-is-too-large: نطاق التوليد كبير جدًا
   dnsbl-checker:
     title: مدقق DNSBL
     description: >-
@@ -6291,156 +4848,6 @@ tools:
       tag-upload-png-image: تحميل صورة PNG
       tag-download-zip: 📦 تنزيل ملف ZIP
       invalid-png-file: ملف PNG غير صالح!
-  font-compare:
-    title: مقارنة الخطوط
-    description: مقارنة الخطوط الموجودة في نص معين
-    texts:
-      label-arial: أريال
-      label-verdana: فيردانا
-      label-helvetica: هيلفيتيكا
-      label-tahoma: تاهوما
-      label-trebuchet-ms: منجنيق MS
-      label-times-new-roman: تايمز نيو رومان
-      label-georgia: جورجيا
-      label-garamond: جاراموند
-      label-courier-new: ساعي جديد
-      label-lucida-console: وحدة تحكم لوسيدا
-      label-lucida-sans-unicode: لوسيدا سانس يونيكود
-      label-palatino-linotype: بالاتينو لينوتايب
-      label-segoe-ui: واجهة مستخدم Segoe
-      label-impact: تأثير
-      label-comic-sans-ms: كوميك سانس MS
-      label-century-gothic: القرن القوطي
-      label-franklin-gothic-medium: فرانكلين جوثيك ميديوم
-      label-candara: كاندارا
-      label-calibri: العيارات
-      label-cambria: كامبريا
-      label-constantia: كونستانتيا
-      label-corbel: كوربل
-      label-book-antiqua: كتاب قديم
-      label-monaco: موناكو
-      label-andale-mono: السياسيون هنا
-      label-optima: أوبتيما
-      label-futura: مستقبل
-      label-rockwell: روكويل
-      label-baskerville: باسكرفيل
-      label-didot: ديدوت
-      label-geneva: جنيف
-      label-symbol: رمز
-      label-webdings: أشرطة الويب
-      label-wingdings: أجنحة
-      label-roboto: روبوت
-      label-open-sans: مفتوح سانس
-      label-lato: جانب
-      label-montserrat: مونتسيرات
-      label-oswald: أوزوالد
-      label-raleway: راليواي
-      label-poppins: بوبينز
-      label-merriweather: ميريويذر
-      label-inter: انتر
-      label-noto-sans: نوتو سانس
-      label-playfair-display: عرض بلاي فير
-      label-source-sans-pro: مصدر سانس برو
-      label-ubuntu: أوبونتو
-      label-nunito: نونيتو
-      label-pt-sans: بي تي سانس
-      label-quicksand: الرمال المتحركة
-      label-work-sans: العمل بدون
-      label-rubik: روبيك
-      label-dm-sans: دي إم سانس
-      placeholder-enter-sample-text: أدخل نص العينة...
-      placeholder-select-font-name: حدد اسم الخط
-      placeholder-enter-font-url: أدخل عنوان الخط
-      placeholder-paste-font-face-css-here: ألصق {'@'}font-face CSS هنا
-      placeholder-font-family-name-from-css: اسم عائلة الخطوط من CSS
-      placeholder-enter-css-url-e-g-https-example-com-fonts-css: >-
-        أدخل عنوان URL الخاص بـ CSS (على سبيل المثال
-        https://example.com/fonts.css)
-      placeholder-font-family-name-from-imported-css: اسم عائلة الخطوط من CSS المستوردة
-      tag-upload-font-file: تحميل ملف الخط
-      label-normal: طبيعي
-      label-bold: عريض
-      label-lighter: ولاعة
-      label-100: '100'
-      label-400: '400'
-      label-700: '700'
-      label-italic: مائل
-      label-oblique: منحرف
-      label-sans-serif: بدون تشعبات
-      label-serif: خط رفيع
-      label-monospace: حافلة صغيرة
-      label-cursive: الكتابة اليدوية
-      label-fantasy: خيالي
-      label-weight: 'وزن:'
-      placeholder-font-weight: وزن الخط
-      label-style: 'أسلوب:'
-      placeholder-font-style: نمط الخط
-      label-fallback: 'البديل:'
-      placeholder-fallback-font: الخط البديل
-      tag-defineprops: تعريف الدعائم
-    text:
-      by-font-name: حسب اسم الخط
-      by-font-url: عن طريق رابط الخط
-      by-font-file: بواسطة ملف الخط
-      by-inline-css: باستخدام CSS المضمن
-      by-css-url: باستخدام CSS URL
-  gpt-token-encoder:
-    title: مُشفِّر/فك تشفير رمز GPT
-    description: تشفير النص إلى رموز GPT وفك تشفير رموز GPT مرة أخرى إلى نص
-    texts:
-      label-gpt-ia-model: نموذج GPT IA
-      title-encode-text-to-gpt-tokens: تشفير النص إلى رموز GPT
-      placeholder-put-your-text-to-encode-here: ضع النص الذي تريد ترميزه هنا...
-      label-text-to-encode: النص المراد ترميزه
-      label-encoded-tokens: الرموز المشفرة
-      title-decode-gpt-tokens-to-text: فك تشفير رموز GPT إلى نص
-      placeholder-put-your-encoded-tokens-here: ضع رموزك المشفرة هنا...
-      label-tokens-to-decode: الرموز لفك التشفير
-      label-decoded-text: نص مفكك
-  image-color-inverter:
-    title: عاكس ألوان الصورة
-    description: >-
-      اعكس ألوان الصورة لخلق تأثير سلبي. حمّل أي صورة واحصل فورًا على النسخة
-      المعكوسة الألوان.
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select: اسحب وأفلِت صورة هنا، أو انقر لتحديدها
-      label-original-image: الصورة الأصلية
-      label-inverted-image: صورة مقلوبة
-      tag-download-png: تنزيل PNG
-      tag-copy-base64: نسخ Base64
-      tag-clear-and-upload-new: مسح وتحميل جديد
-      error-file-must-be-an-image: يجب أن يكون الملف صورة
-      error-image-file-size-must-be-less-than-10mb: يجب أن يكون حجم ملف الصورة أقل من 10 ميجا بايت
-      error-failed-to-get-canvas-context: فشل في الحصول على سياق القماش
-      error-failed-to-process-image: فشل في معالجة الصورة
-      error-failed-to-load-image: فشل تحميل الصورة
-      error-failed-to-read-file: فشل في قراءة الملف
-      success-inverted-image-base64-copied-to-clipboard: تم نسخ الصورة المقلوبة base64 إلى الحافظة
-      text-inverted-image-base64-copied-to-clipboard: تم نسخ الصورة المقلوبة base64 إلى الحافظة
-      tag-original-image: الصورة الأصلية
-      tag-inverted-image: صورة مقلوبة
-      tag-clear-upload-new: مسح وتحميل جديد
-    service:
-      texts:
-        file-must-be-an-image: يجب أن يكون الملف صورة
-        failed-to-process-image-err: 'فشل معالجة الصورة:'
-  image-comparer:
-    title: مقارنة الصور
-    description: أداة لمقارنة الصور بصريًا
-    texts:
-      title-image-compare-viewer: عارض مقارنة الصور
-      label-left-image-url: 'رابط الصورة اليسرى:'
-      placeholder-enter-left-image-url: أدخل عنوان URL للصورة اليسرى
-      label-right-image-url: 'رابط الصورة اليمنى:'
-      placeholder-enter-right-image-url: أدخل عنوان URL للصورة الصحيحة
-      label-upload-left-image: 'تحميل الصورة اليسرى:'
-      label-upload-right-image: 'تحميل الصورة الصحيحة:'
-      tag-compare: يقارن
-      tag-upload-left: تحميل اليسار
-      tag-upload-right: تحميل اليمين
-    text:
-      compare-by-url: قارن حسب عنوان URL
-      compare-by-upload: قارن عن طريق التحميل
   logrotate-generator:
     title: مولد Apache LogRotate
     description: إنشاء تكوين دوران Apache .log
@@ -6514,23 +4921,6 @@ tools:
       preRotate: البرنامج النصي الذي سيتم تشغيله قبل تدوير كل ملف.
       postRotate: البرنامج النصي الذي سيتم تشغيله بعد تدوير كل ملف.
       lastAction: البرنامج النصي الذي سيتم تشغيله بعد انتهاء الدوران.
-  mailto-generator:
-    title: مولد Mailto
-    description: 'إنشاء رابط mailto: href'
-    texts:
-      title-mailto-link-generator: مولد رابط Mailto
-      label-to: 'ل:'
-      placeholder-recipient-example-com: المستلم{'@'}example.com
-      label-cc: 'نسخة:'
-      placeholder-cc-example-com: cc{'@'}example.com
-      label-bcc: 'نسخة مخفية:'
-      placeholder-bcc-example-com: bcc{'@'}example.com
-      label-subject: 'موضوع:'
-      placeholder-email-subject: موضوع البريد الإلكتروني
-      label-body: 'جسم:'
-      placeholder-email-body: نص البريد الإلكتروني
-      title-generated-link: الرابط المُولّد
-      tag-open-mail-client: عميل البريد المفتوح
   markdown-table-prettifier:
     title: مُحسِّن جدول Markdown
     description: جداول تخفيضات التجميل
@@ -6662,61 +5052,6 @@ tools:
       tag-the-chance-that-the-raid-system-will-experience-data-loss-over-a-given-time-period-e-g-5-years-calculated-using-mttdl-and-exponential-failure-models: >-
         احتمالية فقدان بيانات نظام RAID خلال فترة زمنية محددة (مثلاً، خمس
         سنوات). حُسبت باستخدام نموذجي MTTDL والفشل الأسّي.
-  pack-files-for-ai:
-    title: حزم الملفات للذكاء الاصطناعي
-    description: >-
-      قم بتجميع دليل ملفات مصدر التعليمات البرمجية في نموذج واحد قابل للتحليل
-      بواسطة الذكاء الاصطناعي (مثل repomix)
-    texts:
-      title-repomix-like-ai-pack-generator: مولد حزمة الذكاء الاصطناعي مثل Repomix
-      label-directory-structure: 'هيكل الدليل:'
-      label-include-files-regexp: 'تضمين الملفات (RegExp):'
-      placeholder-include-pattern-regexp: تضمين النمط (RegExp)
-      label-exclude-files-regexp: 'استبعاد الملفات (RegExp):'
-      placeholder-exclude-pattern-regexp: استبعاد النمط (RegExp)
-      title-options: خيارات
-      label-output-format: 'تنسيق الإخراج:'
-      label-xml: إكس إم إل
-      label-markdown: تخفيض السعر
-      label-output-preview: 'معاينة الإخراج:'
-      tag-this-section-contains-a-summary-of-this-file: يحتوي هذا القسم على ملخص لهذا الملف.
-      tag-click-or-drag-code-source-files-or-folder-to-this-area-to-add-to-package: >-
-        انقر أو اسحب ملفات مصدر التعليمات البرمجية أو المجلد إلى هذه المنطقة
-        لإضافتها إلى الحزمة
-      tag-show-uploaded-files: إظهار الملفات التي تم تحميلها
-      tag-include-file-summary: تضمين ملخص الملف
-      tag-include-directory-structure: تضمين هيكل الدليل
-      tag-show-line-numbers: إظهار أرقام الأسطر
-      tag-remove-empty-lines: إزالة الأسطر الفارغة
-      tag-remove-comments: إزالة التعليقات
-  resistor-calculator:
-    title: حاسبة المقاومة
-    description: حساب قيم المقاومة من/إلى ألوان النطاق
-    texts:
-      label-4-band: 4 نطاقات
-      label-5-band: 5 نطاقات
-      label-6-band: 6 نطاقات
-      label-1: ±1%
-      label-2: ±2%
-      label-5: ±5%
-      label-10: ±10%
-      title-resistor-converter: محول المقاومة
-      label-band-count: عدد الفرق
-      placeholder-e-g-red-violet-brown-gold: مثل الأحمر، البنفسجي، البني، الذهبي
-      title-standard-notation: التدوين القياسي
-      placeholder-e-g-2k7ω-5-or-2k7-5: على سبيل المثال 2k7Ω ±5% أو 2k7 5%
-      title-resistor-bands: أشرطة المقاومة
-      placeholder-e-g-2700: على سبيل المثال 2700
-      label-tolerance: تسامح
-      title-numeric-value: القيمة العددية
-      tag-convert: يتحول
-      tag-axial: محوري
-      tag-radial: شعاعي
-    text:
-      bands-notation: الفرق الموسيقية ← التدوين الموسيقي
-      notation-bands: الترميز → الأشرطة
-      number-notation: الرقم ← الترميز
-      notation-number: الترميز ← الرقم
   sed-command-generator:
     title: مولد أوامر Sed
     description: إنشاء أوامر unix sed
@@ -6747,49 +5082,6 @@ tools:
       tag-in-place-editing-i: التحرير في المكان (-i)
       tag-extended-regex-e: التعبيرات العادية الممتدة (-E)
       tag-suppress-automatic-printing-n: إلغاء الطباعة التلقائية (-n)
-  sed-memo:
-    title: ورقة الغش Sed
-    description: ورقة غش لأوامر sed unix
-  social-link-sharer:
-    title: مشاركة الروابط الاجتماعية
-    description: إنشاء رابط مشاركة href للشبكات الاجتماعية الشائعة
-    texts:
-      label-facebook: فيسبوك
-      label-twitter: تغريد
-      label-linkedin: لينكد إن
-      label-reddit: ريديت
-      label-whatsapp: واتساب
-      label-telegram: برقية
-      label-email: بريد إلكتروني
-      title-share-link-generator: 🔗 مولد رابط المشاركة
-      label-page-url: عنوان URL للصفحة
-      placeholder-https-example-com: https://example.com
-      label-page-title: عنوان الصفحة
-      placeholder-amazing-page-title: عنوان الصفحة مذهل
-      label-page-description: وصف الصفحة
-      placeholder-brief-description-of-the-page: وصف موجز للصفحة
-      label-platform: منصة
-      placeholder-choose-a-platform: اختر منصة
-      label-generated-share-link: رابط المشاركة المُولّد
-      tag-copy-all-links: 📋 نسخ جميع الروابط
-      tag-all-platforms: 🔗 جميع المنصات
-  sql-parameters:
-    title: مولد معلمات SQL
-    description: إعداد عبارة SQL من استعلام SQL ذو معلمات معينة ومعلمات
-    texts:
-      title-sql-generator: مولد SQL
-      label-parameterized-sql-statement: 'عبارة SQL ذات المعلمات:'
-      placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
-        على سبيل المثال SELECT * FROM users WHERE name = :name AND age &gt; ?
-        AND type = {'@'}type
-      title-parameters: حدود
-      placeholder-name-e-g-name-or-type: الاسم (على سبيل المثال الاسم أو النوع)
-      placeholder-value-e-g-alice-or-42-or-1-3: القيمة (على سبيل المثال أليس أو 42 أو 1.3)
-      label-generated-sql: 'تم إنشاء SQL:'
-      tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix: >-
-        بالنسبة للمعلمات الموضعية، اترك الاسم فارغًا. بالنسبة للمعلمات المسماة،
-        أدخل الاسم بدون بادئة ? أو &#39;{'@'}&#39;.
-      tag-generate-sql: إنشاء SQL
   toml-linter:
     title: تومل لينتر
     description: الوبر والتحقق من محتوى TOML
@@ -6798,110 +5090,6 @@ tools:
       title-linting-error: خطأ في التدقيق
       title-valid-toml: TOML صالح
       tag-no-errors-found-your-toml-is-valid: لم يتم العثور على أي أخطاء. TOML الخاص بك صحيح!
-  translator:
-    title: مترجم النصوص
-    description: ترجمة النص من لغة إلى أخرى (باستخدام opus-mt)
-    texts:
-      label-afrikaans: الأفريقي
-      label-amharic: الأمهرية
-      label-arabic: عربي
-      label-azerbaijani: أذربيجاني
-      label-basque: الباسكية
-      label-belarusian: البيلاروسية
-      label-bengali: البنغالية
-      label-bulgarian: البلغارية
-      label-catalan: الكاتالونية
-      label-chinese: الصينية
-      label-croatian: الكرواتية
-      label-czech: التشيكية
-      label-danish: دانماركي
-      label-dutch: هولندي
-      label-english: إنجليزي
-      label-estonian: الإستونية
-      label-finnish: الفنلندية
-      label-french: فرنسي
-      label-galician: الجاليكية
-      label-georgian: جورجي
-      label-german: الألمانية
-      label-greek: اليونانية
-      label-hebrew: العبرية
-      label-hindi: لا
-      label-hungarian: المجرية
-      label-icelandic: الأيسلندية
-      label-indonesian: الإندونيسية
-      label-irish: الأيرلندية
-      label-italian: إيطالي
-      label-japanese: اليابانية
-      label-kazakh: الكازاخستانية
-      label-korean: كوري
-      label-latvian: اللاتفية
-      label-lithuanian: الليتوانية
-      label-macedonian: المقدونية
-      label-malay: الملايو
-      label-norwegian: النرويجية
-      label-persian: الفارسية
-      label-polish: بولندي
-      label-portuguese: البرتغالية
-      label-romanian: روماني
-      label-russian: الروسية
-      label-serbian: الصربية
-      label-slovak: السلوفاكية
-      label-slovenian: السلوفينية
-      label-spanish: الأسبانية
-      label-swahili: السواحيلية
-      label-swedish: السويدية
-      label-tamil: التاميلية
-      label-telugu: التيلجو
-      label-thai: التايلاندية
-      label-turkish: التركية
-      label-ukrainian: الأوكرانية
-      label-urdu: الأردية
-      label-vietnamese: الفيتنامية
-      label-welsh: الويلزية
-      title-text-translator: مترجم النصوص
-      placeholder-enter-text-to-translate: أدخل النص للترجمة...
-      label-from: 'من:'
-      placeholder-from: من
-      label-to: 'ل:'
-      placeholder-to: ل
-      placeholder-translation-will-appear-here: ستظهر الترجمة هنا...
-      tag-translate: يترجم
-    externalAccess: >-
-      تقوم هذه الأداة بتنزيل نماذج الترجمة (Xenova/opus-mt-[source]-[target])
-      على https://huggingface.co/
-  unicode-to-gsm7:
-    title: Unicode إلى GSM-7
-    description: تشفير نص Unicode إلى ترميز SMS GSM-7 وعرض معلومات إرسال SMS ذات الصلة
-    texts:
-      input-label-your-text-to-encode-to-gsm-7: النص الخاص بك للترميز إلى GSM-7
-      input-placeholder-put-your-text-here: ضع نصك هنا...
-      output-label-gsm-7-encoded-version: 'النسخة المشفرة GSM-7:'
-      title-sms-info: معلومات الرسائل القصيرة
-      label-encoding: 'الترميز:'
-      label-message-size: 'حجم الرسالة:'
-      label-total-size: 'الحجم الإجمالي:'
-      label-segments-count: 'عدد المقاطع:'
-      label-non-gsm-7-characters: 'الأحرف غير GSM-7:'
-  which-day:
-    title: أي يوم؟
-    description: >-
-      بالنظر إلى اليوم والشهر ونطاق السنوات، قم بإدراج جميع أيام الأسبوع التي
-      يكون فيها التاريخ المحدد
-    texts:
-      label-day-in-month: 'يوم في الشهر:'
-      label-month: 'شهر:'
-      label-start-year: سنة البدء
-      label-end-year: نهاية العام
-    text:
-      sunday: الأحد
-      monday: الاثنين
-      tuesday: يوم الثلاثاء
-      wednesday: الأربعاء
-      thursday: يوم الخميس
-      friday: جمعة
-      saturday: السبت
-      year: سنة
-      weekday: أيام الأسبوع
   wireguard-config-generator:
     title: مولد تكوين Wireguard
     description: إنشاء ملفات تكوين Wireguard Server و Clients
@@ -7037,20 +5225,6 @@ tools:
       tag-estimated-slow-offline-crack-time-1e4-s: 'تقدير وقت التصدع البطيء غير المتصل بالإنترنت (1e4/s):'
       tag-estimated-online-throttling-crack-time-10-s: 'الوقت المقدر لخنق الإنترنت (10/ثانية):'
       tag-estimated-online-no-throttling-crack-time-10-s: 'تقدير وقت التشقق عبر الإنترنت بدون خنق (10/ثانية):'
-  credit-card-checker:
-    title: مدقق بطاقات الائتمان
-    description: التحقق من صحة رقم بطاقة الائتمان
-    texts:
-      label-credit-card-number: 'رقم البطاقة الائتمانية:'
-      placeholder-e-g-4111-1111-1111-1111: على سبيل المثال 4111 1111 1111 1111
-      title-credit-card-number-info: معلومات رقم بطاقة الائتمان
-      label-formatted: 'مُنسَّق:'
-      label-pan-truncated: 'تم قطع PAN:'
-      label-scheme: 'مخطط:'
-      label-major-industry-identifier: 'معرف الصناعة الرئيسي:'
-      label-issuer-identifier-number: 'رقم معرف المُصدر:'
-      label-cvv-length: 'طول CVV:'
-      tag-invlid-credit-card-number: رقم بطاقة الائتمان غير صالح
   database-connection-string-builder:
     title: منشئ سلسلة اتصال قاعدة البيانات
     description: إنشاء سلسلة اتصال لقاعدة بيانات مشتركة
@@ -7104,23 +5278,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: يجب أن تكون القدرة بالمللي واط أكبر من 0
-  diceware-generator:
-    title: مولد كلمة المرور Diceware
-    description: إنشاء كلمة مرور عشوائية باستخدام طريقة Diceware
-    texts:
-      label-english: إنجليزي
-      label-english-eff: 'اللغة الإنجليزية: EFF'
-      label-spanish: الأسبانية
-      label-japanese: اليابانية
-      label-swedish: السويدية
-      text-diceward-passwords-copied-to-clipboard: تم نسخ كلمات المرور الخاصة بـ Diceward إلى الحافظة!
-      label-number-of-diceware-passwords-to-generate: 'عدد كلمات مرور Diceware التي سيتم إنشاؤها:'
-      label-languages: 'اللغات:'
-      label-generated-passwords: 'كلمات المرور المولدة:'
-      placeholder-diceware-passwords: كلمات مرور Diceware...
-      tag-copy: ينسخ
-      tag-refresh: ينعش
-      label-russian: الروسية
   gtin-validator:
     title: مُتحقق GTIN
     description: >-
@@ -7145,117 +5302,7 @@ tools:
     externalAccess: >-
       تفتح هذه الأداة علامة تبويب جديدة تحتوي على اسم النطاق المراد التحقق منه
       على الرابط التالي: https://www.iana.org/whois
-  keyboard-layout-converter:
-    title: محول تخطيط لوحة المفاتيح
-    description: تحويل تسلسل المفاتيح من تخطيط لوحة مفاتيح إلى آخر
-    texts:
-      label-arabic-ar-arabic-keyboard: العربية (ar) – لوحة المفاتيح العربية
-      label-belarusian-by-cyrillic-qwerty: البيلاروسية (بواسطة) – السيريلية QWERTY
-      label-colemak-colemak-colemak-layout: Colemak (colemak) – Colemak Layout
-      label-czech-cs-qwertz: التشيكية (cs) – QWERTZ
-      label-dvorak-dvorak-dvorak-layout: Dvorak (dvorak) – Dvorak Layout
-      label-english-en-qwerty: English (en) – QWERTY
-      label-french-fr-azerty: الفرنسية (fr) – AZERTY
-      label-german-de-qwertz: الألمانية (de) – QWERTZ
-      label-greek-gr-greek-keyboard: اليونانية (gr) – لوحة المفاتيح اليونانية
-      label-hebrew-he-hebrew-keyboard: العبرية (هو) – لوحة المفاتيح العبرية
-      label-italian-it-qwerty: الإيطالية (it) – QWERTY
-      label-kazakh-kk-cyrillic-qwerty: Kazakh (kk) – Cyrillic QWERTY
-      label-korean-kr-hangul-keyboard: الكورية (كر) - لوحة المفاتيح الهانغول
-      label-persian-fa-persian-keyboard: الفارسية (fa) – لوحة المفاتيح الفارسية
-      label-russian-ru-cyrillic-jcuken: الروسية (ru) – السيريلية JCUKEN
-      label-spanish-es-qwerty-spanish-iso: الإسبانية (es) – QWERTY (ISO الإسبانية)
-      label-swedish-sv-qwerty-nordic: السويدية (sv) – QWERTY (الشمالية)
-      label-turkish-tr-turkish-qwerty-q: التركية (tr) – التركية QWERTY (Q)
-      label-ukrainian-uk-cyrillic-jcuken: الأوكرانية (المملكة المتحدة) – السيريلية JCUKEN
-      title-keyboard-layout-converter: محول تخطيط لوحة المفاتيح
-      placeholder-source-layout: تخطيط المصدر
-      placeholder-target-layout: تخطيط الهدف
-      placeholder-type-here: اكتب هنا…
-      label-input-value: 'قيمة الإدخال:'
-      title-converted-to-target-keyboard-layout: تم تحويله إلى تخطيط لوحة المفاتيح المستهدفة
-      placeholder-converted-output: الناتج المحول
-  niceware-bytes-to-passphrase:
-    title: بايتات Niceware إلى عبارة مرور
-    description: تحويل مجموعة البايتات إلى عبارة مرور والعكس
-    texts:
-      title-hex-array-to-niceware-passphrase: مصفوفة سداسية عشرية إلى عبارة مرور Niceware
-      placeholder-put-your-hex-array-here: ضع مصفوفة السداسية الخاصة بك هنا...
-      label-hex-array-to-encode: 'مصفوفة سداسية للترميز:'
-      label-converted-niceware-passphrase: 'عبارة المرور المحولة لـ Niceware:'
-      title-niceware-passphrase-to-hex-array: عبارة مرور Niceware إلى مصفوفة سداسية عشرية
-      label-uppercase: أحرف كبيرة
-      label-group-by: تجميع حسب
-      label-split-as-row-by: تقسيم حسب الصف
-      placeholder-put-your-niceware-passphrase-here: ضع عبارة المرور الخاصة ببرنامج Niceware هنا...
-      label-niceware-passphrase-to-decode: 'عبارة مرور Niceware لفك التشفير:'
-      label-converted-to-hex-array: 'تم تحويله إلى مصفوفة سداسية عشرية:'
-      tag-digit-0-no-grouping: (الرقم 0 = لا يوجد تجميع)
-      tag-digit-0-no-row: (الرقم 0 = لا يوجد صف)
-  toon-to-json:
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون TOON غير صالح
-      output-label-json-version: 'إصدار JSON لمحتوى TOON الخاص بك:'
-      input-placeholder-paste-your-raw-toon-here: قم بلصق محتوى TOON الخام الخاص بك هنا...
-      input-label-your-raw-toon: 'محتوى TOON الخام الخاص بك:'
-    title: تحويل TOON إلى JSON
-    description: تحويل تمثيل TOON إلى كائن JSON لاستخدام LLM
-  json-to-toon:
-    texts:
-      message-provided-json-is-not-valid: بشرط أن يكون JSON غير صالح.
-      input-placeholder-paste-your-raw-json-here: قم بلصق ملف JSON الخام الخاص بك هنا...
-      input-label-your-raw-json: 'ملف JSON الخام الخاص بك:'
-      output-label-toon-version-of-your-json: 'إصدار TOON من JSON الخاص بك:'
-    title: JSON إلى TOON
-    description: تحويل كائن JSON إلى تمثيل TOON لاستخدام LLM/GPT
   external-link-goto: 'لفتح هذه الأداة، اتبع هذا الرابط:'
-  argon2-hash:
-    title: هاشر Argon2
-    description: حساب تجزئات Argon2 باستخدام المعلمات
-    texts:
-      label-argon2id: Argon2id
-      label-argon2i: أرجون 2اي
-      label-argon2d: أرجون 2د
-      label-hex: عرافة
-      label-encoded: مُرمَّز
-      label-binary: ثنائي
-      label-algorithm: 'الخوارزمية:'
-      label-password: 'كلمة المرور:'
-      placeholder-enter-password: أدخل كلمة المرور
-      label-salt-hex: 'الملح (سداسي):'
-      placeholder-optional-hex-salt: ملح سداسي اختياري
-      label-iterations: 'التكرارات:'
-      label-memory-kib: 'الذاكرة (كيلوبايت):'
-      label-parallelism: 'التوازي:'
-      label-hash-length: 'طول التجزئة:'
-      label-output-type: 'نوع الإخراج:'
-      title-argon2-hash: هاش Argon2
-      tag-generate: يولد
-  binary-calculator:
-    title: حاسبة ثنائية
-    description: حساب العمليات الثنائية (AND، OR، XOR، NOT، التحولات) بين رقمين
-    texts:
-      label-decimal: عشري
-      label-hexadecimal: 'سداسي عشري:'
-      label-octal: 'ثماني:'
-      label-binary: 'ثنائي:'
-      label-a-and-b: أ و ب
-      label-a-or-b: أ أو ب
-      label-a-xor-b: أ XOR ب
-      label-not-a: ليس أ
-      label-a-b-left-shift: أ << ب (تحويل إلى اليسار)
-      label-a-b-right-shift: أ >> ب (تحويل إلى اليمين)
-      message-number-is-invalid: الرقم غير صالح
-      label-a: أ=
-      placeholder-enter-a: أدخل أ
-      label-b: ب=
-      placeholder-enter-b: أدخل ب
-      label-operation: 'عملية:'
-      placeholder-select-operation: حدد العملية
-      title-result: نتيجة
-      label-decimal-signed: 'عشري (توقيع):'
-      label-decimal-unigned: 'عدد عشري (غير محاذي):'
-      title-bitmask: قناع البت
   chmod-memo:
     title: ورقة غش لأمر chmod
     description: أوراق الغش لتغييرات أذونات Linux
@@ -7272,24 +5319,6 @@ tools:
       tag-radial: شعاعي
       tag-remove: يزيل
       tag-add-color-stop: إضافة توقف اللون
-  css-units-converter:
-    title: محول وحدات CSS
-    description: تحويل القيم من وحدات CSS الشائعة (em، rem، px، vw، vh، %)
-    texts:
-      label-pixels-px: بكسل (بكسل)
-      label-ems-em: إمس (إم)
-      label-rems-rem: ريمس (ريم)
-      label-percent: النسبة المئوية (%)
-      label-viewport-width-vw: عرض منفذ العرض (vw)
-      label-viewport-height-vh: ارتفاع منفذ العرض (vh)
-      label-value-to-convert: 'القيمة المراد تحويلها:'
-      label-from-unit: 'من الوحدة:'
-      label-to-unit: 'إلى الوحدة:'
-      label-base-font-size-px: حجم الخط الأساسي (بكسل)
-      label-viewport-width-px: عرض المنفذ (بكسل)
-      label-viewport-height-px: ارتفاع منفذ العرض (بكسل)
-      title-conversion: تحويل
-      label-converted-value: 'القيمة المحولة:'
   docker-compose-to-env-file:
     title: Docker Compose إلى ملف .env
     description: استخراج ملف .env من ملف Docker Compose الحالي
@@ -7297,68 +5326,6 @@ tools:
       label-docker-compose-file: 'ملف Docker Compose:'
       placeholder-paste-your-docker-compose-yaml-here: قم بلصق ملف YAML الخاص بـ docker-compose هنا...
       title-extract-env: استخراج .env
-  emv-tlv-decoder:
-    title: فك تشفير EMV TLV
-    description: >-
-      يقوم بفك تشفير بيانات EMV TLV (طول العلامة والقيمة) وعلاماتها الفردية ذات
-      المعنى الموسع (مثل TVR (العلامة 95)، والقدرات الطرفية (العلامة 9F33)، وما
-      إلى ذلك).
-    texts:
-      tag-: —
-      tag-tag: العلامة
-      tag-length: طول
-      tag-value: قيمة
-      tag-description: وصف
-      tag-bit-level-interpretation: تفسير مستوى البت
-      label-tlv-hex-input: مدخل TLV سداسي
-      placeholder-paste-emv-tlv-hex-string-e-g-6f1a8407a0000000031010a50f500b5649534120435245444954: >-
-        الصق سلسلة سداسية EMV TLV (على سبيل المثال
-        6F1A8407A0000000031010A50F500B5649534120435245444954)
-      label-kernel-type: 'نوع النواة:'
-      title-decoded-emv-tags: فك تشفير علامات EMV
-      tag-parse-tlv: تحليل TLV
-  eth-transaction-decoder:
-    title: فك تشفير معاملات ETH
-    description: فك تشفير معاملات الإيثريوم مع واجهة برمجة التطبيقات للعقود الذكية
-    texts:
-      label-smart-contract-abi: 'واجهة برمجة التطبيقات للعقود الذكية:'
-      placeholder-paste-abi-json-here: الصق ABI JSON هنا
-      label-raw-transaction-0x-or-json-transaction: 'المعاملة الخام (0x...) أو معاملة JSON:'
-      title-decoded-transaction: معاملة مفككة
-      label-from: من
-      label-to: ل
-      label-value: قيمة
-      label-gas: الغاز
-      label-gas-price: سعر الغاز
-      label-nonce: رقم نونس
-      label-method: طريقة
-      label-signature: إمضاء
-      label-arguments: الحجج
-      title-structured-output-json: إخراج JSON منظم
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: >-
-        {'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quot;{'}'}
-        or raw 0x....
-    service:
-      texts:
-        transaction-data-must-start-with-0x: يجب أن تبدأ بيانات المعاملة بـ 0x
-  file-splitter:
-    title: مقسم الملفات
-    description: تقسيم ملف JSON أو XML أو النص إما حسب مجموعة العقد أو حسب مجموعة الأسطر
-    texts:
-      placeholder-strategy-value: قيمة الاستراتيجية...
-      title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف TXT أو JSON أو XML هنا، أو انقر لتحديد ملف
-      tag-split-by-lines: تقسيم حسب الخطوط
-      tag-split-by-nodes: تقسيم حسب العقد
-      tag-max-chunk-size-kb: 'الحد الأقصى لحجم القطعة (كيلوبايت):'
-      tag-fixed-count: 'عدد ثابت:'
-      tag-chunk-count: 'عدد القطع:'
-      tag-preview-chunks: معاينة القطع؟
-      tag-process-chunks: قطع العملية
-      tag-download-all: تنزيل الكل
-      tag-download: تحميل
-    service:
-      texts:
-        unsupported-format-or-invalid-content: تنسيق غير مدعوم أو محتوى غير صالح
   gitignore-generator:
     title: مولد تجاهل Git
     description: إنشاء .gitignore لمجموعة من القوالب الشائعة
@@ -7369,23 +5336,6 @@ tools:
     externalAccess: >-
       تقوم هذه الأداة بتنزيل ملف .gitignore من
       https://github.com/github/gitignore باستخدام واجهة برمجة تطبيقات GitHub.
-  i-and-l-checker:
-    title: أنا و ل تشيكر
-    description: التحقق من كلمة المرور أو النص من خلال تمييز 1، l، I، 0، O
-    texts:
-      label-text-to-check: 'النص للتحقق:'
-      placeholder-paste-your-text-here: ألصق النص الخاص بك هنا...
-      title-legend: أسطورة
-      tag-i: أنا
-      tag-uppercase-letter-i: '- الحرف الكبير i'
-      tag-l: ل
-      tag-lowercase-letter-l: '- الحرف الصغير L'
-      tag-1: '1'
-      tag-number-1: '- رقم 1'
-      tag-0: '0'
-      tag-number-0: '- رقم 0'
-      tag-o: ال
-      tag-uppercase-letter-o: '- الحرف الكبير O'
   ipv4-subnets-list:
     title: قائمة الشبكات الفرعية IPv4
     description: قم بإدراج جميع الشبكات الفرعية الممكنة لـ CIDR معين
@@ -7397,59 +5347,6 @@ tools:
       tag-first-ip: عنوان IP الأول
       tag-last-ip: آخر عنوان IP
       tag-broadcast: إذاعة
-  json-to-msgpack:
-    title: JSON إلى MessagePack
-    description: تحويل JSON إلى MessagePack
-    texts:
-      message-json-is-invalid: JSON غير صالح
-      label-output-filename: 'اسم ملف الإخراج:'
-      placeholder-enter-output-filename: أدخل اسم ملف الإخراج
-      label-json-to-convert: 'JSON للتحويل:'
-      placeholder-enter-json-to-convert: أدخل JSON للتحويل...
-      title-msgpack-binary: 'MsgPack الثنائي:'
-      tag-convert: يتحول
-      tag-download-msgpack-file: تنزيل ملف MsgPack
-  markdown-lorem-ipsum:
-    title: Markdown Lorem Ipsum
-    description: توليد لوريم إيبسوم في تخفيض السعر
-    texts:
-      label-atx: 'ATX (#، ##، ###)'
-      label-setext: Settext (====, ----)
-      label-unordered: غير مرتبة (-، *، +)
-      label-ordered-1-2-3: مرتبة (1.، 2.، 3.)
-      label-language: 'لغة:'
-      label-blocks: 'الكتل:'
-      label-sentences-per-paragraph: 'الجمل لكل فقرة:'
-      title-styles: الأنماط
-      label-block-types: 'أنواع الكتل:'
-      label-inline-styles: الأنماط المضمنة
-      label-header-style: 'نمط الرأس:'
-      label-list-style: 'نمط القائمة:'
-      title-block-frequencies: ترددات الكتلة
-      label-headers: 'العناوين:'
-      label-lists: 'القوائم:'
-      label-code: 'شفرة:'
-      label-quotes: 'يقتبس:'
-      title-generated-markdown: تم إنشاء Markdown
-      tag-headers: العناوين
-      tag-lists: القوائم
-      tag-code: شفرة
-      tag-quotes: يقتبس
-      tag-emphasis: توكيد
-      tag-strong: قوي
-      tag-links: الروابط
-      tag-inline-code: الكود المضمن
-      tag-generate: يولد
-      tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: الطباعة (على سبيل المثال، استخدام طابعة PDF للحصول على ملف PDF)
-  msgpack-to-json:
-    title: حزمة الرسائل إلى JSON
-    description: تحويل ملف MessagePack إلى JSON
-    texts:
-      title-input-message-pack-file-or-content: ملف أو محتوى حزمة رسائل الإدخال
-      label-file: ملف
-      label-hex-content: 'المحتوى السداسي:'
-      title-drag-and-drop-msgpack-file-here-or-click-to-select-a-file: اسحب وأفلِت ملف MsgPack هنا، أو انقر لتحديد ملف
-      title-json-content: محتوى JSON
   pdf-compressor:
     title: ضاغط PDF
     description: تحسين وضغط ملفات PDF باستخدام Ghostscript
@@ -7491,26 +5388,6 @@ tools:
       tag-connect: يتصل
       tag-disconnect: قطع الاتصال
       tag-send: يرسل
-  shamirs-secret-sharing:
-    title: مشاركة أسرار شامير
-    description: السماح بمشاركة وإعادة تكوين سر باستخدام Shamir\
-    texts:
-      label-text: نص
-      label-hexadecimal: سداسي عشري
-      label-base64: قاعدة 64
-      label-secret-mode: 'الوضع السري:'
-      title-share-a-secret-split: مشاركة سر (تقسيم)
-      label-secret: 'سر:'
-      placeholder-enter-secret-text: أدخل النص السري
-      label-threshold-minimum-shares-to-recover: 'الحد الأدنى (الحد الأدنى للأسهم المراد استردادها):'
-      label-number-of-shares: 'عدد الأسهم:'
-      title-generated-shares: الأسهم المُولّدة
-      title-recombine-a-secret: إعادة تجميع سر
-      label-your-shares: 'أسهمك:'
-      placeholder-paste-your-shares-here: ألصق أسهمك هنا...
-      title-recombined-secret: سر مُعاد تجميعه
-      tag-split-secret: سر الانقسام
-      tag-recombine: إعادة التجميع
   short-urls-expander:
     title: مُوسِّع عناوين URL القصيرة
     description: توسيع عناوين URL القصيرة لاستهداف عناوين URL الكاملة
@@ -7646,55 +5523,12 @@ tools:
       تقوم هذه الأداة بتنزيل ملف .gitattributes من
       https://github.com/gitattributes/gitattributes باستخدام واجهة برمجة
       تطبيقات GitHub.
-  html-to-xhtml:
-    title: تحويل HTML إلى XHTML
-    description: تحويل HTML إلى XHTML صارم (قابل للتحليل، علامات إغلاق ذاتي...)
-    texts:
-      placeholder-your-html-content: محتوى HTML الخاص بك...
-      label-your-html-to-convert-to-xhtml: 'كود HTML الخاص بك لتحويله إلى XHTML:'
-      label-add-xhtml-xmlns: 'أضف XHTML xmlns:'
-      label-indentation: 'المسافة البادئة:'
-      title-output-xhtml: 'مخرجات XHTML:'
-  javascript-obfuscator:
-    title: أداة إخفاء جافا سكريبت
-    description: أداة لإخفاء كود جافا سكريبت باستخدام ترميز base64 أو rot13
-    texts:
-      label-base-64: الأساس 64
-      label-rot-13: ROT 13
-      label-obfuscator-io: Obfuscator.io
-      label-your-javascript-code-to-obfuscate: 'كود جافا سكريبت الخاص بك لإخفاء البيانات:'
-      label-obfuscation-method: 'أسلوب التمويه:'
-      title-obfuscted-js-code: كود جافا سكريبت مُشفر
-      placeholder-enter-your-javascript-code-here: أدخل كود جافا سكريبت الخاص بك هنا
-  online-wiktionary:
-    title: قاموس إلكتروني
-    description: ابحث عن الكلمات في ويكشنري
-    texts:
-      label-english: إنجليزي
-      label-french: فرنسي
-      label-german: الألمانية
-      label-spanish: الأسبانية
-      label-italian: إيطالي
-      label-russian: الروسية
-      label-chinese: الصينية
-      label-japanese: اليابانية
-      label-arabic: عربي
-      placeholder-enter-a-word: أدخل كلمة…
-      placeholder-select-a-language: اختر لغة
-      tag-search-on-wiktionary: ابحث في ويكاموس
-      tag-enter-a-word-and-select-a-language-to-load-wiktionary: أدخل كلمة واختر لغة لتحميل قاموس ويكشنري
-    externalAccess: >-
-      تقوم هذه الأداة بالبحث عن تعريفات الكلمات في https://www.wiktionary.org/
-      (حسب اللغة) في إطار iframe.
   ptr-dns-generator:
     title: مولد نظام أسماء النطاقات PTR
     description: إنشاء سجلات PTR لنظام أسماء النطاقات (DNS)
     texts:
       label-ip-address-ipv4-or-ipv6: 'عنوان IP (IPv4 أو IPv6):'
       placeholder-e-g-192-168-1-10-or-2001-db8-1: 'مثال: 192.168.1.10 أو 2001:db8::1'
-  screen-memo:
-    title: دليل أوامر الشاشة
-    description: مذكرة أوامر سكرين لينكس
   svg-previewer:
     title: معاينة ملفات SVG
     description: معاينة ملفات SVG
@@ -7708,33 +5542,6 @@ tools:
   tmux-memo:
     title: دليل أوامر Tmux
     description: مذكرة أوامر Tmux في نظام لينكس
-  trigo-viewer:
-    title: مُصوِّر المنحنيات المثلثية/المعادلات
-    description: تخيل المعادلات المثلثية أو المعادلات التي تعتمد على x
-    texts:
-      text-degrees: الدرجات (°)
-      text-value: قيمة
-      placeholder-enter-equation-in-terms-of-x-e-g-sin-x-cos-2-x: أدخل المعادلة بدلالة x (على سبيل المثال sin(x) + cos(2*x))
-      label-equation-in-term-of-x: 'المعادلة بدلالة x:'
-      label-domain: 'اِختِصاص:'
-      tag-reset-zoom: إعادة ضبط التكبير
-  zellij-memo:
-    title: دليل أوامر Zellij
-    description: مذكرة أوامر لينكس Zellij
-  dead-pixel:
-    texts:
-      title-dead-pixel-iframe: إطار البكسل الميت
-      tag-: '`;'
-      tag-keyboard-shortcuts: 'اختصارات لوحة المفاتيح:'
-      tag-arrow-right-arrow-down-space: السهم لليمين، السهم للأسفل، مسافة
-      tag-next-color: 'اللون التالي:'
-      tag-arrow-left-arrow-up: سهم لليسار، سهم للأعلى
-      tag-previous-color: اللون السابق
-      tag-esc: خروج
-      tag-exit-dead-pixel-mode: الخروج من وضع البكسل الميت
-      tag-start-dead-pixel: ابدأ تشغيل Dead Pixel
-    title: مختبر البكسلات الميتة
-    description: أداة للتحقق مما إذا كانت إحدى وحدات البكسل على شاشتك معطلة أم لا.
   UnitsConverter:
     texts:
       exclude-si-prefixes: استبعاد البادئات الدولية
@@ -7845,24 +5652,6 @@ tools:
       tag-you-must-self-host-docker-image-download-service-see: 'يجب عليك استضافة خدمة تنزيل صور Docker بنفسك. انظر:'
       tag-docker-image-download-service-install: تثبيت خدمة تنزيل صور Docker
       tag-download-image: تنزيل الصورة
-  epub-to-markdown:
-    title: تحويل ملفات epub إلى Markdown
-    description: تحويل ملف EPUB إلى محتوى Markdown كامل
-    externalAccess: باطل
-    texts:
-      label-markdown: تخفيض السعر
-      label-plain-text: نص عادي
-      label-format: 'شكل:'
-      title-drop-an-epub-file-here-or-click-to-select-a-file: أسقط ملف EPUB هنا أو انقر لتحديد ملف
-      title-metadata: البيانات الوصفية
-      label-title: 'عنوان:'
-      label-creator: 'الخالق:'
-      label-language: 'لغة:'
-      label-publisher: 'الناشر:'
-      label-identifier: 'المعرّف:'
-      label-rights: 'حقوق:'
-      label-description: 'وصف:'
-      title-epub-content: محتوى إيبوب
   explainshell:
     title: شرح أوامر shell
     description: استخدم موقع explainshell.com (أو موقعًا مُستضافًا ذاتيًا) لشرح أمر shell
@@ -7895,61 +5684,6 @@ tools:
     title: دليل مختصر لتوصيل كابلات RJ45 Cat6
     description: دليل شامل لتوصيل كابلات RJ45 Cat6
     externalAccess: باطل
-  rsvp-reader:
-    title: قارئ تأكيد الحضور
-    description: >-
-      أداة عرض مرئي متسلسل سريع (RSVP) تتيح لك لصق النص، وعرض الكلمات واحدة تلو
-      الأخرى بقيمة قابلة للتكوين لعدد الكلمات في الدقيقة (WPM).
-    externalAccess: باطل
-    texts:
-      label-text-to-read: 'نص للقراءة:'
-      placeholder-paste-or-type-your-text-here: ألصق أو اكتب النص هنا...
-      title-drop-an-pdf-epub-or-txt-file-here-or-click-to-select-a-file: أسقط ملف PDF أو EPUB أو txt هنا أو انقر لتحديد ملف
-      label-word-per-minute: 'عدد الكلمات في الدقيقة:'
-      label-chunk-size: 'حجم القطعة:'
-      label-large-chunk-slowdown: تباطؤ كبير في نقل البيانات (%)
-      title-pauses: فترات التوقف (%)
-      label-sentence-end: نهاية الجملة
-      label-paragraph-end: فقرة
-      label-punctuation: علامات الترقيم
-      title-appearance: مظهر
-      label-font-size: 'حجم الخط:'
-      label-font-color: 'لون الخط:'
-      label-background: 'خلفية:'
-      tag-no-text-to-read-please-input-some-text-in-text-tab: لا يوجد نص للقراءة. يرجى إدخال نص في علامة تبويب النص.
-      tag-play-space: العب (المسافة)
-      tag-pause-space: توقف (مسافة)
-      tag-back: الرجوع (←)
-      tag-next: التالي (→)
-      tag-reset: إعادة ضبط
-      tag-or: '- أو -'
-      tag-control-playback-and-navigation-without-touching-the-mouse: تحكم في التشغيل والتنقل دون لمس الماوس.
-      tag-shortcut: اختصار
-      tag-action: فعل
-      tag-space: فضاء
-      tag-play-pause: تشغيل / إيقاف مؤقت
-      tag-right-arrow: (السهم الأيمن)
-      tag-skip-forward-one-chunk: انتقل إلى الجزء التالي
-      tag-left-arrow: (سهم يسار)
-      tag-skip-backward-one-chunk: انتقل إلى الجزء السابق
-      tag-up-arrow: (سهم لأعلى)
-      tag-increase-wpm: زيادة سرعة الكتابة
-      tag-down-arrow: (سهم لأسفل)
-      tag-decrease-wpm: تقليل عدد الكلمات في الدقيقة
-      tag-home: بيت
-      tag-jump-to-start: انتقل إلى البداية
-      tag-end: نهاية
-      tag-jump-to-end: انتقل إلى النهاية
-    text:
-      please-provide-some-text-first: يرجى تقديم بعض النصوص أولاً.
-      unsupported-file-type: نوع الملف غير مدعوم.
-      display: عرض
-      text: نص
-      settings: إعدادات
-      keyboard-shortcuts: اختصارات لوحة المفاتيح
-      ready: مستعد
-      words: كلمات
-      wpm: كلمة في الدقيقة
   speed-converter:
     title: محول السرعة
     description: تحويل القيم بين وحدات السرعة
@@ -8017,24 +5751,6 @@ tools:
     title: محول معدل التدفق الحجمي
     description: تحويل القيم بين وحدات معدل التدفق الحجمي
     externalAccess: باطل
-  tip-calculator:
-    title: حاسبة الإكراميات
-    description: احسب الإكرامية للفاتورة وقم بتقسيمها بين عدة أشخاص.
-    texts:
-      title-bill-details: تفاصيل الفاتورة
-      label-bill-amount: 'مبلغ الفاتورة:'
-      placeholder-total-bill: إجمالي الفاتورة
-      label-tip-percentage: 'نسبة الإكرامية:'
-      placeholder-tip: نصيحة ٪
-      label-number-of-person: 'عدد الأشخاص:'
-      placeholder-people: الناس
-      title-results: نتائج
-      label-tip-amount: 'مبلغ الإكرامية:'
-      label-total-bill: 'إجمالي الفاتورة:'
-      label-amount-per-person: 'المبلغ لكل شخص:'
-      title-quick-tip: نصيحة سريعة %
-      tag-const-billamount-ref: const billAmount = ref
-      tag-: '%'
   json-to-env:
     title: JSON إلى .env
     description: >-
@@ -8046,205 +5762,6 @@ tools:
       input-label-your-json: بيانات JSON الخاصة بك
       input-placeholder-paste-your-json-here: ألصق بيانات JSON الخاصة بك هنا...
       output-label-env-from-your-json: ملف .env من ملف JSON الخاص بك
-  calendar-converter:
-    service:
-      text:
-        sunday: الأحد
-        wednesday: الأربعاء
-        tuesday: يوم الثلاثاء
-        monday: الاثنين
-        thursday: يوم الخميس
-        friday: جمعة
-        saturday: السبت
-        invalid-year-length-hebrew_year_days-hebcal-0-days: 'طول السنة غير صالح: {0} يومًا.'
-        common-deficient-353-days: نقص شائع (353 يومًا)
-        common-regular-354-days: منتظم شائع (354 يومًا)
-        common-complete-355-days: مكتملة بشكل عام (355 يومًا)
-        embolismic-deficient-383-days: نقص في الانصمام (383 يومًا)
-        embolismic-regular-384-days: انصمام منتظم (384 يومًا)
-        embolismic-complete-385-days: اكتمال الانصمام (385 يومًا)
-        normal-year: سنة عادية
-        leap-year: سنة كبيسة
-    title: محول التقويم
-    description: >-
-      تحويل التواريخ والأوقات بين التنسيقات الميلادية، واليوليانية، والعبرية،
-      والإسلامية، والفارسية، والماياوية، والهندية، والفرنسية الجمهورية،
-      وISO-8601، وتوقيت يونكس، والتنسيقات التسلسلية لبرنامج إكسل.
-    externalAccess: باطل
-    texts:
-      label-january: يناير
-      label-february: فبراير
-      label-march: يمشي
-      label-april: أبريل
-      label-may: يمكن
-      label-june: يونيو
-      label-july: يوليو
-      label-august: أغسطس
-      label-september: سبتمبر
-      label-october: أكتوبر
-      label-november: نوفمبر
-      label-december: ديسمبر
-      label-nisan-נִיסָן: نيسان
-      label-iyyar-אִיָּר: إيار (إيار)
-      label-sivan-סִיוָן: سيفان
-      label-tammuz-תַּמּוּז: تموز
-      label-av-אָב: Av (Av)
-      label-elul-אֱלוּל: إيلول
-      label-tishri-תִּשְׁרֵי: تشري
-      label-heshvan-חֶשְׁוָן: هيشفان (هيشفان)
-      label-kislev-כִּסְלֵו: كيسليف
-      label-teveth-טֵבֵת: تيفيث
-      label-shevat-שְׁבָט: شيفات (שְׁבָט)
-      label-adar-adar-i-אֲדָר: أدار/أدار 1 (أدار)
-      label-veadar-adar-ii-אֲדָר-שֵׁנִי: فيدار/أدار الثاني (أدار الثاني)
-      label-muharram-مُحَرَّم: Muharram (مُحَرَّم)
-      label-safar-صَفَر: Safar (صَفَر)
-      label-rabiʿ-al-awwal-رَبيع-الأوّل: Rabiʿ al‑Awwal (رَبيع الأوّل)
-      label-rabiʿ-ath-thani-رَبيع-الثاني: Rabiʿ ath‑Thani (رَبيع الثاني)
-      label-jumada-al-ula-جُمادى-الأولى: Jumada al‑Ula (جُمادى الأولى)
-      label-jumada-ath-thania-جُمادى-الآخرة: Jumada ath‑Thania (جُمادى الآخرة)
-      label-rajab-رَجَب: Rajab (رَجَب)
-      label-shaʿban-شَعْبان: Shaʿban (شَعْبان)
-      label-ramadan-رَمَضان: Ramadan (رَمَضان)
-      label-shawwal-شَوّال: شوال
-      label-dhu-al-qaʿda-ذو-القَعْدة: Dhu al‑Qaʿda (ذو القَعْدة)
-      label-dhu-al-hijja-ذو-الحِجّة: Dhu al‑Hijja (ذو الحِجّة)
-      label-farvardin-فروردین: فارواردين (فارواردين)
-      label-ordibehesht-اردیبهشت: أورديبهشت (أورديبهشت)
-      label-khordad-خرداد: خرداد (خرداد)
-      label-tir-تیر: تير (تير)
-      label-mordad-مرداد: مورداد (مورداد)
-      label-shahrivar-شهریور: شهريوار (شهريوار)
-      label-mehr-مهر: مهر (مهر)
-      label-aban-آبان: أبان (نوفمبر)
-      label-azar-آذر: آزار (آزار)
-      label-dey-دی: دي (الـ)
-      label-bahman-بهمن: بهمن (بهمن)
-      label-esfand-اسفند: إسفاند (مارس)
-      label-caitra-चैत्र: كايترا (شايترا)
-      label-vaisakha-वैशाख: فايساخا (فايشاخ)
-      label-jyaistha-ज्येष्ठ: جيايشتا (كبير)
-      label-asadha-आषाढ़: أسادها
-      label-sravana-श्रावण: سرافانا
-      label-bhadra-भाद्रपद: بهادرا (بهادرابادا)
-      label-asvina-आश्विन: أشفينا (أشوين)
-      label-kartika-कार्तिक: كارتيكا
-      label-agrahayana-अग्रहायण: أغراهايانا (أغراهايانا)
-      label-pausa-पौष: يوقف
-      label-magha-माघ: ماغا
-      label-phalguna-फाल्गुन: فالغونا
-      label-vendémiaire: بائع متجول
-      label-brumaire: برومير
-      label-frimaire: فريمير
-      label-nivôse: نيفوز
-      label-pluviôse: بلوفيوز
-      label-ventôse: مكنسة كهربائية
-      label-germinal: الخلايا الجرثومية
-      label-floréal: فلوريال
-      label-prairial: البراري
-      label-messidor: مسيدور
-      label-thermidor: ثيرميدور
-      label-fructidor: فروكتيدور
-      label-sans-culottides: سان كولوتيد
-      label-i: أنا
-      label-ii: ٢
-      label-iii: '3'
-      label-primidi-1: بريميدي (1)
-      label-duodi-2: أعطِ (2)
-      label-tridi-3: ثلاثة (3)
-      label-quartidi-4: أرباع (4)
-      label-quintidi-5: كوينتيديوس (5)
-      label-sextidi-6: سيكستيدي (6)
-      label-septidi-7: سيبتيدي (7)
-      label-octidi-8: أوكتيدي (8)
-      label-nonidi-9: بالفعل (9)
-      label-décadi-10: ديكادي (10)
-      label-vertu-1: الفضيلة (1)
-      label-génie-2: عبقري (2)
-      label-travail-3: العمل (3)
-      label-opinion-4: الرأي (4)
-      label-récompenses-5: المكافآت (5)
-      label-révolution-6: الثورة (6)
-      tab-gregorian: غريغوريان
-      label-date: تاريخ
-      label-leap: 'خطوة:'
-      label-time: 'وقت:'
-      label-weekday: 'أيام الأسبوع:'
-      tab-julian-day: جوليان داي
-      label-julian-day: 'جوليان داي:'
-      tab-modified-julian: جوليان المعدل
-      label-modified-julian-day: 'جوليان داي المعدل:'
-      tab-julian-calendar: التقويم اليولياني
-      tab-gregorian-serial: المسلسل الغريغوري
-      label-gregorian-serial-day: 'اليوم التسلسلي الغريغوري:'
-      tab-hebrew: العبرية
-      tab-islamic: الإسلام
-      tab-persian: الفارسية
-      tab-persian-algorithmic: الخوارزمية الفارسية
-      tab-mayan: المايا
-      label-long-count: 'العد الطويل:'
-      label-haab: يأمل
-      label-tzolkin: تزولكين
-      tab-indian-civil: الهندسة المدنية الهندية
-      tab-french-republican: الجمهورية الفرنسية
-      label-day: 'يوم:'
-      label-month: 'شهر:'
-      label-décade: 'عقد:'
-      label-year: 'سنة:'
-      tab-iso-8601: ISO-8601
-      label-day-of-week: 'يوم الأسبوع:'
-      label-week: 'أسبوع:'
-      label-day-of-year: 'يوم السنة:'
-      tab-unix-time: وقت يونكس()
-      label-unix-time: 'وقت يونكس():'
-      tab-excel-1900-windows: إكسل 1900 (ويندوز)
-      label-excel-serial-day-1900: 'يوم التسلسل في إكسل (1900):'
-      tab-excel-1904-macintosh: إكسل 1904 (ماكنتوش)
-      label-excel-serial-day-1904: 'يوم التسلسل في إكسل (1904):'
-      tag-this-is-a-port-of-wonderful: هذا ميناء رائع
-      tag-fourmilab-ch-calendar-converter: محول التقويم من Fourmilab.ch
-      tag-by-john-walker: بقلم جون ووكر
-      tag-xa0-xa0: '&#xa0;.&#xa0;'
-      tag-update-other-calendars: قم بتحديث التقاويم الأخرى
-      tag-today: اليوم
-  bech32:
-    title: مشفر/مفكك شفرة Bech32
-    description: تشفير/فك تشفير/التحقق من صحة betch32(m)
-    externalAccess: باطل
-    texts:
-      label-bech32: Bech32
-      label-bech32m: Bech32m
-      tab-decode: فك الشفرة
-      label-bech32-m-string: 'سلسلة Bech32(m):'
-      placeholder-bech32-bech32m-string: وتر Bech32 / Bech32m
-      label-variant: 'النسخة البديلة:'
-      label-hrp: 'HRP:'
-      placeholder-hrp: HRP
-      label-payload: 'الحمولة:'
-      placeholder-hex-payload: حمولة سداسية
-      placeholder-variant: متغير
-      tab-encode: التشفير
-      label-encoded-bech32-string: 'سلسلة bech32 المشفرة:'
-      placeholder-bech32-string: سلسلة bech32
-      tab-batch: حزمة
-      label-bech32-strings-one-per-line: 'سلاسل Bech32 (سلسلة واحدة لكل سطر):'
-      placeholder-one-bech32-string-per-line: وتر واحد من نوع Bech32 لكل سطر
-      title-results: نتائج
-      tag-auto-detect: الكشف التلقائي
-      tag-manual: يدوي
-      tag-checksum-only: مجموع التحقق فقط
-      tag-full-decode: فك التشفير الكامل
-      tag-checksum-valid: المجموع الاختباري صالح
-      tag-checksum-invalid: مجموع التحقق غير صالح
-      tag-encode: التشفير
-      tag-convert: يتحول
-      tag-export-csv: تصدير ملف CSV
-      invalid-hex-payload: حمولة سداسية عشرية غير صالحة
-      input: مدخل
-      variant: متغير
-      status: حالة
-      hex: عرافة
-      hrp: HRP
   docker-pangolin-labels:
     title: ملصقات دوكر بانغولين
     description: تحويل تسميات Docker Compose Pangolin إلى مخططات والعكس صحيح
@@ -8318,111 +5835,6 @@ tools:
     title: محول طاقة الطعام
     description: التحويل بين أنواع الطعام (الجول، السعرات الحرارية)
     externalAccess: باطل
-  iso-639-searcher:
-    title: باحث ISO 639
-    description: ابحث باستخدام رموز لغة ISO 639-1/2T/2B/3
-    externalAccess: باطل
-    texts:
-      placeholder-search-iso-639-language-code-by-iso-1-iso-2t-2b-iso-3-name: ابحث عن رمز لغة ISO-639 باستخدام ISO-1، ISO-2T/2B، ISO-3، الاسم...
-      label-max-results: 'أقصى النتائج:'
-      label-2b: '2B:'
-      label-2t: '2T:'
-      label-eng: 'إنجليزي:'
-      tag-no-results: لا توجد نتائج
-      tag-search-results: نتائج البحث
-      tag-iso-639-1: iso-639-1
-      tag-iso-639-2t-2b: iso-639-2T/2B
-      tag-iso-639-3: iso-639-3
-      tag-english-and-local-name: الاسم الإنجليزي والاسم المحلي
-      loading-more-results: جارٍ تحميل المزيد من النتائج...
-  jasypt-string-encryption:
-    title: تشفير سلسلة Jasypt
-    description: >-
-      تشفير وفك تشفير السلاسل النصية باستخدام معيار Jasypt (التشفير المبسط في
-      جافا).
-    externalAccess: باطل
-    texts:
-      label-mode: 'وضع:'
-      label-password-secret-key: 'كلمة المرور (المفتاح السري):'
-      placeholder-enter-jasypt-password-salt-secret-key: أدخل كلمة مرور Jasypt (الملح / المفتاح السري)
-      title-results: نتائج
-      label-decoded: 'تم فك التشفير:'
-      label-raw: 'خام:'
-      label-enc-form: 'نموذج ENC:'
-      tag-encrypt: تشفير
-      tag-decrypt: فك التشفير
-      plain-text: 'نص عادي:'
-      jasypt-encrypted-string: 'سلسلة Jasypt المشفرة:'
-      text-to-encrypt-e-g-db-password: 'النص المراد تشفيره (مثلاً: كلمة مرور قاعدة البيانات)'
-      encrypted-value-e-g-enc-or-raw-jasypt-string: قيمة مشفرة (مثل ENC(...)) أو سلسلة Jasypt خام
-  k8s-rbac-generator:
-    title: مولد التحكم في الوصول المستند إلى الأدوار (RBAC) في Kubernetes
-    description: إنشاء سياسة RBAC لـ Kubernetes بصيغة YAML
-    externalAccess: باطل
-    texts:
-      label-user: مستخدم
-      label-group: مجموعة
-      label-serviceaccount: حساب الخدمة
-      label-role-name: 'اسم الدور:'
-      label-role-type: نوع الدور
-      label-namespace: مساحة الاسم
-      title-rules: قواعد
-      label-resources: موارد
-      placeholder-select-resources-supports: حدد الموارد (يدعم *)
-      label-resource-names-optional: أسماء الموارد (اختياري)
-      placeholder-specific-resources-names: أسماء الموارد المحددة
-      label-verbs: الأفعال
-      placeholder-select-verbs-supports: اختر الأفعال (يدعم *)
-      title-subjects: المواضيع
-      label-kind: عطوف
-      label-name: اسم
-      title-output-yaml: مخرجات YAML
-      tab-role-yaml: دور YAML
-      tab-rolebinding-yaml: ربط الأدوار YAML
-      tag-clusterrole-global: دور المجموعة (عالمي)
-      tag-role-namespaced: الدور (المُسمى)
-      tag-add-rule: + إضافة قاعدة
-      tag-remove-rule: إزالة القاعدة
-      tag-add-subject: + إضافة موضوع
-      tag-remove-subject: إزالة الموضوع
-  objgen-html:
-    title: تحويل ObjGen إلى HTML
-    description: إنشاء HTML معقد من صيغة مشابهة لـ TOML
-    externalAccess: باطل
-    texts:
-      input-label-objgen-html-definition: تعريف ObjGen HTML
-      input-placeholder-put-your-objgen-html-definition-here: ضع تعريف ObjGen HTML الخاص بك هنا...
-      output-label-generated-html: HTML المُنشأ
-      tag-documentation: الوثائق
-  objgen-json:
-    title: تحويل ObjGen إلى JSON
-    description: إنشاء JSON معقد من صيغة مشابهة لـ TOML
-    externalAccess: باطل
-    texts:
-      input-label-objgen-json-definition: تعريف ObjGen JSON
-      input-placeholder-put-your-objgen-json-definition-here: ضع تعريف ObjGen JSON الخاص بك هنا...
-      output-label-generated-json: JSON المُنشأ
-      tag-documentation: الوثائق
-  pgp-file-encryption:
-    title: تشفير الملفات باستخدام PGP
-    description: تشفير وفك تشفير الملفات باستخدام PGP
-    externalAccess: باطل
-    texts:
-      title-1-select-a-file: 1. حدد ملفًا
-      title-drag-and-drop-a-file-or-click-to-select: اسحب الملف وأفلته أو انقر لتحديده
-      title-2-public-key-for-encryption: 2. المفتاح العام (للتشفير)
-      title-3-private-key-passphrase-for-decryption: 3. المفتاح الخاص + عبارة المرور (لفك التشفير)
-      label-passphrase: 'عبارة المرور:'
-      placeholder-passphrase: عبارة المرور
-      tag-selected-file: 'الملف المحدد:'
-      tag-encrypt-stream: تشفير (بث)
-      tag-decrypt-stream: فك التشفير (البث)
-      tag-encrypting: جارٍ التشفير…
-      tag-decrypting: جارٍ فك التشفير...
-      tag-encrypted-file-ready: الملف المشفر جاهز.
-      tag-download-encrypted: تنزيل مشفر
-      tag-decrypted-file-ready: الملف الذي تم فك تشفيره جاهز.
-      tag-download-decrypted: قم بتنزيل الملف الذي تم فك تشفيره
   remove-background:
     title: إزالة خلفية الصورة
     description: إزالة الخلفية من الصورة باستخدام الذكاء الاصطناعي
@@ -8501,40 +5913,11 @@ tools:
       أداة لتصميم الشبكات بسرعة والتعاون في هذا التصميم مع الآخرين. تركز على
       تسريع عمل مديري الشبكات، وليس على حسابات تقسيم الشبكات الفرعية المعقدة.
     externalAccess: باطل
-  zalgo:
-    title: مولد/بانر زالغو
-    description: قم بإنشاء نص Zalgo وتنظيف النص الناتج عن Zalgo
-    externalAccess: باطل
-    texts:
-      text-zalgo-text-copied: تم نسخ نص زالغو!
-      title-zalgo-text-generation: توليد النصوص باستخدام Zalgo
-      placeholder-put-your-string-here: ضع الخيط هنا...
-      label-text-to-decorate-with-zalgo: نص للتزيين باستخدام زالغو
-      label-intensity: 'شدة:'
-      title-zalgo-text: نص زالغو
-      title-zalgo-cleaner: منظف زالغو
-      placeholder-put-zalgo-text-to-clean-here: ضع نص زالغو للتنظيف هنا...
-      label-zalgo-text-to-clean: نص زالغو للتنظيف
-      label-cleaned-text: نص منقح
-      placeholder-clean-zalgo-text-will-appear-here: سيظهر نص زالغو نظيف هنا...
-      tag-generate: يولد
-      tag-copy: ينسخ
-      tag-clean: ينظف
   gpt-tokens:
     service:
       texts:
         must-set-one-of-messages-or-function: يجب تحديد إحدى الرسائل | الوظيفة
         function-must-set-messages: يجب أن تقوم الدالة بتعيين الرسائل
-  dead-pixel-tester:
-    title: مختبر البكسلات الميتة
-  gif-to-mp4:
-    title: تحويل GIF إلى MP4
-    description: تحويل صور GIF إلى MP4 باستخدام ffmpeg
-    externalAccess: باطل
-    texts:
-      label-stream-loop: 'حلقة البث:'
-      title-drag-and-drop-gif-here-or-click-to-select-a-file: اسحب ملف GIF وأفلته هنا أو انقر لتحديد ملف
-      title-logs: سجلات
   html-to-pdf:
     title: تحويل HTML إلى PDF
     description: >-

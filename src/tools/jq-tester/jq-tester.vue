@@ -71,19 +71,6 @@ const jsonValidation = useValidation({
         </n-radio-group>
       </div>
 
-      <div mb-2 flex justify-center>
-        <c-link v-if="jqtype === 'jq'" target="_blank" to="/jq-memo" mb-1 mt-1>
-          {{ t('tools.jq-tester.texts.tag-see') }}
-          <code>
-            {{ t('tools.jq-tester.texts.tag-jq') }}
-          </code>
-          {{ t('tools.jq-tester.texts.tag-cheatsheet') }}
-        </c-link>
-        <c-link v-if="jqtype === 'jsonpath'" target="_blank" to="/jsonpath-memo" mb-1 mt-1>
-          {{ t('tools.jq-tester.texts.tag-see-jsonpath-cheatsheet') }}
-        </c-link>
-      </div>
-
       <c-input-text
         v-model:value="json"
         :label="t('tools.jq-tester.texts.label-json')"

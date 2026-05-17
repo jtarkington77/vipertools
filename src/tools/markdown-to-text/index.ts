@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./markdown-to-text.vue'),
   icon: FileText,
   createdAt: new Date('2026-02-02'),
-  category: 'Data',
+  category: 'Text',
 });

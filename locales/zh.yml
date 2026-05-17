@@ -106,30 +106,6 @@ home:
       collection-of-handy-online-tools-for-developers-with-great-ux-it-tools-is-a-free-and-open-source-collection-of-handy-online-tools-for-developers-and-people-working-in-it: IT Tools 是一款免费开源的在线工具合集，为开发人员和 IT 从业人员提供便捷的在线工具，拥有出色的用户体验。
       it-tools-handy-online-tools-for-developers: IT 工具 - 方便的在线开发人员工具
 tools:
-  chronometer:
-    title: 秒表
-    description: 监测某事物的持续时间。基本上是一个具备简单计时功能的秒表。
-    button:
-      start: 开始
-      stop: 停止
-      reset: 重置
-  token-generator:
-    title: 令牌生成器
-    description: 生成包含你所需字符的随机字符串，包括大写或小写字母、数字和/或符号。
-    uppercase: 大写字母：大写字母（ABC...）
-    lowercase: 小写字母：小写字母（abc...）
-    numbers: 数字：数字（123...）
-    symbols: 符号：符号（!important;...）
-    length: 长度
-    tokenPlaceholder: 令牌...
-    copied: 令牌已复制到剪贴板
-    button:
-      copy: 复制
-      refresh: 刷新
-    texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 禁止使用的字符（例如，视觉相似的{ oO01lI }或标点符号）
-      placeholder-put-characters-to-deny-from-token: 输入要排除在令牌之外的字符
-      label-number-of-token-to-generate: 生成令牌的数量
   percentage-calculator:
     title: 百分比计算器
     description: 轻松计算从一个值到另一个值的百分比，或从百分比到值。
@@ -307,18 +283,6 @@ tools:
   git-memo:
     title: Git 备忘单
     description: Git 是一款分布式版本管理软件。通过这份备忘单，您可以快速访问最常用的 Git 命令。
-  slugify-string:
-    title: 字符串Slug化
-    description: 将字符串转换为适用于URL、文件名和ID的安全格式。
-    texts:
-      text-slug-copied-to-clipboard: Slug已复制到剪贴板
-      placeholder-put-your-string-here-ex-my-file-path: 在此输入您的字符串（示例：我的文件路径）
-      label-your-string-to-slugify: 要生成Slug的字符串
-      placeholder-put-separator-char-here: 在此输入分隔符字符
-      label-separator-character: 分隔符字符
-      placeholder-you-slug-will-be-generated-here-ex-my-file-path: 您的Slug将在此生成（示例：my-file-path）
-      label-your-slug: 您的Slug
-      tag-copy-slug: 复制Slug
   encryption:
     title: 加密/解密文本
     description: 使用AES、TripleDES、Rabbit或RC4等加密算法对明文进行加密，对密文进行解密。
@@ -700,17 +664,6 @@ tools:
       tag-private-key: 私钥
     text:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: 位数应为 256 <= 位 <= 16384，且必须是 8 的倍数。
-  html-wysiwyg-editor:
-    title: HTML富文本编辑器
-    description: 在线多功能WYSIWYG（所见即所得）HTML编辑器，可实时生成内容源代码。
-    texts:
-      placeholder-your-html-content: 输入HTML内容...
-      label-your-html-to-convert-can-paste-from-clipboard: （可选）粘贴需要转换的HTML（可从剪贴板粘贴）：
-      label-minify: 压缩：
-      tag-hey: 嗨！
-      tag-welcome-to-this-html-wysiwyg-editor: 欢迎使用此HTML富文本编辑器
-      tag-click-here-to-paste-or-edit-raw-html: 点击此处粘贴或编辑原始HTML
-      label-xhtmlfy: XHTML：
   yaml-to-toml:
     title: YAML转TOML
     description: 解析YAML并转换为TOML格式。
@@ -1097,14 +1050,6 @@ tools:
       tag-download-jpg: 下载JPG
       tag-download-png: 下载PNG
       tag-download-webp: 下载WebP
-  json-to-object:
-    title: JSON转对象
-    description: 解析并转换JSON为对象。
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      input-label-your-json: 您的JSON
-      input-placeholder-paste-your-json-here: 在此粘贴JSON...
-      output-label-object-from-your-json: 由您的JSON转换的对象
   unicode-to-java-entities:
     title: Unicode字符转Java实体转换器
     description: Unicode字符与Java实体双向转换。
@@ -1128,16 +1073,6 @@ tools:
       tag-tab: 标签
       tag-active-directory-field: Active Directory字段
       tag-ldap-attribute: LDAP属性
-  ai-prompt-splitter:
-    title: AI提示分割器
-    description: 将长文档分割为多个聊天提示（如ChatGPT）。
-    texts:
-      message-prompt-must-not-be-empty: 提示不能为空
-      title-prompt-and-options: 提示与选项
-      label-full-prompt: 完整提示
-      placeholder-put-your-full-prompt-here: 在此输入完整提示...
-      label-character-length-for-each-chunk: 每个块字符长度
-      title-divided-prompts: 分割后的提示
   amortization-calculator:
     title: 贷款计算器
     description: 计算贷款分期计划与月供明细
@@ -1324,99 +1259,14 @@ tools:
       title-subnets: 子网
       tag-included: 已包含
       tag-not-included: 未包含
-  code-highlighter:
-    title: 代码/脚本高亮工具
-    description: 突出显示编程代码片段。
-    texts:
-      label-language: 语言
-      label-theme: 主题
-      label-code-snippet-to-format: 要格式化的代码片段：
-      placeholder-put-your-code-snippet-here: 在此粘贴您的代码片段
-      label-show-line-numbers: 显示行号
-      tag-: ''''
-      tag-copy-html-formatted: 复制HTML格式
-      tag-copy-code-text: 复制代码文本
-      tag-copy-html-word: 在 Word 中复制到 HTML/富文本
   coin-flipper:
     title: 抛硬币工具
     description: 抛硬币。
     texts:
       tag-re-flip: 重新抛
-  color-contrast-checker:
-    title: 颜色对比度检查器
-    description: 检查两种颜色之间的WCAG对比度级别。
-    texts:
-      text-very-poor: 非常差
-      text-poor: 差
-      text-good: 好
-      text-very-good: 很好
-      text-super: 极佳
-      label-forecolor: 前景色：
-      label-backcolor: 背景色：
-      title-wcag-2-1: WCAG 2.1
-      label-wcag-constrast: WCAG对比度：
-      label-contrast-quality: 对比度质量：
-      label-small-texts: 小文本：
-      label-large-texts: 大文本：
-      title-normal-text: 普通文本
-      label-wcag-2-1-aa: WCAG 2.1 AA：
-      label-wcag-2-1-aaa: WCAG 2.1 AAA：
-      title-large-text: 大文本
-      title-apca: 亚太计算机协会
-      label-apca-constrast: APCA对比度：
-      tag-text-that-is-14pt-18-67px-and-bold-or-any-text-bigger-than-18pt-24px-is-defined-as-large-scale-text: |
-        文本大小为14pt（18.67px）且加粗，或任何大于18pt（24px）的文本，均被视为大尺寸文本。
-  color-wheel:
-    title: 色轮
-    description: 使用色轮和模式选择调色板/主题。
-    texts:
-      label-monochromatic: 单色
-      label-complementary: 互补色
-      label-analogous: 类似色
-      label-triad: 三色系
-      label-split: 分裂互补色
-      label-compound: 复合色
-      label-tetradic: 四色系
-      label-square: 方形
-      label-double-split: 双分裂
-      title-pick-a-color: 选择颜色
-      title-pick-a-palette-type: 选择调色板类型
-      title-wheel: 色轮
   common-regex-memo:
     title: 常用正则表达式备忘单
     description: 常用正则表达式模式备忘单。
-  countdown:
-    title: 倒计时
-    description: 倒计时并在经过指定时长后提醒。
-    texts:
-      title-countdown-time: 倒计时时长
-      title-timer-finished: 计时结束
-      title-history: 历史记录
-      tag-days: 天
-      tag-hours: 小时
-      tag-minutes: 分钟
-      tag-seconds: 秒
-      tag-start: 开始
-      tag-toggle-fullscreen: 切换全屏
-      tag-timer-ellapsed: 计时已结束！
-      tag-ok: 确定
-      tag-stop: 停止
-  crc-calculator:
-    title: CRC计算器
-    description: >
-      计算文本或文件的CRC（CRC1、CRC8、CRC8 1-Wire、CRC8 DVB-S2、CRC16、CRC16 CCITT、CRC16
-      Modbus、CRC16 Kermit、CRC16 XModem、CRC24、CRC32、CRC32 MPEG-2、CRCJAM）。
-    texts:
-      label-binary-base-2: 二进制（base 2）
-      label-hexadecimal-base-16: 十六进制（base 16）
-      label-base64-base-64: Base64（base 64）
-      label-base64url-base-64-with-url-safe-chars: Base64url（带URL安全字符的base 64）
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: 拖放文件至此或点击选择文件
-      placeholder-paste-string-to-crc: 粘贴要计算CRC的字符串...
-      label-your-text-to-crc: 要计算CRC的文本：
-      label-digest-encoding: 摘要编码
-      tag-or: 或
-      tag-an-error-occured-hashing-file: 计算文件哈希时发生错误。
   csr-generator:
     title: CSR生成器
     description: 生成证书签名请求（PEM格式）。
@@ -1446,30 +1296,6 @@ tools:
       tag-private-key: 私钥
       label-rsa-bits: RSA 位：
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: 位数应为 256 <= 位 <= 16384，且必须是 8 的倍数。
-  css-prettifier:
-    title: CSS美化工具
-    description: CSS美化。
-    texts:
-      placeholder-your-css-content: 您的CSS内容...
-      label-your-css-to-format-can-paste-from-clipboard: 要格式化的CSS（可从剪贴板粘贴）：
-      label-output-prettified-css: 美化后的CSS输出：
-  css-selectors-memo:
-    title: CSS选择器备忘单
-    description: CSS选择器语法备忘单。
-  css-xpath-converter:
-    title: CSS到XPath转换器
-    description: 将CSS选择器转换为XPath表达式或反向转换。
-    texts:
-      title-css-to-xpath: CSS转XPath
-      placeholder-put-your-css-selector-here: 在此粘贴您的CSS选择器...
-      label-css-selector-to-convert: 要转换的CSS选择器
-      label-xpath-expression: XPath表达式
-      title-xpath-to-css: XPath转CSS
-      placeholder-put-your-xpath-expression-here: 在此粘贴您的XPath表达式...
-      label-xpath-expression-to-convert: 要转换的XPath表达式
-      label-css-selector: CSS选择器
-      tag-see-css-selectors-cheatsheet: 查看CSS选择器备忘单
-      tag-see-xpath-cheatsheet: 查看XPath备忘单
   curl-converter:
     title: Curl转换器
     description: 将提供的curl命令行转换为常见编程语言版本。
@@ -1478,21 +1304,6 @@ tools:
       label-language: 语言：
       label-curl-language-equivalent: Curl语言等效：
       label-warnings: 警告：
-  currency-converter:
-    title: 货币转换器
-    description: 使用https://github.com/fawazahmed0/exchange-api转换货币值。
-    texts:
-      title-currency-converter: 货币转换器
-      label-from: 从
-      label-amount: 金额：
-      label-for-date: 针对日期：
-      title-converted-currencies: 转换后的货币
-      placeholder-please-select-a-currency: 请选择货币
-      title-country-to-currencies: 国家到货币
-      label-country: 国家
-      title-currencies-to-countries: 货币到国家
-      label-currency: 货币
-    externalAccess: 此工具从 https://cdn.jsdelivr.net/npm/{'@'}fawazahmed0/currency-api 下载最新的货币数据
   data-storage-unit-converter:
     title: 数据存储单位转换器
     description: |
@@ -1589,73 +1400,6 @@ tools:
       label-tebibytes-tib: 太字节 (TiB)
       label-pebibytes-pib: 皮字节（PiB）
       label-zebibytes-zib: 泽比字节 (ZiB)
-  date-duration-calculator:
-    title: 日期+持续时间计算器
-    description: 从特定日期添加/减去持续时间。
-    texts:
-      title-date-duration-calculator: 日期+持续时间计算器
-      label-reference-date: 参考日期：
-      label-duration-s: 持续时间（s）
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: 请输入持续时间（每行一个，可选符号）
-      title-lines-errors: 行错误
-      label-result-date: 结果日期：
-      label-result-iso-date: 结果ISO日期：
-      label-duration-seconds: 持续时间（秒）：
-      label-duration: 持续时间：
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: 支持：注释（# 行）、HH:MM:SS.FFF、3d 1h 3s...、P4DT12H20M20.3S..
-  days-calculator:
-    title: 天数计算器
-    description: 计算日期间隔、节假日、差异、营业时间。
-    texts:
-      title-dates-interval: 日期间隔
-      label-date-range: 日期范围：
-      label-country: 国家：
-      label-state: 州/省：
-      placeholder-select-a-specific-state-or-let-empty-for-general-info: 选择具体州/省（留空为通用信息）
-      label-region: 地区：
-      label-timezone: 时区：
-      label-business-start-hour: 营业开始时间：
-      label-business-end-hour: 营业结束时间：
-      title-weekdays: 工作日
-      label-monday: 周一
-      label-tuesday: 周二
-      label-wednesday: 周三
-      label-thursday: 周四
-      label-friday: 周五
-      label-saturday: 周六
-      label-sunday: 周日
-      title-result: 结果
-      label-start-date: 开始日期
-      label-start-date-iso: 开始日期（ISO）
-      label-end-date: 结束日期
-      label-end-date-iso: 结束日期（ISO）
-      label-total-difference-seconds: 总差异秒数
-      label-total-difference-minutes: 总差异分钟数
-      label-total-difference-hours: 总差异小时数
-      label-total-difference-days: 总差异天数
-      label-total-difference-weeks: 总差异周数
-      label-total-difference-months: 总差异月数
-      label-total-difference-years: 总差异年数
-      label-total-difference: 总差异
-      label-difference-seconds: 差异秒数
-      label-difference: '差异 '
-      label-business-seconds: 营业秒数
-      label-business-time: 营业时间
-      label-business-hours: 营业小时
-      label-business-days: 营业天数
-      placeholder-none: 无
-      label-mondays: 周一
-      label-tuesdays: 周二
-      label-wednesdays: 周三
-      label-thursdays: 周四
-      label-fridays: 周五
-      label-saturdays: 周六
-      label-sundays: 周日
-      label-weekend-days: 周末天数
-      label-full-weekends: 完整周末
-      title-holidays-in-period: 期间内的节假日
-      tag-include-holidays: 包含节假日
-      tag-include-end-date: 包含结束日期
   dice-roller:
     title: 骰子滚动器
     description: 使用骰子表示法的RPG骰子滚动器。
@@ -1760,13 +1504,6 @@ tools:
   docker-memo:
     title: Docker备忘单
     description: Docker命令备忘单。
-  docker-run-to-kubernetes:
-    title: Docker运行到Kubernetes
-    description: 将Docker运行命令转换为Kubernetes清单。
-    texts:
-      label-your-docker-run-command-s: 您的Docker运行命令（s）：
-      placeholder-your-docker-run-command-s-to-convert: 要转换的Docker运行命令（s）...
-      title-the-following-errors-occured: 发生以下错误
   duplicate-line-finder:
     title: 重复行查找器
     description: 查找并列出重复行。
@@ -1777,71 +1514,6 @@ tools:
       placeholder-your-cleaning-regex: 您的清理正则表达式...
       label-cleaning-regex: '清理正则表达式： '
       label-duplicated-lines: 重复行：
-  duration-calculator:
-    title: 持续时间计算器
-    description: 计算/解析持续时间。
-    texts:
-      label-duration-s: 持续时间（s）
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: 请输入持续时间（每行一个，可选符号）
-      title-total: 总计
-      label-prettified: 美化格式
-      label-prettified-full: 美化格式（完整）
-      label-prettified-colon: 美化格式（冒号分隔）
-      label-prettified-days: 美化格式（天）
-      label-prettified-hours: 美化格式（小时）
-      label-prettified-iso8601: 美化格式（ISO8601）
-      label-milliseconds: 毫秒
-      label-seconds: 秒
-      label-minutes: 分钟
-      label-hours: 小时
-      label-days: 天
-      label-weeks: 周
-      label-years: 年
-      title-lines-errors: 行错误
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: 支持：注释（# 行）、HH:MM:SS.FFF、3d 1h 3s...、P4DT12H20M20.3S..
-  ecdsa-key-pair-generator:
-    title: ECDSA密钥对生成器
-    description: |
-      生成新的随机ECDSA私钥和公钥（带或不带密码短语）。
-    texts:
-      label-nistp256: nistp256
-      label-nistp384: nistp384
-      label-nistp521: nistp521
-      label-pem: 五
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH标准
-      label-openssh-new: OpenSSH新格式
-      label-putty: 油灰
-      label-format: 格式：
-      placeholder-select-a-key-format: 选择密钥格式
-      label-curve: 曲线：
-      placeholder-select-a-curve-type: 选择曲线类型
-      label-passphrase: 密码短语：
-      placeholder-passphrase: 密码短语
-      label-comment: 注释：
-      placeholder-comment: 注释
-      tag-refresh-key-pair: 刷新密钥对
-      tag-public-key: 公钥
-      tag-private-key: 私钥
-  ed25519-key-pair-generator:
-    title: Ed25519密钥对生成器
-    description: |
-      生成新的随机Ed25519私钥和公钥（带或不带密码短语）。
-    texts:
-      label-pem: 五
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH标准
-      label-openssh-new: OpenSSH新格式
-      label-putty: 油灰
-      label-format: 格式：
-      placeholder-select-a-key-format: 选择密钥格式
-      label-passphrase: 密码短语：
-      placeholder-passphrase: 密码短语
-      label-comment: 注释：
-      placeholder-comment: 注释
-      tag-refresh-key-pair: 刷新密钥对
-      tag-public-key: 公钥
-      tag-private-key: 私钥
   energy-computer:
     title: 能耗与费用计算器
     description: 计算能耗和费用。
@@ -1853,38 +1525,6 @@ tools:
   energy-converter:
     title: 能源单位转换器
     description: 在能源单位之间转换值。
-  file-hasher:
-    title: 文件哈希器
-    description: 计算文件的哈希值。
-    texts:
-      label-binary-base-2: 二进制（base 2）
-      label-hexadecimal-base-16: 十六进制（base 16）
-      label-base64-base-64: Base64（base 64）
-      label-base64url-base-64-with-url-safe-chars: Base64url（带URL安全字符的base 64）
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: 拖放文件至此或点击选择文件
-      label-digest-encoding: 摘要编码
-      tag-createblake2b-bits-number-key-idatatype-promise: createBLAKE2b，//（位？：数字，键？：IDataType）：承诺
-      tag-createmd5-promise: createMD5，//（）：承诺
-      tag-createripemd160-promise: createRIPEMD160，//（）：承诺
-      tag-createsha1-promise: createSHA1，//（）：承诺
-      tag-createsha224-promise: createSHA224，//（）：承诺
-      tag-createsha256-promise: createSHA256，//（）：承诺
-      tag-createsha512-promise: createSHA512，//（）：承诺
-      tag-createsm3-promise: createSM3，//（）：承诺
-      tag-createwhirlpool-promise: createWhirlpool，//（）：承诺
-      tag-createxxhash32-seed-number-promise: '// createXXHash32, //(种子: 数字): 承诺'
-      tag-createxxhash64-seedlow-number-seedhigh-number-promise: // createXXHash64，//（seedLow：数字，seedHigh：数字）：承诺
-      tag-createxxhash3-seedlow-number-seedhigh-number-promise: // createXXHash3，//（seedLow：数字，seedHigh：数字）：承诺
-      tag-createxxhash128-seedlow-number-seedhigh-number-promise: '// createXXHash128, //(seedLow: number, seedHigh: number): Promise'
-      tag-blake2b-await-createblake2b-bits-number-key-idatatype-promise: BLAKE2b：等待 createBLAKE2b()，//（位？：数字，键？：IDataType）：承诺
-      tag-md5-await-createmd5-promise: MD5：等待 createMD5()，//()：承诺
-      tag-ripemd160-await-createripemd160-promise: RIPEMD160：等待 createRIPEMD160()，//（）：承诺
-      tag-sha1-await-createsha1-promise: SHA1：等待 createSHA1()，//（）：承诺
-      tag-sha224-await-createsha224-promise: SHA224：等待 createSHA224()，//（）：承诺
-      tag-sha256-await-createsha256-promise: SHA256：等待 createSHA256()，//（）：承诺
-      tag-sha512-await-createsha512-promise: SHA512：等待 createSHA512()，//（）：承诺
-      tag-sm3-await-createsm3-promise: SM3：等待 createSM3()，//()：承诺
-      tag-whirlpool-await-createwhirlpool-promise: Whirlpool：等待 createWhirlpool()，//()：承诺
   file-type:
     title: 文件类型检测器
     description: 识别文件类型。
@@ -1927,30 +1567,6 @@ tools:
       label-heading: 航向：
       label-speed: 速度：
       label-accuracy: 精度：
-  gpt-token-estimator:
-    title: GPT令牌估计器
-    description: OpenAI GPT令牌估计器。
-    texts:
-      message-invalid-messages-array: 无效的"messages"数组
-      message-invalid-tools-array: 无效的"tools"数组
-      label-model: 模型：
-      placeholder-select-gpt-model: 选择GPT模型
-      label-advanded-json-mode: 高级JSON模式
-      title-prompts: 提示
-      placeholder-your-messages-json-array: 您的"messages" JSON数组...
-      label-your-messages-json-array: 您的"messages" JSON数组：
-      placeholder-your-tools-json-array: 您的"tools" JSON数组...
-      label-your-tools-json-array: 您的"tools" JSON数组：
-      title-input-json-s: 输入JSON（s）
-      placeholder-your-system-prompt-content: 您的系统提示内容...
-      label-your-system-prompt-content: 您的系统提示内容：
-      placeholder-your-user-prompt-content: 您的用户提示内容...
-      label-your-user-prompt-content: 您的用户提示内容：
-      label-used-tokens: 已用令牌：
-      label-prompt-tokens: 提示令牌：
-      label-completion-tokens: 完成令牌：
-      label-used-usd: 已用美元：
-      tag-see-openapi-pricings: 查看 OpenAPI 定价
   gzip-converter:
     title: GZip/Deflate转换器
     description: 将文本从Gzip/Deflate转换或反向转换。
@@ -2055,16 +1671,6 @@ tools:
       label-asterisk: 星号 (*)
       label-underscore: 下划线 (_)
       label-tilde: 波浪号 (~)
-  ical-parser:
-    title: iCal文件解析器
-    description: 解析iCal/ICS文件以显示事件
-    texts:
-      label-file: 文件
-      label-content: 内容
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: 将iCal文件拖放到此处，或点击选择文件
-      label-ical-content: iCal内容
-      placeholder-paste-your-ical-content-here: 在此粘贴您的iCal内容
-      label-parsed-ical: 解析后的iCal
   ico-converter:
     title: ICO/PNG转换器
     description: 在PNG/JPEG与ICO之间转换
@@ -2104,31 +1710,6 @@ tools:
       tag-no-gps-information: 无GPS信息
       tag-made-with: 使用...制作
       tag-exifreader: Exif阅读器
-  image-to-ascii-art:
-    title: 图像转ASCII艺术
-    description: 图像转ASCII艺术生成器
-    texts:
-      title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 将图像文件拖放到此处，或点击选择文件
-      label-output-scale: 输出比例
-      label-ascii-art-text: ASCII艺术文本：
-      tag-processing: 处理中...
-      tag-current-settings-resulted-in-error: 当前设置导致错误。
-  image-to-css:
-    title: 图像转CSS
-    description: 将图像转换为CSS（url、背景等）
-    texts:
-      label-background: 背景
-      label-border: 边框
-      label-listitem-bullet: 列表项项目符号
-      label-css-data-url: CSS数据URL
-      label-file: 文件
-      label-content: 内容
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: 将图像拖放到此处，或点击选择文件
-      label-svg-content: SVG内容
-      placeholder-paste-your-svg-content-here: 在此粘贴您的SVG内容
-      label-css-type: CSS类型：
-      placeholder-select-css-type: 选择CSS类型
-      tag-css-code: CSS代码
   integers-to-ip:
     title: 整数转IP
     description: 将整数转换为IP地址
@@ -2241,59 +1822,6 @@ tools:
       label-type: 类型
       label-an-ipv6-address-with-or-without-mask: 带或不带掩码的IPv6地址
       placeholder-the-ipv6-address: IPv6地址...
-  isbn-validator-and-parser:
-    title: ISBN验证器与解析器
-    description: 解析、验证、格式化ISBN并获取信息
-    texts:
-      label-is-isbn-valid: ISBN是否有效？
-      label-country: 国家
-      label-isbn-13: ISBN 13
-      label-isbn-13-formatted: 格式化的ISBN 13
-      label-isbn-10: ISBN 10
-      label-isbn-10-formatted: 格式化的ISBN 10
-      placeholder-enter-an-isbn-to-check-for-validity: 输入ISBN以检查有效性...
-      label-probably-correct: 可能有效
-      title-isbn-infos: ISBN信息
-      title-isbn-audit-infos: ISBN审计信息
-      tag-invalid-isbn: 无效ISBN。
-  iso-3166-searcher:
-    title: ISO 3166国家代码搜索器
-    description: 允许搜索国家代码（ISO 3166）及信息
-    texts:
-      placeholder-search-countries-by-name-iso2-iso3: 按名称、ISO2、ISO3搜索国家...
-      label-max-results: 最大结果数：
-      label-name: 名称
-      label-official-name: 官方名称
-      label-domain: 域名
-      label-emoji: 表情符号
-      label-iso-num: ISO编号
-      label-continent: 大洲
-      label-elevation-m: 海拔（米）
-      label-population: 人口
-      label-area-km²: 面积（平方公里）
-      label-timezones: 时区
-      label-currency: 货币
-      label-postal-code: 邮政编码
-      label-phone-code: 电话区号
-      label-neighbor-countries: 邻国
-      label-languages: 语言
-      label-locales: 区域设置
-      tag-no-results: 无结果
-      tag-search-result: 搜索结果
-      tag-iso2-iso3: ISO2/ISO3
-      tag-name-and-info: 名称与信息
-      tag-gt-see-on-openstreetmap: '&gt; 在OpenStreetMap上查看'
-      loading-more-results: 正在加载更多结果……
-  javascript-prettifier:
-    title: JavaScript美化器
-    description: JS/JavaScript美化器
-    texts:
-      placeholder-your-js-content: 您的JavaScript内容...
-      label-your-js-to-format-can-paste-from-clipboard: 您的JavaScript待格式化内容（可从剪贴板粘贴）：
-      label-output-prettified-js: 输出美化后的JavaScript：
-  jq-memo:
-    title: JQ备忘单
-    description: JQ命令备忘单
   jq-tester:
     title: JQ/JSONPath测试器
     description: 针对JSON内容测试jq/JSONPath表达式
@@ -2311,16 +1839,6 @@ tools:
       tag-jq: jq
       tag-cheatsheet: 备忘单
       tag-see-jsonpath-cheatsheet: 查看JSONPath备忘单
-  js-unobfuscator:
-    title: JavaScript去混淆器/解包器
-    description: >-
-      webcrack是用于逆向工程JavaScript的工具。它可以解混淆obfuscator.io的代码、反混淆、转译和解包webpack/browserify，尽可能还原原始源代码。
-    texts:
-      title-sandbox: 沙盒
-      placeholder-your-obfuscate-javascript-code: 您的混淆JavaScript代码
-      label-obfuscate-javascript-code: 混淆的JavaScript代码：
-      label-deobfuscated-code: 去混淆的代码：
-      label-bundle: 包：
   json-editor:
     title: JSON编辑器
     description: 编辑JSON内容
@@ -2380,26 +1898,6 @@ tools:
       placeholder-where-to-start-the-analyze-ie-a-0-b-c: 从何处开始分析（如a[0].b.c）
       title-analysis: 分析
       placeholder-search-in-result: 在结果中搜索
-  json-to-csharp:
-    title: JSON转C#
-    description: 将JSON数据转换为C#类型定义
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      title-json-to-c: JSON转C#
-      placeholder-put-your-json-string-here: 在此输入JSON字符串...
-      label-json-to-c: JSON转C#
-      label-root-type-name: 根类型名称
-      placeholder-your-root-type-name: 您的根类型名称...
-      title-your-c-code: 您的C#代码
-      tag-use-pascal-case: 使用帕斯卡命名法
-      tag-use-record-types: 使用记录类型
-      tag-generate-immutable-classes: 生成不可变类
-      tag-use-fields: 使用字段
-      tag-add-jsonproperty-attributes: 添加JsonProperty属性
-      tag-use-nullvaluehandling-ignore: 使用NullValueHandling.Ignore
-      tag-add-jsonpropertyname-attributes: 添加JsonPropertyName属性
-      tag-use-nullable-types: 使用可空类型
-      tag-use-readonly-lists: 使用只读列表
   json-to-go:
     title: JSON转Go
     description: 将JSON转换为Go结构体
@@ -2416,72 +1914,6 @@ tools:
       tag-plain-types-with-package-only: 仅带包的普通类型
       tag-omit-empty: 省略空值
       tag-make-all-properties-optional: 使所有属性可选
-  json-to-java:
-    title: JSON转Java实体
-    description: 将JSON转换为Java实体
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      title-json-to-java-entity: JSON转Java实体
-      placeholder-custom-class-name: 自定义类名
-      label-classname: 类名
-      placeholder-put-your-josn-string-here: 在此输入JSON字符串...
-      label-json-to-java: JSON转Java
-      title-you-java-string: 您的Java字符串
-  json-to-php-array:
-    title: JSON转PHP数组
-    description: 将JSON转换为PHP数组
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      input-label-your-json: 您的JSON
-      input-placeholder-paste-your-json-here: 在此粘贴JSON...
-      output-label-php-array-version: PHP数组版本
-  json-to-schema:
-    title: JSON转模式
-    description: 将JSON数据转换为JSON模式、MySQL DDL、Mongoose模式、Google BigQuery模式或ClickHouse表模式
-    texts:
-      label-generic: 通用
-      label-json-schema: JSON模式
-      label-mysql-table-schema: MySQL表模式
-      label-mongoose-schema: Mongoose模式
-      label-google-bigquery-schema: Google BigQuery模式
-      label-clickhouse-table-schema: ClickHouse表模式
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      placeholder-target-schema-format: 目标模式格式
-      label-table-name: 表名
-      placeholder-table-name: 表名
-      input-label-your-json: 您的JSON
-      input-placeholder-paste-your-json-here: 在此粘贴JSON...
-      output-label-your-schema: 您的模式
-  jsonpath-memo:
-    title: JSONPath语法备忘单
-    description: JSONPath语法备忘单
-  jwt-generator:
-    title: JWT生成器
-    description: JWT令牌生成器和编辑器
-    texts:
-      message-invalid-json-string: 无效的JSON字符串
-      placeholder-algorithms: 算法
-      label-description: 描述：
-      title-token-content: 令牌内容
-      label-header: 头部：
-      label-payload: 载荷：
-      placeholder-json-payload: JSON载荷
-      label-public-key-pem: 公钥（PEM）：
-      label-private-key-pem: 私钥（PEM）：
-      label-public-key-jwk: 公钥（JWK）：
-      label-private-key-jwk: 私钥（JWK）：
-      title-generated-jwt-token: 生成的JWT令牌：
-      label-secret-encoding: 秘密编码：
-      label-raw-text: 原始文本
-      label-hex-array: 十六进制数组
-      verify-description: '{0}: {1}（与 {2} 验证）'
-      token-secret: 令牌密钥
-      token-keys: 令牌密钥
-      cannot-parse-secret-as-encoding: 无法将“{0}”解析为“{1}”：{2}
-      invalid-base64-string: 无效的 Base64 字符串
-      placeholder-input-token: 粘贴您的 JWT 令牌进行编辑……
-      click-to-input-a-existing-jwt-token-to-modify: 点击输入现有 JWT 令牌进行修改
-      label-base64: Base64
   length-converter:
     title: 长度单位转换器
     description: 转换长度单位的值
@@ -2498,17 +1930,6 @@ tools:
       title-items-in-both-lists: 两个列表共有的项
       title-items-in-list-1-but-not-in-list-2: 列表1独有的项
       title-items-in-list-2-but-not-in-list-1: 列表2独有的项
-  luhn-validator:
-    title: Luhn验证器
-    description: 检查并生成通过Luhn校验码验证的标识符的密钥
-    texts:
-      label-is-valid: 是否有效？
-      label-luhn-key: Luhn密钥
-      label-value-with-luhn-key: 带Luhn密钥的值
-      placeholder-enter-a-luhn-validated-value: 输入通过Luhn验证的值...
-      label-probably-correct: 可能有效
-      title-infos: 信息
-      tag-invalid-luhn-key: 无效的Luhn密钥。
   mac-address-converter:
     title: MAC地址转换器
     description: 更改MAC地址的格式并在不同格式（EUI-48、EUI-64、IPv6）之间选择
@@ -2572,34 +1993,6 @@ tools:
   mass-converter:
     title: 质量单位转换器
     description: 转换质量单位的值
-  math-formats-converter:
-    title: 数学格式转换器
-    description: 在格式之间转换数学表达式
-    texts:
-      label-asciimath: ASCII 数学
-      label-latex: LaTeX
-      label-mathml: 数学语法
-      label-html: HTML
-      label-ooml: 面向对象机器学习
-      label-typst: 打字员
-      placeholder-put-your-math-expression-here: 在此输入数学表达式...
-      label-mathematical-expression-to-convert: 要转换的数学表达式
-      label-source-format: 源格式：
-      placeholder-source-format: 源格式
-      label-target-format: 目标格式：
-      placeholder-target-format: 目标格式
-      title-converted-expression: 转换后的表达式：
-  math-ocr:
-    title: 数学OCR
-    description: 将数学公式图像转换为LaTeX
-    texts:
-      title-drag-and-drop-a-image-here-or-click-to-select-a-file: 将图像拖放到此处，或点击选择文件
-      tag-nb-processing-is-done-in-your-browser-so-be-patient-processing-can-take-a-while: 注意：处理在浏览器中进行，请耐心等待，处理可能需要一段时间
-      tag-this-tool-required-internet-connection-to-access-models: 此工具需要互联网连接（以访问模型）
-      tag-latex-result: LaTeX结果
-    externalAccess: >-
-      该工具从 https://cdnjs.cloudflare.com 下载 MathJaX，并从 https://huggingface.co/ 下载
-      Latex OCR 识别模型 (Xenova/texify)。
   mermaid-exporter:
     title: Mermaid导出器
     description: 将Markdown（Mermaid）转换为图像并允许导出为PNG、JPG和SVG
@@ -2628,30 +2021,6 @@ tools:
       tag-quotted-printable-encoded-string: Quoted Printable编码字符串
       tag-base64-encoded-string: Base64编码字符串
       tag-decoded-string: 解码后的字符串
-  mongo-objectid-converter:
-    title: MongoDB ObjectId转换器
-    description: 在MongoDB ObjectId和内部时间戳之间转换
-    texts:
-      placeholder-put-your-objectid-here: 在此输入ObjectId...
-      label-objectid-to-encode: ObjectId待编码
-      label-date-and-time: 日期和时间
-      placeholder-put-your-table-name-here: 在此输入表名...
-      label-table-name: 表名
-  morse-converter:
-    title: 摩尔斯电码转换器
-    description: 编码/解码为摩尔斯电码
-    texts:
-      title-encode: 编码
-      label-your-text: 您的文本：
-      placeholder-the-string-to-encode: 要编码的字符串
-      label-your-text-encoded-to-morse-code: 您的文本编码为摩尔斯电码：
-      placeholder-your-string-encoded: 您的字符串编码
-      title-decode: 解码
-      label-your-morse-encoded-text: 您的摩尔斯编码文本：
-      placeholder-the-string-to-decode: 要解码的字符串
-      title-error-while-decoding: 解码时出错
-      label-your-decoded-text: 您的解码文本：
-      placeholder-your-string-decoded: 您的字符串解码
   my-ip:
     title: 我的IP地址
     description: 使用https://www.ipify.org/获取您的客户端IP地址（IPv4/6）
@@ -2668,9 +2037,6 @@ tools:
     externalAccess: >-
       该工具使用 https://www.ipify.org/ 的 API 获取 IPv4/6 地址，并从
       https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/ 下载 IP 信息数据。
-  nano-memo:
-    title: Nano备忘单
-    description: Nano编辑器备忘单
   nginx-formatter:
     title: Nginx格式化工具
     description: 格式化/美化Nginx配置文件
@@ -2885,16 +2251,6 @@ tools:
       input-label-your-php-array: 您的PHP数组
       input-placeholder-paste-your-php-array-here: 在此粘贴PHP数组...
       output-label-json-version: JSON版本
-  pin-code-generator:
-    title: PIN码生成器
-    description: 生成唯一的PIN（数字）码
-    texts:
-      text-pin-code-copied-to-clipboard: PIN码已复制到剪贴板！
-      label-allow-repeated-digits: 允许重复数字
-      label-number-of-pin-codes-to-generate: 要生成的PIN码数量
-      placeholder-pin-codes: PIN码...
-      tag-copy: 复制
-      tag-refresh: 刷新
   port-numbers:
     title: 端口号
     description: 搜索给定端口和协议的分配用途
@@ -2906,13 +2262,6 @@ tools:
       label-protocol: 协议
       label-type: 类型
       label-description: 描述
-  potrace:
-    title: 图像转SVG（potrace）
-    description: 将光栅图像转换为矢量SVG
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: 将图像拖放到此处，或点击选择文件
-      tag-posterize: 是否海报化？
-      tag-potrace-result: Potrace结果
   power-converter:
     title: 功率转换器
     description: 转换功率单位的值
@@ -2922,102 +2271,11 @@ tools:
   properties-to-yaml:
     title: 属性转YAML
     description: 将Java .properties内容转换为YAML
-  rem-px-converter:
-    title: REM像素转换器
-    description: 在px和rem之间转换
-    texts:
-      title-px-to-rem: px转rem
-      label-pixel-value-px: 像素值（px）：
-      label-corresponding-rem-value: 对应的rem值：
-      title-rem-to-px: rem转px
-      label-rem-value-rem: rem值（rem）：
-      label-corresponding-px-value: 对应的px值：
   remove-exif:
     title: 移除EXIF
     description: 从JPEG文件中移除Exif
     texts:
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 将图像文件拖放到此处，或点击选择文件
-  rmb-numbers:
-    title: 人民币大写转换器
-    description: 人民币/Renminbi大写转换工具
-    texts:
-      title-lower-case-amount: 小写金额
-      placeholder-enter-the-amount-in-lowercase-example-1314-52: 输入小写金额（示例：1314.52）
-      title-amount-in-capital-letters: 大写金额
-  rsa-ecdsa-signing:
-    title: RSA/DSA/ECDSA签名器与验证器
-    description: 使用RSA/DSA/ECDSA密钥签名数据并验证签名
-    texts:
-      title-sign: 签名
-      label-your-text: 您的文本：
-      placeholder-the-string-to-sign: 要签名的字符串
-      label-hash-type: 哈希类型：
-      placeholder-select-the-hashing-algorithm: 选择哈希算法
-      label-your-private-key: 您的私钥：
-      placeholder-the-private-key-to-use-to-sign-message: 用于签名消息的私钥
-      label-your-private-key-password: 您的私钥密码：
-      title-error-while-signing: 签名时出错
-      label-asn1-signature: ASN1签名：
-      placeholder-asn1-signature: ASN1签名
-      label-ssh-signature: SSH签名：
-      placeholder-ssg-signature: SSG签名
-      title-verify: 验证
-      label-your-text-to-verify: 您的文本待验证：
-      placeholder-the-string-to-verify: 要验证的字符串
-      label-associated-signature: 关联签名：
-      placeholder-text-signature: 文本签名
-      label-public-key: 公钥：
-      placeholder-public-key: 公钥
-      title-signature-failed: 签名失败
-      title-signature-verified: 签名验证成功
-      tag-signature-is-not-valid-for-the-given-text: 签名对给定文本无效
-      tag-signature-is-valid-for-the-given-text: 签名对给定文本有效
-      title-error-while-verifying: 验证时出错
-  rsa-encryption:
-    title: RSA加密
-    description: 使用RSA密钥加密和解密明文
-    texts:
-      label-rsaes-pkcs-1-v1-5: RSAES PKCS#1 v1.5
-      label-rsaes-oaep: RSAES-OAEP
-      label-rsaes-oaep-sha-256: RSAES-OAEP/SHA-256
-      label-rsaes-oaep-sha-256-mgf1-sha-1-rsa-ecb-oaepwithsha-256andmgf1padding: RSAES-OAEP/SHA-256/MGF1-SHA-1（RSA/ECB/OAEPWithSHA-256AndMGF1Padding）
-      title-encrypt: 加密
-      label-your-text: 您的文本：
-      placeholder-the-string-to-encrypt: 要加密的字符串
-      label-scheme: 方案：
-      placeholder-select-the-encryption-scheme: 选择加密方案
-      label-target-public-key: 目标公钥：
-      placeholder-target-public-key: 目标公钥
-      title-error-while-encrypting: 加密时出错
-      label-your-text-encrypted: 您的文本已加密：
-      placeholder-your-string-encrypted: 您的字符串加密
-      title-decrypt: 解密
-      label-your-pgp-message-to-decrypt: 您的PGP消息待解密：
-      placeholder-the-string-to-decrypt: 要解密的字符串
-      label-your-private-key: 您的私钥：
-      placeholder-the-private-key-to-use-to-decrypt-message: 用于解密消息的私钥
-      label-your-private-key-password: 您的私钥密码：
-      title-error-while-decrypting: 解密时出错
-      label-your-text-decrypted: 您的文本已解密：
-      placeholder-your-string-decrypted: 您的字符串解密
-  rune-converter:
-    title: 符文转换器
-    description: 在文本和符文之间转换
-    texts:
-      label-rune-type: 符文类型：
-      placeholder-rune-type: 符文类型：
-      title-text-to-runes: 文本转符文
-      placeholder-e-g-hello-avengers: 例如'Hello Avengers'
-      label-enter-text-to-convert-to-runes: 输入要转换为符文的文本
-      label-runes-from-your-text: 您的文本中的符文
-      placeholder-the-runes-representation-of-your-text-will-be-here: 您的文本的符文表示将显示在此处
-      title-runes-to-text: 符文转文本
-      placeholder-input-runes: 输入符文
-      label-enter-runes-to-convert-to-text: 输入要转换为文本的符文
-      label-text-from-your-runes: 您的符文对应的文本
-      placeholder-the-text-representation-of-your-runes-will-be-here: 您的符文的文本表示将显示在此处
-      tag-copy-runes-to-clipboard: 复制符文到剪贴板
-      tag-copy-text-to-clipboard: 复制文本到剪贴板
   sensitive-data-masker:
     title: 敏感数据掩码器
     description: 清理文本内容中的敏感数据（如日志）
@@ -3028,34 +2286,6 @@ tools:
       input-label-your-log-textual-data: 您的日志/文本内容：
       input-placeholder-paste-your-log-textual-data-here: 在此粘贴日志/文本内容...
       output-label-cleaned-version: 清理后版本：
-  sla-calculator:
-    title: 服务级别协议计算器
-    description: 服务级别协议（SLA）计算器
-    texts:
-      message-invalid-duration: 无效的持续时间
-      title-sla-to-downtimes: SLA到停机时间
-      label-agreed-sla: 约定的SLA
-      label-daily-downtime: 每日停机时间
-      label-weekly-downtime: 每周停机时间
-      label-monthly-downtime: 每月停机时间
-      label-quarterly-downtime: 每季度停机时间
-      label-yearly-downtime: 每年停机时间
-      title-downtime-to-sla: 停机时间到SLA
-      label-downtime-duration: 停机时长
-      placeholder-put-downtime-duration-here: 在此输入停机时长...
-      label-daily-sla: 每日SLA
-      label-weekly-sla: 每周SLA
-      label-monthly-sla: 每月SLA
-      label-quarterly-sla: 每季度SLA
-      label-yearly-sla: 每年SLA
-      title-weekdays-hours: 工作日小时
-      label-monday: 周一
-      label-tuesday: 周二
-      label-wednesday: 周三
-      label-thursday: 周四
-      label-friday: 周五
-      label-saturday: 周六
-      label-sunday: 周日
   smart-raw-converter:
     title: SMART原始值转换器
     description: 将SMART原始值转换为人类可读格式
@@ -3085,50 +2315,6 @@ tools:
       tag-replace-all: 全部替换
       tag-match-case: 匹配大小写
       tag-keep-linebreaks: 保留换行
-  snowflake-id-extractor:
-    title: Snowflake ID提取器
-    description: 从Snowflake ID中提取时间戳、机器ID和序列号
-    texts:
-      label-snowflake-id: 雪花ID
-      placeholder-put-snowflake-id-here-eg-1263785187301658678: 在此输入Snowflake ID（示例：1263785187301658678）
-      label-epoch: 时间戳（Epoch）
-      placeholder-put-epoch-timestamp-here-optional-eg-1420070400000: 在此输入时间戳（可选，示例：1420070400000）
-      label-local-date: 本地日期
-      placeholder-epoch-timestamp-will-be-here: 时间戳将显示在此处...
-      label-timestamp: 时间戳
-      label-machine-id: 机器ID
-      placeholder-machine-id-will-be-here: 机器ID将显示在此处...
-      label-sequence: 序列号
-      placeholder-sequence-number-will-be-here: 序列号将显示在此处...
-  software-licence-compatibility:
-    title: 软件许可兼容性检查器
-    description: 软件许可兼容性检查与信息工具
-    texts:
-      title-software-licences-compatibility: 软件许可兼容性
-      label-first-license-spdx: 第一个许可（SPDX）：
-      placeholder-put-your-first-licence-spdx-licence: 输入第一个许可的SPDX标识...
-      label-second-license-spdx: 第二个许可（SPDX）：
-      placeholder-put-your-second-licence-spdx-licence: 输入第二个许可的SPDX标识...
-      label-licence-infos: 许可信息
-      label-allowed-permission-s: 允许的权限：
-      label-disallowed-permission-s: 禁止的权限：
-      label-allowed-condition-s: 允许的条件：
-      label-disallowed-condition-s: 禁止的条件：
-      label-allowed-limitation-s: 允许的限制：
-      label-disallowed-limitation-s: 禁止的限制：
-      label-select-a-licence: 选择许可：
-      placeholder-select-a-licence: 选择许可
-      label-id: ID：
-      label-title: 标题：
-      label-description: 描述：
-      label-how: 使用方式：
-      label-used-by: 使用方：
-      title-permissions: 权限
-      title-conditions: 条件
-      title-limitations: 限制
-      label-content: 内容：
-      tag-compatible: 兼容
-      tag-not-compatible: 不兼容
   stacktrace-prettier:
     title: 堆栈跟踪美化器
     description: 突出显示.NET和JavaScript堆栈跟踪
@@ -3172,18 +2358,6 @@ tools:
       placeholder-paste-your-torrent-magnet-content-here: 在此粘贴种子/磁力链接内容
       label-magnet-uri: 磁力链接URI
       placeholder-please-use-a-correct-torrent: 请使用有效的种子文件
-  ttl-calculator:
-    title: TTL计算器
-    description: TTL到时间转换器
-    texts:
-      title-time-to-ttl: 时间到TTL
-      label-days: 天
-      label-hours: 小时
-      label-minutes: 分钟
-      label-seconds: 秒
-      label-ttl: TTL
-      title-ttl-to-time: TTL到时间
-      label-time: 时间
   unicode-search:
     title: Unicode搜索
     description: 在Unicode字符中搜索
@@ -3210,81 +2384,6 @@ tools:
       placeholder-the-cleaned-url-will-be-here: 清理后的URL将显示在此处
       tag-is-clean: 已清理
       tag-was-not-clean: 未清理
-  url-fanger:
-    title: URL混淆器
-    description: 混淆/还原URL或电子邮件地址
-    texts:
-      title-refang-string: 还原字符串
-      placeholder-put-your-string-here: 在此输入您的字符串...
-      label-string-to-refang: 待还原的字符串
-      label-string-fanged: 已混淆的字符串
-      placeholder-the-refang-encoding-of-your-string-will-be-here: 您的字符串的还原编码将显示在此处
-      title-defang-string: 混淆字符串
-      placeholder-your-fanged-string: 您的已混淆字符串...
-      label-fanged-string-to-decode: 待解码的已混淆字符串
-      label-defanged-string: 已解码的字符串
-      placeholder-the-defanged-string-will-be-here: 已解码的字符串将显示在此处
-  url-text-fragment-maker:
-    title: URL文本片段生成器
-    description: |
-      创建允许直接链接到网页文档中特定文本部分的URL。
-    texts:
-      label-base-url: 基础URL：
-      placeholder-base-url: 基础URL...
-      label-start-search-es-comma-separated: 开始搜索（多个用逗号分隔）
-      placeholder-start-search-es-comma-separated: 开始搜索（多个用逗号分隔）...
-      label-stop-search: 停止搜索
-      placeholder-stop-search-text: 停止搜索文本...
-      label-prefix: 前缀
-      placeholder-prefix-search: 前缀搜索
-      label-suffix: 后缀
-      placeholder-suffix-search: 后缀搜索
-      label-searchable-url: 可搜索URL：
-      tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id: |
-        带文本片段的URL允许链接到无锚点或{'@'}id的内容。
-      tag-see-mdn-for-more-info: 了解更多信息请访问MDN
-      tag-test-searchable-url: 测试可搜索URL
-  utm-url-generator:
-    title: UTM URL生成器
-    description: 生成带有utm_参数的URL
-    texts:
-      message-invalid-url-string: 无效的URL字符串
-      message-utm-medium-is-required: UTM媒介为必填项
-      message-utm-source-is-required: UTM来源为必填项
-      message-utm-campaign-is-required: UTM活动为必填项
-      text-utmified-url-copied: UTM化URL已复制。
-      label-website-url: 网站URL
-      placeholder-put-your-website-url-here: 在此输入网站URL...
-      label-utm-source-identifies-which-site-sent-the-traffic: UTM来源（标识流量来源网站）
-      placeholder-put-your-utm-source-here: 在此输入UTM来源...
-      label-utm-medium-identifies-what-type-of-link-was-used: UTM媒介（标识使用的链接类型）
-      placeholder-put-your-utm-medium-here: 在此输入UTM媒介...
-      label-utm-campaign-identifies-a-specific-product-promotion-or-strategic-campaign: |
-        UTM活动（标识特定产品推广或战略活动）
-      placeholder-put-your-utm-campaign-here: 在此输入UTM活动...
-      label-utm-content-identifies-search-terms: UTM内容（标识搜索词）
-      placeholder-put-your-utm-content-here: 在此输入UTM内容...
-      label-utm-term-identifies-what-specifically-was-clicked-to-bring-the-user-to-the-site: |
-        UTM关键词（标识具体点击内容以引导用户到网站）
-      placeholder-put-your-utm-term-here: 在此输入UTM关键词...
-      tag-for-more-info-about-utm-see: 了解更多UTM信息请访问
-      tag-utm-parameters: UTM参数
-      tag-your-url-with-utm-parameters-added: 已添加UTM参数的URL
-      tag-copy-url: 复制URL
-  vat-validator:
-    title: 增值税号验证器
-    description: 验证增值税号
-    texts:
-      label-is-vat-number-valid: 增值税号是否有效？
-      label-is-vat-number-valid-format: 增值税号格式是否有效？
-      label-cleaned-vat-number: 清理后的增值税号
-      label-country-name: 国家（名称）
-      label-country-iso2: 国家（ISO2）
-      label-country-iso3: 国家（ISO3）
-      label-country-iso-num: 国家（ISO编号）
-      placeholder-enter-a-vat-number-to-check-for-validity: 输入需验证的增值税号...
-      title-vat-number-infos: 增值税号信息
-      tag-invalid-vat-number: 无效的增值税号。
   volume-converter:
     title: 体积单位转换器
     description: 转换体积单位值
@@ -3323,39 +2422,6 @@ tools:
       label-encoded-x-vr-spamcause: 编码的X-VR-SpamCause：
       placeholder-your-x-vr-spamcause-header-value: 您的X-VR-SpamCause头值...
       label-decoded: 解码结果
-  x509-certificate-generator:
-    title: X.509证书生成器
-    description: 生成自签名SSL/X.509证书
-    texts:
-      message-common-name-domain-name-must-not-be-empty: 通用名称/域名不能为空
-      label-common-name-domain-name: 通用名称/域名：
-      placeholder-common-domain-name: 通用/域名
-      label-duration-days: 有效期（天）：
-      placeholder-duration-days: 有效期（天）
-      label-organization-name: 组织名称：
-      placeholder-organization-name: 组织名称
-      label-organizational-unit: 组织单位：
-      placeholder-organization-unit: 组织单位
-      label-state: 州/省：
-      placeholder-state: 州/省
-      label-city: 城市：
-      placeholder-city: 城市
-      label-country: 国家：
-      placeholder-country: 国家
-      label-contact-email: 联系邮箱：
-      placeholder-contact-email: 联系邮箱
-      label-subject-alternative-names: 主题备用名称：
-      placeholder-dns-names-emails-ip-uri: DNS名称、邮箱、IP、URI...
-      label-private-key-passphrase: 私钥密码短语：
-      placeholder-passphrase: 密码短语
-      tag-refresh-certificate: 刷新证书
-      tag-certificate-pem: 证书（PEM）
-      tag-fingerprint: 指纹：
-      tag-public-key: 公钥
-      tag-private-key: 私钥
-  xpath-memo:
-    title: XPath语法备忘单
-    description: XPath语法备忘单
   xpath-tester:
     title: XPath测试器
     description: 针对XML内容测试XPath表达式
@@ -3438,41 +2504,6 @@ tools:
   regex-memo:
     title: 正则表达式备忘单
     description: JavaScript正则表达式备忘单
-  age-crypto:
-    title: AGE密码学
-    description: 提供用于生成密钥、加密和解密消息的简单易用的开源AGE工具。
-    texts:
-      title-private-key: 私钥
-      placeholder-your-private-key-will-be-generated-here: 您的私钥将在此生成。
-      title-public-key: 公钥
-      placeholder-your-public-key-will-be-generated-here: 您的公钥将在此生成。
-      title-public-keys: 公钥
-      placeholder-recipient-key-or-keys-one-per-line: 收件人密钥（每行一个）
-      title-message: 消息
-      placeholder-message-to-encrypt: 待加密消息
-      title-output: 输出
-      placeholder-encrypted-output-will-be-generated-here: 加密输出将在此生成。
-      title-files: 文件
-      title-drag-and-drop-files-here-or-click-to-select-some-files: 拖放文件至此或点击选择文件
-      title-private-keys: 私钥
-      placeholder-identity-key-or-keys-one-per-line: 身份密钥（每行一个）
-      title-encrypted-text: 加密文本
-      placeholder-paste-here-encrypted-text: 在此粘贴加密文本
-      placeholder-decrypted-output-will-be-generated-here: 解密输出将在此生成。
-      title-encrypted-files: 加密文件
-      tag-generate-keys: 生成密钥
-      tag-encrypt: 加密
-      tag-the-encrypted-files-will-be-downloaded: 加密文件将自动下载。
-      tag-encrypt-binary: 加密二进制
-      tag-decrypt: 解密
-      tag-the-decrypted-files-will-be-downloaded: 解密文件将自动下载。
-      tag-decrypt-binary: 解密二进制
-    text:
-      generate-keys: 生成密钥
-      encrypt: 加密
-      encrypt-binary: 加密二进制
-      decrypt: 解密
-      decrypt-binary: 解密二进制
   ansi-escape-tester:
     title: ANSI转义测试器
     description: 创建并测试ANSI控制台转义序列
@@ -3514,38 +2545,6 @@ tools:
       label-vmc-certificate-url: VMC证书URL：
       placeholder-https-example-com-vmc-pem: https://example.com/vmc.pem
       title-generated-bimi-record: 生成的BIMI记录
-  bmi-calculator:
-    title: BMI计算器
-    description: 体重指数计算器（支持公制或英制单位）
-    texts:
-      label-metric-kg-m: 公制（kg, m）
-      label-us-lbs-in: 英制（lbs, in）
-      title-bmi-calculator: BMI计算器
-      label-select-units: 选择单位：
-      placeholder-enter-weight: 输入体重
-      placeholder-enter-height: 输入身高
-      title-result: 结果
-      label-bmi: BMI：
-      label-category: 分类：
-  citation-generator:
-    title: 引用生成器
-    description: 生成MLA或APA格式的论文/书籍引用
-    texts:
-      label-apa: 什么
-      label-mla: 立法会
-      title-citation-generator: 引用生成器
-      label-authors-in-last-name-first-name-format: 作者（按姓氏, 名字格式）：
-      placeholder-enter-author-name: 输入作者姓名
-      label-title: 标题：
-      placeholder-e-g-introduction-to-vue-3: 例如《Vue 3入门》
-      label-publisher: 出版社：
-      placeholder-e-g-o-reilly-media: 例如O'Reilly Media
-      label-publication-year: 出版年份：
-      label-url-optional: URL（可选）：
-      placeholder-e-g-https-example-com: 例如https://example.com
-      label-citation-style: 引用格式
-      title-generated-citation: 生成的引用
-      label-vancouver: 温哥华
   cookies-parser:
     title: Cookie解析器
     description: 解析Cookie HTTP头
@@ -3558,26 +2557,6 @@ tools:
       tag-name: 名称
       tag-value: 值
       tag-no-cookies-found: 未找到Cookie
-  cron-alarm:
-    title: 定时/工作日闹钟
-    description: 基于时间和工作日表达式的闹钟
-    texts:
-      title-alarm: 闹钟
-      label-alarm-at: 闹钟时间：
-      label-monday: 周一
-      label-tuesday: 周二
-      label-wednesday: 周三
-      label-thursday: 周四
-      label-friday: 周五
-      label-saturday: 周六
-      label-sunday: 周日
-      title-timer-finished: 计时结束
-      title-history: 历史记录
-      tag-start: 开始
-      tag-toggle-fullscreen: 全屏切换
-      tag-stop: 停止
-      tag-timer-elapsed: 计时已过！
-      tag-ok: 确定
   csv-to-data:
     title: CSV转数据
     description: 将CSV文件转换为JSON、YAML、CSV、SQL INSERT、XML或Markdown
@@ -3791,9 +2770,6 @@ tools:
       placeholder-password: 密码
       label-password: 密码：
       title-generated-etc-fstab-line: 生成的/etc/fstab行
-  git-semantic-commit-memo:
-    title: Git语义提交备忘单
-    description: 使用语义前缀提交Git的备忘单
   htaccess-generator:
     title: .htaccess生成器
     description: 生成.htaccess文件
@@ -3912,30 +2888,6 @@ tools:
       placeholder-put-your-json-here: 在此输入JSON...
       title-result: 结果
       tag-see-json-query-lang-documentation: 查看JSON查询语言文档
-  json-to-php:
-    title: JSON转PHP代码
-    description: 从JSON生成PHP类
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      title-json-to-php: JSON转PHP
-      placeholder-put-your-json-string-here: 在此输入JSON字符串...
-      label-your-json-object: 您的JSON对象：
-      label-root-name: 根名称：
-      title-your-php-code: 您的PHP代码
-      tag-create-getter: 创建Getter
-      tag-getter-without-validation: 无验证的Getter
-      tag-create-setter: 创建Setter
-      tag-php-closing-tag: PHP闭合标签
-      tag-make-all-properties-optional: 所有属性可选
-  json-to-protobuf:
-    title: JSON转Protobuf
-    description: 从JSON对象生成Protobuf声明
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      label-root-name: 根名称：
-      input-label-your-json: 您的JSON
-      input-placeholder-paste-your-json-here: 在此粘贴JSON...
-      output-label-protobuf-version-of-your-json-objects: 您的JSON对象的Protobuf版本：
   json-to-python:
     title: JSON转Python
     description: 将JSON转换为Python类
@@ -3962,87 +2914,9 @@ tools:
       input-label-your-json: 您的JSON
       input-placeholder-paste-your-json-here: 在此粘贴JSON...
       output-label-your-sql-ddl: 您的SQL DDL
-  json-to-sql-insert:
-    title: JSON转SQL INSERT
-    description: 将JSON数组转换为INSERT INTO语句
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      title-json-to-sql-insert: JSON转SQL INSERT
-      label-table-name: 表名：
-      placeholder-put-your-json-string-here: 在此输入JSON字符串...
-      label-json: JSON：
-      title-your-sql-insert-code: 您的SQL INSERT代码
-  json-to-typescript:
-    title: JSON转TypeScript
-    description: 将JSON转换为TypeScript代码
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON无效。
-      title-json-to-typescript: JSON转TypeScript
-      placeholder-put-your-json-string-here: 在此输入JSON字符串...
-      label-json-to-typescript: JSON转TypeScript
-      label-root-name: 根名称
-      title-your-typescript-code: 您的TypeScript代码
-      tag-use-interfaces-only: 仅使用接口
-      tag-transform-property-names-to-javascripty: 将属性名转为JavaScript风格
-      tag-explicitly-name-unions: 显式命名联合类型
-      tag-verify-json-parse-results-at-runtime: 运行时验证JSON.parse结果
-      tag-use-union-type-instead-of-enum: 使用联合类型代替枚举
-      tag-use-types-instead-of-interfaces: 使用类型代替接口
-      tag-use-string-instead-of-enum-for-single-value-enums: 对单值枚举使用字符串代替枚举
-      tag-use-readonly-type-members: 使用只读类型成员
-      tag-make-all-properties-optional: 所有属性可选
-  k8s-memo:
-    title: K8s备忘单
-    description: Kubernetes实用命令
   nginx-memo:
     title: Nginx备忘单
     description: Nginx配置和实用命令
-  paseto-encryption:
-    title: Paseto/PASERK本地工具
-    description: 生成本地密钥并加密/解密有效载荷
-    texts:
-      message-invalid-json-string: 无效的JSON字符串
-      title-local-key: 本地密钥
-      label-local-key: 本地密钥：
-      placeholder-paserk-local-key-k4-local-xxxx: PASERK本地密钥k4.local.xxxx
-      title-encryption: 加密
-      label-payload: 有效载荷：
-      placeholder-json-payload: JSON有效载荷
-      label-validate-payload: 验证有效载荷
-      label-add-exp: 添加Exp
-      label-add-iat: 添加IAT
-      label-footer: 页脚：
-      placeholder-json-footer: JSON页脚
-      title-generated-paserk-token: 生成的PASERK令牌：
-      title-decryption: 解密
-      label-token: 令牌：
-      placeholder-paserk-token: PASERK令牌
-      title-decoded-paserk: 解码后的PASERK：
-      tag-refresh-key: 刷新密钥
-  paseto-signing:
-    title: Paseto/PASERK公私钥工具
-    description: 生成公私钥对并签名/验证有效载荷
-    texts:
-      message-invalid-json-string: 无效的JSON字符串
-      title-key-pairs: 密钥对
-      label-secret-key: 私钥：
-      placeholder-paserk-secret-key-k4-secret-xxxx: PASERK私钥k4.secret.xxxx
-      label-public-key: 公钥：
-      placeholder-paserk-public-key-k4-public-xxxx: PASERK公钥k4.public.xxxx
-      title-signing: 签名
-      label-payload: 有效载荷：
-      placeholder-json-payload: JSON有效载荷
-      label-validate-payload: 验证有效载荷
-      label-add-exp: 添加Exp
-      label-add-iat: 添加IAT
-      label-footer: 页脚：
-      placeholder-json-footer: JSON页脚
-      title-signed-paserk-token: 已签名的PASERK令牌：
-      title-verifying: 验证
-      label-token: 令牌：
-      placeholder-paserk-token: PASERK令牌
-      title-verification-result: 验证结果：
-      tag-refresh-key: 刷新密钥
   pdf-concat:
     title: PDF合并工具
     description: 将多个PDF合并为一个
@@ -4082,28 +2956,6 @@ tools:
       label-text: 文本：
       label-total-pages: 总页数：
       tag-extract-text: 提取文本
-  pgp-keygen:
-    title: PGP密钥生成器
-    description: 生成新的随机PGP私钥和公钥（带或不带密码）
-    texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 密钥长度应在256到16384位之间且为8的倍数
-      label-format: 格式：
-      placeholder-select-a-key-format: 选择密钥格式
-      label-rsa-bits: RSA位数：
-      label-user-name: 用户名：
-      placeholder-user-name: 用户名
-      label-user-email: 用户邮箱：
-      placeholder-user-email: 用户邮箱
-      label-passphrase: 密码：
-      placeholder-passphrase: 密码
-      tag-256-value: '= 256 && 值'
-      tag-your-browser-is-not-in: 您的浏览器不在
-      tag-secure-context-https: '"安全上下文"（HTTPS）'
-      tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: 。此工具可能无法正常工作，需要HTTPS才能完全运行。
-      tag-refresh-key-pair: 刷新密钥对
-      tag-public-key: 公钥
-      tag-private-key: 私钥
-      tag-revocation-certificate: 吊销证书
   properties-converter:
     title: 属性文件转换器
     description: 在Java .properties文件和YAML之间转换
@@ -4127,18 +2979,6 @@ tools:
       title-international-to-punycode: 国际转Punycode
       placeholder-put-your-international-domain-or-email-name-here: 在此输入要编码的国际域名或邮件名称...
       label-domain-name-or-email-to-encode: 要编码的域名或邮件
-  quote-converter:
-    title: 引号转换器
-    description: 将带引号的字符串在单引号和双引号之间转换
-    texts:
-      title-single-quotes-to-double-quotes: 单引号转双引号
-      input-label-single-quoted-string: 单引号字符串
-      input-placeholder-paste-your-single-quoted-string-here: 在此粘贴单引号字符串...
-      output-label-double-quoted-string: 双引号字符串
-      title-double-quotes-to-single-quotes: 双引号转单引号
-      input-label-double-quoted-string: 双引号字符串
-      input-placeholder-paste-your-double-quoted-string-here: 在此粘贴双引号字符串...
-      output-label-single-quoted-string: 单引号字符串
   rsync-generator:
     title: Rsync命令生成器
     description: 生成Rsync命令行
@@ -4172,14 +3012,6 @@ tools:
       title-generated-rsync-command: 生成的Rsync命令
       tag-local: 本地
       tag-remote: 远程
-  sql-minifier:
-    title: SQL压缩器
-    description: 压缩SQL查询
-    texts:
-      title-sql-minifier: SQL压缩器
-      label-sql-query: SQL查询：
-      placeholder-enter-sql-query: 输入SQL查询...
-      title-minified-sql-query: 压缩后的SQL查询
   string-escaper:
     title: 字符串转义工具
     description: 将字符串转义为目标编程语言版本
@@ -4261,45 +3093,6 @@ tools:
       label-enter-text-to-convert-to-unicode-names: 输入要转换为Unicode名称的文本
       label-unicode-names-from-your-text: 您的文本中的Unicode名称
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: 您的文本的Unicode名称表示将显示在此处
-  time-alarm:
-    title: 时间闹钟
-    description: 在特定日期和时间触发闹钟
-    texts:
-      title-alarm: 闹钟
-      label-alarm-at: 闹钟时间：
-      title-timer-finished: 计时结束
-      title-history: 历史记录
-      tag-start: 开始
-      tag-toggle-fullscreen: 全屏切换
-      tag-timer-ellapsed: 计时已过！
-      tag-ok: 确定
-      tag-stop: 停止
-  traefik-compose-maker:
-    title: Traefik Docker Compose生成器
-    description: 为指定服务和选项创建带有Traefik标签的Docker Compose文件
-    texts:
-      title-traefik-docker-compose-generator: Traefik Docker Compose生成器
-      label-proxied-service-name: 代理服务名称：
-      placeholder-enter-service-name: 输入服务名称
-      label-proxied-service-image: 代理服务镜像：
-      placeholder-enter-image-name: 输入镜像名称
-      label-proxied-service-host-name: 代理服务主机名：
-      placeholder-enter-service-hostname: 输入服务主机名
-      label-proxied-service-load-balancer-port: 代理服务负载均衡端口：
-      placeholder-enter-port: 输入端口
-      label-enable-load-balancer: 启用负载均衡
-      label-cert-resolver-name: 证书解析器名称：
-      placeholder-enter-cert-resolver-name: 输入证书解析器名称
-      label-postmaster-email: 邮件管理员邮箱：
-      placeholder-enter-email: 输入邮箱
-      label-let-s-encrypt-test-mode: Let's Encrypt测试模式
-      label-enable-dashboard: 启用仪表盘
-      label-log-level-debug: 日志级别(DEBUG)
-      label-traefik-dashboard-host-name: Traefik仪表盘主机名：
-      placeholder-enter-dashboard-host-name: 输入仪表盘主机名
-      label-dashboard-user-and-password: 仪表盘用户和密码：
-      placeholder-user-password: 用户:密码
-      title-generated-compose-entry: 生成的Compose条目
   vim-memo:
     title: Vim备忘单
     description: Vim文本编辑器命令
@@ -4602,7 +3395,6 @@ tools:
         otpmigration: OTP迁移
   SplashScreen:
     text:
-      pomodoro-timer: 番茄钟计时器
       loading: 加载中...
   watermarker:
     title: 水印工具
@@ -4633,61 +3425,6 @@ tools:
       tag-png: PNG
       tag-jpeg: JPEG
       title-settings: 设置
-  pomodoro-timer:
-    title: 番茄钟计时器
-    description: 基础番茄钟计时器
-    texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: 从&#39;./app/PomodoroApp.vue&#39;导入PomodoroApp；
-    PomodoroAbout:
-      text:
-        source-wikipedia: 来源：维基百科
-        once-the-long-break-is-finished-return-to-step-1: 长休息结束后，返回步骤1。
-        keep-repeating-steps-1-3-but-after-your-4th-task-take-a-long-break-instead-of-a-short-break-20-30-minutes-is-common: 重复步骤1-3，但完成第4项任务后，进行长休息而非短休息（通常20-30分钟）。
-        when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: 计时器响起时，进行短休息（通常5-10分钟）。
-        work-on-the-task-during-that-time: 在此期间处理任务。
-        decide-on-a-task-and-set-the-timer-25-minutes-is-common: 确定任务并设置计时器（通常25分钟）。
-        five-steps-of-the-pomodoro-technique: 番茄工作法的五个步骤
-        the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student: >-
-          番茄工作法是由弗朗切斯科·西里洛于20世纪80年代开发的时间管理方法。它使用计时器将工作分解为间隔（通常25分钟），间隔之间有短暂休息。每个间隔称为一个“番茄钟”，名称源自意大利语中的“番茄”（因西里洛大学时期使用的厨房计时器形状类似番茄）。
-        the-pomodoro-technique: 番茄工作法
-    Home:
-      text:
-        to-get-started: 开始使用
-        go-to: 前往
-        welcome: 欢迎！
-    Settings:
-      text:
-        restore-defaults: 恢复默认设置
-        lets-go: 开始吧！
-        app-color: 应用颜色
-        alarm-sound: 提醒声音
-        long-break: 长休息
-        short-break-count: 短休息次数
-        short-break: 短休息
-        work-interval: 工作间隔
-        min: 分钟
-        breaks: 休息
-    ResetDropup:
-      text:
-        reset: 重置
-        reset-current: 重置当前
-        reset-all: 重置全部
-    Header:
-      text:
-        picture-of-a-stopwatch: 秒表图片
-    FinishedPopup:
-      text:
-        timer-finished: 计时结束
-        ok: 确定
-    PomodoroApp:
-      text:
-        timer: 计时器
-        about: 关于
-        settings: 设置
-    SplashScreen:
-      text:
-        pomodoro-timer-0: 番茄钟
-        loading-0: 加载中...
   phone-parser-and-formatter:
     title: 电话号码解析与格式化工具
     description: 解析、验证和格式化电话号码。获取电话号码的相关信息（如国家代码、类型等），并生成发送WhatsApp和短信的链接。
@@ -4724,21 +3461,6 @@ tools:
         fixed-line-or-mobile: 固定电话或手机
         fixed-line: 固定电话
         mobile: 手机
-  ical-generator:
-    title: iCalendar生成器
-    description: 根据事件信息生成iCalendar/ICS文件
-    texts:
-      placeholder-generated-if-empty: 若为空则自动生成
-      label-output-filename: 输出文件名：
-      label-title: 标题：
-      label-dates-and-hours: 日期与时间：
-      placeholder-put-a-description-here: 在此添加描述
-      label-url: URL：
-      placeholder-put-an-url-here: 在此输入URL
-      tag-download-ics: 下载ICS
-      tag-delete: 删除
-      tag-add-event: 添加事件
-      label-description: 描述
   xslt-tester:
     title: XSLT测试工具
     description: 允许使用XSLT样式表测试XML转换
@@ -4962,20 +3684,6 @@ tools:
     texts:
       label-authorization-header: 授权头：
     username: 用户名
-  ies-lighting-guidelines:
-    title: IES照明指南
-    description: 在照明工程学会（IES）当前的照度建议中搜索。
-    texts:
-      placeholder-search-ies-recommendation-by-industry-or-application: 按行业或应用搜索IES建议
-      tag-individual-applications-will-determine-exact-foot-candle-levels-please-refer-to-the: 具体应用将决定精确的英尺烛光水平，请参考
-      tag-ies-lighting-handbook: IES照明手册
-      tag-for-a-more-detailed-evaluation: 以获取更详细的评估
-      tag-no-results: 无结果
-      tag-search-result: 搜索结果
-      tag-industry: 行业
-      tag-foot-candles: 英尺烛光
-      tag-lighting-type: 照明类型
-      tag-application: 应用
   meta-tag-generator:
     texts:
       label-your-meta-tags: 您的元标签
@@ -5169,6 +3877,8 @@ tools:
     title: JWT解析器
     description: 解析和解码您的JSON Web令牌（JWT）并显示其内容。
     texts:
+      invalid-base64-string: 无效的 Base64 字符串
+      cannot-parse-secret-as-encoding: 无法将“{0}”解析为“{1}”：{2}
       message-invalid-jwt: 无效的JWT
       label-jwt-to-decode: 要解码的JWT
       placeholder-put-your-token-here: 在此输入您的令牌...
@@ -5311,26 +4021,6 @@ tools:
         wrong-bban-length: BBAN长度错误
         no-iban-country: 无IBAN国家信息
         no-iban-provided: 未提供IBAN
-  ical-merger:
-    title: iCal合并器
-    description: 将多个iCal文件合并为一个
-    texts:
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: 拖放iCal文件至此或点击选择文件
-      label-title: 标题：
-      placeholder-please-input-merge-calendar-title: 请输入合并日历的标题...
-      label-description: 描述：
-      placeholder-please-input-merged-calendar-description: 请输入合并日历的描述...
-      label-merged-ical: 合并后的ICAL
-      tag-delete: 删除
-      tag-merge-ical-files: 合并iCal文件
-      file-to-merge-file-name: 待合并文件：{0}
-      download-merged-ical: 下载合并后的 iCal
-    service:
-      text:
-        no-icals-parsed-successfully: 未成功解析任何iCal文件
-        failed-to-merge-e-n-nwith-input-input: 合并失败：{0} 输入：{1}
-    text:
-      regenerate-uids: 重新生成UID
   integer-base-converter:
     texts:
       label-input-number: 输入数字
@@ -5634,73 +4324,6 @@ tools:
       label-allowed-ipv4s: 允许的IPv4：
       label-allowed-domains: 允许的域：
       title-spf-record-generator: SPF记录生成器
-  certificate-key-parser:
-    title: 证书/密钥解析器
-    description: 解析密钥和证书
-    texts:
-      label-parsing-error: 解析错误
-      label-file: 文件
-      label-content: 内容
-      title-drag-and-drop-a-certificate-file-here-or-click-to-select-a-certificate-file: |
-        拖放证书文件至此或点击选择证书文件
-      label-paste-your-public-key-private-key-signature-fingerprint-certificate: |
-        粘贴您的公钥/私钥/签名/指纹/证书：
-      placeholder-your-public-key-private-key-signature-fingerprint-certificate: 您的公钥/私钥/签名/指纹/证书...
-      label-passphrase-for-encrypted-keys: 加密密钥的密码：
-      placeholder-passphrase-for-encrypted-keys: 加密密钥的密码...
-      placeholder-not-set: 未设置
-      tag-download-x509-der-certificate: 下载X509 DER证书
-      label-key-type: 密钥类型：
-      label-size: 大小：
-      label-comment: 注释：
-      label-curve: 曲线：
-      label-fingerprint-sha256: 指纹（sha256）：
-      label-fingerprint-sha512: 指纹（sha512）：
-      label-key-pem: 密钥（PEM）：
-      label-type: 类型：
-      label-subjects: 主题：
-      label-valid-from: 有效起始：
-      label-valid-until: 有效截止：
-      label-issuer: 颁发者：
-      label-subject-key: 主题密钥：
-      label-subject-key-type: 主题密钥类型：
-      label-subject-size: 主题大小：
-      label-subject-comment: 主题注释：
-      label-subject-curve: 主题曲线：
-      label-issuer-key: 颁发者密钥：
-      label-serial: 序列号：
-      label-purposes: 用途：
-      label-extensions-parsed: 扩展（已解析）：
-      label-extensions-raw: 扩展（原始）：
-      label-certificate-pem: 证书（pem）：
-      label-creation-time: 创建时间：
-      label-expiration-time: 过期时间：
-      label-algorithm-info: 算法信息：
-      label-fingerprint: 指纹：
-      label-user-id-s: 用户ID：
-      label-key-id-s: 密钥ID：
-      label-subject: 主题：
-      label-request-info: 请求信息：
-      label-signature: 签名：
-      label-signature-oid: 签名OID：
-      label-signature-parameters: 签名参数：
-      label-signing-info: 签名信息：
-      label-extensions: 扩展：
-      label-public-key: 公钥：
-      label-public-key-fingerprint: 公钥指纹：
-      label-fingerprint-hex: 指纹（十六进制）：
-      label-fingerprint-base64: 指纹（Base64）：
-      label-fingerprint-asn1: 指纹（ASN1）：
-      label-fingerprint-ssh: 指纹（SSH）：
-    service:
-      text:
-        type: 类型：
-        unknown-format-or-invalid-passphrase: 未知格式或无效密码
-        error: 错误：
-    infos:
-      text:
-        type: 类型：
-        public-key: 公钥
   http-status-codes:
     title: HTTP状态码
     description: 所有HTTP状态码及其名称和含义的列表
@@ -5939,18 +4562,6 @@ tools:
       title-your-second-json-content: 第二个JSON内容：
       title-merged-json: 合并后的JSON：
       placeholder-your-merged-json-will-be-here: 合并后的JSON将显示在此...
-  levenshtein-calculator:
-    title: Levenshtein计算器
-    description: 计算字符串之间的Levenshtein距离和相似度
-    texts:
-      label-first-string: 第一个字符串：
-      placeholder-enter-first-string: 输入第一个字符串
-      label-second-string: 第二个字符串：
-      placeholder-enter-second-string: 输入第二个字符串
-      title-results: 结果
-      label-distance: 距离
-      label-relative-distance: 相对距离
-      label-similarity: 相似度
   swagger-ui-tester:
     title: Swagger UI测试器
     description: 测试Swagger清单
@@ -5988,21 +4599,6 @@ tools:
       placeholder-your-json: 你的 JSON
     title: JSON 到数据
     description: 将 JSON 转换为 CSV、SQL 插入、YAML、Markdown、XML 和 XLSX
-  random-numbers-generator:
-    button:
-      refresh: 刷新
-      copy: 复制
-    numberPlaceholder: 生成随机数...
-    texts:
-      label-number-of-number-to-generate: 要生成的号码数量：
-      placeholder-put-characters-to-deny-from-number: 在此处输入被拒绝的字符...
-      label-denied-characters: 拒绝的字符：
-      label-toupper: 转为大写数字
-      tag-hexadecimal: 十六进制
-      tag-decimal: 十进制
-    copied: 数字已复制到剪贴板！
-    title: 随机数生成器
-    description: 生成随机数（十进制、十六进制）。使用拒绝字符，您可以生成其他进制。
   charset-detector:
     title: 文本字符集检测器/解码器
     description: 检测文本可能的字符集并允许使用每个检测到的编码进行解码
@@ -6019,17 +4615,6 @@ tools:
       tag-name: 姓名
       tag-lang: 只是
       tag-decode: 解码
-  django-secret-generator:
-    title: Django 秘密生成器
-    description: 生成 Django 密钥
-    texts:
-      text-django-secret-key-copied-to-clipboard: Django 密钥已复制到剪贴板
-      label-django-secret-key: Django 密钥：
-      tag-copy: 复制
-      tag-regenerate: 再生
-    service:
-      texts:
-        generating-range-is-too-large: 生成范围过大
   dnsbl-checker:
     title: DNSBL 检查器
     description: 检查给定的 IP 是否在任何已知的 DNS 黑名单服务器中（垃圾邮件阻止）
@@ -6076,152 +4661,6 @@ tools:
       tag-upload-png-image: 上传PNG图片
       tag-download-zip: 📦 下载 ZIP 文件
       invalid-png-file: 无效的PNG文件！
-  font-compare:
-    title: 字体比较
-    description: 与给定文本的字体进行比较
-    texts:
-      label-arial: Arial
-      label-verdana: 宋体
-      label-helvetica: Helvetica
-      label-tahoma: 塔霍玛
-      label-trebuchet-ms: 投石机 MS
-      label-times-new-roman: 时代新罗马
-      label-georgia: 乔治亚州
-      label-garamond: 加拉蒙德
-      label-courier-new: 快递新品
-      label-lucida-console: Lucida 控制台
-      label-lucida-sans-unicode: Lucida Sans Unicode
-      label-palatino-linotype: 帕拉蒂诺莱诺铸排机
-      label-segoe-ui: Segoe 用户界面
-      label-impact: 影响
-      label-comic-sans-ms: Comic Sans MS
-      label-century-gothic: 世纪哥特式
-      label-franklin-gothic-medium: 富兰克林哥特式中号
-      label-candara: 坎达拉
-      label-calibri: 口径
-      label-cambria: 坎布里亚
-      label-constantia: 康斯坦提亚
-      label-corbel: 牛腿
-      label-book-antiqua: 古书
-      label-monaco: 摩纳哥
-      label-andale-mono: 政客们在这里
-      label-optima: 奥普蒂玛
-      label-futura: 未来
-      label-rockwell: 罗克韦尔
-      label-baskerville: 巴斯克维尔
-      label-didot: 迪多
-      label-geneva: 日内瓦
-      label-symbol: 象征
-      label-webdings: 织带
-      label-wingdings: 温丁斯
-      label-roboto: 机器人
-      label-open-sans: Open Sans
-      label-lato: 边
-      label-montserrat: 蒙特塞拉特
-      label-oswald: 奥斯瓦尔德
-      label-raleway: 铁路
-      label-poppins: 波平斯
-      label-merriweather: 梅里韦瑟
-      label-inter: 国际米兰
-      label-noto-sans: Noto Sans
-      label-playfair-display: Playfair 展示
-      label-source-sans-pro: Source Sans Pro
-      label-ubuntu: Ubuntu
-      label-nunito: 努尼托
-      label-pt-sans: PT Sans
-      label-quicksand: 流沙
-      label-work-sans: 工作 Sans
-      label-rubik: 魔方
-      label-dm-sans: DM Sans
-      placeholder-enter-sample-text: 输入示例文本...
-      placeholder-select-font-name: 选择字体名称
-      placeholder-enter-font-url: 输入字体网址
-      placeholder-paste-font-face-css-here: 在此处粘贴 {'@'}font-face CSS
-      placeholder-font-family-name-from-css: CSS 中的字体系列名称
-      placeholder-enter-css-url-e-g-https-example-com-fonts-css: 输入 CSS URL（例如 https://example.com/fonts.css）
-      placeholder-font-family-name-from-imported-css: 导入 CSS 中的字体系列名称
-      tag-upload-font-file: 上传字体文件
-      label-normal: 普通的
-      label-bold: 大胆的
-      label-lighter: 打火机
-      label-100: '100'
-      label-400: '400'
-      label-700: '700'
-      label-italic: 斜体
-      label-oblique: 斜
-      label-sans-serif: 无衬线字体
-      label-serif: 衬线
-      label-monospace: 小型货车
-      label-cursive: 草书
-      label-fantasy: 幻想
-      label-weight: 重量：
-      placeholder-font-weight: 字体粗细
-      label-style: 风格：
-      placeholder-font-style: 字体样式
-      label-fallback: 倒退：
-      placeholder-fallback-font: 后备字体
-      tag-defineprops: 定义Props
-    text:
-      by-font-name: 按字体名称
-      by-font-url: 按字体 URL
-      by-font-file: 按字体文件
-      by-inline-css: 通过内联 CSS
-      by-css-url: 通过 CSS URL
-  gpt-token-encoder:
-    title: GPT 令牌编码器/解码器
-    description: 将文本编码为 GPT 令牌，并将 GPT 令牌解码回文本
-    texts:
-      label-gpt-ia-model: GPT IA 模型
-      title-encode-text-to-gpt-tokens: 将文本编码为 GPT 令牌
-      placeholder-put-your-text-to-encode-here: 将要编码的文本放在这里...
-      label-text-to-encode: 要编码的文本
-      label-encoded-tokens: 编码令牌
-      title-decode-gpt-tokens-to-text: 将 GPT 令牌解码为文本
-      placeholder-put-your-encoded-tokens-here: 将您的编码令牌放在这里...
-      label-tokens-to-decode: 需要解码的令牌
-      label-decoded-text: 解码文本
-  image-color-inverter:
-    title: 图像颜色反转器
-    description: 反转图像颜色，打造负片效果。上传任意图像，即可立即获取颜色反转版本。
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select: 将图像拖放到此处，或单击选择
-      label-original-image: 原始图像
-      label-inverted-image: 倒象
-      tag-download-png: 下载 PNG
-      tag-copy-base64: 复制 Base64
-      tag-clear-and-upload-new: 清除并上传新内容
-      error-file-must-be-an-image: 文件必须是图像
-      error-image-file-size-must-be-less-than-10mb: 图片文件大小必须小于 10MB
-      error-failed-to-get-canvas-context: 无法获取画布上下文
-      error-failed-to-process-image: 图像处理失败
-      error-failed-to-load-image: 加载图片失败
-      error-failed-to-read-file: 读取文件失败
-      success-inverted-image-base64-copied-to-clipboard: 反转图像 base64 已复制到剪贴板
-      text-inverted-image-base64-copied-to-clipboard: 反转图像 base64 已复制到剪贴板
-      tag-original-image: 原始图像
-      tag-inverted-image: 倒象
-      tag-clear-upload-new: 清除并上传新内容
-    service:
-      texts:
-        file-must-be-an-image: 文件必须是图像。
-        failed-to-process-image-err: 图像处理失败：
-  image-comparer:
-    title: 图像比较
-    description: 视觉比较图像的工具
-    texts:
-      title-image-compare-viewer: 图像比较查看器
-      label-left-image-url: 左图网址：
-      placeholder-enter-left-image-url: 输入左侧图片网址
-      label-right-image-url: 右图网址：
-      placeholder-enter-right-image-url: 输入右侧图片网址
-      label-upload-left-image: 上传左侧图片：
-      label-upload-right-image: 上传右侧图片：
-      tag-compare: 比较
-      tag-upload-left: 上传左侧
-      tag-upload-right: 上传右侧
-    text:
-      compare-by-url: 按网址比较
-      compare-by-upload: 按上传方式比较
   logrotate-generator:
     title: Apache LogRotate 生成器
     description: 生成 Apache .log 轮换配置
@@ -6295,23 +4734,6 @@ tools:
       preRotate: 在旋转每个文件之前运行的脚本。
       postRotate: 旋转每个文件后运行的脚本。
       lastAction: 旋转结束后运行的脚本。
-  mailto-generator:
-    title: Mailto 生成器
-    description: '生成 mailto: 链接 href'
-    texts:
-      title-mailto-link-generator: Mailto 链接生成器
-      label-to: 到：
-      placeholder-recipient-example-com: 收件人{'@'}example.com
-      label-cc: 抄送：
-      placeholder-cc-example-com: cc{'@'}example.com
-      label-bcc: 密件抄送：
-      placeholder-bcc-example-com: 密送{'@'}example.com
-      label-subject: 主题：
-      placeholder-email-subject: 电子邮件主题
-      label-body: 身体：
-      placeholder-email-body: 电子邮件正文
-      title-generated-link: 生成的链接
-      tag-open-mail-client: 打开邮件客户端
   markdown-table-prettifier:
     title: Markdown 表格美化工具
     description: 美化 Markdown 表格
@@ -6413,57 +4835,6 @@ tools:
       tag-total-storage-per-drive-larger-drives-take-longer-to-rebuild-and-are-more-susceptible-to-ber-related-errors: 每个驱动器的总存储量。驱动器越大，重建所需的时间就越长，而且更容易受到 BER 相关错误的影响。
       tag-failure-probability: 📈 失败概率
       tag-the-chance-that-the-raid-system-will-experience-data-loss-over-a-given-time-period-e-g-5-years-calculated-using-mttdl-and-exponential-failure-models: RAID 系统在给定时间段（例如 5 年）内发生数据丢失的概率。使用 MTTDL 和指数故障模型计算。
-  pack-files-for-ai:
-    title: 为 AI 打包文件
-    description: 将代码源文件目录打包为单个 AI 可解析形式（如 repomix）
-    texts:
-      title-repomix-like-ai-pack-generator: Repomix 类似 AI Pack Generator
-      label-directory-structure: 目录结构：
-      label-include-files-regexp: 包含文件（正则表达式）：
-      placeholder-include-pattern-regexp: 包含模式（正则表达式）
-      label-exclude-files-regexp: 排除文件（正则表达式）：
-      placeholder-exclude-pattern-regexp: 排除模式（正则表达式）
-      title-options: 选项
-      label-output-format: 输出格式：
-      label-xml: XML
-      label-markdown: Markdown
-      label-output-preview: 输出预览：
-      tag-this-section-contains-a-summary-of-this-file: 本节包含该文件的摘要。
-      tag-click-or-drag-code-source-files-or-folder-to-this-area-to-add-to-package: 单击或拖动代码源文件或文件夹到此区域以添加到包中
-      tag-show-uploaded-files: 显示已上传的文件
-      tag-include-file-summary: 包含文件摘要
-      tag-include-directory-structure: 包含目录结构
-      tag-show-line-numbers: 显示行号
-      tag-remove-empty-lines: 删除空行
-      tag-remove-comments: 删除评论
-  resistor-calculator:
-    title: 电阻计算器
-    description: 根据/根据带颜色计算电阻值
-    texts:
-      label-4-band: 4波段
-      label-5-band: 5波段
-      label-6-band: 6波段
-      label-1: ±1%
-      label-2: ±2%
-      label-5: ±5%
-      label-10: ±10%
-      title-resistor-converter: 电阻转换器
-      label-band-count: 波段计数
-      placeholder-e-g-red-violet-brown-gold: 例如红色、紫色、棕色、金色
-      title-standard-notation: 标准符号
-      placeholder-e-g-2k7ω-5-or-2k7-5: 例如 2k7Ω ±5% 或 2k7 5%
-      title-resistor-bands: 电阻带
-      placeholder-e-g-2700: 例如 2700
-      label-tolerance: 宽容
-      title-numeric-value: 数值
-      tag-convert: 转变
-      tag-axial: 轴向
-      tag-radial: 径向
-    text:
-      bands-notation: 乐队 → 符号
-      notation-bands: 符号 → 乐队
-      number-notation: 数字 → 符号
-      notation-number: 符号 → 数字
   sed-command-generator:
     title: Sed 命令生成器
     description: 生成 unix sed 命令
@@ -6494,47 +4865,6 @@ tools:
       tag-in-place-editing-i: 就地编辑（-i）
       tag-extended-regex-e: 扩展正则表达式（-E）
       tag-suppress-automatic-printing-n: 禁止自动打印（-n）
-  sed-memo:
-    title: Sed 备忘单
-    description: sed unix 命令速查表
-  social-link-sharer:
-    title: 社交链接分享者
-    description: 为常见的社交网络生成共享链接 href
-    texts:
-      label-facebook: Facebook
-      label-twitter: 叽叽喳喳
-      label-linkedin: LinkedIn
-      label-reddit: Reddit
-      label-whatsapp: WhatsApp
-      label-telegram: 电报
-      label-email: 电子邮件
-      title-share-link-generator: 🔗 分享链接生成器
-      label-page-url: 页面网址
-      placeholder-https-example-com: https://example.com
-      label-page-title: 页面标题
-      placeholder-amazing-page-title: 令人惊叹的页面标题
-      label-page-description: 页面描述
-      placeholder-brief-description-of-the-page: 页面的简要描述
-      label-platform: 平台
-      placeholder-choose-a-platform: 选择一个平台
-      label-generated-share-link: 生成的分享链接
-      tag-copy-all-links: 📋 复制所有链接
-      tag-all-platforms: 🔗 所有平台
-  sql-parameters:
-    title: SQL 参数生成器
-    description: 根据给定的参数化 SQL 查询和参数准备 SQL 语句
-    texts:
-      title-sql-generator: SQL 生成器
-      label-parameterized-sql-statement: 参数化SQL语句：
-      placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
-        例如 SELECT * FROM users WHERE name = :name AND age &gt; ? AND type =
-        {'@'}type
-      title-parameters: 参数
-      placeholder-name-e-g-name-or-type: 名称（例如名称或类型）
-      placeholder-value-e-g-alice-or-42-or-1-3: 值（例如 Alice 或 42 或 1.3）
-      label-generated-sql: 生成的 SQL：
-      tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix: 对于位置参数，请将“名称”留空。对于命名参数，请输入不带“?”或“{'@'}”前缀的名称
-      tag-generate-sql: 生成 SQL
   toml-linter:
     title: TOML Linter
     description: Lint 和检查 TOML 内容
@@ -6543,106 +4873,6 @@ tools:
       title-linting-error: Linting 错误
       title-valid-toml: 有效的 TOML
       tag-no-errors-found-your-toml-is-valid: 未发现错误。您的 TOML 有效！
-  translator:
-    title: 文本翻译器
-    description: 将文本从一种语言翻译成另一种语言（使用 opus-mt）
-    texts:
-      label-afrikaans: 非洲
-      label-amharic: 阿姆哈拉语
-      label-arabic: 阿拉伯
-      label-azerbaijani: 阿塞拜疆
-      label-basque: 巴斯克
-      label-belarusian: 白俄罗斯语
-      label-bengali: 孟加拉
-      label-bulgarian: 保加利亚语
-      label-catalan: 加泰罗尼亚语
-      label-chinese: 中国人
-      label-croatian: 克罗地亚语
-      label-czech: 捷克语
-      label-danish: 丹麦语
-      label-dutch: 荷兰语
-      label-english: 英语
-      label-estonian: 爱沙尼亚语
-      label-finnish: 芬兰
-      label-french: 法语
-      label-galician: 加利西亚语
-      label-georgian: 格鲁吉亚
-      label-german: 德语
-      label-greek: 希腊语
-      label-hebrew: 希伯来语
-      label-hindi: 不
-      label-hungarian: 匈牙利
-      label-icelandic: 冰岛语
-      label-indonesian: 印度尼西亚
-      label-irish: 爱尔兰语
-      label-italian: 意大利语
-      label-japanese: 日本人
-      label-kazakh: 哈萨克斯坦
-      label-korean: 韩国人
-      label-latvian: 拉脱维亚语
-      label-lithuanian: 立陶宛语
-      label-macedonian: 马其顿语
-      label-malay: 马来语
-      label-norwegian: 挪威
-      label-persian: 波斯语
-      label-polish: 抛光
-      label-portuguese: 葡萄牙语
-      label-romanian: 罗马尼亚语
-      label-russian: 俄语
-      label-serbian: 塞尔维亚
-      label-slovak: 斯洛伐克语
-      label-slovenian: 斯洛文尼亚语
-      label-spanish: 西班牙语
-      label-swahili: 斯瓦希里语
-      label-swedish: 瑞典
-      label-tamil: 泰米尔语
-      label-telugu: 泰卢固语
-      label-thai: 泰国
-      label-turkish: 土耳其
-      label-ukrainian: 乌克兰
-      label-urdu: 乌尔都语
-      label-vietnamese: 越南语
-      label-welsh: 威尔士语
-      title-text-translator: 文本翻译器
-      placeholder-enter-text-to-translate: 输入要翻译的文本...
-      label-from: 从：
-      placeholder-from: 从
-      label-to: 到：
-      placeholder-to: 到
-      placeholder-translation-will-appear-here: 翻译将出现在这里...
-      tag-translate: 翻译
-    externalAccess: 此工具从 https://huggingface.co/ 下载翻译模型（Xenova/opus-mt-[源]-[目标]）。
-  unicode-to-gsm7:
-    title: Unicode 转 GSM-7
-    description: 将unicode文本编码为短信GSM-7编码并显示相关的短信发送信息
-    texts:
-      input-label-your-text-to-encode-to-gsm-7: 需要编码为 GSM-7 的文本
-      input-placeholder-put-your-text-here: 在此处输入您的文本...
-      output-label-gsm-7-encoded-version: GSM-7编码版本：
-      title-sms-info: 短信信息
-      label-encoding: 编码：
-      label-message-size: 消息大小：
-      label-total-size: 总尺寸：
-      label-segments-count: 段数：
-      label-non-gsm-7-characters: 非 GSM-7 字符：
-  which-day:
-    title: 哪一天？
-    description: 给定日期、月份和年份范围，列出给定日期所属的星期几
-    texts:
-      label-day-in-month: 月份中的日期：
-      label-month: 月：
-      label-start-year: 起始年份
-      label-end-year: 年底
-    text:
-      sunday: 星期日
-      monday: 周一
-      tuesday: 周二
-      wednesday: 周三
-      thursday: 周四
-      friday: 星期五
-      saturday: 周六
-      year: 年
-      weekday: 工作日
   wireguard-config-generator:
     title: Wireguard 配置生成器
     description: 生成 Wireguard 服务器和客户端配置文件
@@ -6773,20 +5003,6 @@ tools:
       tag-estimated-slow-offline-crack-time-1e4-s: 预计慢速离线破解时间（1e4/s）：
       tag-estimated-online-throttling-crack-time-10-s: 预计在线节流破解时间（10/s）：
       tag-estimated-online-no-throttling-crack-time-10-s: 预计在线无节流破解时间（10/s）：
-  credit-card-checker:
-    title: 信用卡检查器
-    description: 检查信用卡号的有效性
-    texts:
-      label-credit-card-number: 信用卡号码：
-      placeholder-e-g-4111-1111-1111-1111: 例如 4111 1111 1111 1111
-      title-credit-card-number-info: 信用卡号码信息
-      label-formatted: 格式化：
-      label-pan-truncated: PAN 截断：
-      label-scheme: 方案：
-      label-major-industry-identifier: 主要行业标识符：
-      label-issuer-identifier-number: 发卡机构识别码：
-      label-cvv-length: CVV 长度：
-      tag-invlid-credit-card-number: 无效的信用卡号
   database-connection-string-builder:
     title: 数据库连接字符串生成器
     description: 为常用数据库建立连接字符串
@@ -6840,23 +5056,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: 功率（单位为毫瓦）必须大于 0
-  diceware-generator:
-    title: Diceware 密码生成器
-    description: 使用 Diceware 方法生成随机密码
-    texts:
-      label-english: 英语
-      label-english-eff: 英语EFF
-      label-spanish: 西班牙语
-      label-japanese: 日本人
-      label-swedish: 瑞典
-      text-diceward-passwords-copied-to-clipboard: Diceward 密码已复制到剪贴板！
-      label-number-of-diceware-passwords-to-generate: 要生成的 Diceware 密码数量：
-      label-languages: 语言：
-      label-generated-passwords: 生成的密码：
-      placeholder-diceware-passwords: Diceware 密码...
-      tag-copy: 复制
-      tag-refresh: 刷新
-      label-russian: 俄语
   gtin-validator:
     title: GTIN验证器
     description: 验证并显示有关 GTIN（全球贸易识别码，以前称为 EAN 编号）、UPC 和其他产品代码格式的信息
@@ -6877,117 +5076,7 @@ tools:
       placeholder-enter-a-domain-e-g-example-com: 输入域名（例如 example.com）
       tag-lookup-whois: 查询 WHOIS
     externalAccess: 此工具会打开一个新标签页，显示要查询的域名，网址为 https://www.iana.org/whois
-  keyboard-layout-converter:
-    title: 键盘布局转换器
-    description: 将按键序列从一种键盘布局转换为另一种键盘布局
-    texts:
-      label-arabic-ar-arabic-keyboard: 阿拉伯语（ar）——阿拉伯语键盘
-      label-belarusian-by-cyrillic-qwerty: 白俄罗斯语（由）- 西里尔字母 QWERTY
-      label-colemak-colemak-colemak-layout: Colemak（colemak）– Colemak 布局
-      label-czech-cs-qwertz: 捷克语 (cs) – QWERTZ
-      label-dvorak-dvorak-dvorak-layout: Dvorak（dvorak）– Dvorak 布局
-      label-english-en-qwerty: 英语 (en) – QWERTY
-      label-french-fr-azerty: 法语 (fr) – AZERTY
-      label-german-de-qwertz: 德语 (de) – QWERTZ
-      label-greek-gr-greek-keyboard: 希腊语（gr）——希腊语键盘
-      label-hebrew-he-hebrew-keyboard: 希伯来语（他）——希伯来语键盘
-      label-italian-it-qwerty: 意大利语（it）——QWERTY
-      label-kazakh-kk-cyrillic-qwerty: 哈萨克语 (kk) – 西里尔字母 QWERTY
-      label-korean-kr-hangul-keyboard: 韩语 (kr) – 韩文键盘
-      label-persian-fa-persian-keyboard: 波斯语（fa） – 波斯语键盘
-      label-russian-ru-cyrillic-jcuken: 俄语 (ru) – 西里尔文 JCUKEN
-      label-spanish-es-qwerty-spanish-iso: 西班牙语 (es) – QWERTY（西班牙语 ISO）
-      label-swedish-sv-qwerty-nordic: 瑞典语 (sv) – QWERTY（北欧）
-      label-turkish-tr-turkish-qwerty-q: 土耳其语 (tr) – 土耳其语 QWERTY (Q)
-      label-ukrainian-uk-cyrillic-jcuken: 乌克兰语（英国）- 西里尔文 JCUKEN
-      title-keyboard-layout-converter: 键盘布局转换器
-      placeholder-source-layout: 源布局
-      placeholder-target-layout: 目标布局
-      placeholder-type-here: 在此处输入...
-      label-input-value: 输入值：
-      title-converted-to-target-keyboard-layout: 转换为目标键盘布局
-      placeholder-converted-output: 转换后的输出
-  niceware-bytes-to-passphrase:
-    title: Niceware 字节到密码
-    description: 将字节数组转换为密码，反之亦然
-    texts:
-      title-hex-array-to-niceware-passphrase: 十六进制数组到 Niceware 密码
-      placeholder-put-your-hex-array-here: 把你的十六进制数组放在这里...
-      label-hex-array-to-encode: 要编码的十六进制数组：
-      label-converted-niceware-passphrase: 转换后的 Niceware 密码：
-      title-niceware-passphrase-to-hex-array: Niceware 密码到十六进制数组
-      label-uppercase: 大写
-      label-group-by: 分组依据
-      label-split-as-row-by: 按行拆分
-      placeholder-put-your-niceware-passphrase-here: 在此处输入您的 niceware 密码...
-      label-niceware-passphrase-to-decode: Niceware 密码解码：
-      label-converted-to-hex-array: 转换为十六进制数组：
-      tag-digit-0-no-grouping: （数字 0 = 无分组）
-      tag-digit-0-no-row: （数字 0 = 无行）
-  toon-to-json:
-    texts:
-      message-provided-json-is-not-valid: 提供的 TOON 无效
-      output-label-json-version: 您的 TOON 内容的 JSON 版本：
-      input-placeholder-paste-your-raw-toon-here: 请将您的原始卡通内容粘贴到这里……
-      input-label-your-raw-toon: 您的原始卡通内容：
-    title: TOON 转 JSON
-    description: 将 TOON 表示形式转换为 JSON 对象以供 LLM 使用
-  json-to-toon:
-    texts:
-      message-provided-json-is-not-valid: 提供的JSON数据无效。
-      input-placeholder-paste-your-raw-json-here: 把你的原始JSON数据粘贴到这里……
-      input-label-your-raw-json: 您的原始 JSON：
-      output-label-toon-version-of-your-json: 你的 JSON 的卡通版本：
-    title: JSON 转卡通
-    description: 将 JSON 对象转换为 LLM/GPT 使用的 TOON 表示形式
   external-link-goto: 要打开此工具，请点击此链接：
-  argon2-hash:
-    title: Argon2 哈希尔
-    description: 使用参数计算 Argon2 哈希值
-    texts:
-      label-argon2id: Argon2id
-      label-argon2i: Argon2i
-      label-argon2d: Argon2d
-      label-hex: 十六进制
-      label-encoded: 编码
-      label-binary: 二进制
-      label-algorithm: 算法：
-      label-password: 密码：
-      placeholder-enter-password: 输入密码
-      label-salt-hex: 盐（十六进制）：
-      placeholder-optional-hex-salt: 可选的六方盐
-      label-iterations: 迭代次数：
-      label-memory-kib: 内存（KiB）：
-      label-parallelism: 平行结构：
-      label-hash-length: 哈希长度：
-      label-output-type: 输出类型：
-      title-argon2-hash: Argon2 哈希
-      tag-generate: 产生
-  binary-calculator:
-    title: 二进制计算器
-    description: 计算两个数字之间的按位/二进制运算（与、或、异或、非、移位）
-    texts:
-      label-decimal: 小数
-      label-hexadecimal: 十六进制：
-      label-octal: 八进制：
-      label-binary: 二进制：
-      label-a-and-b: A 和 B
-      label-a-or-b: A 或 B
-      label-a-xor-b: A XOR B
-      label-not-a: 不是
-      label-a-b-left-shift: A << B（左移）
-      label-a-b-right-shift: A >> B（右移）
-      message-number-is-invalid: 号码无效
-      label-a: A=
-      placeholder-enter-a: 输入 A
-      label-b: B=
-      placeholder-enter-b: 输入 B
-      label-operation: 手术：
-      placeholder-select-operation: 选择操作
-      title-result: 结果
-      label-decimal-signed: 十进制（带符号）：
-      label-decimal-unigned: 十进制（未加符号）：
-      title-bitmask: 位掩码
   chmod-memo:
     title: chmod 命令速查表
     description: Linux 权限变更速查表
@@ -7004,24 +5093,6 @@ tools:
       tag-radial: 径向
       tag-remove: 消除
       tag-add-color-stop: 添加颜色停止
-  css-units-converter:
-    title: CSS单位转换器
-    description: 将常用 CSS 单位（em、rem、px、vw、vh、%）的值转换为其他值。
-    texts:
-      label-pixels-px: 像素 (px)
-      label-ems-em: Ems（em）
-      label-rems-rem: 雷姆斯（rem）
-      label-percent: 百分比 (%)
-      label-viewport-width-vw: 视口宽度（vw）
-      label-viewport-height-vh: 视口高度（vh）
-      label-value-to-convert: 待转换的值：
-      label-from-unit: 来自单位：
-      label-to-unit: 致单位：
-      label-base-font-size-px: 基本字体大小（像素）
-      label-viewport-width-px: 视口宽度（像素）
-      label-viewport-height-px: 视口高度（像素）
-      title-conversion: 转换
-      label-converted-value: 转换后的值：
   docker-compose-to-env-file:
     title: Docker Compose 到 .env 文件
     description: 从现有的 Docker Compose 文件中提取 .env 文件
@@ -7029,65 +5100,6 @@ tools:
       label-docker-compose-file: Docker Compose 文件：
       placeholder-paste-your-docker-compose-yaml-here: 请将您的 docker-compose YAML 文件粘贴到这里……
       title-extract-env: 提取 .env
-  emv-tlv-decoder:
-    title: EMV TLV解码器
-    description: 解码 EMV TLV（标签长度值）数据及其具有扩展含义的各个标签（例如 TVR（标签 95）、终端功能（标签 9F33）等）。
-    texts:
-      tag-: —
-      tag-tag: 标签
-      tag-length: 长度
-      tag-value: 价值
-      tag-description: 描述
-      tag-bit-level-interpretation: 位级解释
-      label-tlv-hex-input: TLV 十六进制输入
-      placeholder-paste-emv-tlv-hex-string-e-g-6f1a8407a0000000031010a50f500b5649534120435245444954: >-
-        粘贴 EMV TLV 十六进制字符串（例如
-        6F1A8407A0000000031010A50F500B5649534120435245444954）
-      label-kernel-type: 内核类型：
-      title-decoded-emv-tags: 解码后的EMV标签
-      tag-parse-tlv: 解析TLV
-  eth-transaction-decoder:
-    title: ETH交易解码器
-    description: 以太坊交易解码器，支持智能合约ABI
-    texts:
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: >-
-        {'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quot;{'}'}
-        or raw 0x....
-      label-smart-contract-abi: 智能合约ABI：
-      placeholder-paste-abi-json-here: 在此处粘贴 ABI JSON
-      label-raw-transaction-0x-or-json-transaction: 原始交易（0x...）或 JSON 交易：
-      title-decoded-transaction: 已解码的交易
-      label-from: 从
-      label-to: 到
-      label-value: 价值
-      label-gas: 气体
-      label-gas-price: 汽油价格
-      label-nonce: 随机数
-      label-method: 方法
-      label-signature: 签名
-      label-arguments: 论点
-      title-structured-output-json: 结构化输出 JSON
-    service:
-      texts:
-        transaction-data-must-start-with-0x: 交易数据必须以 0x 开头
-  file-splitter:
-    title: 文件分割器
-    description: 将 JSON、XML 或文本文件按节点组或行组拆分。
-    texts:
-      placeholder-strategy-value: 战略价值……
-      title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: 将 TXT、JSON 或 XML 文件拖放到此处，或者单击选择文件。
-      tag-split-by-lines: 按线分割
-      tag-split-by-nodes: 按节点分割
-      tag-max-chunk-size-kb: 最大数据块大小（KB）：
-      tag-fixed-count: 固定计数：
-      tag-chunk-count: 块数：
-      tag-preview-chunks: 预览片段？
-      tag-process-chunks: 处理块
-      tag-download-all: 下载全部
-      tag-download: 下载
-    service:
-      texts:
-        unsupported-format-or-invalid-content: 不支持的格式或无效内容
   gitignore-generator:
     title: GitIgnore生成器
     description: 为一组常用模板生成 .gitignore 文件
@@ -7096,23 +5108,6 @@ tools:
       title-gitignore: .gitignore
       tag-generate: 产生
     externalAccess: 此工具使用 GitHub API 从 https://github.com/github/gitignore 下载 .gitignore 文件。
-  i-and-l-checker:
-    title: 我和 L 检查器
-    description: 检查密码或文本，其中高亮显示的字母为 1、l、I、0、O。
-    texts:
-      label-text-to-check: 待核对文本：
-      placeholder-paste-your-text-here: 将您的文本粘贴到此处……
-      title-legend: 传奇
-      tag-i: 我
-      tag-uppercase-letter-i: '- 大写字母 i'
-      tag-l: 我
-      tag-lowercase-letter-l: 小写字母 L
-      tag-1: '1'
-      tag-number-1: '- 第一名'
-      tag-0: '0'
-      tag-number-0: '- 0号'
-      tag-o: 这
-      tag-uppercase-letter-o: '- 大写字母 O'
   ipv4-subnets-list:
     title: IPv4 子网列表
     description: 列出给定 CIDR 的所有可能子网
@@ -7124,59 +5119,6 @@ tools:
       tag-first-ip: 首个IP
       tag-last-ip: 最后 IP
       tag-broadcast: 播送
-  json-to-msgpack:
-    title: JSON 转 MessagePack
-    description: 将 JSON 转换为 MessagePack
-    texts:
-      message-json-is-invalid: JSON 无效
-      label-output-filename: 输出文件名：
-      placeholder-enter-output-filename: 请输入输出文件名
-      label-json-to-convert: 要转换的 JSON：
-      placeholder-enter-json-to-convert: 请输入要转换的 JSON 数据...
-      title-msgpack-binary: MsgPack 二进制文件：
-      tag-convert: 转变
-      tag-download-msgpack-file: 下载 MsgPack 文件
-  markdown-lorem-ipsum:
-    title: Markdown Lorem Ipsum
-    description: 在 markdown 中生成 Lorem Ipsum
-    texts:
-      label-atx: ATX（#，##，###）
-      label-setext: Setext (====, ----)
-      label-unordered: 无序数（-，*，+）
-      label-ordered-1-2-3: 排序（1、2、3）
-      label-language: 语言：
-      label-blocks: 积木：
-      label-sentences-per-paragraph: 每段句子数：
-      title-styles: 款式
-      label-block-types: 模块类型：
-      label-inline-styles: 内联样式
-      label-header-style: 标题样式：
-      label-list-style: 列表样式：
-      title-block-frequencies: 块频率
-      label-headers: 标题：
-      label-lists: 列表：
-      label-code: 代码：
-      label-quotes: 引号：
-      title-generated-markdown: 生成的 Markdown
-      tag-headers: 标题
-      tag-lists: 列表
-      tag-code: 代码
-      tag-quotes: 引号
-      tag-emphasis: 强调
-      tag-strong: 强的
-      tag-links: 链接
-      tag-inline-code: 内联代码
-      tag-generate: 产生
-      tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: 打印（即，使用 PDF 打印机获取 PDF 文件）
-  msgpack-to-json:
-    title: 消息包转换为 JSON
-    description: 将 MessagePack 文件转换为 JSON
-    texts:
-      title-input-message-pack-file-or-content: 输入消息包文件或内容
-      label-file: 文件
-      label-hex-content: 十六进制内容：
-      title-drag-and-drop-msgpack-file-here-or-click-to-select-a-file: 将 MsgPack 文件拖放到此处，或单击选择一个文件
-      title-json-content: JSON 内容
   pdf-compressor:
     title: PDF压缩器
     description: 使用 Ghostscript 优化和压缩 PDF。
@@ -7218,26 +5160,6 @@ tools:
       tag-connect: 连接
       tag-disconnect: 断开
       tag-send: 发送
-  shamirs-secret-sharing:
-    title: 沙米尔的秘密分享
-    description: 允许使用 Shamir 分享和重新组合秘密\
-    texts:
-      label-text: 文本
-      label-hexadecimal: 十六进制
-      label-base64: Base64
-      label-secret-mode: 秘密模式：
-      title-share-a-secret-split: 分享一个秘密（拆分）
-      label-secret: 秘密：
-      placeholder-enter-secret-text: 输入秘密文本
-      label-threshold-minimum-shares-to-recover: 阈值（恢复所需的最低股份数）：
-      label-number-of-shares: 股份数量：
-      title-generated-shares: 生成的股份
-      title-recombine-a-secret: 重组一个秘密
-      label-your-shares: 您的股份：
-      placeholder-paste-your-shares-here: 把你的分享内容粘贴到这里……
-      title-recombined-secret: 重组秘密
-      tag-split-secret: 秘密
-      tag-recombine: 重组
   short-urls-expander:
     title: 短链接扩展器
     description: 将短链接扩展为指向完整链接
@@ -7345,53 +5267,12 @@ tools:
     externalAccess: >-
       此工具使用 GitHub API 从 https://github.com/gitattributes/gitattributes 下载
       .gitattributes 文件。
-  html-to-xhtml:
-    title: HTML 转 XHTML
-    description: 将 HTML 转换为严格的 XHTML（可解析 XML，带有自闭合标签……）
-    texts:
-      placeholder-your-html-content: 您的HTML内容...
-      label-your-html-to-convert-to-xhtml: 要转换为 XHTML 的 HTML 代码：
-      label-add-xhtml-xmlns: 添加 XHTML xmlns：
-      label-indentation: 缩进：
-      title-output-xhtml: 输出 XHTML：
-  javascript-obfuscator:
-    title: Javascript 混淆器
-    description: 使用 base64 或 rot13 编码的 JavaScript 代码混淆器
-    texts:
-      label-base-64: 64进制
-      label-rot-13: 旋转13
-      label-obfuscator-io: 混淆器.io
-      label-your-javascript-code-to-obfuscate: 需要混淆的 JavaScript 代码：
-      label-obfuscation-method: 混淆方法：
-      title-obfuscted-js-code: 混淆的 JS 代码
-      placeholder-enter-your-javascript-code-here: // 在此处输入您的 JavaScript 代码
-  online-wiktionary:
-    title: 在线词典
-    description: 在维基词典中搜索词语
-    texts:
-      label-english: 英语
-      label-french: 法语
-      label-german: 德语
-      label-spanish: 西班牙语
-      label-italian: 意大利语
-      label-russian: 俄语
-      label-chinese: 中国人
-      label-japanese: 日本人
-      label-arabic: 阿拉伯
-      placeholder-enter-a-word: 请输入一个词……
-      placeholder-select-a-language: 选择一种语言
-      tag-search-on-wiktionary: 在维基词典上搜索
-      tag-enter-a-word-and-select-a-language-to-load-wiktionary: 输入单词并选择语言以加载维基词典
-    externalAccess: 该工具在 iframe 中搜索 https://www.wiktionary.org/（按语言）中的单词定义。
   ptr-dns-generator:
     title: PTR DNS生成器
     description: 生成 DNS PTR 记录
     texts:
       label-ip-address-ipv4-or-ipv6: IP地址（IPv4或IPv6）：
       placeholder-e-g-192-168-1-10-or-2001-db8-1: 例如：192.168.1.10 或 2001:db8::1
-  screen-memo:
-    title: 屏幕命令速查表
-    description: 屏幕 Linux 命令备忘录
   svg-previewer:
     title: SVG预览器
     description: 预览 SVG 文件
@@ -7405,33 +5286,6 @@ tools:
   tmux-memo:
     title: Tmux 命令速查表
     description: Tmux Linux 命令备忘录
-  trigo-viewer:
-    title: 三角函数/方程曲线可视化工具
-    description: 可视化取决于 x 的三角函数或方程
-    texts:
-      text-degrees: 度数（°）
-      text-value: 价值
-      placeholder-enter-equation-in-terms-of-x-e-g-sin-x-cos-2-x: 输入以 x 表示的方程（例如 sin(x) + cos(2*x)）
-      label-equation-in-term-of-x: 用 x 表示的方程：
-      label-domain: 领域：
-      tag-reset-zoom: 重置缩放
-  zellij-memo:
-    title: Zellij 命令速查表
-    description: Zellij Linux 命令备忘录
-  dead-pixel:
-    texts:
-      title-dead-pixel-iframe: 死像素 iframe
-      tag-: '`;'
-      tag-keyboard-shortcuts: 键盘快捷键：
-      tag-arrow-right-arrow-down-space: 右箭头，下箭头，空格
-      tag-next-color: 下一个颜色
-      tag-arrow-left-arrow-up: 左箭头，上箭头
-      tag-previous-color: 之前的颜色
-      tag-esc: ESC键
-      tag-exit-dead-pixel-mode: 退出死像素模式
-      tag-start-dead-pixel: 开始死像素
-    title: 死像素测试仪
-    description: 用于检查屏幕上的像素是否损坏的工具。
   UnitsConverter:
     texts:
       exclude-si-prefixes: 排除SI前缀
@@ -7540,24 +5394,6 @@ tools:
       tag-you-must-self-host-docker-image-download-service-see: 您必须自行托管 Docker 镜像下载服务。请参阅：
       tag-docker-image-download-service-install: Docker 镜像下载服务安装
       tag-download-image: 下载图片
-  epub-to-markdown:
-    title: Epub 转 Markdown
-    description: 将 EPUB 文件转换为完整的 Markdown 内容
-    externalAccess: 无效的
-    texts:
-      label-markdown: Markdown
-      label-plain-text: 纯文本
-      label-format: 格式：
-      title-drop-an-epub-file-here-or-click-to-select-a-file: 将 EPUB 文件拖放到此处，或点击选择文件。
-      title-metadata: 元数据
-      label-title: 标题：
-      label-creator: 创作者：
-      label-language: 语言：
-      label-publisher: 出版商：
-      label-identifier: 标识符：
-      label-rights: 权利：
-      label-description: 描述：
-      title-epub-content: Epub 内容
   explainshell:
     title: 解释 Shell 命令
     description: 使用 explainshell.com（或自建服务器）来解释 shell 命令
@@ -7588,59 +5424,6 @@ tools:
     title: RJ45 Cat6 接线速查表
     description: 完整的 RJ45 Cat6 接线速查表
     externalAccess: 无效的
-  rsvp-reader:
-    title: RSVP 阅读器
-    description: 快速串行视觉演示 (RSVP) 工具，可让您粘贴文本，并以可配置的每分钟字数 (WPM) 值一次显示一个单词。
-    externalAccess: 无效的
-    texts:
-      label-text-to-read: 阅读文本：
-      placeholder-paste-or-type-your-text-here: 在这里粘贴或输入您的文本……
-      title-drop-an-pdf-epub-or-txt-file-here-or-click-to-select-a-file: 将 PDF、EPUB 或 txt 文件拖放到此处，或点击选择文件。
-      label-word-per-minute: 每分钟字数：
-      label-chunk-size: 块大小：
-      label-large-chunk-slowdown: 大块数据处理速度降低 (%)
-      title-pauses: 暂停次数（%）
-      label-sentence-end: 句子结束
-      label-paragraph-end: 段落结束
-      label-punctuation: 标点
-      title-appearance: 外貌
-      label-font-size: 字体大小：
-      label-font-color: 字体颜色：
-      label-background: 背景：
-      tag-no-text-to-read-please-input-some-text-in-text-tab: 暂无文本可读。请在“文本”选项卡中输入文本。
-      tag-play-space: 游戏（空间）
-      tag-pause-space: 停顿（空格）
-      tag-back: 返回（←）
-      tag-next: 下一页（→）
-      tag-reset: 重置
-      tag-or: '- 或者 -'
-      tag-control-playback-and-navigation-without-touching-the-mouse: 无需触碰鼠标即可控制播放和导航。
-      tag-shortcut: 捷径
-      tag-action: 行动
-      tag-space: 空间
-      tag-play-pause: 播放/暂停
-      tag-right-arrow: （右箭头）
-      tag-skip-forward-one-chunk: 跳过上一段
-      tag-left-arrow: （左箭头）
-      tag-skip-backward-one-chunk: 向前跳过一段
-      tag-up-arrow: （向上箭头）
-      tag-increase-wpm: 提高每分钟字数
-      tag-down-arrow: （向下箭头）
-      tag-decrease-wpm: 降低每分钟字数
-      tag-home: 家
-      tag-jump-to-start: 跳转至开头
-      tag-end: 结尾
-      tag-jump-to-end: 跳转至结尾
-    text:
-      please-provide-some-text-first: 请先提供一些文字。
-      unsupported-file-type: 不支持的文件类型。
-      display: 展示
-      text: 文本
-      settings: 设置
-      keyboard-shortcuts: 键盘快捷键
-      ready: 准备好
-      words: 字
-      wpm: 每分钟字数
   speed-converter:
     title: 速度转换器
     description: 速度单位之间的数值转换
@@ -7706,24 +5489,6 @@ tools:
     title: 体积流量转换器
     description: 在体积流量单位之间转换数值
     externalAccess: 无效的
-  tip-calculator:
-    title: 小费计算器
-    description: 计算账单上的小费金额，并将其分摊给多人。
-    texts:
-      title-bill-details: 账单详情
-      label-bill-amount: 账单金额：
-      placeholder-total-bill: 总账单
-      label-tip-percentage: 小费比例：
-      placeholder-tip: 提示 ％
-      label-number-of-person: 人数：
-      placeholder-people: 人们
-      title-results: 结果
-      label-tip-amount: 小费金额：
-      label-total-bill: 总账单：
-      label-amount-per-person: 每人金额：
-      title-quick-tip: 快速提示 %
-      tag-const-billamount-ref: const billAmount = ref
-      tag-: '%'
   json-to-env:
     title: JSON 转换为 .env
     description: 将扁平的 JSON 对象转换为 .env 文件。键将转换为大写，值在包含空格、引号或环境特殊字符时将进行安全转义。
@@ -7732,204 +5497,6 @@ tools:
       input-label-your-json: 您的 JSON
       input-placeholder-paste-your-json-here: 把你的JSON文件粘贴到这里……
       output-label-env-from-your-json: 来自您的 JSON 的 .env 文件。
-  calendar-converter:
-    service:
-      text:
-        sunday: 星期日
-        wednesday: 周三
-        tuesday: 周二
-        monday: 周一
-        thursday: 周四
-        friday: 星期五
-        saturday: 周六
-        invalid-year-length-hebrew_year_days-hebcal-0-days: 年份长度无效：{0} 天。
-        common-deficient-353-days: 常见不足（353天）
-        common-regular-354-days: 普通（354天）
-        common-complete-355-days: 普通完整（355天）
-        embolismic-deficient-383-days: 栓塞缺乏（383天）
-        embolismic-regular-384-days: 栓塞性规律（384天）
-        embolismic-complete-385-days: 栓塞完全（385天）
-        normal-year: 正常年份
-        leap-year: 闰年
-    title: 日历转换器
-    description: 在公历、儒略历、希伯来历、伊斯兰历、波斯历、玛雅历、印度历、法国共和历、ISO-8601、Unix 时间和 Excel 序列号格式之间转换日期和时间
-    externalAccess: 无效的
-    texts:
-      label-january: 一月
-      label-february: 二月
-      label-march: 行进
-      label-april: 四月
-      label-may: 可能
-      label-june: 六月
-      label-july: 七月
-      label-august: 八月
-      label-september: 九月
-      label-october: 十月
-      label-november: 十一月
-      label-december: 十二月
-      label-nisan-נִיסָן: 日三
-      label-iyyar-אִיָּר: 伊亚尔（伊亚尔）
-      label-sivan-סִיוָן: 西万
-      label-tammuz-תַּמּוּז: 塔穆兹
-      label-av-אָב: 艾夫（艾夫）
-      label-elul-אֱלוּל: 埃卢尔月
-      label-tishri-תִּשְׁרֵי: 提斯利
-      label-heshvan-חֶשְׁוָן: 赫什万（赫什万）
-      label-kislev-כִּסְלֵו: 基斯列夫
-      label-teveth-טֵבֵת: 提维斯
-      label-shevat-שְׁבָט: 示巴特 (שְׁבָט)
-      label-adar-adar-i-אֲדָר: 阿达尔月/阿达尔月一日（阿达尔月）
-      label-veadar-adar-ii-אֲדָר-שֵׁנִי: Veadar/Adar II（第二阿达尔月）
-      label-muharram-مُحَرَّم: 穆哈兰姆 (مُحَرَّم)
-      label-safar-صَفَر: Safar (صَفَر)
-      label-rabiʿ-al-awwal-رَبيع-الأوّل: 拉比·阿尔-奥瓦尔 (Rabiʿ al-Awwal)
-      label-rabiʿ-ath-thani-رَبيع-الثاني: 拉比·阿斯-塔尼 (Rabiʿath-Thani)
-      label-jumada-al-ula-جُمادى-الأولى: Jumada al-Ula（朱马达·阿尔-乌拉）
-      label-jumada-ath-thania-جُمادى-الآخرة: >-
-        Jumada ath-Thania
-        (?????????????????????????????????????????????????????????????????????
-      label-rajab-رَجَب: 拉贾卜 (رَجَب)
-      label-shaʿban-شَعْبان: Shaʿban (شَعْبان)
-      label-ramadan-رَمَضان: 斋月
-      label-shawwal-شَوّال: 沙瓦尔
-      label-dhu-al-qaʿda-ذو-القَعْدة: Dhu al-Qaʿda (Dhu al-Qaʿda) (Dhu al-Qaʿda)
-      label-dhu-al-hijja-ذو-الحِجّة: Dhu al-Hijja (Dhu al-Hijja)
-      label-farvardin-فروردین: 法尔瓦丁（Farvardin）
-      label-ordibehesht-اردیبهشت: 奥尔迪贝赫什特（奥尔迪贝赫什特）
-      label-khordad-خرداد: 霍尔达德 (Khordad)
-      label-tir-تیر: 蒂尔（蒂尔）
-      label-mordad-مرداد: 莫尔达德（Mordad）
-      label-shahrivar-شهریور: 沙赫里瓦尔（Shahrivar）
-      label-mehr-مهر: Mehr (Mehr)
-      label-aban-آبان: 阿班（十一月）
-      label-azar-آذر: 阿扎尔（阿扎尔）
-      label-dey-دی: 戴伊（The）
-      label-bahman-بهمن: 巴赫曼（Bahman）
-      label-esfand-اسفند: 埃斯凡德（三月）
-      label-caitra-चैत्र: Caitra (Chaitra)
-      label-vaisakha-वैशाख: 吠舍佉（Vaishakh）
-      label-jyaistha-ज्येष्ठ: 贾伊斯塔（高级）
-      label-asadha-आषाढ़: 阿沙达
-      label-sravana-श्रावण: 舍卫那
-      label-bhadra-भाद्रपद: 巴德拉（巴德拉帕达）
-      label-asvina-आश्विन: 阿什维纳（阿什温）
-      label-kartika-कार्तिक: 卡尔蒂卡
-      label-agrahayana-अग्रहायण: 阿格拉哈亚那（Agrahayana）
-      label-pausa-पौष: 暂停
-      label-magha-माघ: 玛伽
-      label-phalguna-फाल्गुन: 法尔古纳
-      label-vendémiaire: 葡月
-      label-brumaire: 雾月
-      label-frimaire: 弗里迈尔
-      label-nivôse: 尼沃斯
-      label-pluviôse: 雨
-      label-ventôse: 风
-      label-germinal: 萌芽
-      label-floréal: 弗洛雷尔
-      label-prairial: 草原
-      label-messidor: 梅西多尔
-      label-thermidor: 热月
-      label-fructidor: 果芫菁
-      label-sans-culottides: 无套裤汉
-      label-i: 我
-      label-ii: 二
-      label-iii: 三
-      label-primidi-1: 普里米迪（1）
-      label-duodi-2: 给出（2）
-      label-tridi-3: 三（3）
-      label-quartidi-4: 季度（4）
-      label-quintidi-5: 昆提迪乌斯（5）
-      label-sextidi-6: Sextidi (6)
-      label-septidi-7: 塞普蒂迪（7）
-      label-octidi-8: 奥克蒂迪（8）
-      label-nonidi-9: 确实（9）
-      label-décadi-10: 德卡迪（10）
-      label-vertu-1: 美德（1）
-      label-génie-2: 天才（2）
-      label-travail-3: 工作（3）
-      label-opinion-4: 意见（4）
-      label-récompenses-5: 奖励（5）
-      label-révolution-6: 革命（6）
-      tab-gregorian: 格里高利
-      label-date: 日期
-      label-leap: 飞跃：
-      label-time: 时间：
-      label-weekday: 工作日：
-      tab-julian-day: 朱利安·戴
-      label-julian-day: 朱利安·戴：
-      tab-modified-julian: 修正儒略历
-      label-modified-julian-day: 修正儒略日：
-      tab-julian-calendar: 儒略历
-      tab-gregorian-serial: 格里高利序
-      label-gregorian-serial-day: 格里高利历连续日：
-      tab-hebrew: 希伯来语
-      tab-islamic: 伊斯兰
-      tab-persian: 波斯语
-      tab-persian-algorithmic: 波斯算法
-      tab-mayan: 玛雅
-      label-long-count: 长计数：
-      label-haab: 希望
-      label-tzolkin: 卓尔金
-      tab-indian-civil: 印度民事
-      tab-french-republican: 法国共和军
-      label-day: 天：
-      label-month: 月：
-      label-décade: 十年：
-      label-year: 年：
-      tab-iso-8601: ISO-8601
-      label-day-of-week: 星期几：
-      label-week: 星期：
-      label-day-of-year: 一年中的第几天：
-      tab-unix-time: Unix time()
-      label-unix-time: 'Unix time():'
-      tab-excel-1900-windows: Excel 1900（Windows 版）
-      label-excel-serial-day-1900: Excel 序列日（1900 年）：
-      tab-excel-1904-macintosh: Excel 1904（Macintosh）
-      label-excel-serial-day-1904: Excel 序列日（1904 年）：
-      tag-this-is-a-port-of-wonderful: 这是一个美妙的港口
-      tag-fourmilab-ch-calendar-converter: Fourmilab.ch 日历转换器
-      tag-by-john-walker: 作者：约翰·沃克
-      tag-xa0-xa0: '&#xa0;.&#xa0;'
-      tag-update-other-calendars: 更新其他日历
-      tag-today: 今天
-  bech32:
-    title: Bech32 编码器/解码器
-    description: 编码/解码/验证 betch32(m)
-    externalAccess: 无效的
-    texts:
-      label-bech32: Bech32
-      label-bech32m: Bech32米
-      tab-decode: 解码
-      label-bech32-m-string: Bech32(m) 弦：
-      placeholder-bech32-bech32m-string: Bech32 / Bech32m 弦
-      label-variant: 变体：
-      label-hrp: HRP：
-      placeholder-hrp: 辣根过氧化物酶
-      label-payload: 有效载荷：
-      placeholder-hex-payload: 六边形有效载荷
-      placeholder-variant: 变体
-      tab-encode: 编码
-      label-encoded-bech32-string: 编码后的 bech32 字符串：
-      placeholder-bech32-string: bech32 弦
-      tab-batch: 批
-      label-bech32-strings-one-per-line: Bech32琴弦（每行一根）：
-      placeholder-one-bech32-string-per-line: 每行一根 Bech32 弦
-      title-results: 结果
-      tag-auto-detect: 自动检测
-      tag-manual: 手动的
-      tag-checksum-only: 仅校验和
-      tag-full-decode: 完整解码
-      tag-checksum-valid: 校验和有效
-      tag-checksum-invalid: 校验和无效
-      tag-encode: 编码
-      tag-convert: 转变
-      tag-export-csv: 导出 CSV 文件
-      invalid-hex-payload: 无效的十六进制有效载荷
-      input: 输入
-      variant: 变体
-      status: 地位
-      hex: 十六进制
-      hrp: 辣根过氧化物酶
   docker-pangolin-labels:
     title: Docker Pangolin 标签
     description: 将 Docker Compose Pangolin 标签转换为蓝图，反之亦然
@@ -7998,109 +5565,6 @@ tools:
     title: 食物能量转换器
     description: 食物能量单位（焦耳，卡路里）转换
     externalAccess: 无效的
-  iso-639-searcher:
-    title: ISO 639 搜索器
-    description: 在 ISO 639-1/2T/2B/3 语言代码中搜索
-    externalAccess: 无效的
-    texts:
-      placeholder-search-iso-639-language-code-by-iso-1-iso-2t-2b-iso-3-name: 按 ISO-1、ISO-2T/2B、ISO-3、名称等搜索 ISO-639 语言代码……
-      label-max-results: 最佳结果：
-      label-2b: 2B：
-      label-2t: 2T：
-      label-eng: 英语：
-      tag-no-results: 没有结果
-      tag-search-results: 搜索结果
-      tag-iso-639-1: iso-639-1
-      tag-iso-639-2t-2b: iso-639-2T/2B
-      tag-iso-639-3: iso-639-3
-      tag-english-and-local-name: 英文和当地名称
-      loading-more-results: 正在加载更多结果……
-  jasypt-string-encryption:
-    title: Jasypt 字符串加密
-    description: 使用 Jasypt（Java 简化加密）标准对字符串进行加密和解密。
-    externalAccess: 无效的
-    texts:
-      label-mode: 模式：
-      label-password-secret-key: 密码（密钥）：
-      placeholder-enter-jasypt-password-salt-secret-key: 输入 Jasypt 密码（盐值/密钥）
-      title-results: 结果
-      label-decoded: 解码：
-      label-raw: 生的：
-      label-enc-form: ENC表格：
-      tag-encrypt: 加密
-      tag-decrypt: 解密
-      plain-text: 纯文本：
-      jasypt-encrypted-string: Jasypt 加密字符串：
-      text-to-encrypt-e-g-db-password: 待加密文本（例如数据库密码）
-      encrypted-value-e-g-enc-or-raw-jasypt-string: 加密值（例如 ENC(...)）或原始 Jasypt 字符串
-  k8s-rbac-generator:
-    title: Kubernetes RBAC生成器
-    description: 生成 Kubernetes RBAC 策略 YAML
-    externalAccess: 无效的
-    texts:
-      label-user: 用户
-      label-group: 团体
-      label-serviceaccount: 服务帐户
-      label-role-name: 角色名称：
-      label-role-type: 角色类型
-      label-namespace: 命名空间
-      title-rules: 规则
-      label-resources: 资源
-      placeholder-select-resources-supports: 选择资源（支持 *）
-      label-resource-names-optional: 资源名称（可选）
-      placeholder-specific-resources-names: 具体资源名称
-      label-verbs: 动词
-      placeholder-select-verbs-supports: 选择动词（支持 *）
-      title-subjects: 主题
-      label-kind: 种类
-      label-name: 姓名
-      title-output-yaml: 输出 YAML
-      tab-role-yaml: 角色 YAML
-      tab-rolebinding-yaml: 角色绑定 YAML
-      tag-clusterrole-global: 集群角色（全局）
-      tag-role-namespaced: 角色（命名空间）
-      tag-add-rule: + 添加规则
-      tag-remove-rule: 移除规则
-      tag-add-subject: + 添加主题
-      tag-remove-subject: 主题
-  objgen-html:
-    title: ObjGen 转 HTML
-    description: 从类似 TOML 的语法生成复杂的 HTML
-    externalAccess: 无效的
-    texts:
-      input-label-objgen-html-definition: ObjGen HTML 定义
-      input-placeholder-put-your-objgen-html-definition-here: 请在此处填写 ObjGen 的 HTML 定义……
-      output-label-generated-html: 生成的 HTML
-      tag-documentation: 文档
-  objgen-json:
-    title: ObjGen 转换为 JSON
-    description: 从类似 TOML 的语法生成复杂的 JSON
-    externalAccess: 无效的
-    texts:
-      input-label-objgen-json-definition: ObjGen JSON 定义
-      input-placeholder-put-your-objgen-json-definition-here: 请在此处填写 ObjGen JSON 定义……
-      output-label-generated-json: 生成的 JSON
-      tag-documentation: 文档
-  pgp-file-encryption:
-    title: PGP文件加密
-    description: 使用 PGP 加密和解密文件
-    externalAccess: 无效的
-    texts:
-      title-1-select-a-file: 1. 选择文件
-      title-drag-and-drop-a-file-or-click-to-select: 拖放文件或单击选择
-      title-2-public-key-for-encryption: 2. 公钥（用于加密）
-      title-3-private-key-passphrase-for-decryption: 3. 私钥 + 密码短语（用于解密）
-      label-passphrase: 密码：
-      placeholder-passphrase: 密码短语
-      tag-selected-file: 已选文件：
-      tag-encrypt-stream: 加密（流）
-      tag-decrypt-stream: 解密（流）
-      tag-encrypting: 加密中……
-      tag-decrypting: 正在解密……
-      tag-encrypted-file-ready: 加密文件已准备就绪。
-      tag-download-encrypted: 下载加密文件
-      tag-decrypted-file-ready: 文件已解密。
-      tag-download-decrypted: 下载解密版
   remove-background:
     title: 移除图片背景
     description: 使用人工智能去除图像背景
@@ -8177,40 +5641,11 @@ tools:
     title: 可视化子网计算器
     description: 一款用于快速设计网络并与他人协作完成设计的工具。它专注于加快网络管理员的工作效率，而非学术性的子网划分数学。
     externalAccess: 无效的
-  zalgo:
-    title: Zalgo生成器/横幅
-    description: 生成 Zalgo 文本并清理 Zalgo 生成的文本
-    externalAccess: 无效的
-    texts:
-      text-zalgo-text-copied: Zalgo文本已复制！
-      title-zalgo-text-generation: Zalgo文本生成
-      placeholder-put-your-string-here: 把你的字符串放在这里……
-      label-text-to-decorate-with-zalgo: 用 Zalgo 装饰的文本
-      label-intensity: 强度：
-      title-zalgo-text: Zalgo文本
-      title-zalgo-cleaner: Zalgo清洁剂
-      placeholder-put-zalgo-text-to-clean-here: 请在此处输入要清理的 Zalgo 文本...
-      label-zalgo-text-to-clean: Zalgo 文本清理
-      label-cleaned-text: 已清理文本
-      placeholder-clean-zalgo-text-will-appear-here: 干净的 Zalgo 文本将显示在此处……
-      tag-generate: 产生
-      tag-copy: 复制
-      tag-clean: 干净的
   gpt-tokens:
     service:
       texts:
         must-set-one-of-messages-or-function: 必须设置以下消息之一 | 函数
         function-must-set-messages: 函数必须设置消息
-  dead-pixel-tester:
-    title: 死像素测试仪
-  gif-to-mp4:
-    title: GIF 转 MP4
-    description: 使用 ffmpeg 将 GIF 转换为 MP4
-    externalAccess: 无效的
-    texts:
-      label-stream-loop: 流循环：
-      title-drag-and-drop-gif-here-or-click-to-select-a-file: 将 GIF 文件拖放到此处，或点击选择文件
-      title-logs: 日志
   html-to-pdf:
     title: HTML 转 PDF
     description: 从 HTML 内容或 URL 生成 PDF，可选择格式并自动隐藏 Cookie 横幅。

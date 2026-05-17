@@ -120,30 +120,6 @@ tools:
         hour: 시간
         minute: 분
         second: 두번째
-  chronometer:
-    title: 크로노미터
-    description: 작업 소요 시간을 측정하는 기본형 스톱워치입니다.
-    button:
-      start: 시작
-      stop: 멈추다
-      reset: 다시 놓기
-  token-generator:
-    title: 토큰 생성기
-    description: 원하는 문자(대/소문자·숫자·기호)로 구성된 랜덤 문자열을 생성합니다.
-    uppercase: 대문자 (ABC…)
-    lowercase: 소문자 (abc…)
-    numbers: 숫자 (123…)
-    symbols: 기호 (!-;…)
-    length: 길이
-    tokenPlaceholder: 토큰…
-    copied: 토큰이 클립보드에 복사되었습니다
-    button:
-      copy: 복사
-      refresh: 새로고침
-    texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: 거부된 문자(즉, 시각적으로 유사한 { oO01lI } 또는 구두점)
-      placeholder-put-characters-to-deny-from-token: 토큰에서 거부할 문자를 넣으세요
-      label-number-of-token-to-generate: 생성할 토큰의 수
   percentage-calculator:
     title: 백분율 계산기
     description: 값-값, 백분율-값 계산을 손쉽게 수행합니다.
@@ -486,18 +462,6 @@ tools:
   git-memo:
     title: Git 치트시트
     description: 자주 쓰는 Git 명령을 빠르게 확인합니다.
-  slugify-string:
-    title: 문자열 슬러그화
-    description: 문자열을 URL·파일명·ID에 안전하도록 변환합니다.
-    texts:
-      text-slug-copied-to-clipboard: 슬러그가 클립보드에 복사되었습니다.
-      placeholder-put-your-string-here-ex-my-file-path: '여기에 문자열을 입력하세요(예: 내 파일 경로)'
-      label-your-string-to-slugify: slugify에 대한 문자열
-      placeholder-put-separator-char-here: 여기에 구분 문자를 넣으세요
-      label-separator-character: 구분 문자
-      placeholder-you-slug-will-be-generated-here-ex-my-file-path: '여기에 슬러그가 생성됩니다(예: my-file-path)'
-      label-your-slug: 당신의 달팽이
-      tag-copy-slug: 복사 슬러그
   encryption:
     title: 텍스트 암·복호화
     description: AES·TripleDES·Rabbit·RC4 등으로 평문을 암호화·복호화합니다.
@@ -927,17 +891,6 @@ tools:
       tag-private-key: 개인 키
     text:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: 비트 수는 256비트 이하, 16384비트 이하이어야 하며 8의 배수여야 합니다.
-  html-wysiwyg-editor:
-    title: HTML WYSIWYG 편집기
-    description: 풍부한 기능의 온라인 WYSIWYG HTML 편집기입니다.
-    texts:
-      placeholder-your-html-content: 귀하의 HTML 콘텐츠...
-      label-your-html-to-convert-can-paste-from-clipboard: '변환할 HTML(클립보드에서 붙여넣기 가능):'
-      label-minify: '작게 하다:'
-      tag-hey: 여기요!
-      tag-welcome-to-this-html-wysiwyg-editor: 이 HTML WYSIWYG 편집기에 오신 것을 환영합니다
-      tag-click-here-to-paste-or-edit-raw-html: 여기를 클릭하여 원시 HTML을 붙여넣거나 편집하세요.
-      label-xhtmlfy: 'XHTML:'
   yaml-to-toml:
     title: YAML → TOML
     description: YAML을 파싱해 TOML로 변환합니다.
@@ -975,6 +928,8 @@ tools:
     title: JWT 파서
     description: JSON Web Token(jwt)을 파싱·디코딩하여 내용을 표시합니다.
     texts:
+      invalid-base64-string: 잘못된 Base64 문자열
+      cannot-parse-secret-as-encoding: '''{0}''을 ''{1}''로 구문 분석할 수 없습니다: {2}'
       message-invalid-jwt: 잘못된 JWT
       label-jwt-to-decode: 디코딩할 JWT
       placeholder-put-your-token-here: 여기에 토큰을 넣으세요...
@@ -1537,14 +1492,6 @@ tools:
       tag-download-jpg: JPG 다운로드
       tag-download-png: PNG 다운로드
       tag-download-webp: WebP 다운로드
-  json-to-object:
-    title: JSON을 객체로
-    description: JSON을 구문 분석하여 객체로 변환합니다.
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      input-label-your-json: 귀하의 JSON
-      input-placeholder-paste-your-json-here: 여기에 JSON을 붙여넣으세요...
-      output-label-object-from-your-json: JSON의 객체
   unicode-to-java-entities:
     title: 유니코드 문자를 Java 엔터티로 변환
     description: 유니코드 문자에서 Java 엔터티로의 변환기 및 그 반대
@@ -1568,16 +1515,6 @@ tools:
       tag-tab: 꼬리표
       tag-active-directory-field: Active Directory 필드
       tag-ldap-attribute: LDAP 속성
-  ai-prompt-splitter:
-    title: AI 프롬프트 분할기
-    description: '긴 문서를 여러 채팅(예: ChatGPT) 프롬프트로 분할'
-    texts:
-      message-prompt-must-not-be-empty: 프롬프트는 비어 있을 수 없습니다.
-      title-prompt-and-options: 프롬프트 및 옵션
-      label-full-prompt: 전체 프롬프트
-      placeholder-put-your-full-prompt-here: 전체 내용을 여기에 입력하세요...
-      label-character-length-for-each-chunk: 각 청크의 문자 길이
-      title-divided-prompts: 분할된 프롬프트
   angle-converter:
     title: 각도 단위 변환기
     description: 각도 단위 간 값 변환
@@ -1741,99 +1678,14 @@ tools:
       title-subnets: 서브넷
       tag-included: 포함됨
       tag-not-included: 포함되지 않음
-  code-highlighter:
-    title: 코드/스크립트 하이라이터
-    description: 프로그래밍 코드 조각 강조 표시
-    texts:
-      label-language: 언어
-      label-theme: 주제
-      label-code-snippet-to-format: '형식을 지정할 코드 조각:'
-      placeholder-put-your-code-snippet-here: 여기에 코드 조각을 넣으세요
-      label-show-line-numbers: 줄 번호 표시
-      tag-: ''', '''
-      tag-copy-html-formatted: HTML 형식으로 복사
-      tag-copy-code-text: 코드 텍스트 복사
-      tag-copy-html-word: Word에서 HTML/서식 있는 텍스트로 복사
   coin-flipper:
     title: 동전 던지기
     description: 동전 던지기
     texts:
       tag-re-flip: 다시 뒤집다
-  color-contrast-checker:
-    title: 색상 대비 검사기
-    description: 두 색상 간의 WCAG 대비 수준을 확인하세요
-    texts:
-      text-very-poor: 매우 가난하다
-      text-poor: 가난한
-      text-good: 좋은
-      text-very-good: 매우 좋은
-      text-super: 감독자
-      label-forecolor: '포컬러:'
-      label-backcolor: '배경색:'
-      title-wcag-2-1: WCAG 2.1
-      label-wcag-constrast: 'WCAG 대비:'
-      label-contrast-quality: '대비 품질:'
-      label-small-texts: '작은 텍스트:'
-      label-large-texts: '큰 텍스트:'
-      title-normal-text: 일반 텍스트
-      label-wcag-2-1-aa: 'WCAG 2.1 AA:'
-      label-wcag-2-1-aaa: 'WCAG 2.1 AAA:'
-      title-large-text: 큰 텍스트
-      title-apca: APCA
-      label-apca-constrast: 'APCA 대조:'
-      tag-text-that-is-14pt-18-67px-and-bold-or-any-text-bigger-than-18pt-24px-is-defined-as-large-scale-text: 14pt(18.67px) 크기의 굵은 텍스트 또는 18pt(24px)보다 큰 텍스트는 대형 텍스트로 정의됩니다.
-  color-wheel:
-    title: 색상환
-    description: 휠과 모드를 사용하여 색상 팔레트/테마를 선택하세요
-    texts:
-      label-monochromatic: 단색
-      label-complementary: 보완적인
-      label-analogous: 유사한
-      label-triad: 삼인조
-      label-split: 나뉘다
-      label-compound: 화합물
-      label-tetradic: 4중
-      label-square: 정사각형
-      label-double-split: 더블 스플릿
-      title-pick-a-color: 색상을 선택하세요
-      title-pick-a-palette-type: 팔레트 유형을 선택하세요
-      title-wheel: 바퀴
   common-regex-memo:
     title: 일반 정규식 치트시트
     description: 일반적인 정규식 패턴에 대한 요약
-  countdown:
-    title: 카운트다운
-    description: 경과 시간 카운트다운 및 알람
-    texts:
-      title-countdown-time: 카운트다운 시간
-      title-timer-finished: 타이머가 완료되었습니다
-      title-history: 역사
-      tag-days: 날
-      tag-hours: 시간
-      tag-minutes: 분
-      tag-seconds: 초
-      tag-start: 시작
-      tag-toggle-fullscreen: 전체 화면 전환
-      tag-timer-ellapsed: 시간이 지났습니다!
-      tag-ok: 좋아요
-      tag-stop: 멈추다
-  crc-calculator:
-    title: CRC 계산기
-    description: >-
-      텍스트 또는 파일 CRC(CRC1, CRC8, CRC8 1-Wire, CRC8 DVB-S2, CRC16, CRC16 CCITT,
-      CRC16 Modbus, CRC16 Kermit, CRC16 XModem, CRC24, CRC32, CRC32 MPEG-2,
-      CRCJAM)를 계산합니다.
-    texts:
-      label-binary-base-2: 이진법(2진법)
-      label-hexadecimal-base-16: 16진법(16진법)
-      label-base64-base-64: Base64(기수 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url(URL 안전 문자를 사용한 Base 64)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: 여기에 파일을 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      placeholder-paste-string-to-crc: CRC에 문자열 붙여넣기...
-      label-your-text-to-crc: 'CRC에 보내는 텍스트:'
-      label-digest-encoding: 다이제스트 인코딩
-      tag-or: 또는
-      tag-an-error-occured-hashing-file: 해시 파일에서 오류가 발생했습니다.
   csr-generator:
     title: CSR 생성기
     description: 인증서 서명 요청 생성기(PEM 형식)
@@ -1863,30 +1715,6 @@ tools:
       tag-private-key: 개인 키
       label-rsa-bits: 'RSA 비트:'
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: 비트 수는 256비트 이하, 16384비트 이하이어야 하며 8의 배수여야 합니다.
-  css-prettifier:
-    title: CSS 프리티파이어
-    description: CSS 프리티파이
-    texts:
-      placeholder-your-css-content: CSS 콘텐츠...
-      label-your-css-to-format-can-paste-from-clipboard: '서식을 지정할 CSS(클립보드에서 붙여넣기 가능):'
-      label-output-prettified-css: '예쁘게 꾸민 CSS 출력:'
-  css-selectors-memo:
-    title: CSS 선택자 치트시트
-    description: CSS 선택자 구문 요약
-  css-xpath-converter:
-    title: CSS XPath 변환기
-    description: CSS 선택기를 XPath 표현식으로 변환
-    texts:
-      title-css-to-xpath: CSS에서 XPath로
-      placeholder-put-your-css-selector-here: CSS 선택기를 여기에 넣으세요...
-      label-css-selector-to-convert: 변환할 CSS 선택기
-      label-xpath-expression: XPath 표현식
-      title-xpath-to-css: XPath에서 CSS로
-      placeholder-put-your-xpath-expression-here: 여기에 XPath 표현식을 입력하세요...
-      label-xpath-expression-to-convert: 변환할 XPath 표현식
-      label-css-selector: CSS 선택기
-      tag-see-css-selectors-cheatsheet: CSS 선택자 치트시트 보기
-      tag-see-xpath-cheatsheet: XPath 치트시트 보기
   curl-converter:
     title: 컬 컨버터
     description: 제공된 curl 명령줄의 공통 코딩 언어 버전을 생성합니다.
@@ -1895,23 +1723,6 @@ tools:
       label-language: '언어:'
       label-curl-language-equivalent: 'Curl 언어와 동일:'
       label-warnings: '경고:'
-  currency-converter:
-    title: 환율 변환기
-    description: https://github.com/fawazahmed0/exchange-api를 사용하여 통화 값을 변환합니다.
-    texts:
-      title-currency-converter: 환율 변환기
-      label-from: 에서
-      label-amount: '양:'
-      label-for-date: '날짜:'
-      title-converted-currencies: 변환된 통화
-      placeholder-please-select-a-currency: 통화를 선택해주세요
-      title-country-to-currencies: 국가별 통화
-      label-country: 국가
-      title-currencies-to-countries: 국가별 통화
-      label-currency: 통화
-    externalAccess: >-
-      이 도구는 https://cdn.jsdelivr.net/npm/{'@'}fawazahmed0/currency-api 에서 최신 통화
-      데이터를 다운로드합니다.
   data-storage-unit-converter:
     title: 데이터 저장 장치 변환기
     description: 데이터 저장 또는 전송 단위(바이트, 비바이트, 비트, 킬로바이트 등)를 변환합니다.
@@ -2007,73 +1818,6 @@ tools:
       placeholder-amount-transferable-will-be-here: 이체 가능한 금액은 여기에 있습니다...
       tag-1mib-1024kib-1mb-1000kb-1gib-1024mib-1gb-1000mb: 1MiB = 1024KiB ; 1MB = 1000kB ; 1GiB = 1024MiB ; 1GB = 1000MB ;
       tag-see-here-for-details: 자세한 내용은 여기를 참조하세요
-  date-duration-calculator:
-    title: 날짜+기간 계산기
-    description: 특정 날짜에서 기간을 더하거나 빼기
-    texts:
-      title-date-duration-calculator: 날짜 + 기간 계산기
-      label-reference-date: '참조 날짜:'
-      label-duration-s: 기간(들)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: 한 줄에 하나씩 기간을 입력하세요. 선택 기호도 함께 입력하세요.
-      title-lines-errors: 라인 오류
-      label-result-date: '결과 날짜:'
-      label-result-iso-date: '결과 ISO 날짜:'
-      label-duration-seconds: '지속 시간(초):'
-      label-duration: '지속:'
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: '지원: 주석(# 줄), HH:MM:SS.FFF, 3d 1h 3s..., P4DT12H20M20.3S..'
-  days-calculator:
-    title: 일 계산기
-    description: 일수 간격, 휴일, 차이, 영업 시간 계산
-    texts:
-      title-dates-interval: 날짜 간격
-      label-date-range: '날짜 범위:'
-      label-country: '국가:'
-      label-state: '상태:'
-      placeholder-select-a-specific-state-or-let-empty-for-general-info: 특정 상태를 선택하거나 일반 정보를 보려면 비워 두세요.
-      label-region: '지역:'
-      label-timezone: '시간대:'
-      label-business-start-hour: '영업 시작 시간:'
-      label-business-end-hour: '영업 종료 시간:'
-      title-weekdays: 주중
-      label-monday: 월요일
-      label-tuesday: 화요일
-      label-wednesday: 수요일
-      label-thursday: 목요일
-      label-friday: 금요일
-      label-saturday: 토요일
-      label-sunday: 일요일
-      title-result: 결과
-      label-start-date: 시작 날짜
-      label-start-date-iso: 시작 날짜(ISO)
-      label-end-date: 종료일
-      label-end-date-iso: 종료일(ISO)
-      label-total-difference-seconds: 총 차이 초
-      label-total-difference-minutes: 총 차이 분
-      label-total-difference-hours: 총 차이 시간
-      label-total-difference-days: 총 차이 일수
-      label-total-difference-weeks: 총 차이 주
-      label-total-difference-months: 총 차이 개월 수
-      label-total-difference-years: 총 차이 연도
-      label-total-difference: 총 차이
-      label-difference-seconds: 차이 초
-      label-difference: '차이점 '
-      label-business-seconds: 비즈니스 초
-      label-business-time: 영업시간
-      label-business-hours: 영업시간
-      label-business-days: 영업일
-      placeholder-none: 없음
-      label-mondays: 월요일
-      label-tuesdays: 화요일
-      label-wednesdays: 수요일
-      label-thursdays: 목요일
-      label-fridays: 금요일
-      label-saturdays: 토요일
-      label-sundays: 일요일
-      label-weekend-days: 주말
-      label-full-weekends: 주말 전체
-      title-holidays-in-period: 기간 내 휴일
-      tag-include-holidays: 휴일 포함
-      tag-include-end-date: 종료 날짜 포함
   dice-roller:
     title: 주사위 롤러
     description: 주사위 표기법을 사용한 RPG 주사위 롤러
@@ -2179,13 +1923,6 @@ tools:
   docker-memo:
     title: Docker 치트시트
     description: Docker 명령 메모
-  docker-run-to-kubernetes:
-    title: Docker에서 Kubernetes로 실행
-    description: Kubernetes 매니페스트에 대한 Docker 실행 명령
-    texts:
-      label-your-docker-run-command-s: 'docker run 명령:'
-      placeholder-your-docker-run-command-s-to-convert: 변환할 docker run 명령어...
-      title-the-following-errors-occured: 다음 오류가 발생했습니다.
   duplicate-line-finder:
     title: 중복된 줄 찾기
     description: 중복된 줄을 찾아 나열합니다.
@@ -2196,69 +1933,6 @@ tools:
       placeholder-your-cleaning-regex: 청소 정규 표현식은...
       label-cleaning-regex: '정규식 정리:'
       label-duplicated-lines: '중복된 줄:'
-  duration-calculator:
-    title: 기간 계산기
-    description: 기간 계산/구문 분석
-    texts:
-      label-duration-s: 기간(들)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: 한 줄에 하나씩 기간을 입력하세요. 선택 기호도 함께 입력하세요.
-      title-total: 총
-      label-prettified: 예쁘게 꾸며졌다
-      label-prettified-full: 예쁘게 꾸며짐 (전체)
-      label-prettified-colon: 예쁘게 꾸며낸 (콜론)
-      label-prettified-days: 예쁘게 꾸며졌다 (일)
-      label-prettified-hours: 예쁘게 꾸며짐 (시간)
-      label-prettified-iso8601: 예쁘게 꾸며짐 (ISO8601)
-      label-milliseconds: 밀리초
-      label-seconds: 초
-      label-minutes: 분
-      label-hours: 시간
-      label-days: 날
-      label-weeks: 주
-      label-years: 연령
-      title-lines-errors: 라인 오류
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: '지원: 주석(# 줄), HH:MM:SS.FFF, 3d 1h 3s..., P4DT12H20M20.3S..'
-  ecdsa-key-pair-generator:
-    title: ECDSA 키 쌍 생성기
-    description: 새로운 무작위 ECDSA 개인 및 공개 키(암호 문구 포함 또는 미포함)를 생성합니다.
-    texts:
-      label-nistp256: 니스트피256
-      label-nistp384: 니스트피384
-      label-nistp521: 니스트피521
-      label-pem: 다섯
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH 표준
-      label-openssh-new: OpenSSH 새 버전
-      label-putty: 퍼티
-      label-format: '체재:'
-      placeholder-select-a-key-format: 키 형식을 선택하세요
-      label-curve: '곡선:'
-      placeholder-select-a-curve-type: 곡선 유형을 선택하세요
-      label-passphrase: '암호문구 :'
-      placeholder-passphrase: 암호문구
-      label-comment: '논평 :'
-      placeholder-comment: 논평
-      tag-refresh-key-pair: 키 쌍 새로 고침
-      tag-public-key: 공개 키
-      tag-private-key: 개인 키
-  ed25519-key-pair-generator:
-    title: Ed25519 키 쌍 생성기
-    description: 새로운 무작위 Ed25519 개인 및 공개 키(암호 문구 포함 또는 미포함)를 생성합니다.
-    texts:
-      label-pem: 다섯
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH 표준
-      label-openssh-new: OpenSSH 새 버전
-      label-putty: 퍼티
-      label-format: '체재:'
-      placeholder-select-a-key-format: 키 형식을 선택하세요
-      label-passphrase: '암호문구 :'
-      placeholder-passphrase: 암호문구
-      label-comment: '논평 :'
-      placeholder-comment: 논평
-      tag-refresh-key-pair: 키 쌍 새로 고침
-      tag-public-key: 공개 키
-      tag-private-key: 개인 키
   energy-computer:
     title: 에너지 소비 및 비용 컴퓨터
     description: 에너지 소비량과 비용을 계산합니다
@@ -2270,38 +1944,6 @@ tools:
   energy-converter:
     title: 에너지 단위 변환기
     description: 에너지 단위 간 값 변환
-  file-hasher:
-    title: 파일 해셔
-    description: 파일 해시 계산
-    texts:
-      label-binary-base-2: 이진법(2진법)
-      label-hexadecimal-base-16: 16진법(16진법)
-      label-base64-base-64: Base64(기수 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url(URL 안전 문자를 사용한 Base 64)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: 여기에 파일을 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      label-digest-encoding: 다이제스트 인코딩
-      tag-createblake2b-bits-number-key-idatatype-promise: 'createBLAKE2b, // (비트?: 숫자, 키?: IDataType): 약속'
-      tag-createmd5-promise: 'createMD5, // (): 약속'
-      tag-createripemd160-promise: 'createRIPEMD160, // (): 약속'
-      tag-createsha1-promise: 'createSHA1, // (): 약속'
-      tag-createsha224-promise: 'createSHA224, // (): 약속'
-      tag-createsha256-promise: 'createSHA256, // (): 약속'
-      tag-createsha512-promise: 'createSHA512, // (): 약속'
-      tag-createsm3-promise: 'createSM3, // (): 약속'
-      tag-createwhirlpool-promise: 'createWhirlpool, // (): 약속'
-      tag-createxxhash32-seed-number-promise: '// createXXHash32, //(시드: 숫자): 약속'
-      tag-createxxhash64-seedlow-number-seedhigh-number-promise: '// createXXHash64, //(seedLow: 숫자, seedHigh: 숫자): 약속'
-      tag-createxxhash3-seedlow-number-seedhigh-number-promise: '// createXXHash3, //(seedLow: 숫자, seedHigh: 숫자): Promise'
-      tag-createxxhash128-seedlow-number-seedhigh-number-promise: '// createXXHash128, //(seedLow: 숫자, seedHigh: 숫자): Promise'
-      tag-blake2b-await-createblake2b-bits-number-key-idatatype-promise: 'BLAKE2b: createBLAKE2b()를 기다립니다. // (비트?: 숫자, 키?: IDataType): 약속'
-      tag-md5-await-createmd5-promise: 'MD5: createMD5()를 기다립니다. // (): 약속'
-      tag-ripemd160-await-createripemd160-promise: 'RIPEMD160: createRIPEMD160()을 기다립니다. // (): 약속'
-      tag-sha1-await-createsha1-promise: 'SHA1: createSHA1()을 기다립니다. // (): 약속'
-      tag-sha224-await-createsha224-promise: 'SHA224: createSHA224()를 기다립니다. // (): 약속'
-      tag-sha256-await-createsha256-promise: 'SHA256: createSHA256()을 기다립니다. // (): 약속'
-      tag-sha512-await-createsha512-promise: 'SHA512: createSHA512()를 기다립니다. // (): 약속'
-      tag-sm3-await-createsm3-promise: 'SM3: createSM3()를 기다립니다. // (): 약속'
-      tag-whirlpool-await-createwhirlpool-promise: 'Whirlpool: await createWhirlpool(), // (): Promise'
   file-type:
     title: 파일 유형 감지기
     description: 파일 유형 식별
@@ -2343,30 +1985,6 @@ tools:
       label-heading: '표제:'
       label-speed: '속도:'
       label-accuracy: '정확성:'
-  gpt-token-estimator:
-    title: GPT 토큰 추정기
-    description: OpenAI GPT 토큰 추정기
-    texts:
-      message-invalid-messages-array: 잘못된 "메시지" 배열
-      message-invalid-tools-array: 잘못된 "도구" 배열
-      label-model: '모델:'
-      placeholder-select-gpt-model: GPT 모델 선택
-      label-advanded-json-mode: 고급 JSON 모드
-      title-prompts: 프롬프트
-      placeholder-your-messages-json-array: '''메시지'' JSON 배열...'
-      label-your-messages-json-array: '''메시지'' JSON 배열:'
-      placeholder-your-tools-json-array: '''도구'' JSON 배열...'
-      label-your-tools-json-array: '''도구'' JSON 배열:'
-      title-input-json-s: JSON 입력
-      placeholder-your-system-prompt-content: 시스템 프롬프트 내용...
-      label-your-system-prompt-content: '시스템 프롬프트 내용:'
-      placeholder-your-user-prompt-content: 사용자 프롬프트 내용...
-      label-your-user-prompt-content: '사용자 프롬프트 내용:'
-      label-used-tokens: '사용된 토큰:'
-      label-prompt-tokens: '프롬프트 토큰:'
-      label-completion-tokens: '완료 토큰:'
-      label-used-usd: '사용된 USD:'
-      tag-see-openapi-pricings: OpenAPI 가격 보기
   gzip-converter:
     title: GZip/Deflate 변환기
     description: 텍스트를 gzip/deflate로 변환
@@ -2472,16 +2090,6 @@ tools:
       label-asterisk: 별표(*)
       label-underscore: 밑줄(_)
       label-tilde: 틸드(~)
-  ical-parser:
-    title: ICAL 파일 파서
-    description: ICAL/ICS 파일을 이벤트 표시로 구문 분석
-    texts:
-      label-file: 파일
-      label-content: 콘텐츠
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: iCal 파일을 여기에 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      label-ical-content: iCal 콘텐츠
-      placeholder-paste-your-ical-content-here: 여기에 iCal 콘텐츠를 붙여넣으세요
-      label-parsed-ical: iCal 분석됨
   ico-converter:
     title: ICO/PNG 변환기
     description: PNG/JPEG에서 ICO로 변환
@@ -2521,31 +2129,6 @@ tools:
       tag-no-gps-information: GPS 정보 없음
       tag-made-with: 로 만들어졌습니다
       tag-exifreader: 엑시프리더
-  image-to-ascii-art:
-    title: ASCII Art로 이미지 변환
-    description: 이미지를 ASCII 아트 생성기로 변환
-    texts:
-      title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 여기에 이미지 파일을 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      label-output-scale: 출력 규모
-      label-ascii-art-text: '아스키 아트 텍스트:'
-      tag-processing: 처리 중...
-      tag-current-settings-resulted-in-error: 현재 설정으로 인해 오류가 발생했습니다.
-  image-to-css:
-    title: 이미지를 CSS로
-    description: 이미지를 CSS(url, background, ...)로 변환합니다.
-    texts:
-      label-background: 배경
-      label-border: 국경
-      label-listitem-bullet: ListItem 글머리 기호
-      label-css-data-url: CSS 데이터 URL
-      label-file: 파일
-      label-content: 콘텐츠
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: 여기에 이미지를 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      label-svg-content: SVG 콘텐츠
-      placeholder-paste-your-svg-content-here: SVG 콘텐츠를 여기에 붙여넣으세요
-      label-css-type: 'CSS 유형:'
-      placeholder-select-css-type: CSS 유형 선택
-      tag-css-code: CSS 코드
   integers-to-ip:
     title: 정수를 IPv4/IPv6로 변환
     description: 정수를 IP로 변환
@@ -2660,59 +2243,6 @@ tools:
       label-type: 유형
       label-an-ipv6-address-with-or-without-mask: 마스크가 있거나 없는 IPv6 주소
       placeholder-the-ipv6-address: IPv6 주소는...
-  isbn-validator-and-parser:
-    title: ISBN 검증기 및 파서
-    description: ISBN에 대한 구문 분석, 검증, 포맷 및 정보 가져오기
-    texts:
-      label-is-isbn-valid: ISBN은 유효합니까?
-      label-country: 국가
-      label-isbn-13: ISBN 13
-      label-isbn-13-formatted: ISBN 13 형식
-      label-isbn-10: ISBN 10
-      label-isbn-10-formatted: ISBN 10 형식
-      placeholder-enter-an-isbn-to-check-for-validity: 유효성을 확인하려면 ISBN을 입력하세요...
-      label-probably-correct: 아마도 맞을 것 같아요
-      title-isbn-infos: ISBN 정보
-      title-isbn-audit-infos: ISBN 감사 정보
-      tag-invalid-isbn: 잘못된 ISBN입니다.
-  iso-3166-searcher:
-    title: ISO 3166 국가 코드 검색기
-    description: 국가 코드(ISO 3166) 및 정보 검색 허용
-    texts:
-      placeholder-search-countries-by-name-iso2-iso3: 국가를 이름, iso2, iso3 등으로 검색하세요.
-      label-max-results: '최대 결과:'
-      label-name: 이름
-      label-official-name: 공식 명칭
-      label-domain: 도메인
-      label-emoji: 이모티콘
-      label-iso-num: ISO 번호
-      label-continent: 대륙
-      label-elevation-m: 고도(m)
-      label-population: 인구
-      label-area-km²: 면적(km²)
-      label-timezones: 시간대
-      label-currency: 통화
-      label-postal-code: 우편번호
-      label-phone-code: 전화 코드
-      label-neighbor-countries: 이웃 국가들
-      label-languages: 언어
-      label-locales: 지역 주민들
-      tag-no-results: 결과가 없습니다
-      tag-search-result: 검색 결과
-      tag-iso2-iso3: 이소2/이소3
-      tag-name-and-info: 이름 및 정보
-      tag-gt-see-on-openstreetmap: '&gt; OpenStreetMap에서 보기'
-      loading-more-results: 더 많은 결과를 불러오는 중...
-  javascript-prettifier:
-    title: 자바스크립트 프리티파이어
-    description: JS/자바스크립트 프리티파이어
-    texts:
-      placeholder-your-js-content: 귀하의 JS 콘텐츠...
-      label-your-js-to-format-can-paste-from-clipboard: '포맷할 JS(클립보드에서 붙여넣기 가능):'
-      label-output-prettified-js: '예쁘게 꾸민 JS 출력:'
-  jq-memo:
-    title: Jq 치트시트
-    description: JQ 명령 치트시트
   jq-tester:
     title: Jq/JSONPath 테스터
     description: JSON 콘텐츠에 대한 jq/JSONPath 표현식 테스트
@@ -2730,17 +2260,6 @@ tools:
       tag-jq: 제이큐
       tag-cheatsheet: 치트시트
       tag-see-jsonpath-cheatsheet: JSONPath 치트시트 보기
-  js-unobfuscator:
-    title: Javascript Unobfuscator/Unpacker
-    description: >-
-      웹크랙은 자바스크립트 리버스 엔지니어링 도구입니다. obfuscator.io의 난독화를 해제하고, 최소화 해제, 트랜스파일링, 그리고
-      webpack/browserify를 압축 해제하여 원본 소스 코드와 최대한 유사하게 만들 수 있습니다.
-    texts:
-      title-sandbox: 모래 상자
-      placeholder-your-obfuscate-javascript-code: 난독화된 Javascript 코드
-      label-obfuscate-javascript-code: 'Javascript 코드 난독화:'
-      label-deobfuscated-code: '난독화된 코드:'
-      label-bundle: '묶음:'
   json-editor:
     title: JSON 편집기
     description: JSON 콘텐츠 편집
@@ -2804,26 +2323,6 @@ tools:
       placeholder-where-to-start-the-analyze-ie-a-0-b-c: '분석을 시작할 위치(예: a[0].b.c)'
       title-analysis: 분석
       placeholder-search-in-result: 검색 결과
-  json-to-csharp:
-    title: JSON에서 C#로
-    description: JSON 데이터를 C# 유형 정의로 변환
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      title-json-to-c: JSON에서 C#로
-      placeholder-put-your-json-string-here: 여기에 JSON 문자열을 넣으세요...
-      label-json-to-c: JSON에서 C#로
-      label-root-type-name: 루트 유형 이름
-      placeholder-your-root-type-name: 루트 유형 이름...
-      title-your-c-code: 귀하의 C# 코드
-      tag-use-pascal-case: 파스칼 케이스를 사용하세요
-      tag-use-record-types: 레코드 유형 사용
-      tag-generate-immutable-classes: 변경 불가능한 클래스 생성
-      tag-use-fields: 필드 사용
-      tag-add-jsonproperty-attributes: JsonProperty 속성 추가
-      tag-use-nullvaluehandling-ignore: NullValueHandling.Ignore를 사용하세요
-      tag-add-jsonpropertyname-attributes: JsonPropertyName 속성 추가
-      tag-use-nullable-types: null 가능 유형을 사용하세요
-      tag-use-readonly-lists: 읽기 전용 목록 사용
   json-to-go:
     title: JSON으로 이동
     description: JSON을 Go 구조체로 변환
@@ -2840,74 +2339,6 @@ tools:
       tag-plain-types-with-package-only: 패키지만 있는 일반 유형
       tag-omit-empty: 빈칸 생략
       tag-make-all-properties-optional: 모든 속성을 선택 사항으로 만드세요
-  json-to-java:
-    title: JSON에서 Java 엔티티로
-    description: JSON을 Java 엔터티로 변환
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      title-json-to-java-entity: JSON에서 Java 엔티티로
-      placeholder-custom-class-name: 사용자 정의 클래스 이름
-      label-classname: 클래스 이름
-      placeholder-put-your-josn-string-here: 여기에 josn 줄을 놓으세요...
-      label-json-to-java: JSON에서 Java로
-      title-you-java-string: 당신은 자바 문자열
-  json-to-php-array:
-    title: Json에서 PHP 배열로
-    description: JSON을 PHP 배열로 변환
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      input-label-your-json: 귀하의 JSON
-      input-placeholder-paste-your-json-here: JSON을 여기에 붙여넣으세요...
-      output-label-php-array-version: PHP 배열 버전
-  json-to-schema:
-    title: JSON에서 스키마로
-    description: >-
-      JSON 데이터를 JSON 스키마, MySQL DDL, Mongoose 스키마, Google BigQuery 스키마 또는
-      ClickHouse 테이블 스키마로 변환
-    texts:
-      label-generic: 일반적인
-      label-json-schema: JSON 스키마
-      label-mysql-table-schema: MySQL 테이블 스키마
-      label-mongoose-schema: 몽구스 스키마
-      label-google-bigquery-schema: Google BigQuery 스키마
-      label-clickhouse-table-schema: ClickHouse 테이블 스키마
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      placeholder-target-schema-format: 대상 스키마 형식
-      label-table-name: 테이블 이름
-      placeholder-table-name: 테이블 이름
-      input-label-your-json: 귀하의 JSON
-      input-placeholder-paste-your-json-here: 여기에 JSON을 붙여넣으세요...
-      output-label-your-schema: 귀하의 스키마
-  jsonpath-memo:
-    title: JSONPath 구문 요약
-    description: JSONPath 구문 요약
-  jwt-generator:
-    title: JWT 생성기
-    description: JWT 토큰 생성기 및 편집기
-    texts:
-      message-invalid-json-string: 잘못된 JSON 문자열
-      placeholder-algorithms: 알고리즘
-      label-description: '설명:'
-      title-token-content: 토큰 콘텐츠
-      label-header: '헤더:'
-      label-payload: '유효 탑재량:'
-      placeholder-json-payload: JSON 페이로드
-      label-public-key-pem: '공개 키(PEM):'
-      label-private-key-pem: '개인 키(PEM):'
-      label-public-key-jwk: '공개 키(JWK):'
-      label-private-key-jwk: '개인 키(JWK):'
-      title-generated-jwt-token: '생성된 JWT 토큰:'
-      label-secret-encoding: '비밀 인코딩:'
-      label-raw-text: 원시 텍스트
-      label-hex-array: 16진수 배열
-      verify-description: '{0}: {1} ({2}로 확인)'
-      token-secret: 토큰 비밀
-      token-keys: 토큰 키
-      cannot-parse-secret-as-encoding: '''{0}''을 ''{1}''로 구문 분석할 수 없습니다: {2}'
-      invalid-base64-string: 잘못된 Base64 문자열
-      placeholder-input-token: JWT 토큰을 붙여넣어 편집하세요...
-      click-to-input-a-existing-jwt-token-to-modify: 기존 JWT 토큰을 수정하려면 클릭하세요.
-      label-base64: 베이스64
   length-converter:
     title: 길이 단위 변환기
     description: 길이 단위에서 값 변환
@@ -2924,17 +2355,6 @@ tools:
       title-items-in-both-lists: 두 목록의 항목
       title-items-in-list-1-but-not-in-list-2: 목록 1에는 있지만 목록 2에는 없는 항목
       title-items-in-list-2-but-not-in-list-1: 목록 2에는 있지만 목록 1에는 없는 항목
-  luhn-validator:
-    title: Luhn 검증기
-    description: Luhn 체크넘버로 검증된 식별자에 대한 키를 확인하고 생성합니다.
-    texts:
-      label-is-valid: 유효합니까?
-      label-luhn-key: 룬 키
-      label-value-with-luhn-key: Luhn Key로 가치를 높이세요
-      placeholder-enter-a-luhn-validated-value: '''Luhn 검증'' 값을 입력하세요...'
-      label-probably-correct: 아마도 맞을 것 같아요
-      title-infos: 정보
-      tag-invalid-luhn-key: 잘못된 Luhn 키입니다.
   mac-address-converter:
     title: MAC 주소 변환기
     description: MAC 주소 형식을 변경하고 다양한 형식(EUI-48, EUI-64, IPv6) 중에서 선택합니다.
@@ -2998,34 +2418,6 @@ tools:
   mass-converter:
     title: 질량 단위 변환기
     description: 질량 단위 간 값 변환
-  math-formats-converter:
-    title: 수학 형식 변환기
-    description: 수학 표현식을 형식 간에 변환
-    texts:
-      label-asciimath: 아스키수학
-      label-latex: 유액
-      label-mathml: 수학ML
-      label-html: HTML
-      label-ooml: 움엘
-      label-typst: 타이프스트
-      placeholder-put-your-math-expression-here: 여기에 수학적 표현을 입력하세요...
-      label-mathematical-expression-to-convert: 변환할 수학적 표현
-      label-source-format: '소스 형식:'
-      placeholder-source-format: 소스 형식
-      label-target-format: '대상 형식:'
-      placeholder-target-format: 대상 형식
-      title-converted-expression: '변환된 표현:'
-  math-ocr:
-    title: 수학 OCR
-    description: 수학 공식 이미지를 Latex로 변환
-    texts:
-      title-drag-and-drop-a-image-here-or-click-to-select-a-file: 이미지를 여기에 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      tag-nb-processing-is-done-in-your-browser-so-be-patient-processing-can-take-a-while: '참고: 처리가 브라우저에서 이루어지므로 처리에 시간이 걸릴 수 있으니 인내심을 가지십시오.'
-      tag-this-tool-required-internet-connection-to-access-models: 이 도구에는 인터넷 연결(모델에 접근하기 위해)이 필요합니다.
-      tag-latex-result: 라텍스 결과
-    externalAccess: >-
-      이 도구는 https://cdnjs.cloudflare.com에서 MathJaX를 다운로드하고
-      https://huggingface.co/에서 LaTeX OCR 인식 모델(Xenova/texify)을 다운로드합니다.
   mermaid-exporter:
     title: 인어 수출업체
     description: Markdown(Mermaid)을 이미지로 변환하고 PNG, JPG 및 SVG로 내보낼 수 있도록 합니다.
@@ -3054,30 +2446,6 @@ tools:
       tag-quotted-printable-encoded-string: 인용된 인쇄 가능한 인코딩된 문자열
       tag-base64-encoded-string: Base64로 인코딩된 문자열
       tag-decoded-string: 디코딩된 문자열
-  mongo-objectid-converter:
-    title: MongoDB ObjectId 변환기
-    description: MongoDB ObjectId와 내부 타임스탬프 간 변환
-    texts:
-      placeholder-put-your-objectid-here: 여기에 ObjectId를 입력하세요...
-      label-objectid-to-encode: 인코딩할 ObjectId
-      label-date-and-time: 날짜와 시간
-      placeholder-put-your-table-name-here: 여기에 테이블 이름을 입력하세요...
-      label-table-name: 테이블 이름
-  morse-converter:
-    title: 모스 부호 변환기
-    description: 모스 부호로 인코딩/디코딩
-    texts:
-      title-encode: 인코딩
-      label-your-text: '귀하의 텍스트:'
-      placeholder-the-string-to-encode: 인코딩할 문자열
-      label-your-text-encoded-to-morse-code: '모스 부호로 인코딩된 텍스트:'
-      placeholder-your-string-encoded: 문자열이 인코딩되었습니다
-      title-decode: 풀다
-      label-your-morse-encoded-text: '모스 부호화된 텍스트:'
-      placeholder-the-string-to-decode: 디코딩할 문자열
-      title-error-while-decoding: 디코딩 중 오류 발생
-      label-your-decoded-text: '디코딩된 텍스트:'
-      placeholder-your-string-decoded: 문자열이 디코딩되었습니다
   my-ip:
     title: 내 IP 주소
     description: https://www.ipify.org/를 사용하여 클라이언트 IP 주소(IPv4/6)를 가져옵니다.
@@ -3095,9 +2463,6 @@ tools:
       이 도구는 https://www.ipify.org/의 API를 사용하여 IPv4/6 주소를 가져오고
       https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/에서 IP 정보 데이터를
       다운로드합니다.
-  nano-memo:
-    title: 나노 치트시트
-    description: 나노 에디터 치트시트
   nginx-formatter:
     title: Nginx 포매터
     description: Nginx 설정 파일 포맷/예쁘게 만들기
@@ -3312,16 +2677,6 @@ tools:
       input-label-your-php-array: PHP 배열
       input-placeholder-paste-your-php-array-here: 여기에 PHP 배열을 붙여넣으세요...
       output-label-json-version: JSON 버전
-  pin-code-generator:
-    title: 핀코드 생성기
-    description: 고유 PIN(숫자) 코드 생성
-    texts:
-      text-pin-code-copied-to-clipboard: 핀코드가 클립보드에 복사되었습니다!
-      label-allow-repeated-digits: 반복되는 숫자 허용
-      label-number-of-pin-codes-to-generate: 생성할 PIN 코드의 수
-      placeholder-pin-codes: PIN 코드...
-      tag-copy: 복사
-      tag-refresh: 새로 고치다
   port-numbers:
     title: 포트 번호
     description: 지정된 포트 및 프로토콜의 할당된 사용법 검색
@@ -3333,13 +2688,6 @@ tools:
       label-protocol: 규약
       label-type: 유형
       label-description: 설명
-  potrace:
-    title: 이미지를 SVG로(potrace)
-    description: 래스터 이미지를 벡터 SVG로 변환
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: 여기에 이미지를 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      tag-posterize: 포스터화?
-      tag-potrace-result: 검색 결과
   power-converter:
     title: 전력 변환기
     description: 전력 단위 간 값 변환
@@ -3349,102 +2697,11 @@ tools:
   properties-to-yaml:
     title: YAML에 대한 속성
     description: Java .properties 콘텐츠를 Yaml로 변환
-  rem-px-converter:
-    title: REM 픽셀 변환기
-    description: px를 rem으로 변환하고 그 반대로도 가능합니다.
-    texts:
-      title-px-to-rem: px에서 rem으로
-      label-pixel-value-px: '픽셀 값(px):'
-      label-corresponding-rem-value: '해당 rem 값:'
-      title-rem-to-px: rem에서 px로
-      label-rem-value-rem: 'Rem 값(rem):'
-      label-corresponding-px-value: '해당 px 값:'
   remove-exif:
     title: EXIF 제거
     description: JPEG 파일에서 Exif 제거
     texts:
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: 여기에 이미지 파일을 끌어다 놓거나 클릭하여 파일을 선택하세요.
-  rmb-numbers:
-    title: RMB 대문자 변환기
-    description: RMB/RMB 자본화 변환 도구
-    texts:
-      title-lower-case-amount: 소문자 금액
-      placeholder-enter-the-amount-in-lowercase-example-1314-52: '금액을 소문자로 입력하세요 (예: 1314.52)'
-      title-amount-in-capital-letters: 대문자로 표시된 금액
-  rsa-ecdsa-signing:
-    title: RSA/DSA/ECDSA 서명자 및 검증자
-    description: RSA/DSA/ECDSA 키를 사용하여 데이터 서명 및 서명 확인
-    texts:
-      title-sign: 징후
-      label-your-text: '귀하의 텍스트:'
-      placeholder-the-string-to-sign: 서명할 문자열
-      label-hash-type: '해시 유형:'
-      placeholder-select-the-hashing-algorithm: 해싱 알고리즘을 선택하세요
-      label-your-private-key: '귀하의 개인 키:'
-      placeholder-the-private-key-to-use-to-sign-message: 메시지에 서명하는 데 사용할 개인 키
-      label-your-private-key-password: '귀하의 개인 키 비밀번호:'
-      title-error-while-signing: 서명하는 동안 오류가 발생했습니다
-      label-asn1-signature: 'ASN1 서명:'
-      placeholder-asn1-signature: ASN1 서명
-      label-ssh-signature: 'SSH 서명:'
-      placeholder-ssg-signature: SSG 시그니처
-      title-verify: 확인하다
-      label-your-text-to-verify: '확인할 텍스트:'
-      placeholder-the-string-to-verify: 검증할 문자열
-      label-associated-signature: '연관된 서명:'
-      placeholder-text-signature: 텍스트 서명
-      label-public-key: '공개 키:'
-      placeholder-public-key: 공개 키
-      title-error-while-verifying: 확인 중 오류가 발생했습니다.
-      title-signature-failed: 서명에 실패했습니다
-      title-signature-verified: 서명 확인됨
-      tag-signature-is-not-valid-for-the-given-text: 서명은 주어진 텍스트에 유효하지 않습니다.
-      tag-signature-is-valid-for-the-given-text: 서명은 주어진 텍스트에 유효합니다.
-  rsa-encryption:
-    title: RSA 암호화
-    description: RSA 키를 사용하여 일반 텍스트를 암호화하고 해독합니다.
-    texts:
-      label-rsaes-pkcs-1-v1-5: RSAES PKCS#1 v1.5
-      label-rsaes-oaep: RSAES-OAEP
-      label-rsaes-oaep-sha-256: RSAES-OAEP/SHA-256
-      label-rsaes-oaep-sha-256-mgf1-sha-1-rsa-ecb-oaepwithsha-256andmgf1padding: RSAES-OAEP/SHA-256/MGF1-SHA-1(RSA/ECB/OAEPWithSHA-256AndMGF1Padding)
-      title-encrypt: 암호화
-      label-your-text: '귀하의 텍스트:'
-      placeholder-the-string-to-encrypt: 암호화할 문자열
-      label-scheme: '계획:'
-      placeholder-select-the-encryption-scheme: 암호화 방식을 선택하세요
-      label-target-public-key: '대상 공개 키:'
-      placeholder-target-public-key: 대상 공개 키
-      title-error-while-encrypting: 암호화 중 오류 발생
-      label-your-text-encrypted: '귀하의 텍스트가 암호화되었습니다:'
-      placeholder-your-string-encrypted: 암호화된 문자열
-      title-decrypt: 복호화
-      label-your-pgp-message-to-decrypt: '복호화할 PGP 메시지:'
-      placeholder-the-string-to-decrypt: 복호화할 문자열
-      label-your-private-key: '귀하의 개인 키:'
-      placeholder-the-private-key-to-use-to-decrypt-message: 메시지를 해독하는 데 사용할 개인 키
-      label-your-private-key-password: '귀하의 개인 키 비밀번호:'
-      title-error-while-decrypting: 복호화 중 오류 발생
-      label-your-text-decrypted: '귀하의 텍스트가 해독되었습니다:'
-      placeholder-your-string-decrypted: 문자열이 해독되었습니다
-  rune-converter:
-    title: 룬 변환기
-    description: 텍스트를 룬으로 변환하고 그 반대로도 가능합니다.
-    texts:
-      label-rune-type: '룬 유형:'
-      placeholder-rune-type: '룬 유형:'
-      title-text-to-runes: 텍스트를 룬으로
-      placeholder-e-g-hello-avengers: 예를 들어 '안녕, 어벤져스'
-      label-enter-text-to-convert-to-runes: 룬으로 변환할 텍스트를 입력하세요
-      label-runes-from-your-text: 당신의 텍스트에서 룬
-      placeholder-the-runes-representation-of-your-text-will-be-here: 텍스트의 룬 문자 표현은 여기에 있습니다.
-      title-runes-to-text: 룬을 텍스트로
-      placeholder-input-runes: 입력 룬
-      label-enter-runes-to-convert-to-text: 텍스트로 변환하려면 룬을 입력하세요
-      label-text-from-your-runes: 룬의 텍스트
-      placeholder-the-text-representation-of-your-runes-will-be-here: 룬의 텍스트 표현은 여기에 있습니다.
-      tag-copy-runes-to-clipboard: 룬을 클립보드에 복사
-      tag-copy-text-to-clipboard: 텍스트를 클립보드에 복사
   sensitive-data-masker:
     title: 민감한 데이터 마스커
     description: '텍스트 콘텐츠(예: 로그)에서 민감한 데이터를 정리합니다.'
@@ -3455,34 +2712,6 @@ tools:
       input-label-your-log-textual-data: '로그/텍스트 데이터:'
       input-placeholder-paste-your-log-textual-data-here: 여기에 로그/텍스트 데이터를 붙여넣으세요...
       output-label-cleaned-version: '정리된 버전:'
-  sla-calculator:
-    title: SLA 계산기
-    description: 서비스 수준 계약 계산기
-    texts:
-      message-invalid-duration: 유효하지 않은 기간
-      title-sla-to-downtimes: 가동 중지 시간에 대한 SLA
-      label-agreed-sla: 동의된 SLA
-      label-daily-downtime: 일일 다운타임
-      label-weekly-downtime: 주간 다운타임
-      label-monthly-downtime: 월별 가동 중지 시간
-      label-quarterly-downtime: 분기별 가동 중지 시간
-      label-yearly-downtime: 연간 가동 중지 시간
-      title-downtime-to-sla: SLA까지의 다운타임
-      label-downtime-duration: 다운타임 기간
-      placeholder-put-downtime-duration-here: 여기에 다운타임 기간을 입력하세요...
-      label-daily-sla: 일일 SLA
-      label-weekly-sla: 주간 SLA
-      label-monthly-sla: 월별 SLA
-      label-quarterly-sla: 분기별 SLA
-      label-yearly-sla: 연간 SLA
-      title-weekdays-hours: 주중 영업시간
-      label-monday: 월요일
-      label-tuesday: 화요일
-      label-wednesday: 수요일
-      label-thursday: 목요일
-      label-friday: 금요일
-      label-saturday: 토요일
-      label-sunday: 일요일
   smart-raw-converter:
     title: SMART 원시 변환기
     description: SMART 원시 값을 사람이 읽을 수 있는 값으로 변환
@@ -3513,50 +2742,6 @@ tools:
       tag-replace-all: 모두 바꾸기
       tag-match-case: 성냥갑
       tag-keep-linebreaks: 줄바꿈을 유지하세요
-  snowflake-id-extractor:
-    title: 눈송이 ID 추출기
-    description: Snowflake ID에서 타임스탬프, 머신 ID 및 시퀀스 번호 추출
-    texts:
-      label-snowflake-id: 눈송이 ID
-      placeholder-put-snowflake-id-here-eg-1263785187301658678: '여기에 Snowflake ID를 입력하세요(예: 1263785187301658678)'
-      label-epoch: 시대
-      placeholder-put-epoch-timestamp-here-optional-eg-1420070400000: '여기에 Epoch 타임스탬프를 입력하세요(선택 사항, 예: 1420070400000)'
-      label-local-date: 현지 날짜
-      placeholder-epoch-timestamp-will-be-here: Epoch 타임스탬프가 여기에 표시됩니다.
-      label-timestamp: 타임스탬프
-      label-machine-id: 기계 ID
-      placeholder-machine-id-will-be-here: 기계 ID가 여기에 있습니다...
-      label-sequence: 순서
-      placeholder-sequence-number-will-be-here: 일련번호는 여기에 있습니다...
-  software-licence-compatibility:
-    title: 소프트웨어 라이선스 호환성
-    description: 소프트웨어 라이선스 호환성 검사기 및 정보
-    texts:
-      title-software-licences-compatibility: 소프트웨어 라이선스 호환성
-      label-first-license-spdx: '첫 번째 라이센스(SPDX):'
-      placeholder-put-your-first-licence-spdx-licence: 첫 번째 라이센스인 SPDX 라이센스를 입력하세요...
-      label-second-license-spdx: '두 번째 라이센스(SPDX):'
-      placeholder-put-your-second-licence-spdx-licence: 두 번째 라이센스인 SPDX 라이센스를 입력하세요...
-      label-licence-infos: 라이센스 정보
-      label-allowed-permission-s: '허용된 권한:'
-      label-disallowed-permission-s: '허용되지 않은 권한:'
-      label-allowed-condition-s: '허용 조건:'
-      label-disallowed-condition-s: '허용되지 않는 조건:'
-      label-allowed-limitation-s: '허용된 제한 사항:'
-      label-disallowed-limitation-s: '허용되지 않는 제한 사항:'
-      label-select-a-licence: '라이센스를 선택하세요:'
-      placeholder-select-a-licence: 라이센스를 선택하세요
-      label-id: 'ID:'
-      label-title: '제목:'
-      label-description: '설명:'
-      label-how: '어떻게:'
-      label-used-by: '사용자:'
-      title-permissions: 권한
-      title-conditions: 정황
-      title-limitations: 제한 사항
-      label-content: '콘텐츠:'
-      tag-compatible: 호환 가능
-      tag-not-compatible: 호환되지 않음
   stacktrace-prettier:
     title: 스택트레이스가 더 예뻐요
     description: .Net 및 JS 스택 추적 강조
@@ -3599,18 +2784,6 @@ tools:
       placeholder-paste-your-torrent-magnet-content-here: 여기에 토런트/마그넷 콘텐츠를 붙여넣으세요
       label-magnet-uri: 자석 URI
       placeholder-please-use-a-correct-torrent: 올바른 토런트를 사용하세요
-  ttl-calculator:
-    title: TTL 계산기
-    description: TTL을 시간으로 변환
-    texts:
-      title-time-to-ttl: TTL까지 걸리는 시간
-      label-days: 날
-      label-hours: 시간
-      label-minutes: 분
-      label-seconds: 초
-      label-ttl: TTL
-      title-ttl-to-time: TTL에서 시간으로
-      label-time: 시간
   unicode-search:
     title: 유니코드 검색
     description: 유니코드 문자로 검색
@@ -3636,77 +2809,6 @@ tools:
       placeholder-the-cleaned-url-will-be-here: 정리된 URL은 여기에 있습니다
       tag-is-clean: 깨끗하다
       tag-was-not-clean: 깨끗하지 않았다
-  url-fanger:
-    title: URL 캐처
-    description: URL 또는 이메일 주소의 잠금 해제/해제
-    texts:
-      title-refang-string: 레팡 스트링
-      placeholder-put-your-string-here: 여기에 문자열을 넣으세요...
-      label-string-to-refang: refang할 문자열
-      label-string-fanged: 송곳니가 있는 끈
-      placeholder-the-refang-encoding-of-your-string-will-be-here: 문자열의 refang 인코딩은 여기에 있습니다.
-      title-defang-string: 디팡 문자열
-      placeholder-your-fanged-string: 송곳니가 난 줄...
-      label-fanged-string-to-decode: 디코딩할 송곳니 모양의 문자열
-      label-defanged-string: 송곳니가 없는 줄
-      placeholder-the-defanged-string-will-be-here: 송곳니가 없는 줄이 여기 있을 거야
-  url-text-fragment-maker:
-    title: URL 텍스트 검색 조각 생성기
-    description: 웹 문서의 특정 텍스트 부분에 직접 연결할 수 있는 URL을 만듭니다.
-    texts:
-      label-base-url: '기본 URL:'
-      placeholder-base-url: 기본 URL...
-      label-start-search-es-comma-separated: 검색 시작(쉼표로 구분)
-      placeholder-start-search-es-comma-separated: 검색 시작(쉼표로 구분)...
-      label-stop-search: 검색 중지
-      placeholder-stop-search-text: 검색 텍스트 중지...
-      label-prefix: 접두사
-      placeholder-prefix-search: 접두사 검색
-      label-suffix: 접미사
-      placeholder-suffix-search: 접미사 검색
-      label-searchable-url: '검색 가능한 URL:'
-      tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id: 텍스트 조각이 포함된 URL을 사용하면 앵커나 {'@'}id가 없는 콘텐츠에 대한 링크를 만들 수 있습니다.
-      tag-see-mdn-for-more-info: 자세한 내용은 MDN을 참조하세요.
-      tag-test-searchable-url: 검색 가능한 URL 테스트
-  utm-url-generator:
-    title: UTM URL 생성기
-    description: utm_ 매개변수를 사용하여 URL 생성
-    texts:
-      message-invalid-url-string: 잘못된 URL 문자열
-      message-utm-medium-is-required: UTM 매체가 필요합니다
-      message-utm-source-is-required: UTM 소스가 필요합니다
-      message-utm-campaign-is-required: UTM 캠페인이 필요합니다
-      text-utmified-url-copied: UTM화된 URL이 복사되었습니다.
-      label-website-url: 웹사이트 URL
-      placeholder-put-your-website-url-here: 여기에 귀하의 웹사이트 URL을 입력하세요...
-      label-utm-source-identifies-which-site-sent-the-traffic: UTM 소스(트래픽을 보낸 사이트를 식별)
-      placeholder-put-your-utm-source-here: UTM 소스를 여기에 입력하세요...
-      label-utm-medium-identifies-what-type-of-link-was-used: UTM 매체(사용된 링크 유형을 식별)
-      placeholder-put-your-utm-medium-here: 여기에 UTM Medium을 넣으세요...
-      label-utm-campaign-identifies-a-specific-product-promotion-or-strategic-campaign: UTM 캠페인(특정 제품 프로모션 또는 전략적 캠페인을 식별)
-      placeholder-put-your-utm-campaign-here: 여기에 UTM 캠페인을 넣으세요...
-      label-utm-content-identifies-search-terms: UTM 콘텐츠(검색어 식별)
-      placeholder-put-your-utm-content-here: 여기에 UTM 콘텐츠를 넣으세요...
-      label-utm-term-identifies-what-specifically-was-clicked-to-bring-the-user-to-the-site: UTM 용어(사용자가 사이트로 이동하기 위해 구체적으로 무엇을 클릭했는지 식별)
-      placeholder-put-your-utm-term-here: 여기에 UTM 용어를 입력하세요...
-      tag-for-more-info-about-utm-see: UTM에 대한 자세한 내용은 다음을 참조하세요.
-      tag-utm-parameters: UTM 매개변수
-      tag-your-url-with-utm-parameters-added: UTM 매개변수가 추가된 URL
-      tag-copy-url: URL 복사
-  vat-validator:
-    title: 부가가치세 번호 검증기
-    description: 부가가치세 번호 확인
-    texts:
-      label-is-vat-number-valid: VAT 번호가 유효합니까?
-      label-is-vat-number-valid-format: VAT 번호는 유효한 형식인가요?
-      label-cleaned-vat-number: 정리된 VAT 번호
-      label-country-name: 국가(이름)
-      label-country-iso2: 국가(ISO2)
-      label-country-iso3: 국가(ISO3)
-      label-country-iso-num: 국가(ISO 번호)
-      placeholder-enter-a-vat-number-to-check-for-validity: 유효성을 확인하려면 VAT 번호를 입력하세요...
-      title-vat-number-infos: 부가가치세 번호 정보
-      tag-invalid-vat-number: 잘못된 VAT 번호입니다.
   volume-converter:
     title: 부피 단위 변환기
     description: 볼륨 단위에서 값 변환
@@ -3744,39 +2846,6 @@ tools:
       label-encoded-x-vr-spamcause: '인코딩된 X-VR-SPAMCAUSE:'
       placeholder-your-x-vr-spamcause-header-value: X-VR-SPAMCAUSE 헤더 값...
       label-decoded: 디코딩됨
-  x509-certificate-generator:
-    title: X509 인증서 생성기
-    description: 자체 서명된 SSL/x509 인증서 생성
-    texts:
-      message-common-name-domain-name-must-not-be-empty: 일반 이름/도메인 이름은 비어 있을 수 없습니다.
-      label-common-name-domain-name: '일반 이름/도메인 이름:'
-      placeholder-common-domain-name: 일반/도메인 이름
-      label-duration-days: '기간(일):'
-      placeholder-duration-days: 기간(일)
-      label-organization-name: '조직 이름:'
-      placeholder-organization-name: 조직 이름
-      label-organizational-unit: '조직 단위:'
-      placeholder-organization-unit: 조직 단위
-      label-state: '상태:'
-      placeholder-state: 상태
-      label-city: '도시:'
-      placeholder-city: 도시
-      label-country: '국가:'
-      placeholder-country: 국가
-      label-contact-email: '연락처 이메일:'
-      placeholder-contact-email: 연락처 이메일
-      label-subject-alternative-names: '주제 대체 이름:'
-      placeholder-dns-names-emails-ip-uri: DNS 이름, 이메일, IP, URI...
-      label-private-key-passphrase: '개인 키 암호문구:'
-      placeholder-passphrase: 암호문구
-      tag-refresh-certificate: 갱신 인증서
-      tag-certificate-pem: 인증서(PEM)
-      tag-fingerprint: '지문:'
-      tag-public-key: 공개 키
-      tag-private-key: 개인 키
-  xpath-memo:
-    title: XPath 구문 요약
-    description: XPath 구문 요약
   xpath-tester:
     title: XPath 테스터
     description: XML 콘텐츠에 대한 XPath 표현식 테스트
@@ -3858,41 +2927,6 @@ tools:
   regex-memo:
     title: 정규식 치트시트
     description: Javascript 정규식/정규 표현식 치트시트
-  age-crypto:
-    title: AGE 암호화
-    description: 키 생성, 메시지 암호화 및 암호 해독을 위한 간단하고 사용하기 쉬운 오픈 소스 Age 도구를 제공합니다.
-    texts:
-      title-private-key: 개인 키
-      placeholder-your-private-key-will-be-generated-here: 여기에서 개인 키가 생성됩니다.
-      title-public-key: 공개 키
-      placeholder-your-public-key-will-be-generated-here: 귀하의 공개 키가 여기에 생성됩니다.
-      title-public-keys: 공개 키
-      placeholder-recipient-key-or-keys-one-per-line: 수신자 키 또는 키는 줄당 하나씩입니다.
-      title-message: 메시지
-      placeholder-message-to-encrypt: 암호화할 메시지
-      title-output: 산출
-      placeholder-encrypted-output-will-be-generated-here: 암호화된 출력이 여기에 생성됩니다.
-      title-files: 파일
-      title-drag-and-drop-files-here-or-click-to-select-some-files: 여기에 파일을 끌어다 놓거나 클릭하여 일부 파일을 선택하세요.
-      title-private-keys: 개인 키
-      placeholder-identity-key-or-keys-one-per-line: 한 줄에 하나씩 ID 키
-      title-encrypted-text: 암호화된 텍스트
-      placeholder-paste-here-encrypted-text: 암호화된 텍스트를 여기에 붙여넣으세요
-      placeholder-decrypted-output-will-be-generated-here: 복호화된 출력이 여기에 생성됩니다.
-      title-encrypted-files: 암호화된 파일
-      tag-generate-keys: 키 생성
-      tag-encrypt: 암호화
-      tag-the-encrypted-files-will-be-downloaded: 암호화된 파일이 다운로드됩니다.
-      tag-encrypt-binary: 바이너리 암호화
-      tag-decrypt: 복호화
-      tag-the-decrypted-files-will-be-downloaded: 복호화된 파일이 다운로드됩니다.
-      tag-decrypt-binary: 바이너리 복호화
-    text:
-      generate-keys: 키 생성
-      encrypt: 암호화
-      encrypt-binary: 바이너리 암호화
-      decrypt: 복호화
-      decrypt-binary: 바이너리 복호화
   ansi-escape-tester:
     title: ANSI 탈출 테스터
     description: ANSI 콘솔 이스케이프 시퀀스 만들기 및 테스트
@@ -3934,38 +2968,6 @@ tools:
       label-vmc-certificate-url: 'VMC 인증서 URL:'
       placeholder-https-example-com-vmc-pem: https://example.com/vmc.pem
       title-generated-bimi-record: 생성된 BIMI 레코드
-  bmi-calculator:
-    title: BMI 계산기
-    description: 체질량 지수 계산기(미국 또는 미터법 단위)
-    texts:
-      label-metric-kg-m: 미터법(kg, m)
-      label-us-lbs-in: 미국(파운드, 인치)
-      title-bmi-calculator: BMI 계산기
-      label-select-units: '단위 선택:'
-      placeholder-enter-weight: 무게를 입력하세요
-      placeholder-enter-height: 높이를 입력하세요
-      title-result: 결과
-      label-bmi: '체질량지수(BMI):'
-      label-category: '범주:'
-  citation-generator:
-    title: 인용 생성기
-    description: MLA 또는 APA 형식으로 논문/도서 인용 생성
-    texts:
-      label-apa: 무엇
-      label-mla: 국회의원
-      title-citation-generator: 인용 생성기
-      label-authors-in-last-name-first-name-format: '저자(성, 이름 형식):'
-      placeholder-enter-author-name: 작성자 이름을 입력하세요
-      label-title: '제목:'
-      placeholder-e-g-introduction-to-vue-3: '예: Vue 3 소개'
-      label-publisher: '발행자:'
-      placeholder-e-g-o-reilly-media: '예: O''Reilly Media'
-      label-publication-year: '출판년도:'
-      label-url-optional: 'URL(선택 사항):'
-      placeholder-e-g-https-example-com: '예: https://example.com'
-      label-citation-style: 인용 스타일
-      title-generated-citation: 생성된 인용문
-      label-vancouver: 밴쿠버
   cookies-parser:
     title: 쿠키 파서
     description: 쿠키 HTTP 헤더 구문 분석
@@ -3980,26 +2982,6 @@ tools:
       tag-name: 이름
       tag-value: 값
       tag-no-cookies-found: 쿠키를 찾을 수 없습니다
-  cron-alarm:
-    title: Cron/주중 알람
-    description: 시간 및 요일 표현 기반 알람
-    texts:
-      title-alarm: 경보
-      label-alarm-at: '알람 시간:'
-      label-monday: 월요일
-      label-tuesday: 화요일
-      label-wednesday: 수요일
-      label-thursday: 목요일
-      label-friday: 금요일
-      label-saturday: 토요일
-      label-sunday: 일요일
-      title-timer-finished: 타이머가 완료되었습니다
-      title-history: 역사
-      tag-start: 시작
-      tag-toggle-fullscreen: 전체 화면 전환
-      tag-stop: 멈추다
-      tag-timer-elapsed: 타이머가 만료되었습니다!
-      tag-ok: 좋아요
   csv-to-data:
     title: CSV를 데이터로
     description: CSV 파일을 JSON, YAML, CSV, SQL INSERT, XML, Markdown 또는 XLSX로 변환
@@ -4213,9 +3195,6 @@ tools:
       placeholder-password: 비밀번호
       label-password: '비밀번호:'
       title-generated-etc-fstab-line: /etc/fstab 라인 생성됨
-  git-semantic-commit-memo:
-    title: Git 의미적 커밋 치트시트
-    description: 의미적 접두사를 사용하여 커밋하기 위한 치트시트
   htaccess-generator:
     title: HTAccess 생성기
     description: .htaccess 파일 생성
@@ -4332,30 +3311,6 @@ tools:
       placeholder-put-your-json-here: 여기에 JSON을 입력하세요...
       title-result: 결과
       tag-see-json-query-lang-documentation: JSON 쿼리 언어 문서를 참조하세요.
-  json-to-php:
-    title: JSON에서 PHP 코드로
-    description: JSON에서 PHP 클래스 생성
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      title-json-to-php: JSON에서 PHP로
-      placeholder-put-your-json-string-here: 여기에 JSON 문자열을 넣으세요...
-      label-your-json-object: 'JSON 객체:'
-      label-root-name: '루트 이름:'
-      title-your-php-code: 귀하의 PHP 코드
-      tag-create-getter: Getter 생성
-      tag-getter-without-validation: 검증 없는 게터
-      tag-create-setter: 세터 생성
-      tag-php-closing-tag: PHP 닫는 태그
-      tag-make-all-properties-optional: 모든 속성을 선택 사항으로 만드세요
-  json-to-protobuf:
-    title: Json에서 Protobuf로
-    description: JSON 객체에서 Protobuf 선언 생성
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      label-root-name: '루트 이름:'
-      input-label-your-json: 귀하의 JSON
-      input-placeholder-paste-your-json-here: 여기에 JSON을 붙여넣으세요...
-      output-label-protobuf-version-of-your-json-objects: 'JSON 객체의 ProtoBuf 버전:'
   json-to-python:
     title: JSON에서 Python으로
     description: JSON을 Python 클래스로 변환
@@ -4382,87 +3337,9 @@ tools:
       input-label-your-json: 귀하의 JSON
       input-placeholder-paste-your-json-here: JSON을 여기에 붙여넣으세요...
       output-label-your-sql-ddl: 귀하의 SQL DDL
-  json-to-sql-insert:
-    title: JSON에서 SQL INSERT로
-    description: JSON 배열을 INSERT INTO로 변환
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      title-json-to-sql-insert: JSON에서 SQL INSERT로
-      label-table-name: '테이블 이름:'
-      placeholder-put-your-json-string-here: 여기에 JSON 문자열을 넣으세요...
-      label-json: 'JSON:'
-      title-your-sql-insert-code: SQL INSERT 코드
-  json-to-typescript:
-    title: JSON에서 Typescript로
-    description: JSON을 Typescript 코드로 변환
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      title-json-to-typescript: JSON에서 Typescript로
-      placeholder-put-your-json-string-here: 여기에 JSON 문자열을 넣으세요...
-      label-json-to-typescript: JSON에서 Typescript로
-      label-root-name: 루트 이름
-      title-your-typescript-code: Typescript 코드
-      tag-use-interfaces-only: 인터페이스만 사용
-      tag-transform-property-names-to-javascripty: 속성 이름을 JavaScript로 변환
-      tag-explicitly-name-unions: 명시적으로 Union 이름 지정
-      tag-verify-json-parse-results-at-runtime: 런타임에 JSON.parse 결과 확인
-      tag-use-union-type-instead-of-enum: Enum 대신 Union Type을 사용하세요
-      tag-use-types-instead-of-interfaces: 인터페이스 대신 유형을 사용하세요
-      tag-use-string-instead-of-enum-for-single-value-enums: 단일 값 열거형의 경우 열거형 대신 문자열을 사용하세요
-      tag-use-readonly-type-members: 읽기 전용 유형 멤버 사용
-      tag-make-all-properties-optional: 모든 속성을 선택 사항으로 만들기
-  k8s-memo:
-    title: K8s 치트시트
-    description: Kubernetes 유용한 명령어
   nginx-memo:
     title: Nginx 치트시트
     description: Nginx 구성 및 유용한 명령
-  paseto-encryption:
-    title: 파세토/PASERK 로컬
-    description: 로컬 키 생성 및 페이로드 암호화/복호화
-    texts:
-      message-invalid-json-string: 잘못된 JSON 문자열
-      title-local-key: 로컬 키
-      label-local-key: '로컬 키:'
-      placeholder-paserk-local-key-k4-local-xxxx: PASERK 로컬 키 k4.local.xxxx
-      title-encryption: 암호화
-      label-payload: '유효 탑재량:'
-      placeholder-json-payload: JSON 페이로드
-      label-validate-payload: 페이로드 검증
-      label-add-exp: 경험치 추가
-      label-add-iat: IAT 추가
-      label-footer: '보행인:'
-      placeholder-json-footer: JSON 푸터
-      title-generated-paserk-token: '생성된 PASERK 토큰:'
-      title-decryption: 복호화
-      label-token: '토큰:'
-      placeholder-paserk-token: PASERK 토큰
-      title-decoded-paserk: '디코딩된 PASERK:'
-      tag-refresh-key: 새로 고침 키
-  paseto-signing:
-    title: 파세토/PASERK 공공/민간
-    description: 공개/개인 키 쌍을 생성하고 페이로드에 서명/검증합니다.
-    texts:
-      message-invalid-json-string: 잘못된 JSON 문자열
-      title-key-pairs: 키 쌍
-      label-secret-key: '비밀 키:'
-      placeholder-paserk-secret-key-k4-secret-xxxx: PASERK 비밀 키 k4.secret.xxxx
-      label-public-key: '공개 키:'
-      placeholder-paserk-public-key-k4-public-xxxx: PASERK 공개 키 k4.public.xxxx
-      title-signing: 서명
-      label-payload: '유효 탑재량:'
-      placeholder-json-payload: JSON 페이로드
-      label-validate-payload: 페이로드 검증
-      label-add-exp: 경험치 추가
-      label-add-iat: IAT 추가
-      label-footer: '보행인:'
-      placeholder-json-footer: JSON 푸터
-      title-signed-paserk-token: '서명된 PASERK 토큰:'
-      title-verifying: 확인 중
-      label-token: '토큰:'
-      placeholder-paserk-token: PASERK 토큰
-      title-verification-result: '검증 결과:'
-      tag-refresh-key: 새로 고침 키
   pdf-concat:
     title: PDF 연결기
     description: PDF를 하나로 연결
@@ -4502,28 +3379,6 @@ tools:
       label-text: '텍스트:'
       label-total-pages: '총 페이지 수:'
       tag-extract-text: 텍스트 추출
-  pgp-keygen:
-    title: PGP 키젠
-    description: 새로운 무작위 PGP 개인 및 공개 키(암호 문구 포함 또는 미포함)를 생성합니다.
-    texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: 비트는 256 <= 비트 <= 16384이어야 하며 8의 배수여야 합니다.
-      label-format: '체재:'
-      placeholder-select-a-key-format: 키 형식을 선택하세요
-      label-rsa-bits: 'RSA 비트 :'
-      label-user-name: '사용자 이름 :'
-      placeholder-user-name: 사용자 이름
-      label-user-email: '사용자 이메일 :'
-      placeholder-user-email: 사용자 이메일
-      label-passphrase: '암호문구 :'
-      placeholder-passphrase: 암호문구
-      tag-256-value: '= 256 && 값'
-      tag-your-browser-is-not-in: 귀하의 브라우저가 작동하지 않습니다
-      tag-secure-context-https: '"보안 컨텍스트"(HTTPS)'
-      tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: . 이 도구는 제대로 작동하지 않을 수 있으며, 완벽하게 작동하려면 HTTPS가 필요할 수 있습니다.
-      tag-refresh-key-pair: 키 쌍 새로 고침
-      tag-public-key: 공개 키
-      tag-private-key: 개인 키
-      tag-revocation-certificate: 취소 증명서
   properties-converter:
     title: 속성 변환기
     description: Java .properties 파일을 YAML에서/로 변환
@@ -4547,18 +3402,6 @@ tools:
       title-international-to-punycode: 국제에서 퓨니코드로
       placeholder-put-your-international-domain-or-email-name-here: 여기에 귀하의 국제 도메인이나 이메일 이름을 입력하세요...
       label-domain-name-or-email-to-encode: 인코딩할 도메인 이름 또는 이메일
-  quote-converter:
-    title: 견적 변환기
-    description: 따옴표로 묶인 문자열을 \로 변환합니다.
-    texts:
-      title-single-quotes-to-double-quotes: 작은따옴표를 큰따옴표로
-      input-label-single-quoted-string: 작은따옴표로 묶인 문자열
-      input-placeholder-paste-your-single-quoted-string-here: 작은따옴표로 묶은 문자열을 여기에 붙여넣으세요...
-      output-label-double-quoted-string: 큰따옴표로 묶인 문자열
-      title-double-quotes-to-single-quotes: 큰따옴표를 작은따옴표로
-      input-label-double-quoted-string: 큰따옴표로 묶인 문자열
-      input-placeholder-paste-your-double-quoted-string-here: 큰따옴표로 묶은 문자열을 여기에 붙여넣으세요...
-      output-label-single-quoted-string: 작은따옴표로 묶인 문자열
   rsync-generator:
     title: Rsync 생성기
     description: Rsync 명령 생성기
@@ -4592,14 +3435,6 @@ tools:
       title-generated-rsync-command: 생성된 rsync 명령
       tag-local: 현지의
       tag-remote: 원격
-  sql-minifier:
-    title: SQL 미니파이어
-    description: SQL 쿼리를 최소화하세요
-    texts:
-      title-sql-minifier: SQL 미니파이어
-      label-sql-query: 'SQL 쿼리:'
-      placeholder-enter-sql-query: SQL 쿼리를 입력하세요...
-      title-minified-sql-query: 최소화된 SQL 쿼리
   string-escaper:
     title: 스트링 이스케이퍼
     description: 코드 언어 버전으로 이스케이프 문자열
@@ -4688,45 +3523,6 @@ tools:
       label-enter-text-to-convert-to-unicode-names: 유니코드 이름으로 변환할 텍스트를 입력하세요
       label-unicode-names-from-your-text: 텍스트에서 유니코드 이름
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: 텍스트의 유니코드 이름 표현은 여기에 있습니다.
-  time-alarm:
-    title: 시간 알람
-    description: 특정 날짜와 시간에 알람이 울립니다
-    texts:
-      title-alarm: 경보
-      label-alarm-at: '알람 시간:'
-      title-timer-finished: 타이머가 완료되었습니다
-      title-history: 역사
-      tag-start: 시작
-      tag-toggle-fullscreen: 전체 화면 전환
-      tag-timer-ellapsed: 시간이 지났습니다!
-      tag-ok: 좋아요
-      tag-stop: 멈추다
-  traefik-compose-maker:
-    title: Traefik Docker Compose Maker
-    description: 지정된 서비스와 옵션에 맞는 Traefik 레이블을 사용하여 Docker Compose를 만듭니다.
-    texts:
-      title-traefik-docker-compose-generator: Traefik Docker Compose 생성기
-      label-proxied-service-name: '프록시 서비스 이름:'
-      placeholder-enter-service-name: 서비스 이름을 입력하세요
-      label-proxied-service-image: '프록시 서비스 이미지:'
-      placeholder-enter-image-name: 이미지 이름을 입력하세요
-      label-proxied-service-host-name: '프록시 서비스 호스트 이름:'
-      placeholder-enter-service-hostname: 서비스 호스트 이름을 입력하세요
-      label-proxied-service-load-balancer-port: '프록시 서비스 로드 밸런서 포트:'
-      placeholder-enter-port: 항구에 들어가세요
-      label-enable-load-balancer: 로드 밸런서 활성화
-      label-cert-resolver-name: '인증서 확인자 이름:'
-      placeholder-enter-cert-resolver-name: 인증서 확인자 이름을 입력하세요
-      label-postmaster-email: '우체국장 이메일:'
-      placeholder-enter-email: 이메일을 입력하세요
-      label-let-s-encrypt-test-mode: Let's Encrypt 테스트 모드
-      label-enable-dashboard: 대시보드 활성화
-      label-log-level-debug: 로그 레벨(디버그)
-      label-traefik-dashboard-host-name: 'Traefik 대시보드 호스트 이름:'
-      placeholder-enter-dashboard-host-name: 대시보드 호스트 이름을 입력하세요
-      label-dashboard-user-and-password: '대시보드 사용자 및 비밀번호:'
-      placeholder-user-password: '사용자: 비밀번호'
-      title-generated-compose-entry: 생성된 작성 항목
   vim-memo:
     title: VIM 치트시트
     description: Vim 텍스트 편집기 명령어
@@ -4972,7 +3768,6 @@ tools:
         otpmigration: OTP 마이그레이션
   SplashScreen:
     text:
-      pomodoro-timer: 포모도로 타이머
       loading: 로딩중...
   watermarker:
     title: 워터마커
@@ -5003,78 +3798,6 @@ tools:
       tag-png: PNG
       tag-jpeg: 제이피
       title-settings: 설정
-  pomodoro-timer:
-    title: 포모도로 타이머
-    description: 기본 포모도로 타이머
-    texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: '''./app/PomodoroApp.vue''에서 PomodoroApp을 가져옵니다.'
-    SplashScreen:
-      text:
-        pomodoro-timer-0: 포모도로 타이머
-        loading-0: 로딩중...
-    PomodoroAbout:
-      text:
-        source-wikipedia: '출처: 위키피디아'
-        once-the-long-break-is-finished-return-to-step-1: 긴 휴식이 끝나면 1단계로 돌아가세요.
-        keep-repeating-steps-1-3-but-after-your-4th-task-take-a-long-break-instead-of-a-short-break-20-30-minutes-is-common: 1~3단계를 계속 반복하지만, 4번째 작업을 마친 후에는 짧은 휴식 대신 긴 휴식을 취하세요(일반적으로 20~30분).
-        when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: 타이머가 울리면 짧은 휴식을 취하세요(일반적으로 5~10분).
-        work-on-the-task-during-that-time: 그 시간 동안 작업을 진행하세요.
-        decide-on-a-task-and-set-the-timer-25-minutes-is-common: 작업을 결정하고 타이머를 설정합니다(일반적으로 25분).
-        five-steps-of-the-pomodoro-technique: 포모도로 테크닉의 5단계
-        the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student: >-
-          포모도로 기법은 프란체스코 치릴로가 1980년대에 개발한 시간 관리 방법입니다. 타이머를 사용하여 작업을 보통 25분 길이의
-          간격으로 나누고, 그 사이에 짧은 휴식 시간을 둡니다. 각 간격은 시릴로가 대학생 시절 사용했던 토마토 모양의 주방 타이머에서
-          유래한 이탈리아어로 토마토를 뜻하는 포모도로(pomodoro)에서 유래했습니다.
-        the-pomodoro-technique: 포모도로 테크닉
-    Home:
-      text:
-        to-get-started: 시작하려면.
-        go-to: 로 가다
-        welcome: 환영!
-    Settings:
-      text:
-        restore-defaults: 기본값 복원
-        lets-go: 갑시다!
-        app-color: 앱 색상
-        alarm-sound: 알람음
-        long-break: 긴 휴식
-        short-break-count: 짧은 휴식 시간 카운트
-        short-break: 짧은 휴식
-        work-interval: 작업 간격
-        min: 분
-        breaks: 휴식
-    ResetDropup:
-      text:
-        reset: 다시 놓기
-        reset-current: 현재 재설정
-        reset-all: 모두 재설정
-    Header:
-      text:
-        picture-of-a-stopwatch: 스톱워치 그림
-    FinishedPopup:
-      text:
-        timer-finished: 타이머가 완료되었습니다
-        ok: 좋아요
-    PomodoroApp:
-      text:
-        timer: 시간제 노동자
-        about: 에 대한
-        settings: 설정
-  ical-generator:
-    title: ICAL 생성기
-    description: 이벤트 정보에서 ICAL/ICS 파일 생성
-    texts:
-      placeholder-generated-if-empty: 비어 있으면 생성됩니다
-      label-output-filename: '출력 파일 이름:'
-      label-title: '제목:'
-      label-dates-and-hours: '날짜 및 시간:'
-      placeholder-put-a-description-here: 여기에 설명을 입력하세요
-      label-url: 'URL:'
-      placeholder-put-an-url-here: 여기에 URL을 입력하세요
-      tag-download-ics: ICS 다운로드
-      tag-delete: 삭제
-      tag-add-event: 이벤트 추가
-      label-description: 설명
   xslt-tester:
     title: XSLT 테스터
     description: XSLT 스타일시트를 사용하여 XML 변환을 테스트할 수 있습니다.
@@ -5206,20 +3929,6 @@ tools:
       tag-corners-square-options: 코너 스퀘어 옵션
       tag-small-terminal: 소형 터미널
       title-image: 영상
-  ies-lighting-guidelines:
-    title: IES 조명 지침
-    description: 조명공학회(IES)의 현재 조도 권장 사항을 검색해 보세요.
-    texts:
-      placeholder-search-ies-recommendation-by-industry-or-application: 산업 또는 응용 분야별 IES 추천 검색
-      tag-individual-applications-will-determine-exact-foot-candle-levels-please-refer-to-the: 개별 응용 프로그램을 통해 정확한 피트 캔들 수준이 결정됩니다.
-      tag-ies-lighting-handbook: IES 조명 핸드북
-      tag-for-a-more-detailed-evaluation: 더 자세한 평가를 위해
-      tag-no-results: 결과가 없습니다
-      tag-search-result: 검색 결과
-      tag-industry: 산업
-      tag-foot-candles: 풋 캔들
-      tag-lighting-type: 조명 유형
-      tag-application: 애플리케이션
   meta-tag-generator:
     texts:
       label-your-meta-tags: 메타 태그
@@ -5419,26 +4128,6 @@ tools:
         unsupported-algorithm: 지원되지 않는 알고리즘
         md5-does-not-currently-support-non-ascii-characters-0: MD5는 현재 ASCII가 아닌 문자를 지원하지 않습니다.
         md5-does-not-currently-support-non-ascii-characters: MD5는 현재 ASCII가 아닌 문자를 지원하지 않습니다.
-  ical-merger:
-    title: iCal 합병
-    description: 여러 iCal 파일을 하나로 병합
-    texts:
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: iCal 파일을 여기에 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      label-title: '제목:'
-      placeholder-please-input-merge-calendar-title: 병합 일정 제목을 입력하세요...
-      label-description: '설명:'
-      placeholder-please-input-merged-calendar-description: 병합된 일정 설명을 입력하세요...
-      label-merged-ical: ICAL 병합
-      tag-delete: 삭제
-      tag-merge-ical-files: iCal 파일 병합
-      file-to-merge-file-name: '병합할 파일: {0}'
-      download-merged-ical: iCal 병합 파일 다운로드
-    service:
-      text:
-        no-icals-parsed-successfully: 성공적으로 구문 분석된 ical이 없습니다.
-        failed-to-merge-e-n-nwith-input-input: '병합 실패: {0}\n\n입력: {1}'
-    text:
-      regenerate-uids: UID 재생성
   integer-base-converter:
     texts:
       label-input-number: 입력 번호
@@ -5719,71 +4408,6 @@ tools:
       label-allowed-ipv4s: '허용된 IPv4:'
       label-allowed-domains: '허용된 도메인:'
       title-spf-record-generator: SPF 레코드 생성기
-  certificate-key-parser:
-    title: 인증서/키 파서
-    description: 키 및 인증서 분석
-    texts:
-      label-parsing-error: 구문 분석 오류
-      label-file: 파일
-      label-content: 콘텐츠
-      title-drag-and-drop-a-certificate-file-here-or-click-to-select-a-certificate-file: 인증서 파일을 여기에 끌어다 놓거나 클릭하여 인증서 파일을 선택하세요.
-      label-paste-your-public-key-private-key-signature-fingerprint-certificate: '공개 키 / 개인 키 / 서명 / 지문 / 인증서를 붙여넣으세요:'
-      placeholder-your-public-key-private-key-signature-fingerprint-certificate: 귀하의 공개 키 / 개인 키 / 서명 / 지문 / 인증서...
-      label-passphrase-for-encrypted-keys: '암호문구(암호화된 키의 경우):'
-      placeholder-passphrase-for-encrypted-keys: 암호문구(암호화된 키용)...
-      placeholder-not-set: 설정되지 않음
-      tag-download-x509-der-certificate: X509 DER 인증서 다운로드
-      label-key-type: '키 유형:'
-      label-size: '크기:'
-      label-comment: '논평:'
-      label-curve: '곡선:'
-      label-fingerprint-sha256: '지문(sha256):'
-      label-fingerprint-sha512: '지문(sha512):'
-      label-key-pem: '키(PEM):'
-      label-type: '유형:'
-      label-subjects: '과목:'
-      label-valid-from: '유효기간:'
-      label-valid-until: '유효기간:'
-      label-issuer: '발급자:'
-      label-subject-key: '주제 키:'
-      label-subject-key-type: '주제 키 유형:'
-      label-subject-size: '주제 크기:'
-      label-subject-comment: '제목 코멘트:'
-      label-subject-curve: '주제 곡선:'
-      label-issuer-key: '발급자 키:'
-      label-serial: '연속물:'
-      label-purposes: '목적:'
-      label-extensions-parsed: '확장자(구문 분석):'
-      label-extensions-raw: '확장 프로그램(원시):'
-      label-certificate-pem: '인증서(pem):'
-      label-creation-time: '창조 시간:'
-      label-expiration-time: '만료 시간:'
-      label-algorithm-info: '알고리즘 정보:'
-      label-fingerprint: '지문:'
-      label-user-id-s: '사용자 ID:'
-      label-key-id-s: '키 ID:'
-      label-subject: '주제:'
-      label-request-info: '정보 요청:'
-      label-signature: '서명:'
-      label-signature-oid: '서명 Oid:'
-      label-signature-parameters: '서명 매개변수:'
-      label-signing-info: '서명 정보:'
-      label-extensions: '확장자:'
-      label-public-key: '공개 키:'
-      label-public-key-fingerprint: '공개 키 지문:'
-      label-fingerprint-hex: '지문(16진수):'
-      label-fingerprint-base64: '지문(base64):'
-      label-fingerprint-asn1: '지문(asn1):'
-      label-fingerprint-ssh: '지문(ssh):'
-    service:
-      text:
-        type: '유형:'
-        unknown-format-or-invalid-passphrase: 알 수 없는 형식이거나 잘못된 암호입니다.
-        error: '오류:'
-    infos:
-      text:
-        type: '유형:'
-        public-key: 공개 키
   docker-compose-to-quadlets:
     title: Docker Compose를 Quadlet으로
     description: Docker Compose 파일 콘텐츠를 Podman Quadlet으로 변환
@@ -5839,18 +4463,6 @@ tools:
       title-your-second-json-content: '두 번째 JSON 콘텐츠:'
       title-merged-json: '병합된 JSON:'
       placeholder-your-merged-json-will-be-here: 병합된 JSON이 여기에 있습니다.
-  levenshtein-calculator:
-    title: 레벤슈타인 계산기
-    description: 두 문자열 사이의 Levenshtein 거리와 점수를 계산합니다.
-    texts:
-      label-first-string: '첫 번째 문자열:'
-      placeholder-enter-first-string: 첫 번째 문자열을 입력하세요
-      label-second-string: '두 번째 문자열:'
-      placeholder-enter-second-string: 두 번째 문자열을 입력하세요
-      title-results: 결과
-      label-distance: 거리
-      label-relative-distance: 상대 거리
-      label-similarity: 유사
   swagger-ui-tester:
     title: Swagger UI 테스터
     description: Swagger 매니페스트 테스트
@@ -5888,21 +4500,6 @@ tools:
       placeholder-your-json: 귀하의 JSON
     title: JSON을 데이터로
     description: JSON을 CSV, SQL Insert, YAML, Markdown, XML 및 XLSX로 변환
-  random-numbers-generator:
-    button:
-      refresh: 새로 고치다
-      copy: 복사
-    numberPlaceholder: 난수가 생성됨...
-    texts:
-      label-number-of-number-to-generate: '생성할 숫자의 개수:'
-      placeholder-put-characters-to-deny-from-number: 거부된 문자를 여기에 입력하세요...
-      label-denied-characters: '거부된 문자:'
-      label-toupper: 숫자를 대문자로
-      tag-hexadecimal: 16진수
-      tag-decimal: 소수
-    copied: 숫자가 클립보드에 복사되었습니다!
-    title: 난수 생성기
-    description: 난수(10진수, 16진수)를 생성합니다. 허용되지 않는 문자로 다른 진법을 생성할 수 있습니다.
   charset-detector:
     title: 텍스트 문자 집합 감지기/디코더
     description: 텍스트의 가능한 문자 집합을 감지하고 감지된 각 인코딩을 사용하여 디코딩을 허용합니다.
@@ -5919,17 +4516,6 @@ tools:
       tag-name: 이름
       tag-lang: 단지
       tag-decode: 풀다
-  django-secret-generator:
-    title: Django 비밀 생성기
-    description: Django 비밀 키 생성
-    texts:
-      text-django-secret-key-copied-to-clipboard: Django 비밀 키가 클립보드에 복사되었습니다.
-      label-django-secret-key: 'Django 비밀 키:'
-      tag-copy: 복사
-      tag-regenerate: 재생하다
-    service:
-      texts:
-        generating-range-is-too-large: 발전 범위가 너무 넓습니다
   dnsbl-checker:
     title: DNSBL 검사기
     description: 주어진 IP가 알려진 DNS 블랙리스트 서버(스팸 차단)에 있는지 확인하세요.
@@ -5978,152 +4564,6 @@ tools:
       tag-upload-png-image: PNG 이미지 업로드
       tag-download-zip: 📦 ZIP 다운로드
       invalid-png-file: 잘못된 PNG 파일입니다!
-  font-compare:
-    title: 글꼴 비교
-    description: 주어진 텍스트의 글꼴과 비교
-    texts:
-      label-arial: 아리알
-      label-verdana: 베르다나
-      label-helvetica: 헬베티카
-      label-tahoma: 타호마
-      label-trebuchet-ms: 트레뷰셋 MS
-      label-times-new-roman: 타임스 뉴 로만
-      label-georgia: 그루지야
-      label-garamond: 가라몬드
-      label-courier-new: 쿠리어 뉴
-      label-lucida-console: 루시다 콘솔
-      label-lucida-sans-unicode: 루시다 산스 유니코드
-      label-palatino-linotype: 팔라티노 라이노타입
-      label-segoe-ui: 세고에 UI
-      label-impact: 영향
-      label-comic-sans-ms: 코믹 산스 MS
-      label-century-gothic: 센추리 고딕
-      label-franklin-gothic-medium: 프랭클린 고딕 미디엄
-      label-candara: 칸다라
-      label-calibri: 구경
-      label-cambria: 캄브리아
-      label-constantia: 콘스탄티아
-      label-corbel: 받침대
-      label-book-antiqua: 고대의 책
-      label-monaco: 모나코
-      label-andale-mono: 정치인들이 여기 있습니다
-      label-optima: 옵티마
-      label-futura: 미래
-      label-rockwell: 록웰
-      label-baskerville: 바스커빌
-      label-didot: 디도
-      label-geneva: 제네바
-      label-symbol: 상징
-      label-webdings: 웹딩스
-      label-wingdings: 윙딩스
-      label-roboto: 기계 인간
-      label-open-sans: 오픈 산스
-      label-lato: 옆
-      label-montserrat: 몬세라트
-      label-oswald: 오스월드
-      label-raleway: 레일웨이
-      label-poppins: 포핀스
-      label-merriweather: 메리웨더
-      label-inter: 인터
-      label-noto-sans: 노토 산스
-      label-playfair-display: 플레이페어 디스플레이
-      label-source-sans-pro: 소스 Sans Pro
-      label-ubuntu: 우분투
-      label-nunito: 누니토
-      label-pt-sans: PT 샌스
-      label-quicksand: 유사
-      label-work-sans: 워크 산스
-      label-rubik: 루빅
-      label-dm-sans: DM 샌즈
-      placeholder-enter-sample-text: 샘플 텍스트를 입력하세요...
-      placeholder-select-font-name: 글꼴 이름 선택
-      placeholder-enter-font-url: 글꼴 URL을 입력하세요
-      placeholder-paste-font-face-css-here: 여기에 {'@'}font-face CSS를 붙여넣으세요
-      placeholder-font-family-name-from-css: CSS의 글꼴 패밀리 이름
-      placeholder-enter-css-url-e-g-https-example-com-fonts-css: 'CSS URL을 입력하세요(예: https://example.com/fonts.css)'
-      placeholder-font-family-name-from-imported-css: 가져온 CSS에서 글꼴 패밀리 이름
-      tag-upload-font-file: 글꼴 파일 업로드
-      label-normal: 정상
-      label-bold: 용감한
-      label-lighter: 거룻배
-      label-100: '100'
-      label-400: '400'
-      label-700: '700'
-      label-italic: 이탤릭체
-      label-oblique: 비스듬한
-      label-sans-serif: 산세리프
-      label-serif: 가는 장식 선
-      label-monospace: 미니밴
-      label-cursive: 필기체
-      label-fantasy: 공상
-      label-weight: '무게:'
-      placeholder-font-weight: 글꼴 두께
-      label-style: '스타일:'
-      placeholder-font-style: 글꼴 스타일
-      label-fallback: '폴백:'
-      placeholder-fallback-font: 폴백 글꼴
-      tag-defineprops: 정의소품
-    text:
-      by-font-name: 글꼴 이름으로
-      by-font-url: 글꼴 URL로
-      by-font-file: 글꼴 파일 제공
-      by-inline-css: 인라인 CSS를 통해
-      by-css-url: CSS URL을 통해
-  gpt-token-encoder:
-    title: GPT 토큰 인코더/디코더
-    description: 텍스트를 GPT 토큰으로 인코딩하고 GPT 토큰을 다시 텍스트로 디코딩합니다.
-    texts:
-      label-gpt-ia-model: GPT IA 모델
-      title-encode-text-to-gpt-tokens: 텍스트를 GPT 토큰으로 인코딩
-      placeholder-put-your-text-to-encode-here: 인코딩할 텍스트를 여기에 입력하세요...
-      label-text-to-encode: 인코딩할 텍스트
-      label-encoded-tokens: 인코딩된 토큰
-      title-decode-gpt-tokens-to-text: GPT 토큰을 텍스트로 디코딩
-      placeholder-put-your-encoded-tokens-here: 인코딩된 토큰을 여기에 넣으세요...
-      label-tokens-to-decode: 디코딩할 토큰
-      label-decoded-text: 디코딩된 텍스트
-  image-color-inverter:
-    title: 이미지 컬러 인버터
-    description: 이미지의 색상을 반전시켜 부정적인 효과를 만들어 보세요. 이미지를 업로드하면 색상이 반전된 버전을 바로 받아볼 수 있습니다.
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select: 여기에 이미지를 끌어다 놓거나 클릭하여 선택하세요
-      label-original-image: 원본 이미지
-      label-inverted-image: 반전된 이미지
-      tag-download-png: PNG 다운로드
-      tag-copy-base64: Base64 복사
-      tag-clear-and-upload-new: 지우기 및 새로 업로드
-      error-file-must-be-an-image: 파일은 이미지여야 합니다.
-      error-image-file-size-must-be-less-than-10mb: 이미지 파일 크기는 10MB 미만이어야 합니다.
-      error-failed-to-get-canvas-context: 캔버스 컨텍스트를 가져오지 못했습니다.
-      error-failed-to-process-image: 이미지 처리에 실패했습니다
-      error-failed-to-load-image: 이미지를 로드하는 데 실패했습니다
-      error-failed-to-read-file: 파일을 읽지 못했습니다
-      success-inverted-image-base64-copied-to-clipboard: 반전된 이미지 base64가 클립보드에 복사되었습니다.
-      text-inverted-image-base64-copied-to-clipboard: 반전된 이미지 base64가 클립보드에 복사되었습니다.
-      tag-original-image: 원본 이미지
-      tag-inverted-image: 반전된 이미지
-      tag-clear-upload-new: 지우기 및 새로 업로드
-    service:
-      texts:
-        file-must-be-an-image: 파일은 이미지여야 합니다.
-        failed-to-process-image-err: '이미지 처리 실패:'
-  image-comparer:
-    title: 이미지 비교
-    description: 이미지를 시각적으로 비교하는 도구
-    texts:
-      title-image-compare-viewer: 이미지 비교 뷰어
-      label-left-image-url: '왼쪽 이미지 URL:'
-      placeholder-enter-left-image-url: 왼쪽 이미지 URL을 입력하세요
-      label-right-image-url: '오른쪽 이미지 URL:'
-      placeholder-enter-right-image-url: 올바른 이미지 URL을 입력하세요
-      label-upload-left-image: '왼쪽 이미지 업로드:'
-      label-upload-right-image: '올바른 이미지 업로드:'
-      tag-compare: 비교하다
-      tag-upload-left: 왼쪽 업로드
-      tag-upload-right: 오른쪽 업로드
-    text:
-      compare-by-url: URL로 비교하기
-      compare-by-upload: 업로드로 비교하기
   logrotate-generator:
     title: Apache LogRotate 생성기
     description: Apache .log 회전 구성 생성
@@ -6197,23 +4637,6 @@ tools:
       preRotate: 각 파일을 회전하기 전에 실행할 스크립트입니다.
       postRotate: 각 파일을 회전한 후 실행할 스크립트입니다.
       lastAction: 회전이 끝난 후 실행할 스크립트입니다.
-  mailto-generator:
-    title: 메일토 생성기
-    description: 'mailto: 링크 href를 생성합니다.'
-    texts:
-      title-mailto-link-generator: 메일 링크 생성기
-      label-to: '에게:'
-      placeholder-recipient-example-com: 수신자{'@'}example.com
-      label-cc: '참조:'
-      placeholder-cc-example-com: cc{'@'}example.com
-      label-bcc: '숨은참조:'
-      placeholder-bcc-example-com: 숨은 참조{'@'}example.com
-      label-subject: '주제:'
-      placeholder-email-subject: 이메일 제목
-      label-body: '몸:'
-      placeholder-email-body: 이메일 본문
-      title-generated-link: 생성된 링크
-      tag-open-mail-client: 오픈 메일 클라이언트
   markdown-table-prettifier:
     title: 마크다운 테이블 프리티파이어
     description: 마크다운 테이블 예쁘게 꾸미기
@@ -6325,57 +4748,6 @@ tools:
       tag-the-chance-that-the-raid-system-will-experience-data-loss-over-a-given-time-period-e-g-5-years-calculated-using-mttdl-and-exponential-failure-models: >-
         RAID 시스템이 특정 기간(예: 5년) 동안 데이터 손실을 경험할 확률입니다. MTTDL 및 지수적 실패 모델을 사용하여
         계산됩니다.
-  pack-files-for-ai:
-    title: AI용 팩 파일
-    description: 코드 소스 파일 디렉토리를 단일 AI 구문 분석 가능 형식(repomix 등)으로 압축합니다.
-    texts:
-      title-repomix-like-ai-pack-generator: AI 팩 생성기와 같은 Repomix
-      label-directory-structure: '디렉토리 구조:'
-      label-include-files-regexp: '포함 파일(정규식):'
-      placeholder-include-pattern-regexp: 패턴 포함(RegExp)
-      label-exclude-files-regexp: '파일 제외(정규식):'
-      placeholder-exclude-pattern-regexp: 패턴 제외(RegExp)
-      title-options: 옵션
-      label-output-format: '출력 형식:'
-      label-xml: XML
-      label-markdown: 가격 인하
-      label-output-preview: '출력 미리보기:'
-      tag-this-section-contains-a-summary-of-this-file: 이 섹션에는 이 파일의 요약이 포함되어 있습니다.
-      tag-click-or-drag-code-source-files-or-folder-to-this-area-to-add-to-package: 패키지에 추가하려면 이 영역으로 코드 소스 파일이나 폴더를 클릭하거나 끌어다 놓으세요.
-      tag-show-uploaded-files: 업로드된 파일 표시
-      tag-include-file-summary: 파일 요약 포함
-      tag-include-directory-structure: 디렉토리 구조 포함
-      tag-show-line-numbers: 줄 번호 표시
-      tag-remove-empty-lines: 빈 줄 제거
-      tag-remove-comments: 댓글 삭제
-  resistor-calculator:
-    title: 저항기 계산기
-    description: 밴드 색상에서 저항기 값 계산
-    texts:
-      label-4-band: 4밴드
-      label-5-band: 5밴드
-      label-6-band: 6밴드
-      label-1: ±1%
-      label-2: ±2%
-      label-5: ±5%
-      label-10: ±10%
-      title-resistor-converter: 저항 변환기
-      label-band-count: 밴드 카운트
-      placeholder-e-g-red-violet-brown-gold: 예를 들어 빨간색, 보라색, 갈색, 금색
-      title-standard-notation: 표준 표기법
-      placeholder-e-g-2k7ω-5-or-2k7-5: '예: 2k7Ω ±5% 또는 2k7 5%'
-      title-resistor-bands: 저항 밴드
-      placeholder-e-g-2700: 예를 들어 2700
-      label-tolerance: 용인
-      title-numeric-value: 숫자 값
-      tag-convert: 전환하다
-      tag-axial: 축방향
-      tag-radial: 방사형
-    text:
-      bands-notation: 밴드 → 표기법
-      notation-bands: 표기법 → 밴드
-      number-notation: 숫자 → 표기법
-      notation-number: 표기법 → 숫자
   sed-command-generator:
     title: Sed 명령 생성기
     description: 유닉스 sed 명령어 생성
@@ -6406,47 +4778,6 @@ tools:
       tag-in-place-editing-i: 제자리 편집(-i)
       tag-extended-regex-e: 확장된 정규식(-E)
       tag-suppress-automatic-printing-n: 자동 인쇄 억제(-n)
-  sed-memo:
-    title: Sed 치트시트
-    description: sed 유닉스 명령어 치트시트
-  social-link-sharer:
-    title: 소셜 링크 공유자
-    description: 일반적인 소셜 네트워크에 대한 공유 링크 href 생성
-    texts:
-      label-facebook: 페이스북
-      label-twitter: 지저귀다
-      label-linkedin: 링크드인
-      label-reddit: 레딧
-      label-whatsapp: 왓츠앱
-      label-telegram: 전보
-      label-email: 이메일
-      title-share-link-generator: 🔗 공유 링크 생성기
-      label-page-url: 페이지 URL
-      placeholder-https-example-com: https://example.com
-      label-page-title: 페이지 제목
-      placeholder-amazing-page-title: 놀라운 페이지 제목
-      label-page-description: 페이지 설명
-      placeholder-brief-description-of-the-page: 페이지에 대한 간략한 설명
-      label-platform: 플랫폼
-      placeholder-choose-a-platform: 플랫폼을 선택하세요
-      label-generated-share-link: 생성된 공유 링크
-      tag-copy-all-links: 📋 모든 링크 복사
-      tag-all-platforms: 🔗 모든 플랫폼
-  sql-parameters:
-    title: SQL 매개변수 생성기
-    description: 주어진 매개변수화된 SQL 쿼리와 매개변수로부터 SQL 문을 준비합니다.
-    texts:
-      title-sql-generator: SQL 생성기
-      label-parameterized-sql-statement: '매개변수화된 SQL 문:'
-      placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
-        예: SELECT * FROM users WHERE name = :name AND age > ? AND type =
-        {'@'}type
-      title-parameters: 매개변수
-      placeholder-name-e-g-name-or-type: '이름(예: 이름 또는 유형)'
-      placeholder-value-e-g-alice-or-42-or-1-3: '값(예: Alice 또는 42 또는 1.3)'
-      label-generated-sql: '생성된 SQL:'
-      tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix: 위치 매개변수의 경우 이름을 비워 두세요. 명명된 매개변수의 경우 '?' 또는 '{'@'}' 접두사 없이 이름을 입력하세요.
-      tag-generate-sql: SQL 생성
   toml-linter:
     title: TOML 린터
     description: TOML 콘텐츠를 린트하고 확인하세요
@@ -6455,106 +4786,6 @@ tools:
       title-linting-error: 린팅 오류
       title-valid-toml: 유효한 TOML
       tag-no-errors-found-your-toml-is-valid: 오류가 없습니다. TOML이 유효합니다!
-  translator:
-    title: 텍스트 번역기
-    description: 한 언어에서 다른 언어로 텍스트 번역(opus-mt 사용)
-    texts:
-      label-afrikaans: 아프리카 사람
-      label-amharic: 암하라어
-      label-arabic: 아라비아 말
-      label-azerbaijani: 아제르바이잔
-      label-basque: 바스크 사람
-      label-belarusian: 벨라루스어
-      label-bengali: 벵골 사람
-      label-bulgarian: 불가리아 사람
-      label-catalan: 카탈로니아 사람
-      label-chinese: 중국인
-      label-croatian: 크로아티아어
-      label-czech: 체코 사람
-      label-danish: 덴마크 말
-      label-dutch: 네덜란드 사람
-      label-english: 영어
-      label-estonian: 에스토니아 사람
-      label-finnish: 핀란드어
-      label-french: 프랑스 국민
-      label-galician: 갈리시아어
-      label-georgian: 그루지야 사람
-      label-german: 독일 사람
-      label-greek: 그리스 사람
-      label-hebrew: 헤브라이 사람
-      label-hindi: 아니요
-      label-hungarian: 헝가리 인
-      label-icelandic: 아이슬란드어
-      label-indonesian: 인도네시아 인
-      label-irish: 아일랜드
-      label-italian: 이탈리아 사람
-      label-japanese: 일본어
-      label-kazakh: 카자흐어
-      label-korean: 한국인
-      label-latvian: 라트비아 사람
-      label-lithuanian: 리투아니아 사람
-      label-macedonian: 마케도니아 어
-      label-malay: 말레이 사람
-      label-norwegian: 노르웨이 인
-      label-persian: 페르시아 인
-      label-polish: 광택
-      label-portuguese: 포르투갈 인
-      label-romanian: 루마니아 사람
-      label-russian: 러시아인
-      label-serbian: 세르비아 사람
-      label-slovak: 슬로바키아 사람
-      label-slovenian: 슬로베니아
-      label-spanish: 스페인 사람
-      label-swahili: 스와힐리어
-      label-swedish: 스웨덴어
-      label-tamil: 타밀 사람
-      label-telugu: 텔루구어
-      label-thai: 태국어
-      label-turkish: 터키어
-      label-ukrainian: 우크라이나 말
-      label-urdu: 우르두어
-      label-vietnamese: 베트남 사람
-      label-welsh: 웨일스 말
-      title-text-translator: 텍스트 번역기
-      placeholder-enter-text-to-translate: 번역할 텍스트를 입력하세요...
-      label-from: '에서:'
-      placeholder-from: 에서
-      label-to: '에게:'
-      placeholder-to: 에게
-      placeholder-translation-will-appear-here: 번역은 여기에 표시됩니다...
-      tag-translate: 번역하다
-    externalAccess: 이 도구는 https://huggingface.co/ 에서 번역 모델(Xenova/opus-mt-[원본]-[대상])을 다운로드합니다.
-  unicode-to-gsm7:
-    title: 유니코드에서 GSM-7로
-    description: 유니코드 텍스트를 SMS GSM-7 인코딩으로 인코딩하고 관련 SMS 전송 정보를 표시합니다.
-    texts:
-      input-label-your-text-to-encode-to-gsm-7: GSM-7로 인코딩할 텍스트
-      input-placeholder-put-your-text-here: 여기에 텍스트를 입력하세요...
-      output-label-gsm-7-encoded-version: 'GSM-7 인코딩 버전:'
-      title-sms-info: SMS 정보
-      label-encoding: '부호화:'
-      label-message-size: '메시지 크기:'
-      label-total-size: '전체 크기:'
-      label-segments-count: '세그먼트 수:'
-      label-non-gsm-7-characters: 'GSM-7이 아닌 문자:'
-  which-day:
-    title: 어느 요일?
-    description: 일, 월, 연도 범위가 주어지면 해당 날짜의 모든 요일을 나열합니다.
-    texts:
-      label-day-in-month: '일자:'
-      label-month: '월:'
-      label-start-year: 시작 연도
-      label-end-year: 연말
-    text:
-      sunday: 일요일
-      monday: 월요일
-      tuesday: 화요일
-      wednesday: 수요일
-      thursday: 목요일
-      friday: 금요일
-      saturday: 토요일
-      year: 년도
-      weekday: 주일
   wireguard-config-generator:
     title: Wireguard 구성 생성기
     description: Wireguard 서버 및 클라이언트 구성 파일 생성
@@ -6688,20 +4919,6 @@ tools:
       tag-estimated-slow-offline-crack-time-1e4-s: '추정된 느린 오프라인 크랙 시간(1e4/s):'
       tag-estimated-online-throttling-crack-time-10-s: '추정 온라인 조절 크랙 시간(10/초):'
       tag-estimated-online-no-throttling-crack-time-10-s: '추정 온라인 조절 불가 크랙 시간(10/초):'
-  credit-card-checker:
-    title: 신용카드 확인기
-    description: 신용카드 번호의 유효성을 확인하세요
-    texts:
-      label-credit-card-number: '신용카드 번호:'
-      placeholder-e-g-4111-1111-1111-1111: '예: 4111 1111 1111 1111'
-      title-credit-card-number-info: 신용카드 번호 정보
-      label-formatted: '형식:'
-      label-pan-truncated: 'PAN 잘림:'
-      label-scheme: '계획:'
-      label-major-industry-identifier: '주요 산업 식별자:'
-      label-issuer-identifier-number: '발급자 식별자 번호:'
-      label-cvv-length: 'CVV 길이:'
-      tag-invlid-credit-card-number: 잘못된 신용 카드 번호
   database-connection-string-builder:
     title: 데이터베이스 연결 문자열 작성기
     description: 공통 데이터베이스에 대한 연결 문자열 빌드
@@ -6755,23 +4972,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: 밀리와트 단위의 전력은 0보다 커야 합니다.
-  diceware-generator:
-    title: 다이스웨어 비밀번호 생성기
-    description: Diceware 방법을 사용하여 무작위 비밀번호 생성
-    texts:
-      label-english: 영어
-      label-english-eff: 영어 EFF
-      label-spanish: 스페인 사람
-      label-japanese: 일본어
-      label-swedish: 스웨덴어
-      text-diceward-passwords-copied-to-clipboard: 다이스워드 비밀번호가 클립보드에 복사되었습니다!
-      label-number-of-diceware-passwords-to-generate: '생성할 Diceware 비밀번호 수:'
-      label-languages: '언어:'
-      label-generated-passwords: '생성된 비밀번호:'
-      placeholder-diceware-passwords: 다이스웨어 비밀번호...
-      tag-copy: 복사
-      tag-refresh: 새로 고치다
-      label-russian: 러시아인
   gtin-validator:
     title: GTIN 검증기
     description: GTIN(이전 EAN 번호)과 UPC 및 기타 제품 코드 형식에 대한 정보를 검증하고 표시합니다.
@@ -6792,117 +4992,7 @@ tools:
       placeholder-enter-a-domain-e-g-example-com: '도메인을 입력하세요(예: example.com)'
       tag-lookup-whois: WHOIS 조회
     externalAccess: 이 도구는 도메인을 확인할 수 있는 새 탭을 https://www.iana.org/whois 에서 엽니다.
-  keyboard-layout-converter:
-    title: 키보드 레이아웃 변환기
-    description: 한 키보드 레이아웃에서 다른 키보드 레이아웃으로 키 시퀀스 변환
-    texts:
-      label-arabic-ar-arabic-keyboard: 아랍어(ar) – 아랍어 키보드
-      label-belarusian-by-cyrillic-qwerty: 벨로루시어(by) – 키릴 문자 QWERTY
-      label-colemak-colemak-colemak-layout: 콜레막(colemak) – 콜레막 레이아웃
-      label-czech-cs-qwertz: 체코어(cs) – QWERTZ
-      label-dvorak-dvorak-dvorak-layout: 드보르작(dvorak) – 드보르작 레이아웃
-      label-english-en-qwerty: 영어(en) – QWERTY
-      label-french-fr-azerty: 프랑스어(fr) – AZERTY
-      label-german-de-qwertz: 독일어(de) – QWERTZ
-      label-greek-gr-greek-keyboard: 그리스어(gr) – 그리스어 키보드
-      label-hebrew-he-hebrew-keyboard: 히브리어(he) – 히브리어 키보드
-      label-italian-it-qwerty: 이탈리아어(it) – QWERTY
-      label-kazakh-kk-cyrillic-qwerty: 카자흐어(kk) - 키릴 문자 QWERTY
-      label-korean-kr-hangul-keyboard: 한국어(kr) – 한글 키보드
-      label-persian-fa-persian-keyboard: 페르시아어(fa) – 페르시아어 키보드
-      label-russian-ru-cyrillic-jcuken: 러시아어(ru) – 키릴 문자 JCUKEN
-      label-spanish-es-qwerty-spanish-iso: 스페인어(es) – QWERTY(스페인어 ISO)
-      label-swedish-sv-qwerty-nordic: 스웨덴어(sv) – QWERTY(노르딕)
-      label-turkish-tr-turkish-qwerty-q: 터키어(tr) – 터키어 QWERTY(Q)
-      label-ukrainian-uk-cyrillic-jcuken: 우크라이나어(영국) – 키릴 문자 JCUKEN
-      title-keyboard-layout-converter: 키보드 레이아웃 변환기
-      placeholder-source-layout: 소스 레이아웃
-      placeholder-target-layout: 타겟 레이아웃
-      placeholder-type-here: 여기에 입력하세요…
-      label-input-value: '입력 값:'
-      title-converted-to-target-keyboard-layout: 대상 키보드 레이아웃으로 변환됨
-      placeholder-converted-output: 변환된 출력
-  niceware-bytes-to-passphrase:
-    title: Niceware 바이트를 암호로
-    description: 바이트 배열을 암호로 변환하고 그 반대로도 변환합니다.
-    texts:
-      title-hex-array-to-niceware-passphrase: 16진수 배열을 Niceware 암호로 변환
-      placeholder-put-your-hex-array-here: 16진수 배열을 여기에 넣으세요...
-      label-hex-array-to-encode: '인코딩할 16진수 배열:'
-      label-converted-niceware-passphrase: '변환된 Niceware 암호문구:'
-      title-niceware-passphrase-to-hex-array: Niceware 암호를 16진수 배열로 변환
-      label-uppercase: 대문자
-      label-group-by: 그룹화 기준
-      label-split-as-row-by: 행으로 분할
-      placeholder-put-your-niceware-passphrase-here: 여기에 niceware 암호를 입력하세요...
-      label-niceware-passphrase-to-decode: '디코딩할 Niceware 암호:'
-      label-converted-to-hex-array: '16진수 배열로 변환:'
-      tag-digit-0-no-grouping: (숫자 0 = 그룹화 없음)
-      tag-digit-0-no-row: (숫자 0 = 행 없음)
-  toon-to-json:
-    texts:
-      message-provided-json-is-not-valid: 제공된 TOON이 유효하지 않습니다.
-      output-label-json-version: 'TOON 콘텐츠의 JSON 버전:'
-      input-placeholder-paste-your-raw-toon-here: 여기에 원본 TOON 콘텐츠를 붙여넣으세요...
-      input-label-your-raw-toon: '원시 TOON 콘텐츠:'
-    title: TOON에서 JSON으로
-    description: LLM 사용을 위해 TOON 표현을 JSON 객체로 변환
-  json-to-toon:
-    texts:
-      message-provided-json-is-not-valid: 제공된 JSON이 유효하지 않습니다.
-      input-placeholder-paste-your-raw-json-here: 원시 JSON을 여기에 붙여넣으세요...
-      input-label-your-raw-json: '원시 JSON:'
-      output-label-toon-version-of-your-json: 'JSON의 TOON 버전:'
-    title: JSON에서 TOON으로
-    description: LLM/GPT 사용을 위해 JSON 객체를 TOON 표현으로 변환
   external-link-goto: 이 도구를 열려면 다음 링크를 따르세요.
-  argon2-hash:
-    title: 아르곤2 해셔
-    description: 매개변수를 사용하여 Argon2 해시 계산
-    texts:
-      label-argon2id: 아르곤2아이디
-      label-argon2i: 아르곤2i
-      label-argon2d: 아르곤2d
-      label-hex: 마녀
-      label-encoded: 인코딩됨
-      label-binary: 이진법
-      label-algorithm: '연산:'
-      label-password: '비밀번호:'
-      placeholder-enter-password: 비밀번호를 입력하세요
-      label-salt-hex: '소금(헥스):'
-      placeholder-optional-hex-salt: '선택 사항: 헥사소금'
-      label-iterations: '반복:'
-      label-memory-kib: '메모리(KiB):'
-      label-parallelism: '병행:'
-      label-hash-length: '해시 길이:'
-      label-output-type: '출력 유형:'
-      title-argon2-hash: Argon2 해시
-      tag-generate: 생성하다
-  binary-calculator:
-    title: 이진 계산기
-    description: 두 숫자 사이의 비트/이진 연산(AND, OR, XOR, NOT, shift)을 계산합니다.
-    texts:
-      label-decimal: 소수
-      label-hexadecimal: '16진법:'
-      label-octal: '8진법:'
-      label-binary: '이진법:'
-      label-a-and-b: A와 B
-      label-a-or-b: A 또는 B
-      label-a-xor-b: A XOR B
-      label-not-a: 아닙니다
-      label-a-b-left-shift: A << B (왼쪽 쉬프트)
-      label-a-b-right-shift: A >> B (오른쪽 이동)
-      message-number-is-invalid: 숫자가 잘못되었습니다
-      label-a: 아=
-      placeholder-enter-a: A를 입력하세요
-      label-b: 비=
-      placeholder-enter-b: B를 입력하세요
-      label-operation: '작업:'
-      placeholder-select-operation: 작업 선택
-      title-result: 결과
-      label-decimal-signed: '10진수(부호 있음):'
-      label-decimal-unigned: '10진수(부호 없음):'
-      title-bitmask: 비트마스크
   chmod-memo:
     title: chmod 명령어 요약
     description: Linux 권한 변경을 위한 치트시트
@@ -6919,24 +5009,6 @@ tools:
       tag-radial: 방사형
       tag-remove: 제거하다
       tag-add-color-stop: 색상 정지 추가
-  css-units-converter:
-    title: CSS 단위 변환기
-    description: 일반적인 CSS 단위(em, rem, px, vw, vh, %)에서 값을 변환합니다.
-    texts:
-      label-pixels-px: 픽셀(px)
-      label-ems-em: 엠스(em)
-      label-rems-rem: 렘(rem)
-      label-percent: 퍼센트(%)
-      label-viewport-width-vw: 뷰포트 너비(vw)
-      label-viewport-height-vh: 뷰포트 높이(vh)
-      label-value-to-convert: '변환할 값:'
-      label-from-unit: '단위에서:'
-      label-to-unit: '단위로:'
-      label-base-font-size-px: 기본 글꼴 크기(px)
-      label-viewport-width-px: 뷰포트 너비(픽셀)
-      label-viewport-height-px: 뷰포트 높이(px)
-      title-conversion: 변환
-      label-converted-value: '변환된 값:'
   docker-compose-to-env-file:
     title: Docker Compose를 .env 파일로
     description: 기존 Docker Compose 파일에서 .env 파일 추출
@@ -6944,65 +5016,6 @@ tools:
       label-docker-compose-file: 'Docker Compose 파일:'
       placeholder-paste-your-docker-compose-yaml-here: 여기에 docker-compose YAML을 붙여넣으세요...
       title-extract-env: .env 추출
-  emv-tlv-decoder:
-    title: EMV TLV 디코더
-    description: >-
-      EMV TLV(태그 길이 값) 데이터와 확장된 의미를 갖는 개별 태그(예: TVR(태그 95), 터미널 기능(태그 9F33) 등)를
-      디코딩합니다.
-    texts:
-      tag-: —
-      tag-tag: 꼬리표
-      tag-length: 길이
-      tag-value: 값
-      tag-description: 설명
-      tag-bit-level-interpretation: 비트 수준 해석
-      label-tlv-hex-input: TLV 16진수 입력
-      placeholder-paste-emv-tlv-hex-string-e-g-6f1a8407a0000000031010a50f500b5649534120435245444954: >-
-        EMV TLV 16진수 문자열을 붙여넣습니다(예:
-        6F1A8407A0000000031010A50F500B5649534120435245444954)
-      label-kernel-type: '커널 유형:'
-      title-decoded-emv-tags: 디코딩된 EMV 태그
-      tag-parse-tlv: TLV 구문 분석
-  eth-transaction-decoder:
-    title: ETH 거래 디코더
-    description: 스마트 계약 ABI를 갖춘 이더리움 거래 디코더
-    texts:
-      label-smart-contract-abi: '스마트 계약 ABI:'
-      placeholder-paste-abi-json-here: 여기에 ABI JSON을 붙여넣으세요
-      label-raw-transaction-0x-or-json-transaction: '원시 트랜잭션(0x...) 또는 JSON 트랜잭션:'
-      title-decoded-transaction: 디코딩된 거래
-      label-from: 에서
-      label-to: 에게
-      label-value: 값
-      label-gas: 가스
-      label-gas-price: 가스 가격
-      label-nonce: 목하
-      label-method: 방법
-      label-signature: 서명
-      label-arguments: 인수
-      title-structured-output-json: 구조화된 출력 JSON
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: '{''{''}"to":"0x...","data":"0x..." 또는 원시 0x....'
-    service:
-      texts:
-        transaction-data-must-start-with-0x: 거래 데이터는 0x로 시작해야 합니다.
-  file-splitter:
-    title: 파일 분할기
-    description: 노드 그룹 또는 줄 그룹별로 JSON, XML 또는 텍스트 파일을 분할합니다.
-    texts:
-      placeholder-strategy-value: 전략적 가치...
-      title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: TXT, JSON 또는 XML 파일을 여기에 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      tag-split-by-lines: 줄별로 분할
-      tag-split-by-nodes: 노드별로 분할
-      tag-max-chunk-size-kb: '최대 청크 크기(KB):'
-      tag-fixed-count: '고정 개수:'
-      tag-chunk-count: '청크 수:'
-      tag-preview-chunks: 청크를 미리 보시겠습니까?
-      tag-process-chunks: 청크 처리
-      tag-download-all: 모두 다운로드
-      tag-download: 다운로드
-    service:
-      texts:
-        unsupported-format-or-invalid-content: 지원되지 않는 형식 또는 잘못된 콘텐츠
   gitignore-generator:
     title: GitIgnore 생성기
     description: 공통 템플릿 세트에 대한 .gitignore 생성
@@ -7013,23 +5026,6 @@ tools:
     externalAccess: >-
       이 도구는 GitHub API를 사용하여 https://github.com/github/gitignore에서 .gitignore
       파일을 다운로드합니다.
-  i-and-l-checker:
-    title: I 및 L 체커
-    description: 1, l, I, 0, O를 강조하여 비밀번호 또는 텍스트를 확인하세요.
-    texts:
-      label-text-to-check: '확인할 텍스트:'
-      placeholder-paste-your-text-here: 여기에 텍스트를 붙여넣으세요...
-      title-legend: 전설
-      tag-i: 나
-      tag-uppercase-letter-i: '- 대문자 i'
-      tag-l: 엘
-      tag-lowercase-letter-l: '- 소문자 L'
-      tag-1: '1'
-      tag-number-1: '- 번호 1'
-      tag-0: '0'
-      tag-number-0: '- 숫자 0'
-      tag-o: 그만큼
-      tag-uppercase-letter-o: '- 대문자 O'
   ipv4-subnets-list:
     title: IPv4 서브넷 리스터
     description: 주어진 CIDR의 모든 가능한 서브넷을 나열합니다.
@@ -7041,59 +5037,6 @@ tools:
       tag-first-ip: 첫 번째 IP
       tag-last-ip: 마지막 IP
       tag-broadcast: 방송
-  json-to-msgpack:
-    title: JSON을 MessagePack으로
-    description: JSON을 MessagePack으로 변환
-    texts:
-      message-json-is-invalid: JSON이 유효하지 않습니다
-      label-output-filename: '출력 파일 이름:'
-      placeholder-enter-output-filename: 출력 파일 이름을 입력하세요
-      label-json-to-convert: '변환할 JSON:'
-      placeholder-enter-json-to-convert: JSON을 입력하여 변환합니다...
-      title-msgpack-binary: 'MsgPack 바이너리:'
-      tag-convert: 전환하다
-      tag-download-msgpack-file: MsgPack 파일 다운로드
-  markdown-lorem-ipsum:
-    title: 마크다운 로렘 입숨
-    description: 마크다운에서 Lorem Ipsum 생성
-    texts:
-      label-atx: 'ATX (#, ##, ###)'
-      label-setext: Settext (====, ----)
-      label-unordered: 순서 없음 (-, *, +)
-      label-ordered-1-2-3: 순서 (1., 2., 3.)
-      label-language: '언어:'
-      label-blocks: '블록:'
-      label-sentences-per-paragraph: '문단당 문장 수:'
-      title-styles: 스타일
-      label-block-types: '블록 유형:'
-      label-inline-styles: 인라인 스타일
-      label-header-style: '헤더 스타일:'
-      label-list-style: '목록 스타일:'
-      title-block-frequencies: 블록 주파수
-      label-headers: '헤더:'
-      label-lists: '기울기:'
-      label-code: '암호:'
-      label-quotes: '인용 부호:'
-      title-generated-markdown: 생성된 마크다운
-      tag-headers: 헤더
-      tag-lists: 기울기
-      tag-code: 암호
-      tag-quotes: 인용 부호
-      tag-emphasis: 중요성
-      tag-strong: 강한
-      tag-links: 모래밭
-      tag-inline-code: 인라인 코드
-      tag-generate: 생성하다
-      tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: 인쇄(즉, PDF 프린터를 사용하여 PDF 파일을 얻습니다)
-  msgpack-to-json:
-    title: JSON으로 메시지 팩
-    description: MessagePack 파일을 JSON으로 변환
-    texts:
-      title-input-message-pack-file-or-content: 입력 메시지 팩 파일 또는 콘텐츠
-      label-file: 파일
-      label-hex-content: '16진수 콘텐츠:'
-      title-drag-and-drop-msgpack-file-here-or-click-to-select-a-file: 여기에 MsgPack 파일을 끌어다 놓거나 클릭하여 파일을 선택하세요.
-      title-json-content: JSON 콘텐츠
   pdf-compressor:
     title: PDF 압축기
     description: Ghostscript를 사용하여 PDF 최적화 및 압축
@@ -7135,26 +5078,6 @@ tools:
       tag-connect: 연결하다
       tag-disconnect: 연결 해제
       tag-send: 보내다
-  shamirs-secret-sharing:
-    title: 샤미르의 비밀 공유
-    description: Shamir를 사용하여 비밀을 공유하고 재구성할 수 있습니다.
-    texts:
-      label-text: 텍스트
-      label-hexadecimal: 16진수
-      label-base64: 베이스64
-      label-secret-mode: '비밀 모드:'
-      title-share-a-secret-split: 비밀을 공유하다(분할)
-      label-secret: '비밀:'
-      placeholder-enter-secret-text: 비밀 텍스트를 입력하세요
-      label-threshold-minimum-shares-to-recover: '임계값(회수해야 할 최소 주식):'
-      label-number-of-shares: '주식 수:'
-      title-generated-shares: 생성된 주식
-      title-recombine-a-secret: 비밀을 다시 결합하다
-      label-your-shares: '귀하의 주식:'
-      placeholder-paste-your-shares-here: 여기에 귀하의 공유 내용을 붙여 넣으세요...
-      title-recombined-secret: 재조합된 비밀
-      tag-split-secret: 분할 비밀
-      tag-recombine: 재결합하다
   short-urls-expander:
     title: 짧은 URL 확장기
     description: 짧은 URL을 확장하여 전체 URL을 타겟팅합니다.
@@ -7288,53 +5211,12 @@ tools:
     externalAccess: >-
       이 도구는 GitHub API를 사용하여 https://github.com/gitattributes/gitattributes에서
       .gitattributes 파일을 다운로드합니다.
-  html-to-xhtml:
-    title: HTML을 XHTML로 변환
-    description: HTML을 엄격한 XHTML(XML 파싱 가능, 자체 닫힘 태그 등)로 변환합니다.
-    texts:
-      placeholder-your-html-content: HTML 콘텐츠...
-      label-your-html-to-convert-to-xhtml: 'XHTML로 변환할 HTML:'
-      label-add-xhtml-xmlns: 'XHTML xmlns를 추가합니다:'
-      label-indentation: '톱니 모양:'
-      title-output-xhtml: 'XHTML 출력:'
-  javascript-obfuscator:
-    title: 자바스크립트 난독화 도구
-    description: base64 또는 rot13 인코딩을 사용하는 자바스크립트 코드 난독화 도구
-    texts:
-      label-base-64: 64진법
-      label-rot-13: 로트 13
-      label-obfuscator-io: 난독화기.io
-      label-your-javascript-code-to-obfuscate: '난독화할 JavaScript 코드:'
-      label-obfuscation-method: '난독화 방법:'
-      title-obfuscted-js-code: 난독화된 자바스크립트 코드
-      placeholder-enter-your-javascript-code-here: // 여기에 자바스크립트 코드를 입력하세요
-  online-wiktionary:
-    title: 온라인 사전
-    description: 위키낱말사전에서 단어를 검색하세요
-    texts:
-      label-english: 영어
-      label-french: 프랑스 국민
-      label-german: 독일 사람
-      label-spanish: 스페인 사람
-      label-italian: 이탈리아 사람
-      label-russian: 러시아인
-      label-chinese: 중국인
-      label-japanese: 일본어
-      label-arabic: 아라비아 말
-      placeholder-enter-a-word: 단어를 입력하세요…
-      placeholder-select-a-language: 언어를 선택하세요
-      tag-search-on-wiktionary: 위키낱말사전에서 검색
-      tag-enter-a-word-and-select-a-language-to-load-wiktionary: 단어를 입력하고 언어를 선택하여 위키낱말사전을 불러오세요.
-    externalAccess: 이 도구는 iframe 내에서 https://www.wiktionary.org/ (언어별)에서 단어 정의를 검색합니다.
   ptr-dns-generator:
     title: PTR DNS 생성기
     description: DNS PTR 레코드 생성
     texts:
       label-ip-address-ipv4-or-ipv6: 'IP 주소(IPv4 또는 IPv6):'
       placeholder-e-g-192-168-1-10-or-2001-db8-1: '예: 192.168.1.10 또는 2001:db8::1'
-  screen-memo:
-    title: 화면 명령어 치트 시트
-    description: 화면 리눅스 명령어 메모
   svg-previewer:
     title: SVG 미리보기
     description: SVG 파일 미리보기
@@ -7348,33 +5230,6 @@ tools:
   tmux-memo:
     title: Tmux 명령어 치트 시트
     description: Tmux 리눅스 명령어 메모
-  trigo-viewer:
-    title: 삼각함수/방정식 곡선 시각화 도구
-    description: x에 따라 달라지는 삼각 함수 또는 방정식을 시각화하세요.
-    texts:
-      text-degrees: 도(°)
-      text-value: 값
-      placeholder-enter-equation-in-terms-of-x-e-g-sin-x-cos-2-x: 'x에 대한 식으로 방정식을 입력하세요 (예: sin(x) + cos(2*x))'
-      label-equation-in-term-of-x: 'x에 대한 방정식:'
-      label-domain: '도메인:'
-      tag-reset-zoom: 줌 재설정
-  zellij-memo:
-    title: Zellij 명령어 치트 시트
-    description: Zellij 리눅스 명령어 메모
-  dead-pixel:
-    texts:
-      title-dead-pixel-iframe: 데드픽셀-iframe
-      tag-: '`;'
-      tag-keyboard-shortcuts: '키보드 단축키:'
-      tag-arrow-right-arrow-down-space: 오른쪽 화살표, 아래 화살표, 스페이스
-      tag-next-color: 다음 색상
-      tag-arrow-left-arrow-up: 왼쪽 화살표, 위쪽 화살표
-      tag-previous-color: ': 이전 색상'
-      tag-esc: ESC
-      tag-exit-dead-pixel-mode: ': 데드 픽셀 모드 종료'
-      tag-start-dead-pixel: 데드 픽셀 시작
-    title: 불량 화소 테스터
-    description: 화면의 픽셀이 죽었는지 살았는지 확인하는 도구입니다.
   UnitsConverter:
     texts:
       exclude-si-prefixes: SI 접두사를 제외합니다
@@ -7483,24 +5338,6 @@ tools:
       tag-you-must-self-host-docker-image-download-service-see: Docker 이미지 다운로드 서비스는 직접 호스팅해야 합니다. 자세한 내용은 다음을 참조하세요.
       tag-docker-image-download-service-install: Docker 이미지 다운로드 서비스 설치
       tag-download-image: 이미지 다운로드
-  epub-to-markdown:
-    title: Epub을 Markdown으로 변환
-    description: EPUB 파일을 완전한 마크다운 콘텐츠로 변환합니다.
-    externalAccess: 널
-    texts:
-      label-markdown: 가격 인하
-      label-plain-text: 일반 텍스트
-      label-format: '체재:'
-      title-drop-an-epub-file-here-or-click-to-select-a-file: EPUB 파일을 여기에 드롭하거나 클릭하여 파일을 선택하세요.
-      title-metadata: 메타데이터
-      label-title: '제목:'
-      label-creator: '창조자:'
-      label-language: '언어:'
-      label-publisher: '발행자:'
-      label-identifier: '식별자:'
-      label-rights: '진상:'
-      label-description: '설명:'
-      title-epub-content: Epub 콘텐츠
   explainshell:
     title: Shell 명령어를 설명하세요
     description: explainshell.com(또는 자체 호스팅 서비스)을 사용하여 셸 명령어를 설명하세요.
@@ -7531,61 +5368,6 @@ tools:
     title: RJ45 Cat6 배선 요약표
     description: RJ45 Cat6 배선 완벽 가이드
     externalAccess: 널
-  rsvp-reader:
-    title: RSVP 독자
-    description: >-
-      텍스트를 붙여넣으면 사용자가 설정한 분당 단어 수(WPM)로 단어가 하나씩 순차적으로 표시되는 고속 연속 시각 프레젠테이션(RSVP)
-      도구입니다.
-    externalAccess: 널
-    texts:
-      label-text-to-read: '읽을 텍스트:'
-      placeholder-paste-or-type-your-text-here: 여기에 텍스트를 붙여넣거나 입력하세요...
-      title-drop-an-pdf-epub-or-txt-file-here-or-click-to-select-a-file: PDF, EPUB 또는 txt 파일을 여기에 드롭하거나 클릭하여 파일을 선택하세요.
-      label-word-per-minute: '분당 단어 수:'
-      label-chunk-size: '청크 크기:'
-      label-large-chunk-slowdown: 대용량 청크 처리 속도 저하율(%)
-      title-pauses: 일시 정지(%)
-      label-sentence-end: 문장 끝
-      label-paragraph-end: 단락 끝
-      label-punctuation: 구두
-      title-appearance: 모습
-      label-font-size: '글자 크기:'
-      label-font-color: '글꼴 색상:'
-      label-background: '배경:'
-      tag-no-text-to-read-please-input-some-text-in-text-tab: 읽을 텍스트가 없습니다. 텍스트 탭에 텍스트를 입력해 주세요.
-      tag-play-space: 플레이(공간)
-      tag-pause-space: 일시 정지(스페이스)
-      tag-back: 뒤로 (←)
-      tag-next: 다음(→)
-      tag-reset: 다시 놓기
-      tag-or: '- 또는 -'
-      tag-control-playback-and-navigation-without-touching-the-mouse: 마우스를 사용하지 않고 재생 및 탐색을 제어하세요.
-      tag-shortcut: 지름길
-      tag-action: 행동
-      tag-space: 공간
-      tag-play-pause: 재생/일시정지
-      tag-right-arrow: (오른쪽 화살표)
-      tag-skip-forward-one-chunk: 한 부분 건너뛰기
-      tag-left-arrow: (왼쪽 화살표)
-      tag-skip-backward-one-chunk: 한 덩어리 뒤로 건너뛰기
-      tag-up-arrow: (위쪽 화살표)
-      tag-increase-wpm: 분당 단어 수(WPM) 증가
-      tag-down-arrow: (아래쪽 화살표)
-      tag-decrease-wpm: 분당 단어 수(WPM) 감소
-      tag-home: 집
-      tag-jump-to-start: 시작 부분으로 이동
-      tag-end: 끝
-      tag-jump-to-end: 맨 끝으로 이동
-    text:
-      please-provide-some-text-first: 먼저 텍스트를 입력해 주세요.
-      unsupported-file-type: 지원되지 않는 파일 형식입니다.
-      display: 표시하다
-      text: 텍스트
-      settings: 설정
-      keyboard-shortcuts: 키보드 단축키
-      ready: 준비가 된
-      words: 단어
-      wpm: 분당 단어 수
   speed-converter:
     title: 속도 변환기
     description: 속도 단위 간 값 변환
@@ -7653,24 +5435,6 @@ tools:
     title: 체적 유량 변환기
     description: 체적 유량 단위 간 값 변환
     externalAccess: 널
-  tip-calculator:
-    title: 팁 계산기
-    description: 계산서에 대한 팁을 계산하고 여러 사람에게 나눠주세요.
-    texts:
-      title-bill-details: 청구서 상세 정보
-      label-bill-amount: '청구 금액:'
-      placeholder-total-bill: 총 청구 금액
-      label-tip-percentage: '팁 비율:'
-      placeholder-tip: 팁 %
-      label-number-of-person: '인원수:'
-      placeholder-people: 사람들
-      title-results: 결과
-      label-tip-amount: '팁 금액:'
-      label-total-bill: '총 청구 금액:'
-      label-amount-per-person: '1인당 금액:'
-      title-quick-tip: 빠른 팁 %
-      tag-const-billamount-ref: const billAmount = ref
-      tag-: '%'
   json-to-env:
     title: JSON을 .env 파일로 변환
     description: >-
@@ -7681,204 +5445,6 @@ tools:
       input-label-your-json: JSON
       input-placeholder-paste-your-json-here: 여기에 JSON 파일을 붙여넣으세요...
       output-label-env-from-your-json: JSON에서 .env를 가져옵니다.
-  calendar-converter:
-    service:
-      text:
-        sunday: 일요일
-        wednesday: 수요일
-        tuesday: 화요일
-        monday: 월요일
-        thursday: 목요일
-        friday: 금요일
-        saturday: 토요일
-        invalid-year-length-hebrew_year_days-hebcal-0-days: '잘못된 1년 길이: {0}일.'
-        common-deficient-353-days: 일반적인 결핍 (353일)
-        common-regular-354-days: 일반적인 정기 검진 (354일)
-        common-complete-355-days: 일반적인 완료일(355일)
-        embolismic-deficient-383-days: 색전증 결핍 (383일)
-        embolismic-regular-384-days: 색전증 정기적 (384일)
-        embolismic-complete-385-days: 색전증 완료(385일)
-        normal-year: 평년
-        leap-year: 윤년
-    title: 달력 변환기
-    description: >-
-      그레고리력, 율리우스력, 히브리력, 이슬람력, 페르시아력, 마야력, 인도력, 프랑스 공화국력, ISO-8601, 유닉스 시간 및 엑셀
-      직렬화 형식 간의 날짜 및 시간을 변환합니다.
-    externalAccess: 널
-    texts:
-      label-january: 1월
-      label-february: 2월
-      label-march: 3월
-      label-april: 4월
-      label-may: 5월
-      label-june: 6월
-      label-july: 칠월
-      label-august: 팔월
-      label-september: 구월
-      label-october: 십월
-      label-november: 십일월
-      label-december: 12월
-      label-nisan-נִיסָן: 니산
-      label-iyyar-אִיָּר: 이이야르 (이이야르)
-      label-sivan-סִיוָן: 시반
-      label-tammuz-תַּמּוּז: 타무즈
-      label-av-אָב: 아브(Av)
-      label-elul-אֱלוּל: 엘룰
-      label-tishri-תִּשְׁרֵי: 티슈리
-      label-heshvan-חֶשְׁוָן: 헤슈반 (Heshvan)
-      label-kislev-כִּסְלֵו: 키슬레프
-      label-teveth-טֵבֵת: 테베스
-      label-shevat-שְׁבָט: 셰바트 (שְׁבָט)
-      label-adar-adar-i-אֲדָר: 아다르/아다르 1세 (아다르)
-      label-veadar-adar-ii-אֲדָר-שֵׁנִי: 베아다르/아다르 II (두 번째 아다르)
-      label-muharram-مُحَرَّم: 무하람 (مُحَرَّم)
-      label-safar-صَفَر: 사파르(صَفَر)
-      label-rabiʿ-al-awwal-رَبيع-الأوّل: Rabiʿ al-Awwal (رَبيع الاَل)
-      label-rabiʿ-ath-thani-رَبيع-الثاني: 라비아트타니(رَبي الثاني)
-      label-jumada-al-ula-جُمادى-الأولى: 주마다 알 울라(جُمادى الاولى)
-      label-jumada-ath-thania-جُمادى-الآخرة: Jumada ath-Thania (جُمادى الآجرة)
-      label-rajab-رَجَب: 라잡 (رَجَب)
-      label-shaʿban-شَعْبان: 샤반 (شَعْبان)
-      label-ramadan-رَمَضان: 라마단
-      label-shawwal-شَوّال: 샤왈
-      label-dhu-al-qaʿda-ذو-القَعْدة: 두 알카다(True al-Qaʿda)
-      label-dhu-al-hijja-ذو-الحِجّة: Dhu al-Hijja (Ðو الحِجّة)
-      label-farvardin-فروردین: 파르바르딘 (파르바르딘)
-      label-ordibehesht-اردیبهشت: 오르디베헤슈트(Ordibehesht)
-      label-khordad-خرداد: 코르다드(Khordad)
-      label-tir-تیر: 티르(티르)
-      label-mordad-مرداد: 모르다드 (모르다드)
-      label-shahrivar-شهریور: 샤리바르 (Shahrivar)
-      label-mehr-مهر: 메르(Mehr)
-      label-aban-آبان: 아반(11월)
-      label-azar-آذر: 아자르 (Azar)
-      label-dey-دی: 데이(The)
-      label-bahman-بهمن: 바흐만 (Bahman)
-      label-esfand-اسفند: 에스판드(3월)
-      label-caitra-चैत्र: 차이트라(Chaitra)
-      label-vaisakha-वैशाख: 바이샤카(바이샤크)
-      label-jyaistha-ज्येष्ठ: 자이스타(선임)
-      label-asadha-आषाढ़: 아사다
-      label-sravana-श्रावण: 스라바나
-      label-bhadra-भाद्रपद: 바드라(바드라파다)
-      label-asvina-आश्विन: 아스비나 (아슈윈)
-      label-kartika-कार्तिक: 카르티카
-      label-agrahayana-अग्रहायण: 아그라하야나 (Agrahayana)
-      label-pausa-पौष: 정지시키다
-      label-magha-माघ: 마가
-      label-phalguna-फाल्गुन: 팔구나
-      label-vendémiaire: 방데미에르
-      label-brumaire: 브뤼메르
-      label-frimaire: 프리메르
-      label-nivôse: 니보즈
-      label-pluviôse: 플루비오즈
-      label-ventôse: 방토즈
-      label-germinal: 새싹
-      label-floréal: 플로레알
-      label-prairial: 초원
-      label-messidor: 메시도르
-      label-thermidor: 테르미도르
-      label-fructidor: 프룩티도르
-      label-sans-culottides: 상퀼로티드
-      label-i: 나
-      label-ii: II
-      label-iii: III
-      label-primidi-1: 프리미디(1)
-      label-duodi-2: (2)를 주세요
-      label-tridi-3: 3개
-      label-quartidi-4: 분기(4)
-      label-quintidi-5: 퀸티디우스(5)
-      label-sextidi-6: 섹스티디(6)
-      label-septidi-7: 셉티디(7)
-      label-octidi-8: 옥티디(8)
-      label-nonidi-9: 실제로 (9)
-      label-décadi-10: 데카디(10)
-      label-vertu-1: 미덕 (1)
-      label-génie-2: 천재 (2)
-      label-travail-3: 작업(3)
-      label-opinion-4: 의견 (4)
-      label-récompenses-5: 보상 (5)
-      label-révolution-6: 혁명(6)
-      tab-gregorian: 그레고리력
-      label-date: 날짜
-      label-leap: '뛰다:'
-      label-time: '시간:'
-      label-weekday: '주일:'
-      tab-julian-day: 줄리안 데이
-      label-julian-day: '줄리안 데이:'
-      tab-modified-julian: 수정된 줄리안
-      label-modified-julian-day: '수정된 줄리안 데이:'
-      tab-julian-calendar: 율리우스력
-      tab-gregorian-serial: 그레고리안 직렬
-      label-gregorian-serial-day: '그레고리력 연속 일수:'
-      tab-hebrew: 헤브라이 사람
-      tab-islamic: 이슬람교
-      tab-persian: 페르시아 인
-      tab-persian-algorithmic: 페르시아어 알고리즘
-      tab-mayan: 마야인
-      label-long-count: '장기 계산:'
-      label-haab: 희망
-      label-tzolkin: 촐킨
-      tab-indian-civil: 인도 민간
-      tab-french-republican: 프랑스 공화국
-      label-day: '낮:'
-      label-month: '월:'
-      label-décade: '10년:'
-      label-year: '년도:'
-      tab-iso-8601: ISO-8601
-      label-day-of-week: '요일:'
-      label-week: '주:'
-      label-day-of-year: '연중 일수:'
-      tab-unix-time: 유닉스 시간()
-      label-unix-time: '유닉스 시간():'
-      tab-excel-1900-windows: 엑셀 1900 (윈도우)
-      label-excel-serial-day-1900: '엑셀 시리얼 일련번호(1900):'
-      tab-excel-1904-macintosh: 엑셀 1904 (매킨토시)
-      label-excel-serial-day-1904: '엑셀 시리얼 일련번호(1904):'
-      tag-this-is-a-port-of-wonderful: 이곳은 멋진 항구입니다
-      tag-fourmilab-ch-calendar-converter: Fourmilab.ch 달력 변환기
-      tag-by-john-walker: 존 워커 지음
-      tag-xa0-xa0: '&#xa0;.&#xa0;'
-      tag-update-other-calendars: 다른 캘린더도 업데이트하세요
-      tag-today: 오늘
-  bech32:
-    title: Bech32 인코더/디코더
-    description: betch32(m) 인코딩/디코딩/유효성 검사
-    externalAccess: 널
-    texts:
-      label-bech32: 베흐32
-      label-bech32m: 베치32m
-      tab-decode: 풀다
-      label-bech32-m-string: 'Bech32(m) 문자열:'
-      placeholder-bech32-bech32m-string: Bech32 / Bech32m 스트링
-      label-variant: '변종:'
-      label-hrp: 'HRP:'
-      placeholder-hrp: HRP
-      label-payload: '유효 탑재량:'
-      placeholder-hex-payload: 헥스 페이로드
-      placeholder-variant: 변종
-      tab-encode: 인코딩
-      label-encoded-bech32-string: '인코딩된 bech32 문자열:'
-      placeholder-bech32-string: bech32 스트링
-      tab-batch: 일괄
-      label-bech32-strings-one-per-line: 'Bech32 문자열(한 줄에 하나씩):'
-      placeholder-one-bech32-string-per-line: 라인당 Bech32 스트링 하나씩
-      title-results: 결과
-      tag-auto-detect: 자동 감지
-      tag-manual: 수동
-      tag-checksum-only: 체크섬만
-      tag-full-decode: 전체 디코딩
-      tag-checksum-valid: 체크섬이 유효합니다
-      tag-checksum-invalid: 체크섬이 잘못되었습니다
-      tag-encode: 인코딩
-      tag-convert: 전환하다
-      tag-export-csv: CSV 내보내기
-      invalid-hex-payload: 잘못된 16진수 페이로드
-      input: 입력
-      variant: 변종
-      status: 상태
-      hex: 마녀
-      hrp: HRP
   docker-pangolin-labels:
     title: Docker Pangolin 레이블
     description: Docker Compose Pangolin 레이블을 블루프린트로 변환하고 그 반대로도 변환합니다.
@@ -7947,109 +5513,6 @@ tools:
     title: 식품 에너지 변환기
     description: 에너지(줄)와 칼로리(칼로리) 간 변환
     externalAccess: 널
-  iso-639-searcher:
-    title: ISO 639 검색기
-    description: ISO 639-1/2T/2B/3 언어 코드로 검색
-    externalAccess: 널
-    texts:
-      placeholder-search-iso-639-language-code-by-iso-1-iso-2t-2b-iso-3-name: ISO-1, ISO-2T/2B, ISO-3, 이름 등으로 ISO-639 언어 코드를 검색하세요.
-      label-max-results: '최대 결과:'
-      label-2b: '2B:'
-      label-2t: '2T:'
-      label-eng: '영어:'
-      tag-no-results: 결과가 없습니다
-      tag-search-results: 검색 결과
-      tag-iso-639-1: 아이소-639-1
-      tag-iso-639-2t-2b: ISO-639-2T/2B
-      tag-iso-639-3: 아이소-639-3
-      tag-english-and-local-name: 영어 및 현지 이름
-      loading-more-results: 더 많은 결과를 불러오는 중...
-  jasypt-string-encryption:
-    title: Jasypt 문자열 암호화
-    description: Jasypt(Java Simplified Encryption) 표준을 사용하여 문자열을 암호화하고 복호화합니다.
-    externalAccess: 널
-    texts:
-      label-mode: '방법:'
-      label-password-secret-key: '비밀번호(비밀 키):'
-      placeholder-enter-jasypt-password-salt-secret-key: Jasypt 비밀번호(솔트/비밀키)를 입력하세요.
-      title-results: 결과
-      label-decoded: '해독됨:'
-      label-raw: '날것의:'
-      label-enc-form: 'ENC 양식:'
-      tag-encrypt: 암호화
-      tag-decrypt: 복호화하기
-      plain-text: '일반 텍스트:'
-      jasypt-encrypted-string: 'Jasypt로 암호화된 문자열:'
-      text-to-encrypt-e-g-db-password: '암호화할 텍스트 (예: 데이터베이스 비밀번호)'
-      encrypted-value-e-g-enc-or-raw-jasypt-string: '암호화된 값(예: ENC(...)) 또는 원시 Jasypt 문자열'
-  k8s-rbac-generator:
-    title: Kubernetes RBAC 생성기
-    description: Kubernetes RBAC 정책 YAML 파일 생성
-    externalAccess: 널
-    texts:
-      label-user: 사용자
-      label-group: 그룹
-      label-serviceaccount: 서비스 계정
-      label-role-name: '역할 이름:'
-      label-role-type: 역할 유형
-      label-namespace: 네임스페이스
-      title-rules: 규칙
-      label-resources: 자원
-      placeholder-select-resources-supports: 리소스를 선택하세요(*)
-      label-resource-names-optional: 리소스 이름(선택 사항)
-      placeholder-specific-resources-names: 특정 리소스 이름
-      label-verbs: 동사
-      placeholder-select-verbs-supports: 동사 선택 (지원 항목 *)
-      title-subjects: 주제
-      label-kind: 친절한
-      label-name: 이름
-      title-output-yaml: 출력 YAML
-      tab-role-yaml: 역할 YAML
-      tab-rolebinding-yaml: 역할 바인딩 YAML
-      tag-clusterrole-global: 클러스터 역할(전역)
-      tag-role-namespaced: 역할(네임스페이스 포함)
-      tag-add-rule: + 규칙 추가
-      tag-remove-rule: 규칙 제거
-      tag-add-subject: + 제목 추가
-      tag-remove-subject: 제목 삭제
-  objgen-html:
-    title: ObjGen을 HTML로 변환
-    description: TOML과 유사한 구문을 사용하여 복잡한 HTML을 생성합니다.
-    externalAccess: 널
-    texts:
-      input-label-objgen-html-definition: ObjGen HTML 정의
-      input-placeholder-put-your-objgen-html-definition-here: ObjGen HTML 정의를 여기에 입력하세요...
-      output-label-generated-html: 생성된 HTML
-      tag-documentation: 선적 서류 비치
-  objgen-json:
-    title: ObjGen을 JSON으로 변환
-    description: TOML과 유사한 구문에서 복잡한 JSON을 생성합니다.
-    externalAccess: 널
-    texts:
-      input-label-objgen-json-definition: ObjGen JSON 정의
-      input-placeholder-put-your-objgen-json-definition-here: ObjGen JSON 정의를 여기에 입력하세요...
-      output-label-generated-json: 생성된 JSON
-      tag-documentation: 선적 서류 비치
-  pgp-file-encryption:
-    title: PGP 파일 암호화
-    description: PGP를 사용하여 파일을 암호화하고 복호화합니다.
-    externalAccess: 널
-    texts:
-      title-1-select-a-file: 1. 파일을 선택하세요
-      title-drag-and-drop-a-file-or-click-to-select: 파일을 드래그 앤 드롭하거나 클릭하여 선택하세요.
-      title-2-public-key-for-encryption: 2. 공개 키 (암호화용)
-      title-3-private-key-passphrase-for-decryption: 3. 개인 키 + 암호문 (복호화용)
-      label-passphrase: '암호문:'
-      placeholder-passphrase: 암호문
-      tag-selected-file: '선택한 파일:'
-      tag-encrypt-stream: (스트림) 암호화
-      tag-decrypt-stream: 복호화(스트림)
-      tag-encrypting: 암호화 중…
-      tag-decrypting: 암호 해독 중…
-      tag-encrypted-file-ready: 암호화된 파일이 준비되었습니다.
-      tag-download-encrypted: 암호화된 다운로드
-      tag-decrypted-file-ready: 암호 해독된 파일이 준비되었습니다.
-      tag-download-decrypted: 암호 해제된 파일을 다운로드하세요.
   remove-background:
     title: 이미지 배경 제거
     description: AI를 사용하여 이미지에서 배경을 제거합니다.
@@ -8128,40 +5591,11 @@ tools:
       네트워크를 신속하게 설계하고 다른 사람들과 협업하여 설계를 진행할 수 있는 도구입니다. 복잡한 서브넷팅 계산보다는 네트워크 관리자의
       업무 속도를 높이는 데 중점을 둡니다.
     externalAccess: 널
-  zalgo:
-    title: 잘고 생성기/배너
-    description: Zalgo 텍스트를 생성하고 Zalgo에서 생성된 텍스트를 정리합니다.
-    externalAccess: 널
-    texts:
-      text-zalgo-text-copied: 잘고 텍스트가 복사되었습니다!
-      title-zalgo-text-generation: 잘고 텍스트 생성
-      placeholder-put-your-string-here: 여기에 줄을 넣어주세요...
-      label-text-to-decorate-with-zalgo: 잘고로 장식할 텍스트
-      label-intensity: '강함:'
-      title-zalgo-text: 잘고 텍스트
-      title-zalgo-cleaner: 잘고 클리너
-      placeholder-put-zalgo-text-to-clean-here: 여기에 zalgo 텍스트를 입력하여 정리하세요...
-      label-zalgo-text-to-clean: 잘고 텍스트를 정리합니다
-      label-cleaned-text: 정리된 텍스트
-      placeholder-clean-zalgo-text-will-appear-here: 깔끔한 잘고 텍스트가 여기에 표시됩니다...
-      tag-generate: 생성하다
-      tag-copy: 복사
-      tag-clean: 깨끗한
   gpt-tokens:
     service:
       texts:
         must-set-one-of-messages-or-function: 메시지 또는 함수 중 하나를 반드시 설정해야 합니다.
         function-must-set-messages: 함수는 메시지를 설정해야 합니다.
-  dead-pixel-tester:
-    title: 불량 화소 테스터
-  gif-to-mp4:
-    title: GIF를 MP4로 변환
-    description: ffmpeg을 사용하여 GIF를 MP4로 변환
-    externalAccess: 널
-    texts:
-      label-stream-loop: '스트림 루프:'
-      title-drag-and-drop-gif-here-or-click-to-select-a-file: GIF 파일을 여기에 드래그 앤 드롭하거나 클릭하여 파일을 선택하세요.
-      title-logs: 로그
   html-to-pdf:
     title: HTML을 PDF로 변환
     description: HTML 콘텐츠 또는 URL에서 PDF를 생성하고, 형식 선택 및 쿠키 배너 자동 숨기기 기능을 제공합니다.

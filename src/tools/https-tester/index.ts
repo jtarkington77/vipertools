@@ -9,6 +9,6 @@ export const tool = defineTool({
   component: () => import('./https-tester.vue'),
   icon: ShieldCheck,
   createdAt: new Date('2026-05-11'),
-  category: 'Forensic',
+  category: 'Network',
   externAccessDescription: 'This tool calls your Self Host Network Utilities Service to perform HTTPS/HSTS related tasks.',
 });

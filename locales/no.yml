@@ -180,34 +180,6 @@ tools:
         hour: time
         minute: minutt
         second: sekund
-  chronometer:
-    title: Kronometer
-    description: >-
-      Overvåk varigheten av noe. I bunn og grunn et kronometer med enkle
-      funksjoner.
-    button:
-      start: Start
-      stop: Stoppe
-      reset: Tilbakestill
-  token-generator:
-    title: Tokengenerator
-    description: >-
-      Generer en tilfeldig streng med store og/eller små bokstaver, siffer
-      og/eller symboler.
-    uppercase: Store bokstaver (ABC...)
-    lowercase: Små bokstaver (abc...)
-    numbers: Siffer (123...)
-    symbols: Symboler (!-;...)
-    length: Lengde
-    tokenPlaceholder: Tokenet...
-    copied: Tokenet er kopiert til utklippstavlen.
-    button:
-      copy: Kopier
-      refresh: Oppfrisk
-    texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: Avviste tegn (dvs. visuelt like {oO01lI} eller tegnsetting)
-      placeholder-put-characters-to-deny-from-token: Sett inn tegn som skal avvises fra token
-      label-number-of-token-to-generate: Antall tokener som skal genereres
   percentage-calculator:
     title: Prosent kalkulator
     description: >-
@@ -660,18 +632,6 @@ tools:
     description: >-
       Git er en desentralisert versjons håndterings programvare. Med denne
       jukselappen vil du få kjapp tilgang til de vanligste kommandoene.
-  slugify-string:
-    title: Slugify streng
-    description: Lag en trygg url, filbane eller id.
-    texts:
-      text-slug-copied-to-clipboard: Slug kopiert til utklippstavlen
-      placeholder-put-your-string-here-ex-my-file-path: 'Sett inn strengen din her (f.eks.: Min filsti)'
-      label-your-string-to-slugify: Strengen din som skal sluggifiseres
-      placeholder-put-separator-char-here: Sett inn skilletegn her
-      label-separator-character: Skilletegn
-      placeholder-you-slug-will-be-generated-here-ex-my-file-path: 'Sluggen din vil bli generert her (f.eks.: min-filsti)'
-      label-your-slug: Sneglen din
-      tag-copy-slug: Kopier slug
   encryption:
     title: Krypter / decrypter tekst
     description: >-
@@ -1143,19 +1103,6 @@ tools:
       tag-private-key: Privat nøkkel
     text:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: Bitene skal være 256 <= bits <= 16384 og være et multiplum av 8
-  html-wysiwyg-editor:
-    title: HTML WYSIWYG-editor
-    description: >-
-      Online, funksjonsrik WYSIWYG HTML editor som genererer kildekoden for
-      innholdet øyeblikkelig.
-    texts:
-      placeholder-your-html-content: Html-innholdet ditt...
-      label-your-html-to-convert-can-paste-from-clipboard: 'Din HTML-fil som skal konverteres (kan limes inn fra utklippstavlen):'
-      label-minify: 'Minimer:'
-      tag-hey: Hei!
-      tag-welcome-to-this-html-wysiwyg-editor: Velkommen til denne HTML wysiwyg-editoren
-      tag-click-here-to-paste-or-edit-raw-html: Klikk her for å lime inn eller redigere rå html
-      label-xhtmlfy: 'XHtml:'
   yaml-to-toml:
     title: YAML til TOML
     description: Parser og konverter YAML til TOML.
@@ -1193,6 +1140,8 @@ tools:
     title: JWT-parser
     description: Parse og dekode et JSON Web Token (jwt) og vis innholdet.
     texts:
+      invalid-base64-string: Ugyldig Base64-streng
+      cannot-parse-secret-as-encoding: 'Kan ikke analysere ''{0}'' som ''{1}'': {2}'
       message-invalid-jwt: Ugyldig JWT
       label-jwt-to-decode: JWT å dekode
       placeholder-put-your-token-here: Legg poletten din her ...
@@ -1807,14 +1756,6 @@ tools:
       tag-download-jpg: Last ned JPG-filen
       tag-download-png: Last ned PNG
       tag-download-webp: Last ned WebP
-  json-to-object:
-    title: JSON til objekt
-    description: Parse og konvertere JSON til objekt.
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      input-label-your-json: Din JSON
-      input-placeholder-paste-your-json-here: Lim inn JSON-en din her ...
-      output-label-object-from-your-json: Objekt fra JSON-en din
   unicode-to-java-entities:
     title: Konverter fra Unicode-tegn til Java-enheter
     description: Unicode-tegn til Java-entiteter-konverterer og omvendt
@@ -1840,16 +1781,6 @@ tools:
       tag-tab: TAB
       tag-active-directory-field: Active Directory-feltet
       tag-ldap-attribute: LDAP-attributt
-  ai-prompt-splitter:
-    title: AI-ledetekstdeler
-    description: Del et langt dokument opp i flere chattemeldinger (f.eks. ChatGPT)
-    texts:
-      message-prompt-must-not-be-empty: Ledeteksten må ikke være tom
-      title-prompt-and-options: Spørsmål og alternativer
-      label-full-prompt: Fullstendig spørring
-      placeholder-put-your-full-prompt-here: Legg inn hele oppgaven din her...
-      label-character-length-for-each-chunk: Tegnlengde for hver del
-      title-divided-prompts: Delte spørsmål
   angle-converter:
     title: Vinkelenheter Konverter
     description: Konverter verdier mellom vinkelenheter
@@ -2017,101 +1948,14 @@ tools:
       title-subnets: Delnett
       tag-included: Inkludert
       tag-not-included: Ikke inkludert
-  code-highlighter:
-    title: Kode-/skriptmarkering
-    description: Marker programmeringskodefragmenter
-    texts:
-      label-language: Språk
-      label-theme: Tema
-      label-code-snippet-to-format: 'Kodebit som skal formateres:'
-      placeholder-put-your-code-snippet-here: Sett inn kodebiten din her
-      label-show-line-numbers: Vis linjenumre
-      tag-: '&#39;, &#39;'
-      tag-copy-html-formatted: Kopier HTML-formatert
-      tag-copy-code-text: Kopier kodetekst
-      tag-copy-html-word: Kopier til HTML/rik tekst i Word
   coin-flipper:
     title: Myntflipper
     description: Kast en mynt
     texts:
       tag-re-flip: Vend på nytt
-  color-contrast-checker:
-    title: Fargekontrastkontroll
-    description: Sjekk WCAG-kontrastnivået mellom to farger
-    texts:
-      text-very-poor: Svært dårlig
-      text-poor: Fattig
-      text-good: God
-      text-very-good: Veldig bra
-      text-super: Super
-      label-forecolor: 'Forfarge:'
-      label-backcolor: 'Bakgrunnsfarge:'
-      title-wcag-2-1: WCAG 2.1
-      label-wcag-constrast: 'WCAG-kontrast:'
-      label-contrast-quality: 'Kontrastkvalitet:'
-      label-small-texts: 'Små tekster:'
-      label-large-texts: 'Store tekster:'
-      title-normal-text: Vanlig tekst
-      label-wcag-2-1-aa: 'WCAG 2.1 AA:'
-      label-wcag-2-1-aaa: 'WCAG 2.1 AAA:'
-      title-large-text: Stor tekst
-      title-apca: APCA
-      label-apca-constrast: 'APCA-kontrast:'
-      tag-text-that-is-14pt-18-67px-and-bold-or-any-text-bigger-than-18pt-24px-is-defined-as-large-scale-text: >-
-        Tekst som er 14 pt (18,67 piksler) og fet skrift, eller tekst som er
-        større enn 18 pt (24 piksler), defineres som tekst i stor skala.
-  color-wheel:
-    title: Fargehjul
-    description: Velg en fargepalett/et tema ved hjelp av et hjul og en modus
-    texts:
-      label-monochromatic: Monokromatisk
-      label-complementary: Komplementær
-      label-analogous: Analog
-      label-triad: Triaden
-      label-split: Dele
-      label-compound: Forbindelse
-      label-tetradic: Tetradisk
-      label-square: Kvadrat
-      label-double-split: Dobbel splitt
-      title-pick-a-color: Velg en farge
-      title-pick-a-palette-type: Velg en paletttype
-      title-wheel: Hjul
   common-regex-memo:
     title: Vanlig Regex-jukseark
     description: Jukseark for vanlige regex-mønstre
-  countdown:
-    title: Nedtelling
-    description: Nedtelling og alarm ved forløpt varighet
-    texts:
-      title-countdown-time: Nedtellingstid
-      title-timer-finished: Timeren er ferdig
-      title-history: Historie
-      tag-days: dager
-      tag-hours: timer
-      tag-minutes: minutter
-      tag-seconds: sekunder
-      tag-start: Start
-      tag-toggle-fullscreen: Slå av/på fullskjerm
-      tag-timer-ellapsed: Timene gikk!
-      tag-ok: OK
-      tag-stop: Stoppe
-  crc-calculator:
-    title: CRC-kalkulator
-    description: >-
-      Beregn tekst- eller fil-CRC (CRC1, CRC8, CRC8 1-Wire, CRC8 DVB-S2, CRC16,
-      CRC16 CCITT, CRC16 Modbus, CRC16 Kermit, CRC16 XModem, CRC24, CRC32, CRC32
-      MPEG-2, CRCJAM)
-    texts:
-      label-binary-base-2: Binær (base 2)
-      label-hexadecimal-base-16: Heksadesimal (grunntall 16)
-      label-base64-base-64: Base64 (base 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (base 64 med sikre URL-tegn)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: Dra og slipp en fil hit, eller klikk for å velge en fil
-      placeholder-paste-string-to-crc: Lim inn streng i CRC...
-      label-your-text-to-crc: 'Teksten din til CRC:'
-      label-digest-encoding: Digest-koding
-      tag-or: ELLER
-      tag-an-error-occured-hashing-file: Det oppsto en feil under hashing av filen.
   csr-generator:
     title: CSR-generator
     description: Generator for forespørsler om sertifikatsignering (PEM-format)
@@ -2141,30 +1985,6 @@ tools:
       tag-private-key: Privat nøkkel
       label-rsa-bits: 'RSA-biter:'
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: Bitene skal være 256 <= bits <= 16384 og være et multiplum av 8
-  css-prettifier:
-    title: CSS-forskjønner
-    description: CSS Forskjønn
-    texts:
-      placeholder-your-css-content: CSS-innholdet ditt...
-      label-your-css-to-format-can-paste-from-clipboard: 'CSS-en du skal formatere (kan limes inn fra utklippstavlen):'
-      label-output-prettified-css: 'Utdata for pretifisert CSS:'
-  css-selectors-memo:
-    title: CSS-velgere jukseark
-    description: CSS-selektorer syntaks jukseark
-  css-xpath-converter:
-    title: CSS XPath-konverter
-    description: Konverter CSS-velger til/fra XPath-uttrykk
-    texts:
-      title-css-to-xpath: CSS til XPath
-      placeholder-put-your-css-selector-here: Plasser CSS-velgeren din her...
-      label-css-selector-to-convert: CSS-velger for å konvertere
-      label-xpath-expression: XPath-uttrykk
-      title-xpath-to-css: XPath til CSS
-      placeholder-put-your-xpath-expression-here: Sett inn XPath-uttrykket ditt her ...
-      label-xpath-expression-to-convert: XPath-uttrykk som skal konverteres
-      label-css-selector: CSS-velger
-      tag-see-css-selectors-cheatsheet: Se jukseark for CSS-selektorer
-      tag-see-xpath-cheatsheet: Se XPath-jukseark
   curl-converter:
     title: Krøllekonverter
     description: Generer vanlige kodespråkversjoner av den medfølgende curl-kommandolinjen
@@ -2173,25 +1993,6 @@ tools:
       label-language: 'Språk:'
       label-curl-language-equivalent: 'Ekvivalent med krøllspråk:'
       label-warnings: 'Advarsler:'
-  currency-converter:
-    title: Valutakonverterer
-    description: >-
-      Konverter valutaverdier ved hjelp av
-      https://github.com/fawazahmed0/exchange-api
-    texts:
-      title-currency-converter: Valutakonverterer
-      label-from: Fra
-      label-amount: 'Beløp:'
-      label-for-date: 'For dato:'
-      title-converted-currencies: Konverterte valutaer
-      placeholder-please-select-a-currency: Vennligst velg en valuta
-      title-country-to-currencies: Land til valutaer
-      label-country: Land
-      title-currencies-to-countries: Valutaer til land
-      label-currency: Valuta
-    externalAccess: >-
-      Dette verktøyet laster ned nye valutadata fra
-      https://cdn.jsdelivr.net/npm/{'@'}fawazahmed0/currency-api
   data-storage-unit-converter:
     title: Konverter for datalagringsenheter
     description: >-
@@ -2289,75 +2090,6 @@ tools:
       placeholder-amount-transferable-will-be-here: Overførbart beløp vil være her ...
       tag-1mib-1024kib-1mb-1000kb-1gib-1024mib-1gb-1000mb: 1 MiB = 1024 KiB; 1 MB = 1000 kB; 1 GiB = 1024 MiB; 1 GB = 1000 MB;
       tag-see-here-for-details: se her for detaljer
-  date-duration-calculator:
-    title: Kalkulator for dato+varighet
-    description: Legge til/trekke fra varigheter fra en bestemt dato
-    texts:
-      title-date-duration-calculator: Dato + Varighetskalkulator
-      label-reference-date: 'Referansedato:'
-      label-duration-s: Varighet(er)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: Vennligst angi varighet, én per linje med valgfritt fortegn
-      title-lines-errors: Linjefeil
-      label-result-date: 'Resultatdato:'
-      label-result-iso-date: 'Resultat ISO-dato:'
-      label-duration-seconds: 'Varighet (sekunder):'
-      label-duration: 'Varighet:'
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: >-
-        Støtter: kommentar (# linje), HH:MM:SS.FFF, 3d 1t 3s...,
-        P4DT12H20M20.3S..
-  days-calculator:
-    title: Dager Kalkulator
-    description: Beregn dagers intervall, helligdager, forskjell, arbeidstider
-    texts:
-      title-dates-interval: Datointervall
-      label-date-range: 'Datoperiode:'
-      label-country: 'Land:'
-      label-state: 'Tilstand:'
-      placeholder-select-a-specific-state-or-let-empty-for-general-info: Velg en bestemt stat eller la det stå tomt for generell informasjon
-      label-region: 'Region:'
-      label-timezone: 'Tidssone:'
-      label-business-start-hour: 'Åpningstider for bedriften:'
-      label-business-end-hour: 'Åpningstider for åpning:'
-      title-weekdays: Hverdager
-      label-monday: mandag
-      label-tuesday: tirsdag
-      label-wednesday: onsdag
-      label-thursday: torsdag
-      label-friday: fredag
-      label-saturday: lørdag
-      label-sunday: søndag
-      title-result: Resultat
-      label-start-date: Startdato
-      label-start-date-iso: Startdato (ISO)
-      label-end-date: Sluttdato
-      label-end-date-iso: Sluttdato (ISO)
-      label-total-difference-seconds: Total differanse i sekunder
-      label-total-difference-minutes: Total differanse i minutter
-      label-total-difference-hours: Total differansetimer
-      label-total-difference-days: Total differansedager
-      label-total-difference-weeks: Total differanse uker
-      label-total-difference-months: Total differansemåneder
-      label-total-difference-years: Total differanseår
-      label-total-difference: Total forskjell
-      label-difference-seconds: Differanse sekunder
-      label-difference: 'Forskjell '
-      label-business-seconds: Forretningssekunder
-      label-business-time: Forretningstid
-      label-business-hours: Åpningstider
-      label-business-days: Virkedager
-      placeholder-none: Ingen
-      label-mondays: Mandager
-      label-tuesdays: Tirsdager
-      label-wednesdays: onsdager
-      label-thursdays: Torsdager
-      label-fridays: Fredager
-      label-saturdays: Lørdager
-      label-sundays: Søndager
-      label-weekend-days: Helgedager
-      label-full-weekends: Hele helger
-      title-holidays-in-period: Ferier i perioden
-      tag-include-holidays: Inkluder helligdager
-      tag-include-end-date: Inkluder sluttdato
   dice-roller:
     title: Terningkaster
     description: RPG terningkast med terningnotasjon
@@ -2464,13 +2196,6 @@ tools:
   docker-memo:
     title: Docker-jukseark
     description: Docker-kommandonotat
-  docker-run-to-kubernetes:
-    title: Docker-kjøring til Kubernetes
-    description: Docker kjører kommando(er) til Kubernetes-manifester
-    texts:
-      label-your-docker-run-command-s: 'Din(e) docker run-kommando(er):'
-      placeholder-your-docker-run-command-s-to-convert: Docker run-kommandoen(e) din(e) for å konvertere...
-      title-the-following-errors-occured: Følgende feil oppsto
   duplicate-line-finder:
     title: Søker etter duplikatlinjer
     description: Finn og oppgi dupliserte linjer
@@ -2481,75 +2206,6 @@ tools:
       placeholder-your-cleaning-regex: Din rengjøringsregeks...
       label-cleaning-regex: 'Rengjøringsregeks: '
       label-duplicated-lines: 'Dupliserte linjer:'
-  duration-calculator:
-    title: Varighetskalkulator
-    description: Beregn/analyser varigheter
-    texts:
-      label-duration-s: Varighet(er)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: Vennligst angi varighet, én per linje med valgfritt fortegn
-      title-total: Total
-      label-prettified: Forskjønnet
-      label-prettified-full: Forskjønnet (fullstendig)
-      label-prettified-colon: Forskjønnet (kolon)
-      label-prettified-days: Forskjønnet (dager)
-      label-prettified-hours: Forskjønnet (timer)
-      label-prettified-iso8601: Forskjønnet (ISO8601)
-      label-milliseconds: Millisekunder
-      label-seconds: Sekunder
-      label-minutes: Minutter
-      label-hours: Timer
-      label-days: Dager
-      label-weeks: Uker
-      label-years: År
-      title-lines-errors: Linjefeil
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: >-
-        Støtter: kommentar (# linje), HH:MM:SS.FFF, 3d 1t 3s...,
-        P4DT12H20M20.3S..
-  ecdsa-key-pair-generator:
-    title: ECDSA-nøkkelpargenerator
-    description: >-
-      Generer nye tilfeldige private og offentlige ECDSA-nøkler (med eller uten
-      passordfrase).
-    texts:
-      label-nistp256: nistp256
-      label-nistp384: nistp384
-      label-nistp521: nistp521
-      label-pem: FEM
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH-standarden
-      label-openssh-new: OpenSSH Ny
-      label-putty: PuTTY
-      label-format: 'Format:'
-      placeholder-select-a-key-format: Velg et nøkkelformat
-      label-curve: 'Kurve:'
-      placeholder-select-a-curve-type: Velg en kurvetype
-      label-passphrase: 'Passordfrase:'
-      placeholder-passphrase: Passordfrase
-      label-comment: 'Kommentar:'
-      placeholder-comment: Kommentar
-      tag-refresh-key-pair: Oppdater nøkkelpar
-      tag-public-key: Offentlig nøkkel
-      tag-private-key: Privat nøkkel
-  ed25519-key-pair-generator:
-    title: Ed25519 nøkkelpargenerator
-    description: >-
-      Generer nye tilfeldige private og offentlige Ed25519-nøkler (med eller
-      uten passordfrase).
-    texts:
-      label-pem: FEM
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH-standarden
-      label-openssh-new: OpenSSH Ny
-      label-putty: PuTTY
-      label-format: 'Format:'
-      placeholder-select-a-key-format: Velg et nøkkelformat
-      label-passphrase: 'Passordfrase:'
-      placeholder-passphrase: Passordfrase
-      label-comment: 'Kommentar:'
-      placeholder-comment: Kommentar
-      tag-refresh-key-pair: Oppdater nøkkelpar
-      tag-public-key: Offentlig nøkkel
-      tag-private-key: Privat nøkkel
   energy-computer:
     title: Energiforbruks- og utgiftsdatamaskin
     description: Beregn energiforbruk og -utgifter
@@ -2561,40 +2217,6 @@ tools:
   energy-converter:
     title: Energienheter konverter
     description: Konverter verdier mellom energienheter
-  file-hasher:
-    title: Filhasher
-    description: Beregn hash av filer
-    texts:
-      label-binary-base-2: Binær (base 2)
-      label-hexadecimal-base-16: Heksadesimal (grunntall 16)
-      label-base64-base-64: Base64 (base 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (base 64 med sikre URL-tegn)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: Dra og slipp en fil hit, eller klikk for å velge en fil
-      label-digest-encoding: Digest-koding
-      tag-createblake2b-bits-number-key-idatatype-promise: 'createBLAKE2b, // (bits?: tall, nøkkel?: IDataType): Løfte'
-      tag-createmd5-promise: 'createMD5, // (): Løfte'
-      tag-createripemd160-promise: 'createRIPEMD160, // (): Løfte'
-      tag-createsha1-promise: 'createSHA1, // (): Løfte'
-      tag-createsha224-promise: 'createSHA224, // (): Løfte'
-      tag-createsha256-promise: 'createSHA256, // (): Løfte'
-      tag-createsha512-promise: 'createSHA512, // (): Løfte'
-      tag-createsm3-promise: 'createSM3, // (): Løfte'
-      tag-createwhirlpool-promise: 'createWhirlpool, // (): Løfte'
-      tag-createxxhash32-seed-number-promise: '// createXXHash32, //(frø: tall): Løfte'
-      tag-createxxhash64-seedlow-number-seedhigh-number-promise: '// createXXHash64, //(seedLow: tall, seedHigh: tall): Løfte'
-      tag-createxxhash3-seedlow-number-seedhigh-number-promise: '// createXXHash3, //(seedLow: tall, seedHigh: tall): Løfte'
-      tag-createxxhash128-seedlow-number-seedhigh-number-promise: '// createXXHash128, //(seedLow: tall, seedHigh: tall): Løfte'
-      tag-blake2b-await-createblake2b-bits-number-key-idatatype-promise: >-
-        BLAKE2b: await createBLAKE2b(), // (bits?: tall, nøkkel?: IDataType):
-        Løfte
-      tag-md5-await-createmd5-promise: 'MD5: avvent createMD5(), // (): Løfte'
-      tag-ripemd160-await-createripemd160-promise: 'RIPEMD160: venter på createRIPEMD160(), // (): Løfte'
-      tag-sha1-await-createsha1-promise: 'SHA1: avvent createSHA1(), // (): Løfte'
-      tag-sha224-await-createsha224-promise: 'SHA224: avvent createSHA224(), // (): Løfte'
-      tag-sha256-await-createsha256-promise: 'SHA256: avvent createSHA256(), // (): Løfte'
-      tag-sha512-await-createsha512-promise: 'SHA512: avvent createSHA512(), // (): Løfte'
-      tag-sm3-await-createsm3-promise: 'SM3: avvent createSM3(), // (): Løfte'
-      tag-whirlpool-await-createwhirlpool-promise: 'Whirlpool: await createWhirlpool(), // (): Løfte'
   file-type:
     title: Filtypedetektor
     description: Identifiser filtypen
@@ -2638,30 +2260,6 @@ tools:
       label-heading: 'Overskrift:'
       label-speed: 'Fart:'
       label-accuracy: 'Nøyaktighet:'
-  gpt-token-estimator:
-    title: GPT-tokenestimator
-    description: OpenAI GPT-tokenestimator
-    texts:
-      message-invalid-messages-array: Ugyldig «meldinger»-matrise
-      message-invalid-tools-array: Ugyldig «verktøy»-matrise
-      label-model: 'Modell:'
-      placeholder-select-gpt-model: Velg GPT-modell
-      label-advanded-json-mode: Avansert JSON-modus
-      title-prompts: Leder
-      placeholder-your-messages-json-array: Din «meldinger» JSON-matrise...
-      label-your-messages-json-array: 'Din JSON-matrise for «meldinger»:'
-      placeholder-your-tools-json-array: Din «verktøy» JSON-matrise...
-      label-your-tools-json-array: 'Din «tools» JSON-matrise:'
-      title-input-json-s: Inndata-JSON(er)
-      placeholder-your-system-prompt-content: Systempromptinnholdet ditt...
-      label-your-system-prompt-content: 'Innholdet i systemprompten din:'
-      placeholder-your-user-prompt-content: Innholdet i brukerprompten din...
-      label-your-user-prompt-content: 'Innholdet i brukerprompten din:'
-      label-used-tokens: 'Brukte tokener:'
-      label-prompt-tokens: 'Ledeteksttokener:'
-      label-completion-tokens: 'Fullføringstokener:'
-      label-used-usd: 'Brukte USD:'
-      tag-see-openapi-pricings: Se OpenAPI-priser
   gzip-converter:
     title: GZip/Deflate-konverter
     description: Konverter tekst fra/til gzip/deflate
@@ -2769,16 +2367,6 @@ tools:
       label-asterisk: Stjerne (*)
       label-underscore: Understrek (_)
       label-tilde: Tilde (~)
-  ical-parser:
-    title: ICAL-filparser
-    description: Parse ICAL/ICS-fil til hendelsesvisning
-    texts:
-      label-file: Fil
-      label-content: Innhold
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: Dra og slipp iCal-filen hit, eller klikk for å velge en fil
-      label-ical-content: iCal-innhold
-      placeholder-paste-your-ical-content-here: Lim inn iCal-innholdet ditt her
-      label-parsed-ical: Parset iCal
   ico-converter:
     title: ICO/PNG-konverter
     description: Konverter fra PNG/JPEG til/fra ICO
@@ -2824,31 +2412,6 @@ tools:
       tag-no-gps-information: Ingen GPS-informasjon
       tag-made-with: Laget med
       tag-exifreader: ExifReader
-  image-to-ascii-art:
-    title: Bilde til ASCII-kunst
-    description: Bilde til ASCII-kunstgenerator
-    texts:
-      title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Dra og slipp en bildefil hit, eller klikk for å velge en fil
-      label-output-scale: Utgangsskala
-      label-ascii-art-text: 'Ascii Art-tekst:'
-      tag-processing: Behandling...
-      tag-current-settings-resulted-in-error: Gjeldende innstillinger resulterte i en feil.
-  image-to-css:
-    title: Bilde til CSS
-    description: Konverter bilde til CSS (url, bakgrunn, ...)
-    texts:
-      label-background: Bakgrunn
-      label-border: Grense
-      label-listitem-bullet: Listeelementpunkt
-      label-css-data-url: CSS-data-URL
-      label-file: Fil
-      label-content: Innhold
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: Dra og slipp et bilde hit, eller klikk for å velge en fil
-      label-svg-content: SVG-innhold
-      placeholder-paste-your-svg-content-here: Lim inn SVG-innholdet ditt her
-      label-css-type: 'CSS-type:'
-      placeholder-select-css-type: Velg CSS-type
-      tag-css-code: CSS-kode
   integers-to-ip:
     title: Heltall til IPv4/IPv6
     description: Konverter heltall til IP
@@ -2969,59 +2532,6 @@ tools:
       label-type: Type
       label-an-ipv6-address-with-or-without-mask: En IPv6-adresse med eller uten maske
       placeholder-the-ipv6-address: Ipv6-adressen...
-  isbn-validator-and-parser:
-    title: ISBN-validator og parser
-    description: Analysere, validere, formatere og hente informasjon for et ISBN-nummer
-    texts:
-      label-is-isbn-valid: Er ISBN-nummeret gyldig?
-      label-country: Land
-      label-isbn-13: ISBN 13
-      label-isbn-13-formatted: ISBN 13 Formatert
-      label-isbn-10: ISBN 10
-      label-isbn-10-formatted: ISBN 10 formatert
-      placeholder-enter-an-isbn-to-check-for-validity: Skriv inn et ISBN-nummer for å sjekke gyldigheten...
-      label-probably-correct: Sannsynligvis riktig
-      title-isbn-infos: ISBN-informasjon
-      title-isbn-audit-infos: ISBN-revisjonsinformasjon
-      tag-invalid-isbn: Ugyldig ISBN.
-  iso-3166-searcher:
-    title: ISO 3166-landskodesøker
-    description: Tillat søking etter landskode (ISO 3166) og informasjon
-    texts:
-      placeholder-search-countries-by-name-iso2-iso3: Søk land etter navn, iso2, iso3...
-      label-max-results: 'Maks resultater:'
-      label-name: Navn
-      label-official-name: Offisielt navn
-      label-domain: Domene
-      label-emoji: Emoji
-      label-iso-num: ISO nr.
-      label-continent: Kontinent
-      label-elevation-m: Høyde (m)
-      label-population: Befolkning
-      label-area-km²: Areal (km²)
-      label-timezones: Tidssoner
-      label-currency: Valuta
-      label-postal-code: Postnummer
-      label-phone-code: Telefonkode
-      label-neighbor-countries: Nabolandene
-      label-languages: Språk
-      label-locales: Lokalbefolkningen
-      tag-no-results: Ingen resultater
-      tag-search-result: Søkeresultat
-      tag-iso2-iso3: Iso2/Iso3
-      tag-name-and-info: Navn og informasjon
-      tag-gt-see-on-openstreetmap: '&gt; Se på OpenStreetMap'
-      loading-more-results: Laster inn flere resultater ...
-  javascript-prettifier:
-    title: Javascript Prettifier
-    description: JS/Javascript-forskjønner
-    texts:
-      placeholder-your-js-content: JS-innholdet ditt...
-      label-your-js-to-format-can-paste-from-clipboard: 'JS-filen din som skal formateres (kan limes inn fra utklippstavlen):'
-      label-output-prettified-js: 'Utdata forforfinet JS:'
-  jq-memo:
-    title: Jq-jukseark
-    description: JQ-kommando jukseark
   jq-tester:
     title: Jq/JSONPath-tester
     description: Test jq/JSONPath-uttrykk mot JSON-innhold
@@ -3039,18 +2549,6 @@ tools:
       tag-jq: jq
       tag-cheatsheet: Jukseark
       tag-see-jsonpath-cheatsheet: Se JSONPath-jukseark
-  js-unobfuscator:
-    title: Javascript Unobfuscator/Unpacker
-    description: >-
-      webcrack er et verktøy for reverse engineering av javascript. Det kan
-      deobfusere obfuscator.io, avminifisere, transpilere og pakke ut
-      webpack/browserify, for å ligne den originale kildekoden så mye som mulig.
-    texts:
-      title-sandbox: sandkasse
-      placeholder-your-obfuscate-javascript-code: Din obfuskerte Javascript-kode
-      label-obfuscate-javascript-code: 'Tilslør Javascript-kode:'
-      label-deobfuscated-code: 'Deobfuskert kode:'
-      label-bundle: 'Bunt:'
   json-editor:
     title: JSON-redigeringsprogram
     description: Rediger JSON-innhold
@@ -3116,26 +2614,6 @@ tools:
       placeholder-where-to-start-the-analyze-ie-a-0-b-c: Hvor skal analysen startes (f.eks. a[0].bc)
       title-analysis: Analyse
       placeholder-search-in-result: Søk i resultat
-  json-to-csharp:
-    title: JSON til C#
-    description: Konverter JSON-data til C#-typedefinisjon
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      title-json-to-c: JSON til C#
-      placeholder-put-your-json-string-here: Sett json-strengen din her ...
-      label-json-to-c: JSON til C#
-      label-root-type-name: Navn på rottype
-      placeholder-your-root-type-name: Navnet på rottypen din...
-      title-your-c-code: Din C#-kode
-      tag-use-pascal-case: Bruk Pascal-saks
-      tag-use-record-types: Bruk posttyper
-      tag-generate-immutable-classes: Generer uforanderlige klasser
-      tag-use-fields: Bruk felt
-      tag-add-jsonproperty-attributes: Legg til JsonProperty-attributter
-      tag-use-nullvaluehandling-ignore: Bruk NullValueHandling.Ignore
-      tag-add-jsonpropertyname-attributes: Legg til JsonPropertyName-attributter
-      tag-use-nullable-types: Bruk nullbare typer
-      tag-use-readonly-lists: Bruk skrivebeskyttede lister
   json-to-go:
     title: JSON to Go
     description: Konverter JSON til Go-struktur
@@ -3152,74 +2630,6 @@ tools:
       tag-plain-types-with-package-only: Vanlige typer med kun pakke
       tag-omit-empty: Utelat tomt
       tag-make-all-properties-optional: Gjør alle egenskaper valgfrie
-  json-to-java:
-    title: JSON til Java-enhet
-    description: Konverter JSON til Java-enheter
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      title-json-to-java-entity: JSON til Java-enhet
-      placeholder-custom-class-name: Tilpasset klassenavn
-      label-classname: klassenavn
-      placeholder-put-your-josn-string-here: Sett josn-strengen din her ...
-      label-json-to-java: JSON til Java
-      title-you-java-string: Din Java-streng
-  json-to-php-array:
-    title: Json til PHP-array
-    description: Konverter JSON til PHP-array
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      input-label-your-json: Din JSON
-      input-placeholder-paste-your-json-here: Lim inn JSON-en din her ...
-      output-label-php-array-version: PHP Array-versjon
-  json-to-schema:
-    title: Json til skjema
-    description: >-
-      Konverter JSON-data til JSON-skjema, MySQL DDL, Mongoose-skjema, Google
-      BigQuery-skjema eller ClickHouse-tabellskjema
-    texts:
-      label-generic: Generisk
-      label-json-schema: JSON-skjema
-      label-mysql-table-schema: MySQL-tabellskjema
-      label-mongoose-schema: Mongoose-skjema
-      label-google-bigquery-schema: Google BigQuery-skjema
-      label-clickhouse-table-schema: ClickHouse-tabellskjema
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      placeholder-target-schema-format: Målskjemaformat
-      label-table-name: Tabellnavn
-      placeholder-table-name: Tabellnavn
-      input-label-your-json: Din JSON
-      input-placeholder-paste-your-json-here: Lim inn JSON-en din her ...
-      output-label-your-schema: Skjemaet ditt
-  jsonpath-memo:
-    title: JSONPath-syntaks-jukseark
-    description: JSONPath-syntaks-jukseark
-  jwt-generator:
-    title: JWT-generator
-    description: JWT-tokengenerator og -redigerer
-    texts:
-      message-invalid-json-string: Ugyldig JSON-streng
-      placeholder-algorithms: Algoritmer
-      label-description: 'Beskrivelse:'
-      title-token-content: Tokeninnhold
-      label-header: 'Overskrift:'
-      label-payload: 'Nyttelast:'
-      placeholder-json-payload: JSON-nyttelast
-      label-public-key-pem: 'Offentlig nøkkel (PEM):'
-      label-private-key-pem: 'Privatnøkkel (PEM):'
-      label-public-key-jwk: 'Offentlig nøkkel (JWK):'
-      label-private-key-jwk: 'Privatnøkkel (JWK):'
-      title-generated-jwt-token: 'Generert JWT-token:'
-      label-secret-encoding: 'Hemmelig koding:'
-      label-raw-text: Rå tekst
-      label-hex-array: Heksadesimal array
-      verify-description: '{0}: {1} (bekreft med {2})'
-      token-secret: Token-hemmelighet
-      token-keys: Tokennøkler
-      cannot-parse-secret-as-encoding: 'Kan ikke analysere ''{0}'' som ''{1}'': {2}'
-      invalid-base64-string: Ugyldig Base64-streng
-      placeholder-input-token: Lim inn JWT-tokenet ditt for å redigere ...
-      click-to-input-a-existing-jwt-token-to-modify: Klikk for å legge inn et eksisterende JWT-token for å endre det
-      label-base64: Base64
   length-converter:
     title: Lengdeenheter Konverter
     description: Konverter verdier fra lengdeenheter
@@ -3236,17 +2646,6 @@ tools:
       title-items-in-both-lists: Elementer i begge listene
       title-items-in-list-1-but-not-in-list-2: Elementer i liste 1, men ikke i liste 2
       title-items-in-list-2-but-not-in-list-1: Elementer i liste 2, men ikke i liste 1
-  luhn-validator:
-    title: Luhn-validator
-    description: Sjekk og generer nøkkel for identifikator validert av et Luhn-sjekknummer
-    texts:
-      label-is-valid: Er gyldig?
-      label-luhn-key: Luhn Key
-      label-value-with-luhn-key: Verdi med Luhn Key
-      placeholder-enter-a-luhn-validated-value: Skriv inn en «Luhn-validert»-verdi...
-      label-probably-correct: Sannsynligvis riktig
-      title-infos: Info
-      tag-invalid-luhn-key: Ugyldig Luhn-nøkkel.
   mac-address-converter:
     title: MAC-adressekonverterer
     description: >-
@@ -3314,39 +2713,6 @@ tools:
   mass-converter:
     title: Masseenheter konverter
     description: Konverter verdier mellom masseenheter
-  math-formats-converter:
-    title: Konverter for matematiske formater
-    description: Konverter matematiske uttrykk mellom formater
-    texts:
-      label-asciimath: AsciiMath
-      label-latex: Lateks
-      label-mathml: MathML
-      label-html: Html
-      label-ooml: OOML
-      label-typst: Typisk
-      placeholder-put-your-math-expression-here: Sett inn det matematiske uttrykket ditt her...
-      label-mathematical-expression-to-convert: Matematisk uttrykk å konvertere
-      label-source-format: 'Kildeformat:'
-      placeholder-source-format: Kildeformat
-      label-target-format: 'Målformat:'
-      placeholder-target-format: Målformat
-      title-converted-expression: 'Konvertert uttrykk:'
-  math-ocr:
-    title: Matematikk OCR
-    description: Konverter bilder av matematiske formeler til Latex
-    texts:
-      title-drag-and-drop-a-image-here-or-click-to-select-a-file: Dra og slipp et bilde hit, eller klikk for å velge en fil
-      tag-nb-processing-is-done-in-your-browser-so-be-patient-processing-can-take-a-while: >-
-        NB: behandlingen gjøres i nettleseren din, så vær tålmodig, behandlingen
-        kan ta litt tid
-      tag-this-tool-required-internet-connection-to-access-models: >-
-        Dette verktøyet krevde internettforbindelse (for å få tilgang til
-        modeller)
-      tag-latex-result: Latex-resultat
-    externalAccess: >-
-      Dette verktøyet laster ned MathJaX fra https://cdnjs.cloudflare.com og
-      laster ned Latex OCR-gjenkjenningsmodellen (Xenova/texify) fra
-      https://huggingface.co/
   mermaid-exporter:
     title: Havfrueeksportør
     description: >-
@@ -3377,30 +2743,6 @@ tools:
       tag-quotted-printable-encoded-string: Sitat Utskrivbar kodet streng
       tag-base64-encoded-string: Base64-kodet streng
       tag-decoded-string: Dekodet streng
-  mongo-objectid-converter:
-    title: MongoDB ObjectId-konverterer
-    description: Konverter mellom MongoDB ObjectId og internt tidsstempel
-    texts:
-      placeholder-put-your-objectid-here: Skriv inn objekt-ID-en din her ...
-      label-objectid-to-encode: Objekt-ID som skal kodes
-      label-date-and-time: Dato og klokkeslett
-      placeholder-put-your-table-name-here: Skriv inn bordnavnet ditt her ...
-      label-table-name: Tabellnavn
-  morse-converter:
-    title: Morsekodekonverterer
-    description: Kode/dekode til morsekode
-    texts:
-      title-encode: Kode
-      label-your-text: 'Teksten din:'
-      placeholder-the-string-to-encode: Strengen som skal kodes
-      label-your-text-encoded-to-morse-code: 'Teksten din kodet til morsekode:'
-      placeholder-your-string-encoded: Strengen din er kodet
-      title-decode: Dekode
-      label-your-morse-encoded-text: 'Din morsekodede tekst:'
-      placeholder-the-string-to-decode: Strengen som skal dekodes
-      title-error-while-decoding: Feil under dekoding
-      label-your-decoded-text: 'Din dekodede tekst:'
-      placeholder-your-string-decoded: Strengen din ble dekodet
   my-ip:
     title: Min IP-adresse
     description: Få klientens IP-adresse (IPv4/6) ved å bruke https://www.ipify.org/
@@ -3418,9 +2760,6 @@ tools:
       Dette verktøyet henter IPv4/6 ved hjelp av API-et til
       https://www.ipify.org/ og laster ned IP-informasjonsdata fra
       https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/
-  nano-memo:
-    title: Nano-jukseark
-    description: Nano Editor-jukseark
   nginx-formatter:
     title: Nginx-formatering
     description: Formater/forskjønn Nginx-konfigurasjonsfiler
@@ -3647,16 +2986,6 @@ tools:
       input-label-your-php-array: PHP-arrayet ditt
       input-placeholder-paste-your-php-array-here: Lim inn PHP-arrayet ditt her...
       output-label-json-version: JSON-versjon
-  pin-code-generator:
-    title: Postkodegenerator
-    description: Generer unike PIN-koder (sifrede)
-    texts:
-      text-pin-code-copied-to-clipboard: PIN-koden er kopiert til utklippstavlen!
-      label-allow-repeated-digits: Tillat gjentatte sifre
-      label-number-of-pin-codes-to-generate: Antall PIN-koder som skal genereres
-      placeholder-pin-codes: PIN-koder...
-      tag-copy: Kopiere
-      tag-refresh: Forfriske
   port-numbers:
     title: Portnumre
     description: Søk etter tildelt bruk av en gitt port og protokoll
@@ -3668,13 +2997,6 @@ tools:
       label-protocol: Protokoll
       label-type: Type
       label-description: Beskrivelse
-  potrace:
-    title: Bilde til SVG (potrace)
-    description: Konverter et rasterbilde til vektoriell SVG
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: Dra og slipp et bilde hit, eller klikk for å velge en fil
-      tag-posterize: Plakatisere?
-      tag-potrace-result: Søkeresultat
   power-converter:
     title: Strømomformer
     description: Konverter verdier mellom effektenheter
@@ -3684,104 +3006,11 @@ tools:
   properties-to-yaml:
     title: Egenskaper til YAML
     description: Konverter Java .properties-innhold til Yaml
-  rem-px-converter:
-    title: REM-pikselkonverter
-    description: Konverter piksler til rem og omvendt
-    texts:
-      title-px-to-rem: piksler til rem
-      label-pixel-value-px: 'Pikselverdi (px):'
-      label-corresponding-rem-value: 'Tilsvarende rem-verdi:'
-      title-rem-to-px: rem til piksler
-      label-rem-value-rem: 'Rem-verdi (rem):'
-      label-corresponding-px-value: 'Tilsvarende pikselverdi:'
   remove-exif:
     title: Fjern EXIF
     description: Fjern Exif fra JPEG-filer
     texts:
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Dra og slipp en bildefil hit, eller klikk for å velge en fil
-  rmb-numbers:
-    title: RMB store bokstaver konverter
-    description: Verktøy for konvertering av store bokstaver til RMB/Renminbi
-    texts:
-      title-lower-case-amount: Små bokstaver Beløp
-      placeholder-enter-the-amount-in-lowercase-example-1314-52: 'Skriv inn beløpet med små bokstaver (eksempel: 1314,52)'
-      title-amount-in-capital-letters: Beløp med store bokstaver
-  rsa-ecdsa-signing:
-    title: RSA/DSA/ECDSA-signatør og verifikator
-    description: Signer data og bekreft signatur med RSA/DSA/ECDSA-nøkler
-    texts:
-      title-sign: Skilt
-      label-your-text: 'Teksten din:'
-      placeholder-the-string-to-sign: Strengen som skal signeres
-      label-hash-type: 'Hash-type:'
-      placeholder-select-the-hashing-algorithm: Velg hashing-algoritmen
-      label-your-private-key: 'Din private nøkkel:'
-      placeholder-the-private-key-to-use-to-sign-message: Den private nøkkelen som skal brukes til å signere meldingen
-      label-your-private-key-password: 'Ditt private nøkkelpassord:'
-      title-error-while-signing: Feil under signering
-      label-asn1-signature: 'ASN1-signatur:'
-      placeholder-asn1-signature: ASN1-signatur
-      label-ssh-signature: 'SSH-signatur:'
-      placeholder-ssg-signature: SSG-signatur
-      title-verify: Verifisere
-      label-your-text-to-verify: 'Teksten din som skal bekreftes:'
-      placeholder-the-string-to-verify: Strengen som skal bekreftes
-      label-associated-signature: 'Tilknyttet signatur:'
-      placeholder-text-signature: Tekstsignatur
-      label-public-key: 'Offentlig nøkkel:'
-      placeholder-public-key: Offentlig nøkkel
-      title-error-while-verifying: Feil under verifisering
-      title-signature-failed: Signatur mislyktes
-      title-signature-verified: Signatur bekreftet
-      tag-signature-is-not-valid-for-the-given-text: Signaturen er IKKE gyldig for den oppgitte teksten
-      tag-signature-is-valid-for-the-given-text: Signaturen er gyldig for den oppgitte teksten
-  rsa-encryption:
-    title: RSA-kryptering
-    description: Krypter og dekrypter tekst i klartekst ved hjelp av RSA-nøkler.
-    texts:
-      label-rsaes-pkcs-1-v1-5: RSAES PKCS#1 v1.5
-      label-rsaes-oaep: RSAES-OAEP
-      label-rsaes-oaep-sha-256: RSAES-OAEP/SHA-256
-      label-rsaes-oaep-sha-256-mgf1-sha-1-rsa-ecb-oaepwithsha-256andmgf1padding: >-
-        RSAES-OAEP/SHA-256/MGF1-SHA-1 (RSA/ECB/OAEP med SHA-256 og
-        MGF1-polstring)
-      title-encrypt: Krypter
-      label-your-text: 'Teksten din:'
-      placeholder-the-string-to-encrypt: Strengen som skal krypteres
-      label-scheme: 'Ordning:'
-      placeholder-select-the-encryption-scheme: Velg krypteringsskjemaet
-      label-target-public-key: 'Målets offentlige nøkkel:'
-      placeholder-target-public-key: Målets offentlige nøkkel
-      title-error-while-encrypting: Feil under kryptering
-      label-your-text-encrypted: 'Teksten din er kryptert:'
-      placeholder-your-string-encrypted: Strengen din er kryptert
-      title-decrypt: Dekrypter
-      label-your-pgp-message-to-decrypt: 'PGP-meldingen din som skal dekrypteres:'
-      placeholder-the-string-to-decrypt: Strengen som skal dekrypteres
-      label-your-private-key: 'Din private nøkkel:'
-      placeholder-the-private-key-to-use-to-decrypt-message: Den private nøkkelen som skal brukes til å dekryptere meldingen
-      label-your-private-key-password: 'Ditt private nøkkelpassord:'
-      title-error-while-decrypting: Feil under dekryptering
-      label-your-text-decrypted: 'Teksten din dekryptert:'
-      placeholder-your-string-decrypted: Strengen din ble dekryptert
-  rune-converter:
-    title: Runekonverter
-    description: Konverter tekst til runer og omvendt
-    texts:
-      label-rune-type: 'Runetype:'
-      placeholder-rune-type: 'Runetype:'
-      title-text-to-runes: Tekst til runer
-      placeholder-e-g-hello-avengers: f.eks. «Hallo Avengers»
-      label-enter-text-to-convert-to-runes: Skriv inn tekst for å konvertere til runer
-      label-runes-from-your-text: Runer fra teksten din
-      placeholder-the-runes-representation-of-your-text-will-be-here: Runerepresentasjonen av teksten din vil være her
-      title-runes-to-text: Runer til tekst
-      placeholder-input-runes: Inndata-runer
-      label-enter-runes-to-convert-to-text: Skriv inn runer for å konvertere til tekst
-      label-text-from-your-runes: Tekst fra runene dine
-      placeholder-the-text-representation-of-your-runes-will-be-here: Tekstrepresentasjonen av runene dine vil være her
-      tag-copy-runes-to-clipboard: Kopier runer til utklippstavlen
-      tag-copy-text-to-clipboard: Kopier tekst til utklippstavlen
   sensitive-data-masker:
     title: Maskering av sensitive data
     description: Fjern sensitive data fra tekstinnhold (f.eks. logger)
@@ -3792,34 +3021,6 @@ tools:
       input-label-your-log-textual-data: 'Dine logg-/tekstdata:'
       input-placeholder-paste-your-log-textual-data-here: Lim inn logg-/tekstdataene dine her...
       output-label-cleaned-version: 'Rengjort versjon:'
-  sla-calculator:
-    title: SLA-kalkulator
-    description: Kalkulator for servicenivåavtale
-    texts:
-      message-invalid-duration: Ugyldig varighet
-      title-sla-to-downtimes: SLA for nedetid
-      label-agreed-sla: Avtalt tjenestenivåavtale
-      label-daily-downtime: Daglig nedetid
-      label-weekly-downtime: Ukentlig nedetid
-      label-monthly-downtime: Månedlig nedetid
-      label-quarterly-downtime: Kvartalsvis nedetid
-      label-yearly-downtime: Årlig nedetid
-      title-downtime-to-sla: Nedetid i henhold til tjenestenivåavtale
-      label-downtime-duration: Varighet av nedetid
-      placeholder-put-downtime-duration-here: Angi varigheten av nedetid her ...
-      label-daily-sla: Daglig tjenestenivåavtale
-      label-weekly-sla: Ukentlig tjenestenivåavtale
-      label-monthly-sla: Månedlig tjenestenivåavtale
-      label-quarterly-sla: Kvartalsvis tjenestenivåavtale
-      label-yearly-sla: Årlig tjenestenivåavtale
-      title-weekdays-hours: Åpningstider på hverdager
-      label-monday: mandag
-      label-tuesday: tirsdag
-      label-wednesday: onsdag
-      label-thursday: torsdag
-      label-friday: fredag
-      label-saturday: lørdag
-      label-sunday: søndag
   smart-raw-converter:
     title: SMART Raw-konverter
     description: Konverter SMART Raw-verdier til menneskelig lesbare
@@ -3850,50 +3051,6 @@ tools:
       tag-replace-all: Erstatt alle
       tag-match-case: Match-etuiet
       tag-keep-linebreaks: Behold linjeskift
-  snowflake-id-extractor:
-    title: Snøfnugg-ID-uttrekker
-    description: Hent ut tidsstempel, maskin-ID og sekvensnummer fra en Snowflake-ID
-    texts:
-      label-snowflake-id: Snøfnugg-ID
-      placeholder-put-snowflake-id-here-eg-1263785187301658678: Skriv inn Snowflake-ID-en her (f.eks. 1263785187301658678)
-      label-epoch: Epoke
-      placeholder-put-epoch-timestamp-here-optional-eg-1420070400000: Sett inn tidsstempel for epoke her (valgfritt, f.eks. 1420070400000)
-      label-local-date: Lokal dato
-      placeholder-epoch-timestamp-will-be-here: Epoch-tidsstempelet vil være her ...
-      label-timestamp: Tidsstempel
-      label-machine-id: Maskin-ID
-      placeholder-machine-id-will-be-here: Maskin-ID vil være her ...
-      label-sequence: Sekvens
-      placeholder-sequence-number-will-be-here: Sekvensnummeret vil være her ...
-  software-licence-compatibility:
-    title: Kompatibilitet med programvarelisenser
-    description: Kompatibilitetskontroll og informasjon for programvarelisenser
-    texts:
-      title-software-licences-compatibility: Kompatibilitet med programvarelisenser
-      label-first-license-spdx: 'Første lisens (SPDX):'
-      placeholder-put-your-first-licence-spdx-licence: Sett inn ditt første førerkort, SPDX-førerkort...
-      label-second-license-spdx: 'Andre lisens (SPDX):'
-      placeholder-put-your-second-licence-spdx-licence: Sett inn ditt andre førerkort SPDX-førerkort...
-      label-licence-infos: Lisensinformasjon
-      label-allowed-permission-s: 'Tillatt(e) tillatelse(r):'
-      label-disallowed-permission-s: 'Ikke tillatte tillatelser:'
-      label-allowed-condition-s: 'Tillatte betingelser:'
-      label-disallowed-condition-s: 'Ikke tillatte betingelser:'
-      label-allowed-limitation-s: 'Tillatte begrensninger:'
-      label-disallowed-limitation-s: 'Ikke tillatte begrensninger:'
-      label-select-a-licence: 'Velg en lisens:'
-      placeholder-select-a-licence: Velg en lisens
-      label-id: 'ID:'
-      label-title: 'Tittel:'
-      label-description: 'Beskrivelse:'
-      label-how: 'Hvordan:'
-      label-used-by: 'Brukt av:'
-      title-permissions: Tillatelser
-      title-conditions: Betingelser
-      title-limitations: Begrensninger
-      label-content: 'Innhold:'
-      tag-compatible: Kompatibel
-      tag-not-compatible: Ikke kompatibel
   stacktrace-prettier:
     title: Stacktrace penere
     description: Fremhev .Net- og JS-stacktraces
@@ -3938,18 +3095,6 @@ tools:
       placeholder-paste-your-torrent-magnet-content-here: Lim inn Torrent/Magnet-innholdet ditt her
       label-magnet-uri: Magnet-URI
       placeholder-please-use-a-correct-torrent: Vennligst bruk en riktig torrent
-  ttl-calculator:
-    title: TTL-kalkulator
-    description: TTL til tid-konverter
-    texts:
-      title-time-to-ttl: Tid for TTL
-      label-days: Dager
-      label-hours: Timer
-      label-minutes: Minutter
-      label-seconds: Sekunder
-      label-ttl: TTL
-      title-ttl-to-time: TTL til tid
-      label-time: Tid
   unicode-search:
     title: Unicode-søk
     description: Søk i Unicode-tegn
@@ -3977,85 +3122,6 @@ tools:
       placeholder-the-cleaned-url-will-be-here: Den rensede nettadressen vil være her
       tag-is-clean: Er ren
       tag-was-not-clean: Var ikke ren
-  url-fanger:
-    title: Url Fanger
-    description: Fjern/påfyll en URL eller e-postadresse
-    texts:
-      title-refang-string: Refang-streng
-      placeholder-put-your-string-here: Legg strengen din her ...
-      label-string-to-refang: Streng å omfange
-      label-string-fanged: Streng med hoggtenner
-      placeholder-the-refang-encoding-of-your-string-will-be-here: Refang-kodingen av strengen din vil være her
-      title-defang-string: Defang streng
-      placeholder-your-fanged-string: Din hoggtegne streng...
-      label-fanged-string-to-decode: Fanget streng for å dekode
-      label-defanged-string: Defanged streng
-      placeholder-the-defanged-string-will-be-here: Den defangede strengen vil være her
-  url-text-fragment-maker:
-    title: Søkefragmentskaper for URL-tekst
-    description: >-
-      Lag en URL som tillater direkte lenking til en bestemt del av teksten i et
-      webdokument
-    texts:
-      label-base-url: 'Basis-URL:'
-      placeholder-base-url: Basis-URL...
-      label-start-search-es-comma-separated: Start søk(er) (kommaseparert)
-      placeholder-start-search-es-comma-separated: Start søk(er) (kommaseparert)...
-      label-stop-search: Stopp søket
-      placeholder-stop-search-text: Stopp søketeksten ...
-      label-prefix: Prefiks
-      placeholder-prefix-search: Prefikssøk
-      label-suffix: Suffiks
-      placeholder-suffix-search: Suffikssøk
-      label-searchable-url: 'Søkbar URL:'
-      tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id: >-
-        URL med tekstfragmenter lar deg lenke til innhold som ikke har et anker
-        eller en {'@'}-ID.
-      tag-see-mdn-for-more-info: Se MDN for mer informasjon
-      tag-test-searchable-url: Test søkbar URL
-  utm-url-generator:
-    title: UTM URL-generator
-    description: Generer en URL med utm_-parametere
-    texts:
-      message-invalid-url-string: Ugyldig nettadressestreng
-      message-utm-medium-is-required: UTM-medium er påkrevd
-      message-utm-source-is-required: UTM-kilde er obligatorisk
-      message-utm-campaign-is-required: UTM-kampanje er obligatorisk
-      text-utmified-url-copied: UTMifisert URL kopiert.
-      label-website-url: Nettstedsadresse
-      placeholder-put-your-website-url-here: Skriv inn nettadressen din her...
-      label-utm-source-identifies-which-site-sent-the-traffic: UTM-kilde (identifiserer hvilket nettsted som sendte trafikken)
-      placeholder-put-your-utm-source-here: Legg inn UTM-kilden din her...
-      label-utm-medium-identifies-what-type-of-link-was-used: UTM-medium (identifiserer hvilken type lenke som ble brukt)
-      placeholder-put-your-utm-medium-here: Legg inn UTM-mediet ditt her...
-      label-utm-campaign-identifies-a-specific-product-promotion-or-strategic-campaign: >-
-        UTM-kampanje (identifiserer en spesifikk produktpromotering eller
-        strategisk kampanje)
-      placeholder-put-your-utm-campaign-here: Plasser UTM-kampanjen din her...
-      label-utm-content-identifies-search-terms: UTM-innhold (identifiserer søkeord)
-      placeholder-put-your-utm-content-here: Legg inn UTM-innholdet ditt her...
-      label-utm-term-identifies-what-specifically-was-clicked-to-bring-the-user-to-the-site: >-
-        UTM-term (identifiserer hva som spesifikt ble klikket på for å bringe
-        brukeren til nettstedet)
-      placeholder-put-your-utm-term-here: Skriv inn UTM-termen din her...
-      tag-for-more-info-about-utm-see: For mer informasjon om UTM, se
-      tag-utm-parameters: UTM-parametere
-      tag-your-url-with-utm-parameters-added: URL-en din med UTM-parametere lagt til
-      tag-copy-url: Kopier nettadresse
-  vat-validator:
-    title: MVA-nummervalidator
-    description: Valider MVA-numre
-    texts:
-      label-is-vat-number-valid: Er MVA-nummeret gyldig?
-      label-is-vat-number-valid-format: Er MVA-nummeret gyldig format?
-      label-cleaned-vat-number: Rengjort MVA-nummer
-      label-country-name: Land (navn)
-      label-country-iso2: Land (ISO2)
-      label-country-iso3: Land (ISO3)
-      label-country-iso-num: Land (ISO-nummer)
-      placeholder-enter-a-vat-number-to-check-for-validity: Skriv inn et MVA-nummer for å sjekke gyldigheten ...
-      title-vat-number-infos: Informasjon om momsnummer
-      tag-invalid-vat-number: Ugyldig mva-nummer.
   volume-converter:
     title: Volumenheter Konverter
     description: Konverter verdier fra volumenheter
@@ -4095,39 +3161,6 @@ tools:
       label-encoded-x-vr-spamcause: 'Kodet X-VR-SPAMCAUSE:'
       placeholder-your-x-vr-spamcause-header-value: Din X-VR-SPAMCAUSE-headerverdi...
       label-decoded: Dekodet
-  x509-certificate-generator:
-    title: X509 sertifikatgenerator
-    description: Generer et selvsignert SSL/x509-sertifikat
-    texts:
-      message-common-name-domain-name-must-not-be-empty: Fellesnavn/domenenavn må ikke være tomt
-      label-common-name-domain-name: 'Fellesnavn/domenenavn:'
-      placeholder-common-domain-name: Fellesnavn/domenenavn
-      label-duration-days: 'Varighet (dager):'
-      placeholder-duration-days: Varighet (dager)
-      label-organization-name: 'Organisasjonsnavn:'
-      placeholder-organization-name: Organisasjonsnavn
-      label-organizational-unit: 'Organisasjonsenhet:'
-      placeholder-organization-unit: Organisasjonsenhet
-      label-state: 'Tilstand:'
-      placeholder-state: Tilstand
-      label-city: 'By:'
-      placeholder-city: By
-      label-country: 'Land:'
-      placeholder-country: Land
-      label-contact-email: 'Kontakt e-post:'
-      placeholder-contact-email: Kontakt-e-post
-      label-subject-alternative-names: 'Alternative emnenavn:'
-      placeholder-dns-names-emails-ip-uri: DNS-navn, e-poster, IP, URI...
-      label-private-key-passphrase: 'Passordfrase for privat nøkkel:'
-      placeholder-passphrase: Passordfrase
-      tag-refresh-certificate: Oppdater sertifikat
-      tag-certificate-pem: Sertifikat (PEM)
-      tag-fingerprint: 'Fingeravtrykk:'
-      tag-public-key: Offentlig nøkkel
-      tag-private-key: Privat nøkkel
-  xpath-memo:
-    title: XPath-syntaks-jukseark
-    description: XPath-syntaks-jukseark
   xpath-tester:
     title: XPath-tester
     description: Test XPath-uttrykk mot XML-innhold
@@ -4206,43 +3239,6 @@ tools:
   regex-memo:
     title: Regex-jukseark
     description: Javascript Regex/Regular Expressions jukseark
-  age-crypto:
-    title: AGE-kryptografi
-    description: >-
-      Tilbyr et enkelt og brukervennlig Age-verktøy med åpen kildekode for å
-      generere nøkler, kryptere og dekryptere meldinger.
-    texts:
-      title-private-key: Privat nøkkel
-      placeholder-your-private-key-will-be-generated-here: Din private nøkkel vil bli generert her.
-      title-public-key: Offentlig nøkkel
-      placeholder-your-public-key-will-be-generated-here: Din offentlige nøkkel vil bli generert her.
-      title-public-keys: Offentlige nøkler
-      placeholder-recipient-key-or-keys-one-per-line: Mottakernøkkel eller -nøkler én per linje
-      title-message: Beskjed
-      placeholder-message-to-encrypt: Melding som skal krypteres
-      title-output: Produksjon
-      placeholder-encrypted-output-will-be-generated-here: Kryptert utdata vil bli generert her.
-      title-files: Filer
-      title-drag-and-drop-files-here-or-click-to-select-some-files: Dra og slipp filer hit, eller klikk for å velge noen filer
-      title-private-keys: Private nøkler
-      placeholder-identity-key-or-keys-one-per-line: Identitetsnøkkel eller -nøkler, én per linje
-      title-encrypted-text: Kryptert tekst
-      placeholder-paste-here-encrypted-text: Lim inn kryptert tekst her
-      placeholder-decrypted-output-will-be-generated-here: Dekryptert utdata vil bli generert her.
-      title-encrypted-files: Krypterte filer
-      tag-generate-keys: Generer nøkler
-      tag-encrypt: Krypter
-      tag-the-encrypted-files-will-be-downloaded: De krypterte filene vil bli lastet ned.
-      tag-encrypt-binary: Krypter binær
-      tag-decrypt: Dekrypter
-      tag-the-decrypted-files-will-be-downloaded: De dekrypterte filene vil bli lastet ned.
-      tag-decrypt-binary: Dekrypter binærfilen
-    text:
-      generate-keys: Generer nøkler
-      encrypt: Krypter
-      encrypt-binary: Krypter binær
-      decrypt: Dekrypter
-      decrypt-binary: Dekrypter binærfilen
   ansi-escape-tester:
     title: ANSI-rømningstester
     description: Opprett og test ANSI-konsoll-escape-sekvenser
@@ -4284,38 +3280,6 @@ tools:
       label-vmc-certificate-url: 'URL-adresse for VMC-sertifikat:'
       placeholder-https-example-com-vmc-pem: https://example.com/vmc.pem
       title-generated-bimi-record: Generert BIMI-post
-  bmi-calculator:
-    title: BMI-kalkulator
-    description: Kroppsmasseindekskalkulator (amerikanske eller metriske enheter)
-    texts:
-      label-metric-kg-m: Metrisk (kg, m²)
-      label-us-lbs-in: Amerikansk (pund, tommer)
-      title-bmi-calculator: BMI-kalkulator
-      label-select-units: 'Velg enheter:'
-      placeholder-enter-weight: Skriv inn vekt
-      placeholder-enter-height: Angi høyde
-      title-result: Resultat
-      label-bmi: 'BMI:'
-      label-category: 'Kategori:'
-  citation-generator:
-    title: Sitasjonsgenerator
-    description: Generer sitater fra artikler/bøker i MLA- eller APA-format
-    texts:
-      label-apa: HVA
-      label-mla: MLA
-      title-citation-generator: Sitasjonsgenerator
-      label-authors-in-last-name-first-name-format: 'Forfattere (i etternavn, fornavn format):'
-      placeholder-enter-author-name: Skriv inn forfatternavn
-      label-title: 'Tittel:'
-      placeholder-e-g-introduction-to-vue-3: f.eks. introduksjon til Vue 3
-      label-publisher: 'Forlegger:'
-      placeholder-e-g-o-reilly-media: f.eks. O&#39;Reilly Media
-      label-publication-year: 'Utgivelsesår:'
-      label-url-optional: 'URL (valgfritt):'
-      placeholder-e-g-https-example-com: f.eks. https://example.com
-      label-citation-style: Sitasjonsstil
-      title-generated-citation: Generert sitat
-      label-vancouver: Vancouver
   cookies-parser:
     title: Informasjonskapsler-parser
     description: Analyser HTTP-header for informasjonskapsel
@@ -4331,26 +3295,6 @@ tools:
       tag-name: Navn
       tag-value: Verdi
       tag-no-cookies-found: Ingen informasjonskapsler funnet
-  cron-alarm:
-    title: Cron/Ukedagsalarm
-    description: Alarm basert på tid og ukedagsuttrykk
-    texts:
-      title-alarm: Alarm
-      label-alarm-at: 'Alarm kl.:'
-      label-monday: mandag
-      label-tuesday: tirsdag
-      label-wednesday: onsdag
-      label-thursday: torsdag
-      label-friday: fredag
-      label-saturday: lørdag
-      label-sunday: søndag
-      title-timer-finished: Timeren er ferdig
-      title-history: Historie
-      tag-start: Start
-      tag-toggle-fullscreen: Slå av/på fullskjerm
-      tag-stop: Stoppe
-      tag-timer-elapsed: Timeren er utløpt!
-      tag-ok: OK
   csv-to-data:
     title: Csv til data
     description: >-
@@ -4578,9 +3522,6 @@ tools:
       placeholder-password: Passord
       label-password: 'Passord:'
       title-generated-etc-fstab-line: Genererte /etc/fstab-linjen
-  git-semantic-commit-memo:
-    title: Git Semantic Commit-jukseark
-    description: Jukseark for å legge inn semantiske prefikser
   htaccess-generator:
     title: HTAccess-generator
     description: Generer .htaccess-fil
@@ -4701,30 +3642,6 @@ tools:
       placeholder-put-your-json-here: Legg JSON-en din her...
       title-result: Resultat
       tag-see-json-query-lang-documentation: Se dokumentasjonen for JSON Query-språk
-  json-to-php:
-    title: Json til PHP-kode
-    description: Generer PHP-klasser fra JSON
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      title-json-to-php: JSON til PHP
-      placeholder-put-your-json-string-here: Sett json-strengen din her ...
-      label-your-json-object: 'JSON-objektet ditt:'
-      label-root-name: 'Rotnavn:'
-      title-your-php-code: PHP-koden din
-      tag-create-getter: Opprett Getter
-      tag-getter-without-validation: Getter uten validering
-      tag-create-setter: Opprett Setter
-      tag-php-closing-tag: PHP-lukketag
-      tag-make-all-properties-optional: Gjør alle egenskaper valgfrie
-  json-to-protobuf:
-    title: Json til Protobuf
-    description: Generer Protobuf-deklarasjon fra JSON-objekter
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      label-root-name: 'Rotnavn:'
-      input-label-your-json: Din JSON
-      input-placeholder-paste-your-json-here: Lim inn JSON-en din her ...
-      output-label-protobuf-version-of-your-json-objects: 'ProtoBuf-versjon av JSON-objektene dine:'
   json-to-python:
     title: Json til Python
     description: Konverter JSON til Python-klasser
@@ -4751,87 +3668,9 @@ tools:
       input-label-your-json: Din JSON
       input-placeholder-paste-your-json-here: Lim inn JSON-en din her ...
       output-label-your-sql-ddl: Din SQL DDL
-  json-to-sql-insert:
-    title: Json til SQL INSERT
-    description: Konverter JSON-array til INSERT INTO
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      title-json-to-sql-insert: JSON til SQL INSERT
-      label-table-name: 'Tabellnavn:'
-      placeholder-put-your-json-string-here: Sett json-strengen din her ...
-      label-json: 'JSON:'
-      title-your-sql-insert-code: Din SQL INSERT-kode
-  json-to-typescript:
-    title: Json til Typescript
-    description: Konverter JSON til Typescript-kode
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      title-json-to-typescript: JSON til Typescript
-      placeholder-put-your-json-string-here: Sett json-strengen din her ...
-      label-json-to-typescript: JSON til Typescript
-      label-root-name: Rotnavn
-      title-your-typescript-code: Typescript-koden din
-      tag-use-interfaces-only: Bruk kun grensesnitt
-      tag-transform-property-names-to-javascripty: Transformer egenskapsnavn til JavaScript
-      tag-explicitly-name-unions: Navngi fagforeninger eksplisitt
-      tag-verify-json-parse-results-at-runtime: Bekreft JSON.parse-resultater under kjøring
-      tag-use-union-type-instead-of-enum: Bruk unionstype i stedet for enum
-      tag-use-types-instead-of-interfaces: Bruk typer i stedet for grensesnitt
-      tag-use-string-instead-of-enum-for-single-value-enums: Bruk streng i stedet for enum for enums med én verdi
-      tag-use-readonly-type-members: Bruk skrivebeskyttede typemedlemmer
-      tag-make-all-properties-optional: Gjør alle egenskaper valgfrie
-  k8s-memo:
-    title: K8s jukseark
-    description: Nyttige Kubernetes-kommandoer
   nginx-memo:
     title: Nginx-jukseark
     description: Nginx-konfigurasjon og nyttige kommandoer
-  paseto-encryption:
-    title: Paseto/PASERK Local
-    description: Generer lokale nøkler og krypter/dekrypter nyttelaster
-    texts:
-      message-invalid-json-string: Ugyldig JSON-streng
-      title-local-key: Lokal nøkkel
-      label-local-key: 'Lokal nøkkel:'
-      placeholder-paserk-local-key-k4-local-xxxx: PASERK lokal nøkkel k4.local.xxxx
-      title-encryption: Kryptering
-      label-payload: 'Nyttelast:'
-      placeholder-json-payload: JSON-nyttelast
-      label-validate-payload: Valider nyttelast
-      label-add-exp: Legg til erfaring
-      label-add-iat: Legg til IAT
-      label-footer: 'Bunntekst:'
-      placeholder-json-footer: JSON-bunntekst
-      title-generated-paserk-token: 'Generert PASERK-token:'
-      title-decryption: Dekryptering
-      label-token: 'Token:'
-      placeholder-paserk-token: PASERK-token
-      title-decoded-paserk: 'Dekodet PASERK:'
-      tag-refresh-key: Oppdater-tasten
-  paseto-signing:
-    title: Paseto/PASERK Offentlig/Privat
-    description: Generer offentlige/private nøkkelpar og signer/verifiser nyttelasten
-    texts:
-      message-invalid-json-string: Ugyldig JSON-streng
-      title-key-pairs: Nøkkelpar
-      label-secret-key: 'Hemmelig nøkkel:'
-      placeholder-paserk-secret-key-k4-secret-xxxx: PASERK hemmelig nøkkel k4.secret.xxxx
-      label-public-key: 'Offentlig nøkkel:'
-      placeholder-paserk-public-key-k4-public-xxxx: PASERK offentlig nøkkel k4.public.xxxx
-      title-signing: Signering
-      label-payload: 'Nyttelast:'
-      placeholder-json-payload: JSON-nyttelast
-      label-validate-payload: Valider nyttelast
-      label-add-exp: Legg til erfaring
-      label-add-iat: Legg til IAT
-      label-footer: 'Bunntekst:'
-      placeholder-json-footer: JSON-bunntekst
-      title-signed-paserk-token: 'Signert PASERK-token:'
-      title-verifying: Verifiserer
-      label-token: 'Token:'
-      placeholder-paserk-token: PASERK-token
-      title-verification-result: 'Verifiseringsresultat:'
-      tag-refresh-key: Oppdater-tasten
   pdf-concat:
     title: Pdf-sammenkobling
     description: Sett sammen PDF-filen til én
@@ -4871,32 +3710,6 @@ tools:
       label-text: 'Tekst:'
       label-total-pages: 'Totalt antall sider:'
       tag-extract-text: Trekk ut tekst
-  pgp-keygen:
-    title: PGP-nøkkelgenerator
-    description: >-
-      Generer nye tilfeldige PGP private og offentlige nøkler (med eller uten
-      passordfrase).
-    texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Bitene skal være 256 &lt;= bits &lt;= 16384 og være et multiplum av 8
-      label-format: 'Format:'
-      placeholder-select-a-key-format: Velg et nøkkelformat
-      label-rsa-bits: 'RSA-biter:'
-      label-user-name: 'Brukernavn:'
-      placeholder-user-name: Brukernavn
-      label-user-email: 'Brukerens e-post:'
-      placeholder-user-email: Brukerens e-post
-      label-passphrase: 'Passordfrase:'
-      placeholder-passphrase: Passordfrase
-      tag-256-value: '= 256 &amp;&amp; verdi'
-      tag-your-browser-is-not-in: Nettleseren din er ikke i
-      tag-secure-context-https: '&quot;Sikker kontekst&quot; (HTTPS)'
-      tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: >-
-        Dette verktøyet fungerer kanskje ikke som det skal og krever HTTPS for å
-        fungere fullt ut.
-      tag-refresh-key-pair: Oppdater nøkkelpar
-      tag-public-key: Offentlig nøkkel
-      tag-private-key: Privat nøkkel
-      tag-revocation-certificate: Tilbakekallingsbevis
   properties-converter:
     title: Egenskapskonverter
     description: Konverter Java .properties-fil fra/til YAML
@@ -4924,18 +3737,6 @@ tools:
       title-international-to-punycode: Internasjonalt til Punycode
       placeholder-put-your-international-domain-or-email-name-here: Skriv inn ditt internasjonale domene eller e-postadresse her ...
       label-domain-name-or-email-to-encode: Domenenavn eller e-post som skal kodes
-  quote-converter:
-    title: Sitatkonverterer
-    description: Konverter anførselstegn fra/til \
-    texts:
-      title-single-quotes-to-double-quotes: Enkle anførselstegn til doble anførselstegn
-      input-label-single-quoted-string: Enkel streng i anførselstegn
-      input-placeholder-paste-your-single-quoted-string-here: Lim inn den enkle anførselstegnstrengen din her ...
-      output-label-double-quoted-string: Dobbel anførselstegn-streng
-      title-double-quotes-to-single-quotes: Doble anførselstegn til enkle anførselstegn
-      input-label-double-quoted-string: Dobbel anførselstegn-streng
-      input-placeholder-paste-your-double-quoted-string-here: Lim inn den doble anførselstegnstrengen din her ...
-      output-label-single-quoted-string: Enkel streng i anførselstegn
   rsync-generator:
     title: Rsync-generator
     description: Rsync-kommandogenerator
@@ -4969,14 +3770,6 @@ tools:
       title-generated-rsync-command: Genererte rsync-kommandoen
       tag-local: Lokalt
       tag-remote: Fjernkontroll
-  sql-minifier:
-    title: SQL-minifikator
-    description: Minimer SQL-spørringer
-    texts:
-      title-sql-minifier: SQL-minifikator
-      label-sql-query: 'SQL-spørring:'
-      placeholder-enter-sql-query: Skriv inn SQL-spørring...
-      title-minified-sql-query: Minimert SQL-spørring
   string-escaper:
     title: Strengeutløser
     description: Escape-streng til kodespråkversjon
@@ -5071,47 +3864,6 @@ tools:
       label-enter-text-to-convert-to-unicode-names: Skriv inn tekst for å konvertere til Unicode-navn
       label-unicode-names-from-your-text: Unicode-navn fra teksten din
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: Unicode-navnrepresentasjonen av teksten din vil være her
-  time-alarm:
-    title: Tidsalarm
-    description: Alarm på en bestemt dato og klokkeslett
-    texts:
-      title-alarm: Alarm
-      label-alarm-at: 'Alarm kl.:'
-      title-timer-finished: Timeren er ferdig
-      title-history: Historie
-      tag-start: Start
-      tag-toggle-fullscreen: Slå av/på fullskjerm
-      tag-timer-ellapsed: Timene gikk!
-      tag-ok: OK
-      tag-stop: Stoppe
-  traefik-compose-maker:
-    title: Traefik Docker Compose Maker
-    description: >-
-      Lag en docker-komposisjon med Traefik-etiketter klare for en gitt tjeneste
-      og alternativer
-    texts:
-      title-traefik-docker-compose-generator: Traefik Docker Compose Generator
-      label-proxied-service-name: 'Navn på proxy-tjeneste:'
-      placeholder-enter-service-name: Skriv inn tjenestenavn
-      label-proxied-service-image: 'Bilde av proxy-tjeneste:'
-      placeholder-enter-image-name: Skriv inn bildenavn
-      label-proxied-service-host-name: 'Vertsnavn for proxy-tjeneste:'
-      placeholder-enter-service-hostname: Skriv inn tjenestens vertsnavn
-      label-proxied-service-load-balancer-port: 'Port for lastfordeling for proxy-tjeneste:'
-      placeholder-enter-port: Angi havn
-      label-enable-load-balancer: Aktiver lastfordeling
-      label-cert-resolver-name: 'Navn på sertifikatoppløser:'
-      placeholder-enter-cert-resolver-name: Skriv inn navnet på sertifikatresolveren
-      label-postmaster-email: 'Postmesterens e-post:'
-      placeholder-enter-email: Skriv inn e-postadressen
-      label-let-s-encrypt-test-mode: La oss kryptere testmodus
-      label-enable-dashboard: Aktiver dashbord
-      label-log-level-debug: Loggnivå (DEBUG)
-      label-traefik-dashboard-host-name: 'Traefik Dashboard-vertsnavn:'
-      placeholder-enter-dashboard-host-name: Skriv inn vertsnavnet for dashbordet
-      label-dashboard-user-and-password: 'Bruker og passord for dashbord:'
-      placeholder-user-password: Bruker:Passord
-      title-generated-compose-entry: Generert skriveoppføring
   vim-memo:
     title: VIM-jukseark
     description: Vim tekstredigeringskommandoer
@@ -5371,7 +4123,6 @@ tools:
         otpmigration: OTP-migrering
   SplashScreen:
     text:
-      pomodoro-timer: Pomodoro-timer
       loading: Laster inn...
   watermarker:
     title: Vannmerke
@@ -5402,83 +4153,6 @@ tools:
       tag-png: PNG
       tag-jpeg: JPEG
       title-settings: Innstillinger
-  pomodoro-timer:
-    title: Pomodoro-timer
-    description: Grunnleggende Pomodoro-timer
-    texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: importer PomodoroApp fra &#39;./app/PomodoroApp.vue&#39;;
-    SplashScreen:
-      text:
-        pomodoro-timer-0: Pomodoro-timer
-        loading-0: Laster inn...
-    PomodoroAbout:
-      text:
-        source-wikipedia: 'Kilde: Wikipedia'
-        once-the-long-break-is-finished-return-to-step-1: Når den lange pausen er over, gå tilbake til trinn 1.
-        keep-repeating-steps-1-3-but-after-your-4th-task-take-a-long-break-instead-of-a-short-break-20-30-minutes-is-common: >-
-          Fortsett å gjenta trinn 1–3, men etter den fjerde oppgaven din, ta en
-          lang pause i stedet for en kort pause (20–30 minutter er vanlig).
-        when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: Når timeren ringer, ta en kort pause (5–10 minutter er vanlig).
-        work-on-the-task-during-that-time: Jobb med oppgaven i løpet av den tiden.
-        decide-on-a-task-and-set-the-timer-25-minutes-is-common: Bestem deg for en oppgave og sett timeren (25 minutter er vanlig).
-        five-steps-of-the-pomodoro-technique: Fem trinn i Pomodoro-teknikken
-        the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student: >-
-          Pomodoro-teknikken er en tidsstyringsmetode utviklet av Francesco
-          Cirillo på 1980-tallet. Den bruker en timer for å dele opp arbeidet i
-          intervaller, vanligvis 25 minutter lange, atskilt med korte pauser.
-          Hvert intervall er kjent som en pomodoro, fra det italienske ordet for
-          tomat, etter den tomatformede kjøkkentimeren Cirillo brukte som
-          universitetsstudent.
-        the-pomodoro-technique: Pomodoro-teknikken
-    Home:
-      text:
-        to-get-started: å komme i gang.
-        go-to: Gå til
-        welcome: Velkomst!
-    Settings:
-      text:
-        restore-defaults: GJENOPPRETT STANDARDINNSTILLINGER
-        lets-go: LA OSS GÅ!
-        app-color: Appfarge
-        alarm-sound: Alarmlyd
-        long-break: Lang pause
-        short-break-count: Antall korte pauser
-        short-break: Kort pause
-        work-interval: Arbeidsintervall
-        min: min
-        breaks: pauser
-    ResetDropup:
-      text:
-        reset: TILBAKESTILL
-        reset-current: Tilbakestill strøm
-        reset-all: Tilbakestill alt
-    Header:
-      text:
-        picture-of-a-stopwatch: Bilde av en stoppeklokke
-    FinishedPopup:
-      text:
-        timer-finished: Timeren er ferdig
-        ok: OK
-    PomodoroApp:
-      text:
-        timer: Timer
-        about: Om
-        settings: Innstillinger
-  ical-generator:
-    title: ICAL-generator
-    description: Generer ICAL/ICS-fil fra hendelsesinformasjon
-    texts:
-      placeholder-generated-if-empty: Generert hvis tom
-      label-output-filename: 'Utdatafilnavn:'
-      label-title: 'Tittel:'
-      label-dates-and-hours: 'Datoer og åpningstider:'
-      placeholder-put-a-description-here: Legg inn en beskrivelse her
-      label-url: 'Nettadresse:'
-      placeholder-put-an-url-here: Sett inn en url her
-      tag-download-ics: Last ned ICS
-      tag-delete: Slett
-      tag-add-event: Legg til hendelse
-      label-description: Beskrivelse
   xslt-tester:
     title: XSLT-tester
     description: Tillater testing av XML-transformasjon ved hjelp av XSLT-stilark
@@ -5616,22 +4290,6 @@ tools:
       tag-corners-square-options: Alternativer for hjørner og firkanter
       tag-small-terminal: Liten terminal
       title-image: Bilde
-  ies-lighting-guidelines:
-    title: IES-belysningsretningslinjer
-    description: >-
-      Søk i Illuminating Engineering Societys (IES) gjeldende anbefalinger for
-      belysningsstyrke.
-    texts:
-      placeholder-search-ies-recommendation-by-industry-or-application: Søk etter IES-anbefalinger etter bransje eller applikasjon
-      tag-individual-applications-will-determine-exact-foot-candle-levels-please-refer-to-the: Individuelle bruksområder vil bestemme nøyaktige nivåer for fotlys. Se
-      tag-ies-lighting-handbook: IES belysningshåndbok
-      tag-for-a-more-detailed-evaluation: for en mer detaljert evaluering
-      tag-no-results: Ingen resultater
-      tag-search-result: Søkeresultat
-      tag-industry: Industri
-      tag-foot-candles: Fotlys
-      tag-lighting-type: Belysningstype
-      tag-application: Søknad
   meta-tag-generator:
     texts:
       label-your-meta-tags: Metataggene dine
@@ -5831,26 +4489,6 @@ tools:
         unsupported-algorithm: Ikke-støttet algoritme
         md5-does-not-currently-support-non-ascii-characters-0: MD5 støtter for øyeblikket ikke tegn som ikke er ASCII
         md5-does-not-currently-support-non-ascii-characters: MD5 støtter for øyeblikket ikke tegn som ikke er ASCII
-  ical-merger:
-    title: iCal-fusjon
-    description: Slå sammen mange iCal-filer til én
-    texts:
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: Dra og slipp iCal-filen hit, eller klikk for å velge en fil
-      label-title: 'Tittel:'
-      placeholder-please-input-merge-calendar-title: Vennligst skriv inn tittelen på den sammenslåtte kalenderen...
-      label-description: 'Beskrivelse:'
-      placeholder-please-input-merged-calendar-description: Vennligst skriv inn en beskrivelse av den sammenslåtte kalenderen...
-      label-merged-ical: Sammenslåtte ICAL-er
-      tag-delete: Slett
-      tag-merge-ical-files: Slå sammen iCal-filer
-      file-to-merge-file-name: 'Fil som skal slås sammen: {0}'
-      download-merged-ical: Last ned sammenslåtte iCal-filer
-    service:
-      text:
-        no-icals-parsed-successfully: Ingen icals ble analysert
-        failed-to-merge-e-n-nwith-input-input: 'Kunne ikke slå sammen: {0}\n\nMed inndata: {1}'
-    text:
-      regenerate-uids: Regenerer UID-er
   integer-base-converter:
     texts:
       label-input-number: Inndatanummer
@@ -6143,77 +4781,6 @@ tools:
       label-allowed-ipv4s: 'Tillatte IPv4-er:'
       label-allowed-domains: 'Tillatte domener:'
       title-spf-record-generator: SPF-postgenerator
-  certificate-key-parser:
-    title: Sertifikat-/nøkkelparser
-    description: Parse-nøkkel og sertifikat
-    texts:
-      label-parsing-error: Parsefeil
-      label-file: Fil
-      label-content: Innhold
-      title-drag-and-drop-a-certificate-file-here-or-click-to-select-a-certificate-file: >-
-        Dra og slipp en sertifikatfil hit, eller klikk for å velge en
-        sertifikatfil
-      label-paste-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Lim inn din offentlige nøkkel / private nøkkel / signatur /
-        fingeravtrykk / sertifikat:
-      placeholder-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Din offentlige nøkkel / private nøkkel / signatur / fingeravtrykk /
-        sertifikat ...
-      label-passphrase-for-encrypted-keys: 'Passordfrase (for krypterte nøkler):'
-      placeholder-passphrase-for-encrypted-keys: Passordfrase (for krypterte nøkler)...
-      placeholder-not-set: Ikke angitt
-      tag-download-x509-der-certificate: Last ned X509 DER-sertifikat
-      label-key-type: 'Nøkkeltype:'
-      label-size: 'Størrelse:'
-      label-comment: 'Kommentar:'
-      label-curve: 'Kurve:'
-      label-fingerprint-sha256: 'Fingeravtrykk (sha256):'
-      label-fingerprint-sha512: 'Fingeravtrykk (sha512):'
-      label-key-pem: 'Nøkkel (PEM):'
-      label-type: 'Type:'
-      label-subjects: 'Emner:'
-      label-valid-from: 'Gyldig fra:'
-      label-valid-until: 'Gyldig til:'
-      label-issuer: 'Utsteder:'
-      label-subject-key: 'Emnenøkkel:'
-      label-subject-key-type: 'Emnenøkkeltype:'
-      label-subject-size: 'Emnestørrelse:'
-      label-subject-comment: 'Emnekommentar:'
-      label-subject-curve: 'Emnekurve:'
-      label-issuer-key: 'Utstedernøkkel:'
-      label-serial: 'Serienummer:'
-      label-purposes: 'Formål:'
-      label-extensions-parsed: 'Utvidelser (parset):'
-      label-extensions-raw: 'Utvidelser (rå):'
-      label-certificate-pem: 'Sertifikat (pem):'
-      label-creation-time: 'Opprettelsestid:'
-      label-expiration-time: 'Utløpstid:'
-      label-algorithm-info: 'Algoritmeinformasjon:'
-      label-fingerprint: 'Fingeravtrykk:'
-      label-user-id-s: 'Bruker-ID(er):'
-      label-key-id-s: 'Nøkkel-ID(er):'
-      label-subject: 'Tema:'
-      label-request-info: 'Be om informasjon:'
-      label-signature: 'Signatur:'
-      label-signature-oid: 'Signatur Oid:'
-      label-signature-parameters: 'Signaturparametere:'
-      label-signing-info: 'Signeringsinformasjon:'
-      label-extensions: 'Utvidelser:'
-      label-public-key: 'Offentlig nøkkel:'
-      label-public-key-fingerprint: 'Fingeravtrykk av offentlig nøkkel:'
-      label-fingerprint-hex: 'Fingeravtrykk (sekskant):'
-      label-fingerprint-base64: 'Fingeravtrykk (base64):'
-      label-fingerprint-asn1: 'Fingeravtrykk (asn1):'
-      label-fingerprint-ssh: 'Fingeravtrykk (ssh):'
-    service:
-      text:
-        type: 'Type:'
-        unknown-format-or-invalid-passphrase: Ukjent format eller ugyldig passordfrase
-        error: 'Feil:'
-    infos:
-      text:
-        type: 'Type:'
-        public-key: Offentlig nøkkel
   docker-compose-to-quadlets:
     title: Docker Compose til Quadlets
     description: Konverter innhold fra Docker-skrivefiler til Podman Quadlets
@@ -6269,18 +4836,6 @@ tools:
       title-your-second-json-content: 'Ditt andre JSON-innhold:'
       title-merged-json: 'Sammenslått JSON:'
       placeholder-your-merged-json-will-be-here: Den sammenslåtte JSON-en din vil være her
-  levenshtein-calculator:
-    title: Levenshtein-kalkulator
-    description: Beregn Levenshtein-avstanden og poengsummene mellom to strenger
-    texts:
-      label-first-string: 'Første streng:'
-      placeholder-enter-first-string: Skriv inn den første strengen
-      label-second-string: 'Andre streng:'
-      placeholder-enter-second-string: Skriv inn den andre strengen
-      title-results: Resultater
-      label-distance: Avstand
-      label-relative-distance: Relativ avstand
-      label-similarity: Likhet
   swagger-ui-tester:
     title: Swagger UI-tester
     description: Test Swagger Manifest
@@ -6320,23 +4875,6 @@ tools:
       placeholder-your-json: Din JSON
     title: JSON til data
     description: Konverter JSON til CSV, SQL Insert, YAML, Markdown, XML og XLSX
-  random-numbers-generator:
-    button:
-      refresh: Forfriske
-      copy: Kopiere
-    numberPlaceholder: Genererte tilfeldige tall...
-    texts:
-      label-number-of-number-to-generate: 'Antall tall som skal genereres:'
-      placeholder-put-characters-to-deny-from-number: Sett inn avviste tegn her ...
-      label-denied-characters: 'Avviste tegn:'
-      label-toupper: Til store sifre
-      tag-hexadecimal: Heksadesimal
-      tag-decimal: Desimal
-    copied: Tall kopiert til utklippstavlen!
-    title: Tilfeldige tallgenerator
-    description: >-
-      Generer tilfeldige tall (desimal, heksadesimal). Med nektede tegn kan du
-      generere andre grunntall.
   charset-detector:
     title: Teksttegnsettdetektor/dekoder
     description: >-
@@ -6355,17 +4893,6 @@ tools:
       tag-name: Navn
       tag-lang: Akkurat
       tag-decode: Dekode
-  django-secret-generator:
-    title: Django Secret Generator
-    description: Generer en hemmelig Django-nøkkel
-    texts:
-      text-django-secret-key-copied-to-clipboard: Django-nøkkelen er kopiert til utklippstavlen
-      label-django-secret-key: 'Djangos hemmelige nøkkel:'
-      tag-copy: Kopiere
-      tag-regenerate: Regenerer
-    service:
-      texts:
-        generating-range-is-too-large: Genereringsområdet er for stort
   dnsbl-checker:
     title: DNSBL-sjekker
     description: >-
@@ -6418,154 +4945,6 @@ tools:
       tag-upload-png-image: Last opp PNG-bilde
       tag-download-zip: 📦 Last ned ZIP-filen
       invalid-png-file: Ugyldig PNG-fil!
-  font-compare:
-    title: Sammenligning av skrifttyper
-    description: Sammenlign med fonter i en gitt tekst
-    texts:
-      label-arial: Arial
-      label-verdana: Verdana
-      label-helvetica: Helvetica
-      label-tahoma: Tahoma
-      label-trebuchet-ms: Trebuchet MS
-      label-times-new-roman: Times New Roman
-      label-georgia: Georgia
-      label-garamond: Garamond
-      label-courier-new: Kurer Ny
-      label-lucida-console: Lucida-konsollen
-      label-lucida-sans-unicode: Lucida Sans Unicode
-      label-palatino-linotype: Palatino Linotypi
-      label-segoe-ui: Segoe brukergrensesnitt
-      label-impact: Påvirkning
-      label-comic-sans-ms: Tegneserier uten tittel MS
-      label-century-gothic: Århundrets gotiske
-      label-franklin-gothic-medium: Franklin gotisk medium
-      label-candara: Candara
-      label-calibri: Kaliber
-      label-cambria: Kambria
-      label-constantia: Constantia
-      label-corbel: Kjerne
-      label-book-antiqua: Gammel bok
-      label-monaco: Monaco
-      label-andale-mono: Politikere her
-      label-optima: Optima
-      label-futura: Framtid
-      label-rockwell: Rockwell
-      label-baskerville: Baskerville
-      label-didot: Didot
-      label-geneva: Genève
-      label-symbol: Symbol
-      label-webdings: Nettinger
-      label-wingdings: Vingedinger
-      label-roboto: Robot
-      label-open-sans: Åpne Sans
-      label-lato: Side
-      label-montserrat: Montserrat
-      label-oswald: Oswald
-      label-raleway: Raleway
-      label-poppins: Poppins
-      label-merriweather: Merriweather
-      label-inter: Inter
-      label-noto-sans: Noto Sans
-      label-playfair-display: Playfair-skjerm
-      label-source-sans-pro: Kilde Sans Pro
-      label-ubuntu: Ubuntu
-      label-nunito: Nunito
-      label-pt-sans: PT Sans
-      label-quicksand: Kvikksand
-      label-work-sans: Arbeidssans
-      label-rubik: Rubik
-      label-dm-sans: DM Sans
-      placeholder-enter-sample-text: Skriv inn eksempeltekst ...
-      placeholder-select-font-name: Velg skriftnavn
-      placeholder-enter-font-url: Skriv inn URL-adressen for skrifttypen
-      placeholder-paste-font-face-css-here: Lim inn {'@'}font-face CSS her
-      placeholder-font-family-name-from-css: Fontfamilienavn fra CSS
-      placeholder-enter-css-url-e-g-https-example-com-fonts-css: Skriv inn CSS-URL (f.eks. https://example.com/fonts.css)
-      placeholder-font-family-name-from-imported-css: Fontfamilienavn fra importert CSS
-      tag-upload-font-file: Last opp fontfil
-      label-normal: Normal
-      label-bold: Fet
-      label-lighter: Lighter
-      label-100: '100'
-      label-400: '400'
-      label-700: '700'
-      label-italic: Kursiv
-      label-oblique: Skrå
-      label-sans-serif: Sans-serif
-      label-serif: Serif
-      label-monospace: Minivan
-      label-cursive: Kursiv
-      label-fantasy: Fantasi
-      label-weight: 'Vekt:'
-      placeholder-font-weight: Skriftvekt
-      label-style: 'Stil:'
-      placeholder-font-style: Skriftstil
-      label-fallback: 'Reserve:'
-      placeholder-fallback-font: Reservefont
-      tag-defineprops: defineProps
-    text:
-      by-font-name: Etter skriftnavn
-      by-font-url: Etter skrift-URL
-      by-font-file: Etter skriftfil
-      by-inline-css: Av innebygd CSS
-      by-css-url: Via CSS-URL
-  gpt-token-encoder:
-    title: GPT-tokenkoder/dekoder
-    description: Kod tekst til GPT-tokener og dekod GPT-tokener tilbake til tekst
-    texts:
-      label-gpt-ia-model: GPT IA-modell
-      title-encode-text-to-gpt-tokens: Kod tekst til GPT-tokens
-      placeholder-put-your-text-to-encode-here: Legg inn teksten du skal kode her...
-      label-text-to-encode: Tekst som skal kodes
-      label-encoded-tokens: Kodede tokens
-      title-decode-gpt-tokens-to-text: Dekode GPT-tokener til tekst
-      placeholder-put-your-encoded-tokens-here: Legg de kodede tokenene dine her ...
-      label-tokens-to-decode: Tokener å dekode
-      label-decoded-text: Dekodet tekst
-  image-color-inverter:
-    title: Bildefargeinverter
-    description: >-
-      Inverter fargene i et bilde for å skape en negativ effekt. Last opp et
-      hvilket som helst bilde, og få den fargeinverterte versjonen umiddelbart.
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select: Dra og slipp et bilde hit, eller klikk for å velge
-      label-original-image: Originalbilde
-      label-inverted-image: Invertert bilde
-      tag-download-png: Last ned PNG
-      tag-copy-base64: Kopier Base64
-      tag-clear-and-upload-new: Fjern og last opp ny
-      error-file-must-be-an-image: Filen må være et bilde
-      error-image-file-size-must-be-less-than-10mb: Bildefilstørrelsen må være mindre enn 10 MB
-      error-failed-to-get-canvas-context: Kunne ikke hente lerretskontekst
-      error-failed-to-process-image: Kunne ikke behandle bildet
-      error-failed-to-load-image: Kunne ikke laste inn bildet
-      error-failed-to-read-file: Kunne ikke lese filen
-      success-inverted-image-base64-copied-to-clipboard: Invertert bilde base64 kopiert til utklippstavlen
-      text-inverted-image-base64-copied-to-clipboard: Invertert bilde base64 kopiert til utklippstavlen
-      tag-original-image: Originalbilde
-      tag-inverted-image: Invertert bilde
-      tag-clear-upload-new: Fjern og last opp ny
-    service:
-      texts:
-        file-must-be-an-image: Filen må være et bilde
-        failed-to-process-image-err: 'Kunne ikke behandle bildet:'
-  image-comparer:
-    title: Bildesammenligning
-    description: Et verktøy for å sammenligne bilder visuelt
-    texts:
-      title-image-compare-viewer: Bildesammenligningsvisning
-      label-left-image-url: 'Venstre bilde-URL:'
-      placeholder-enter-left-image-url: Skriv inn URL-en til venstre bilde
-      label-right-image-url: 'Høyre bilde-URL:'
-      placeholder-enter-right-image-url: Skriv inn URL-adressen til høyre for bildet
-      label-upload-left-image: 'Last opp venstre bilde:'
-      label-upload-right-image: 'Last opp høyre bilde:'
-      tag-compare: Sammenligne
-      tag-upload-left: Last opp til venstre
-      tag-upload-right: Opplasting til høyre
-    text:
-      compare-by-url: Sammenlign etter URL
-      compare-by-upload: Sammenlign etter opplasting
   logrotate-generator:
     title: Apache LogRotate Generator
     description: Generer Apache .log rotasjonskonfigurasjon
@@ -6639,23 +5018,6 @@ tools:
       preRotate: Skript som skal kjøres før hver fil roteres.
       postRotate: Skript som skal kjøres etter rotering av hver fil.
       lastAction: Skript som skal kjøres etter at rotasjonen er avsluttet.
-  mailto-generator:
-    title: Mailto-generator
-    description: 'Generer en mailto: link href'
-    texts:
-      title-mailto-link-generator: Mailto-lenkegenerator
-      label-to: 'Til:'
-      placeholder-recipient-example-com: mottaker{'@'}eksempel.com
-      label-cc: 'Kredittkort:'
-      placeholder-cc-example-com: cc{'@'}example.com
-      label-bcc: 'Blindkopi:'
-      placeholder-bcc-example-com: bcc{'@'}example.com
-      label-subject: 'Tema:'
-      placeholder-email-subject: Emne for e-post
-      label-body: 'Kropp:'
-      placeholder-email-body: E-postens brødtekst
-      title-generated-link: Generert lenke
-      tag-open-mail-client: Åpne e-postklient
   markdown-table-prettifier:
     title: Forbedring av prisnedsettelsestabell
     description: Forskjønn nedslagstabeller
@@ -6795,61 +5157,6 @@ tools:
         Sannsynligheten for at RAID-systemet vil oppleve datatap over en gitt
         tidsperiode (f.eks. 5 år). Beregnet ved hjelp av MTTDL og eksponentielle
         feilmodeller.
-  pack-files-for-ai:
-    title: Pakk filer for AI
-    description: >-
-      Pakk en katalog med kodekildefiler til et enkelt AI-parserbart skjema (som
-      repomix)
-    texts:
-      title-repomix-like-ai-pack-generator: Repomix-lignende AI-pakkegenerator
-      label-directory-structure: 'Katalogstruktur:'
-      label-include-files-regexp: 'Inkluder filer (RegExp):'
-      placeholder-include-pattern-regexp: Inkluder mønster (RegExp)
-      label-exclude-files-regexp: 'Ekskluder filer (RegExp):'
-      placeholder-exclude-pattern-regexp: Ekskluder mønster (RegExp)
-      title-options: Alternativer
-      label-output-format: 'Utdataformat:'
-      label-xml: XML
-      label-markdown: Nedsatt pris
-      label-output-preview: 'Forhåndsvisning av utdata:'
-      tag-this-section-contains-a-summary-of-this-file: Denne delen inneholder et sammendrag av denne filen.
-      tag-click-or-drag-code-source-files-or-folder-to-this-area-to-add-to-package: >-
-        Klikk eller dra kildekodefiler eller -mapper til dette området for å
-        legge dem til i pakken
-      tag-show-uploaded-files: Vis opplastede filer
-      tag-include-file-summary: Inkluder filsammendrag
-      tag-include-directory-structure: Inkluder katalogstruktur
-      tag-show-line-numbers: Vis linjenumre
-      tag-remove-empty-lines: Fjern tomme linjer
-      tag-remove-comments: Fjern kommentarer
-  resistor-calculator:
-    title: Motstandskalkulator
-    description: Beregn motstandsverdier fra/til båndfarger
-    texts:
-      label-4-band: 4-bånds
-      label-5-band: 5-bånds
-      label-6-band: 6-bånds
-      label-1: ±1 %
-      label-2: ±2 %
-      label-5: ±5 %
-      label-10: ±10 %
-      title-resistor-converter: Motstandsomformer
-      label-band-count: Antall bånd
-      placeholder-e-g-red-violet-brown-gold: f.eks. rød, fiolett, brun, gull
-      title-standard-notation: Standardnotasjon
-      placeholder-e-g-2k7ω-5-or-2k7-5: f.eks. 2k7Ω ±5 % eller 2k7 5 %
-      title-resistor-bands: Motstandsbånd
-      placeholder-e-g-2700: f.eks. 2700
-      label-tolerance: Toleranse
-      title-numeric-value: Numerisk verdi
-      tag-convert: Konvertere
-      tag-axial: Aksial
-      tag-radial: Radial
-    text:
-      bands-notation: Bånd → Notasjon
-      notation-bands: Notasjon → Bånd
-      number-notation: Tall → Notasjon
-      notation-number: Notasjon → Tall
   sed-command-generator:
     title: Sed-kommandogenerator
     description: Generer unix sed-kommandoer
@@ -6880,49 +5187,6 @@ tools:
       tag-in-place-editing-i: Redigering på stedet (-i)
       tag-extended-regex-e: Utvidet regex (-E)
       tag-suppress-automatic-printing-n: Undertrykk automatisk utskrift (-n)
-  sed-memo:
-    title: Sed jukselapp
-    description: sed unix-kommando jukseark
-  social-link-sharer:
-    title: Sosial lenkedeler
-    description: Generer delingslenke href for vanlige sosiale nettverk
-    texts:
-      label-facebook: Facebook
-      label-twitter: Twitter
-      label-linkedin: LinkedIn
-      label-reddit: Reddit
-      label-whatsapp: WhatsApp
-      label-telegram: Telegram
-      label-email: E-post
-      title-share-link-generator: 🔗 Del lenkegenerator
-      label-page-url: Side-URL
-      placeholder-https-example-com: https://example.com
-      label-page-title: Sidetittel
-      placeholder-amazing-page-title: Fantastisk sidetittel
-      label-page-description: Sidebeskrivelse
-      placeholder-brief-description-of-the-page: Kort beskrivelse av siden
-      label-platform: Plattform
-      placeholder-choose-a-platform: Velg en plattform
-      label-generated-share-link: Generert delingslenke
-      tag-copy-all-links: 📋 Kopier alle lenker
-      tag-all-platforms: 🔗 Alle plattformer
-  sql-parameters:
-    title: SQL-parametergenerator
-    description: Forbered SQL-setning fra en gitt parametrisert SQL-spørring og parametere
-    texts:
-      title-sql-generator: SQL-generator
-      label-parameterized-sql-statement: 'Parameterisert SQL-setning:'
-      placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
-        f.eks. VELG * FRA brukere HVOR navn = :navn OG alder &gt; ? OG type =
-        {'@'}type
-      title-parameters: Parametere
-      placeholder-name-e-g-name-or-type: Navn (f.eks. navn eller type)
-      placeholder-value-e-g-alice-or-42-or-1-3: Verdi (f.eks. Alice eller 42 eller 1,3)
-      label-generated-sql: 'Generert SQL:'
-      tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix: >-
-        For posisjonsparametere, la Navn stå tomt. For navngitte parametere,
-        skriv inn navn uten prefikset &#39;?&#39; eller &#39;{'@'}&#39;
-      tag-generate-sql: Generer SQL
   toml-linter:
     title: TOML-linter
     description: Lint og sjekk TOML-innhold
@@ -6931,110 +5195,6 @@ tools:
       title-linting-error: Loingfeil
       title-valid-toml: Gyldig TOML
       tag-no-errors-found-your-toml-is-valid: Ingen feil funnet. TOML-en din er gyldig!
-  translator:
-    title: Tekstoversetter
-    description: Oversett tekst fra ett språk til et annet (ved hjelp av opus-mt)
-    texts:
-      label-afrikaans: afrikansk
-      label-amharic: Amharisk
-      label-arabic: Arabisk
-      label-azerbaijani: Aserbajdsjansk
-      label-basque: Baskisk
-      label-belarusian: Hviterussisk
-      label-bengali: Bengalsk
-      label-bulgarian: Bulgarsk
-      label-catalan: Katalansk
-      label-chinese: kinesisk
-      label-croatian: Kroatisk
-      label-czech: Tsjekkisk
-      label-danish: Dansk
-      label-dutch: Nederlandsk
-      label-english: Engelsk
-      label-estonian: Estisk
-      label-finnish: finsk
-      label-french: Fransk
-      label-galician: Galisisk
-      label-georgian: Georgisk
-      label-german: Tysk
-      label-greek: Gresk
-      label-hebrew: Hebraisk
-      label-hindi: Ingen
-      label-hungarian: Ungarsk
-      label-icelandic: Islandsk
-      label-indonesian: Indonesisk
-      label-irish: Irsk
-      label-italian: Italiensk
-      label-japanese: japansk
-      label-kazakh: Kasakhisk
-      label-korean: Koreansk
-      label-latvian: Latvisk
-      label-lithuanian: Litauisk
-      label-macedonian: Makedonsk
-      label-malay: Malayisk
-      label-norwegian: norsk
-      label-persian: Persisk
-      label-polish: Pusse
-      label-portuguese: Portugisisk
-      label-romanian: Rumensk
-      label-russian: Russisk
-      label-serbian: Serbisk
-      label-slovak: Slovakisk
-      label-slovenian: Slovensk
-      label-spanish: Spansk
-      label-swahili: Swahili
-      label-swedish: Svensk
-      label-tamil: tamilsk
-      label-telugu: Telugu
-      label-thai: Thai
-      label-turkish: Tyrkisk
-      label-ukrainian: Ukrainsk
-      label-urdu: Urdu
-      label-vietnamese: Vietnamesisk
-      label-welsh: Walisisk
-      title-text-translator: Tekstoversetter
-      placeholder-enter-text-to-translate: Skriv inn tekst som skal oversettes...
-      label-from: 'Fra:'
-      placeholder-from: Fra
-      label-to: 'Til:'
-      placeholder-to: Til
-      placeholder-translation-will-appear-here: Oversettelsen vil vises her ...
-      tag-translate: Oversett
-    externalAccess: >-
-      Dette verktøyet laster ned oversettelsesmodeller
-      (Xenova/opus-mt-[kilde]-[mål]) på https://huggingface.co/
-  unicode-to-gsm7:
-    title: Unicode til GSM-7
-    description: >-
-      Kod Unicode-tekst til SMS GSM-7-koding og vis relatert
-      SMS-sendeinformasjon
-    texts:
-      input-label-your-text-to-encode-to-gsm-7: Teksten din som skal kodes til GSM-7
-      input-placeholder-put-your-text-here: Legg inn teksten din her...
-      output-label-gsm-7-encoded-version: 'GSM-7-kodet versjon:'
-      title-sms-info: SMS-informasjon
-      label-encoding: 'Koding:'
-      label-message-size: 'Meldingsstørrelse:'
-      label-total-size: 'Total størrelse:'
-      label-segments-count: 'Antall segmenter:'
-      label-non-gsm-7-characters: 'Ikke-GSM-7-tegn:'
-  which-day:
-    title: Hvilken dag?
-    description: Gitt et dag- og måneds- og årsområde, oppgi alle ukedagene en gitt dato er
-    texts:
-      label-day-in-month: 'Dag i måneden:'
-      label-month: 'Måned:'
-      label-start-year: Startår
-      label-end-year: Sluttår
-    text:
-      sunday: søndag
-      monday: mandag
-      tuesday: tirsdag
-      wednesday: onsdag
-      thursday: torsdag
-      friday: fredag
-      saturday: lørdag
-      year: År
-      weekday: Ukedag
   wireguard-config-generator:
     title: Wireguard-konfigurasjonsgenerator
     description: Generer konfigurasjonsfiler for Wireguard-server og -klienter
@@ -7171,20 +5331,6 @@ tools:
       tag-estimated-slow-offline-crack-time-1e4-s: 'Beregnet langsom offline sprekktid (1e4/s):'
       tag-estimated-online-throttling-crack-time-10-s: 'Estimert online struplingstid (10/s):'
       tag-estimated-online-no-throttling-crack-time-10-s: 'Estimert online sprekktid uten struping (10/s):'
-  credit-card-checker:
-    title: Kredittkortkontrollør
-    description: Sjekk et kredittkortnummer for gyldighet
-    texts:
-      label-credit-card-number: 'Kredittkortnummer:'
-      placeholder-e-g-4111-1111-1111-1111: f.eks. 4111 1111 1111 1111
-      title-credit-card-number-info: Kredittkortnummerinformasjon
-      label-formatted: 'Formatert:'
-      label-pan-truncated: 'PAN avkortet:'
-      label-scheme: 'Ordning:'
-      label-major-industry-identifier: 'Hovedbransjeidentifikator:'
-      label-issuer-identifier-number: 'Utstederidentifikasjonsnummer:'
-      label-cvv-length: 'CVV-lengde:'
-      tag-invlid-credit-card-number: Ugyldig kredittkortnummer
   database-connection-string-builder:
     title: Strengbygger for databasetilkobling
     description: Bygg tilkoblingsstreng for felles database
@@ -7238,23 +5384,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Effekten i milliwatt må være større enn 0
-  diceware-generator:
-    title: Diceware passordgenerator
-    description: Generer tilfeldig passord ved hjelp av Diceware-metoden
-    texts:
-      label-english: Engelsk
-      label-english-eff: Engelsk EFF
-      label-spanish: Spansk
-      label-japanese: japansk
-      label-swedish: Svensk
-      text-diceward-passwords-copied-to-clipboard: Diceward-passord kopiert til utklippstavlen!
-      label-number-of-diceware-passwords-to-generate: 'Antall Diceware-passord som skal genereres:'
-      label-languages: 'Språk:'
-      label-generated-passwords: 'Genererte passord:'
-      placeholder-diceware-passwords: Diceware-passord...
-      tag-copy: Kopiere
-      tag-refresh: Forfriske
-      label-russian: Russisk
   gtin-validator:
     title: GTIN-validator
     description: >-
@@ -7279,119 +5408,7 @@ tools:
     externalAccess: >-
       Dette verktøyet åpner en ny fane med domenet for å sjekke på
       https://www.iana.org/whois
-  keyboard-layout-converter:
-    title: Tastaturoppsettkonverterer
-    description: Konverter tastesekvens fra ett tastaturoppsett til et annet
-    texts:
-      label-arabic-ar-arabic-keyboard: Arabisk (ar) – arabisk tastatur
-      label-belarusian-by-cyrillic-qwerty: Hviterussisk (av) – kyrillisk QWERTY
-      label-colemak-colemak-colemak-layout: Colemak (colemak) – Colemak-oppsett
-      label-czech-cs-qwertz: Tsjekkisk (cs) – QWERTZ
-      label-dvorak-dvorak-dvorak-layout: Dvorak (dvorak) – Dvorak-oppsett
-      label-english-en-qwerty: Engelsk (en) – QWERTY
-      label-french-fr-azerty: Fransk (fr) – AZERTY
-      label-german-de-qwertz: Tysk (de) – QWERTZ
-      label-greek-gr-greek-keyboard: Gresk (gr) – Gresk tastatur
-      label-hebrew-he-hebrew-keyboard: Hebraisk (he) – Hebraisk tastatur
-      label-italian-it-qwerty: Italiensk (it) – QWERTY
-      label-kazakh-kk-cyrillic-qwerty: Kasakhisk (kk) – kyrillisk QWERTY
-      label-korean-kr-hangul-keyboard: Koreansk (kr) – Hangul-tastatur
-      label-persian-fa-persian-keyboard: Persisk (fa) – Persisk tastatur
-      label-russian-ru-cyrillic-jcuken: Russisk (ru) – kyrillisk JCUKEN
-      label-spanish-es-qwerty-spanish-iso: Spansk (es) – QWERTY (spansk ISO)
-      label-swedish-sv-qwerty-nordic: Svensk (sv) – QWERTY (nordisk)
-      label-turkish-tr-turkish-qwerty-q: Tyrkisk (tr) – Tyrkisk QWERTY (Q)
-      label-ukrainian-uk-cyrillic-jcuken: Ukrainsk (Storbritannia) – kyrillisk JCUKEN
-      title-keyboard-layout-converter: Tastaturoppsettkonverterer
-      placeholder-source-layout: Kildeoppsett
-      placeholder-target-layout: Måloppsett
-      placeholder-type-here: Skriv her…
-      label-input-value: 'Inndataverdi:'
-      title-converted-to-target-keyboard-layout: Konvertert til måltastaturoppsett
-      placeholder-converted-output: Konvertert utgang
-  niceware-bytes-to-passphrase:
-    title: Niceware Bytes til passordfrase
-    description: Konverter byte-array til passordfrase og omvendt
-    texts:
-      title-hex-array-to-niceware-passphrase: Hex-matrise til Niceware-passordfrase
-      placeholder-put-your-hex-array-here: Sett inn heksadesimalarrayet ditt her...
-      label-hex-array-to-encode: 'Heksadesimal array som skal kodes:'
-      label-converted-niceware-passphrase: 'Konvertert Niceware-passordfrase:'
-      title-niceware-passphrase-to-hex-array: Niceware-passordfrase til heksadesimal array
-      label-uppercase: Store bokstaver
-      label-group-by: Grupper etter
-      label-split-as-row-by: Del som rad etter
-      placeholder-put-your-niceware-passphrase-here: Skriv inn niceware-passordet ditt her...
-      label-niceware-passphrase-to-decode: 'Niceware-passordfrase for dekoding:'
-      label-converted-to-hex-array: 'Konvertert til heksadesimal array:'
-      tag-digit-0-no-grouping: (Siffer 0 = Ingen gruppering)
-      tag-digit-0-no-row: (Siffer 0 = Ingen rad)
-  toon-to-json:
-    texts:
-      message-provided-json-is-not-valid: Den oppgitte TOON-en er ikke gyldig
-      output-label-json-version: 'JSON-versjon av TOON-innholdet ditt:'
-      input-placeholder-paste-your-raw-toon-here: Lim inn rått TOON-innhold her ...
-      input-label-your-raw-toon: 'Ditt rå TOON-innhold:'
-    title: TOON til JSON
-    description: Konverter TOON-representasjon til JSON-objekt for LLM-bruk
-  json-to-toon:
-    texts:
-      message-provided-json-is-not-valid: Forutsatt at JSON ikke er gyldig.
-      input-placeholder-paste-your-raw-json-here: Lim inn den rå JSON-en din her...
-      input-label-your-raw-json: 'Din rå JSON:'
-      output-label-toon-version-of-your-json: 'TOON-versjon av JSON-en din:'
-    title: JSON til TOON
-    description: Konverter JSON-objekt til TOON-representasjon for LLM/GPT-bruk
   external-link-goto: 'For å åpne dette verktøyet, følg denne lenken:'
-  argon2-hash:
-    title: Argon2 Hasher
-    description: Beregn Argon2-hasher med parametere
-    texts:
-      label-argon2id: Argon2id
-      label-argon2i: Argon2i
-      label-argon2d: Argon2d
-      label-hex: Heksagon
-      label-encoded: Kodet
-      label-binary: Binær
-      label-algorithm: 'Algoritme:'
-      label-password: 'Passord:'
-      placeholder-enter-password: Skriv inn passord
-      label-salt-hex: 'Salt (heks):'
-      placeholder-optional-hex-salt: Valgfritt heksadesimalt salt
-      label-iterations: 'Iterasjoner:'
-      label-memory-kib: 'Minne (KiB):'
-      label-parallelism: 'Parallellisme:'
-      label-hash-length: 'Hash-lengde:'
-      label-output-type: 'Utgangstype:'
-      title-argon2-hash: Argon2 Hash
-      tag-generate: Generere
-  binary-calculator:
-    title: Binær kalkulator
-    description: >-
-      Beregn bitvise/binære operasjoner (OG, ELLER, XOR, IKKE, forskyvninger)
-      mellom to tall
-    texts:
-      label-decimal: Desimal
-      label-hexadecimal: 'Heksadesimal:'
-      label-octal: 'Oktal:'
-      label-binary: 'Binær:'
-      label-a-and-b: A OG B
-      label-a-or-b: A ELLER B
-      label-a-xor-b: A XOR B
-      label-not-a: IKKE EN
-      label-a-b-left-shift: A << B (Venstre Shift)
-      label-a-b-right-shift: A >> B (Høyre Shift)
-      message-number-is-invalid: Nummeret er ugyldig
-      label-a: A=
-      placeholder-enter-a: Skriv inn A
-      label-b: B=
-      placeholder-enter-b: Skriv inn B
-      label-operation: 'Operasjon:'
-      placeholder-select-operation: Velg operasjon
-      title-result: Resultat
-      label-decimal-signed: 'Desimal (med fortegn):'
-      label-decimal-unigned: 'Desimal (usignert):'
-      title-bitmask: Bitmaske
   chmod-memo:
     title: chmod-kommandoen Cheatsheet
     description: Jukseark for endringer i Linux-tillatelser
@@ -7408,24 +5425,6 @@ tools:
       tag-radial: Radial
       tag-remove: Fjerne
       tag-add-color-stop: Legg til fargestopp
-  css-units-converter:
-    title: CSS-enhetskonverterer
-    description: Konverter verdier fra vanlige CSS-enheter (em, rem, px, vw, vh, %)
-    texts:
-      label-pixels-px: Piksler (px)
-      label-ems-em: Ems (em)
-      label-rems-rem: Rems (rem)
-      label-percent: Prosent (%)
-      label-viewport-width-vw: Viewportbredde (vw)
-      label-viewport-height-vh: Høyde på visningsport (vh)
-      label-value-to-convert: 'Verdi som skal konverteres:'
-      label-from-unit: 'Fra enhet:'
-      label-to-unit: 'Til enhet:'
-      label-base-font-size-px: Basisskriftstørrelse (px)
-      label-viewport-width-px: Viewportbredde (px)
-      label-viewport-height-px: Høyde på visningsport (px)
-      title-conversion: Omdannelse
-      label-converted-value: 'Konvertert verdi:'
   docker-compose-to-env-file:
     title: Docker Compose til .env-fil
     description: Pakk ut .env-fil fra en eksisterende Docker Compose-fil
@@ -7433,69 +5432,6 @@ tools:
       label-docker-compose-file: 'Docker Compose-fil:'
       placeholder-paste-your-docker-compose-yaml-here: Lim inn docker-compose YAML-filen din her ...
       title-extract-env: Pakk ut .env
-  emv-tlv-decoder:
-    title: EMV TLV-dekoder
-    description: >-
-      Dekoder EMV TLV-dataene (tag-lengde-verdi) og de individuelle taggene med
-      utvidet betydning (som TVR (tag 95), terminalfunksjoner (tag 9F33) osv.)
-    texts:
-      tag-: —
-      tag-tag: Tagg
-      tag-length: Lengde
-      tag-value: Verdi
-      tag-description: Beskrivelse
-      tag-bit-level-interpretation: Bitnivåtolkning
-      label-tlv-hex-input: TLV heksadesimal inndata
-      placeholder-paste-emv-tlv-hex-string-e-g-6f1a8407a0000000031010a50f500b5649534120435245444954: >-
-        Lim inn EMV TLV heksadesimalstreng (f.eks.
-        6F1A8407A0000000031010A50F500B5649534120435245444954)
-      label-kernel-type: 'Kjernetype:'
-      title-decoded-emv-tags: Dekodede EMV-tagger
-      tag-parse-tlv: Analyser TLV
-  eth-transaction-decoder:
-    title: ETH-transaksjonsdekoder
-    description: Ethereum-transaksjonsdekoder med Smart Contract ABI
-    texts:
-      label-smart-contract-abi: 'Smart kontrakt ABI:'
-      placeholder-paste-abi-json-here: Lim inn ABI JSON her
-      label-raw-transaction-0x-or-json-transaction: 'Rå transaksjon (0x...) eller JSON-transaksjon:'
-      title-decoded-transaction: Dekodet transaksjon
-      label-from: Fra
-      label-to: Til
-      label-value: Verdi
-      label-gas: Gass
-      label-gas-price: Bensinpris
-      label-nonce: Nonce
-      label-method: Metode
-      label-signature: Signatur
-      label-arguments: Argumenter
-      title-structured-output-json: Strukturert utdata JSON
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: '{''{''}"til":"0x...","data":"0x..."{''}''} eller rå 0x....'
-    service:
-      texts:
-        transaction-data-must-start-with-0x: Transaksjonsdata må starte med 0x
-  file-splitter:
-    title: Fildeler
-    description: >-
-      Del JSON-, XML- eller tekstfilen enten etter gruppe noder eller etter
-      gruppe linjer
-    texts:
-      placeholder-strategy-value: Strategiverdi...
-      title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: >-
-        Dra og slipp en TXT-, JSON- eller XML-fil hit, eller klikk for å velge
-        en fil
-      tag-split-by-lines: Delt etter linjer
-      tag-split-by-nodes: Delt etter noder
-      tag-max-chunk-size-kb: 'Maksimal Chunk-størrelse (KB):'
-      tag-fixed-count: 'Fast antall:'
-      tag-chunk-count: 'Antall biter:'
-      tag-preview-chunks: Forhåndsvise biter?
-      tag-process-chunks: Prosessbiter
-      tag-download-all: Last ned alle
-      tag-download: Last ned
-    service:
-      texts:
-        unsupported-format-or-invalid-content: Ustøttet format eller ugyldig innhold
   gitignore-generator:
     title: GitIgnore-generator
     description: Generer .gitignore for et sett med vanlige maler
@@ -7506,23 +5442,6 @@ tools:
     externalAccess: >-
       Dette verktøyet laster ned .gitignore fra
       https://github.com/github/gitignore ved hjelp av Github API
-  i-and-l-checker:
-    title: I og L Checker
-    description: Sjekk et passord eller en tekstmelding med utheving av 1, l, I, 0, O
-    texts:
-      label-text-to-check: 'Tekst for å sjekke:'
-      placeholder-paste-your-text-here: Lim inn teksten din her...
-      title-legend: Legende
-      tag-i: jeg
-      tag-uppercase-letter-i: '- Stor bokstav i'
-      tag-l: l
-      tag-lowercase-letter-l: '- Liten bokstav L'
-      tag-1: '1'
-      tag-number-1: '- Nummer 1'
-      tag-0: '0'
-      tag-number-0: '- Nummer 0'
-      tag-o: DE
-      tag-uppercase-letter-o: '- Stor bokstav O'
   ipv4-subnets-list:
     title: IPv4-delnettliste
     description: List opp alle mulige undernett for en gitt CIDR
@@ -7536,59 +5455,6 @@ tools:
       tag-first-ip: Første IP-adresse
       tag-last-ip: Siste IP-adresse
       tag-broadcast: Kringkaste
-  json-to-msgpack:
-    title: JSON til MessagePack
-    description: Konverter JSON til MessagePack
-    texts:
-      message-json-is-invalid: JSON er ugyldig
-      label-output-filename: 'Utdatafilnavn:'
-      placeholder-enter-output-filename: Skriv inn navnet på utdatafilen
-      label-json-to-convert: 'JSON for å konvertere:'
-      placeholder-enter-json-to-convert: Skriv inn JSON for å konvertere...
-      title-msgpack-binary: 'MsgPack binærfil:'
-      tag-convert: Konvertere
-      tag-download-msgpack-file: Last ned MsgPack-filen
-  markdown-lorem-ipsum:
-    title: Markdown Lorem Ipsum
-    description: Generer Lorem Ipsum i markdown
-    texts:
-      label-atx: 'ATX (#, ##, ###)'
-      label-setext: Setttekst (====, ----)
-      label-unordered: Uordnet (-, *, +)
-      label-ordered-1-2-3: Bestilt (1., 2., 3.)
-      label-language: 'Språk:'
-      label-blocks: 'Blokker:'
-      label-sentences-per-paragraph: 'Setninger per avsnitt:'
-      title-styles: Stiler
-      label-block-types: 'Blokktyper:'
-      label-inline-styles: Innebygde stiler
-      label-header-style: 'Overskriftsstil:'
-      label-list-style: 'Listestil:'
-      title-block-frequencies: Blokkfrekvenser
-      label-headers: 'Overskrifter:'
-      label-lists: 'Lister:'
-      label-code: 'Kode:'
-      label-quotes: 'Sitater:'
-      title-generated-markdown: Generert avslag
-      tag-headers: Overskrifter
-      tag-lists: Lister
-      tag-code: Kode
-      tag-quotes: Sitater
-      tag-emphasis: Vektlegging
-      tag-strong: Sterk
-      tag-links: Lenker
-      tag-inline-code: Innebygd kode
-      tag-generate: Generere
-      tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: Skriv ut (dvs. bruk en PDF-skriver for å få en PDF-fil)
-  msgpack-to-json:
-    title: Meldingspakke til JSON
-    description: Konverter MessagePack-fil til JSON
-    texts:
-      title-input-message-pack-file-or-content: Input Message Pack-fil eller innhold
-      label-file: Fil
-      label-hex-content: 'Heksadesimalt innhold:'
-      title-drag-and-drop-msgpack-file-here-or-click-to-select-a-file: Dra og slipp MsgPack-filen hit, eller klikk for å velge en fil
-      title-json-content: JSON-innhold
   pdf-compressor:
     title: PDF-kompressor
     description: Optimaliser og komprimer PDF med Ghostscript
@@ -7630,26 +5496,6 @@ tools:
       tag-connect: Koble til
       tag-disconnect: Frakople
       tag-send: Sende
-  shamirs-secret-sharing:
-    title: Shamirs hemmelige deling
-    description: Tillat deling og omskriving av en hemmelighet ved hjelp av Shamir\
-    texts:
-      label-text: Tekst
-      label-hexadecimal: Heksadesimal
-      label-base64: Base64
-      label-secret-mode: 'Hemmelig modus:'
-      title-share-a-secret-split: Del en hemmelighet (delt)
-      label-secret: 'Hemmelig:'
-      placeholder-enter-secret-text: Skriv inn hemmelig tekst
-      label-threshold-minimum-shares-to-recover: 'Terskel (minimum antall aksjer som skal gjenopprettes):'
-      label-number-of-shares: 'Antall aksjer:'
-      title-generated-shares: Genererte delinger
-      title-recombine-a-secret: Rekombiner en hemmelighet
-      label-your-shares: 'Dine aksjer:'
-      placeholder-paste-your-shares-here: Lim inn delingene dine her...
-      title-recombined-secret: Rekombinert hemmelighet
-      tag-split-secret: Del hemmeligheten
-      tag-recombine: Rekombiner
   short-urls-expander:
     title: Utvider for korte URL-er
     description: Utvid korte nettadresser for å målrette mot fullstendige nettadresser
@@ -7784,55 +5630,12 @@ tools:
     externalAccess: >-
       Dette verktøyet laster ned .gitattributes fra
       https://github.com/gitattributes/gitattributes ved hjelp av Github API.
-  html-to-xhtml:
-    title: HTML til XHTML
-    description: Konverter HTML til streng XHTML (XML-parsbar, selvlukkende tagger...)
-    texts:
-      placeholder-your-html-content: HTML-innholdet ditt...
-      label-your-html-to-convert-to-xhtml: 'HTML-koden din som skal konverteres til XHTML:'
-      label-add-xhtml-xmlns: 'Legg til XHTML xml-filer:'
-      label-indentation: 'Innrykk:'
-      title-output-xhtml: 'Utdata XHTML:'
-  javascript-obfuscator:
-    title: Javascript-forvirring
-    description: Javascript-kodeforvirrer ved bruk av base64- eller rot13-koding
-    texts:
-      label-base-64: Grunnlag 64
-      label-rot-13: ROT 13
-      label-obfuscator-io: Obfuscator.io
-      label-your-javascript-code-to-obfuscate: 'JavaScript-koden din som skal obfuseres:'
-      label-obfuscation-method: 'Forvirringsmetode:'
-      title-obfuscted-js-code: Obfusktert JS-kode
-      placeholder-enter-your-javascript-code-here: // Skriv inn JavaScript-koden din her
-  online-wiktionary:
-    title: Online ordbok
-    description: Søk etter ord i Wiktionary
-    texts:
-      label-english: Engelsk
-      label-french: Fransk
-      label-german: Tysk
-      label-spanish: Spansk
-      label-italian: Italiensk
-      label-russian: Russisk
-      label-chinese: kinesisk
-      label-japanese: japansk
-      label-arabic: Arabisk
-      placeholder-enter-a-word: Skriv inn et ord…
-      placeholder-select-a-language: Velg et språk
-      tag-search-on-wiktionary: Søk på Wiktionary
-      tag-enter-a-word-and-select-a-language-to-load-wiktionary: Skriv inn et ord og velg et språk for å laste Wiktionary
-    externalAccess: >-
-      Dette verktøyet søker etter orddefinisjoner i https://www.wiktionary.org/
-      (etter språk) i en iframe.
   ptr-dns-generator:
     title: PTR DNS-generator
     description: Generer DNS PTR-oppføringer
     texts:
       label-ip-address-ipv4-or-ipv6: 'IP-adresse (IPv4 eller IPv6):'
       placeholder-e-g-192-168-1-10-or-2001-db8-1: f.eks. 192.168.1.10 eller 2001:db8::1
-  screen-memo:
-    title: Skjermkommando-jukseark
-    description: Skjerm Linux-kommandonotat
   svg-previewer:
     title: SVG-forhåndsvisning
     description: Forhåndsvis SVG-filer
@@ -7846,33 +5649,6 @@ tools:
   tmux-memo:
     title: Tmux-kommando-jukseark
     description: Tmux Linux-kommandonotat
-  trigo-viewer:
-    title: Visualisator for trigonometrisk/ligningskurve
-    description: Visualiser trigonometriske ligninger eller ligninger avhengig av x
-    texts:
-      text-degrees: Grader (°)
-      text-value: Verdi
-      placeholder-enter-equation-in-terms-of-x-e-g-sin-x-cos-2-x: Skriv inn ligningen i form av x (f.eks. sin(x) + cos(2*x))
-      label-equation-in-term-of-x: 'Ligning i termen av x:'
-      label-domain: 'Domene:'
-      tag-reset-zoom: Tilbakestill zoom
-  zellij-memo:
-    title: Zellij-kommandoen jukseark
-    description: Zellij Linux-kommandonotat
-  dead-pixel:
-    texts:
-      title-dead-pixel-iframe: dødpiksel-iframe
-      tag-: '`;'
-      tag-keyboard-shortcuts: 'Tastatursnarveier:'
-      tag-arrow-right-arrow-down-space: Pil høyre, pil ned, mellomrom
-      tag-next-color: Neste farge
-      tag-arrow-left-arrow-up: Pil venstre, pil opp
-      tag-previous-color: Forrige farge
-      tag-esc: ESC
-      tag-exit-dead-pixel-mode: ': Avslutt dødpikselmodus'
-      tag-start-dead-pixel: Start død piksel
-    title: Død pikseltester
-    description: Verktøy for å sjekke om en piksel på skjermen er død eller ikke.
   UnitsConverter:
     texts:
       exclude-si-prefixes: Ekskluder SI-prefikser
@@ -7987,24 +5763,6 @@ tools:
       tag-you-must-self-host-docker-image-download-service-see: 'Du må være vert for Docker Image Download Service selv. Se:'
       tag-docker-image-download-service-install: Installasjon av Docker Image Download Service
       tag-download-image: Last ned bilde
-  epub-to-markdown:
-    title: Epub til Markdown
-    description: Konverter en EPUB-fil til fullstendig nedskalert innhold
-    externalAccess: 'null'
-    texts:
-      label-markdown: Nedsatt pris
-      label-plain-text: Vanlig tekst
-      label-format: 'Format:'
-      title-drop-an-epub-file-here-or-click-to-select-a-file: Slipp en EPUB-fil her, eller klikk for å velge en fil
-      title-metadata: Metadata
-      label-title: 'Tittel:'
-      label-creator: 'Skaper:'
-      label-language: 'Språk:'
-      label-publisher: 'Forlegger:'
-      label-identifier: 'Identifikator:'
-      label-rights: 'Rettigheter:'
-      label-description: 'Beskrivelse:'
-      title-epub-content: Epub-innhold
   explainshell:
     title: Forklar Shell-kommandoen
     description: >-
@@ -8041,62 +5799,6 @@ tools:
     title: Jukseark for RJ45 Cat6-ledninger
     description: Komplett jukseark for RJ45 Cat6-ledninger
     externalAccess: 'null'
-  rsvp-reader:
-    title: RSVP-leser
-    description: >-
-      Et verktøy for rask seriell visuell presentasjon (RSVP) som lar deg lime
-      inn tekst og få ordene vist ett om gangen med en konfigurerbar verdi for
-      ord per minutt (WPM).
-    externalAccess: 'null'
-    texts:
-      label-text-to-read: 'Tekst å lese:'
-      placeholder-paste-or-type-your-text-here: Lim inn eller skriv inn teksten din her ...
-      title-drop-an-pdf-epub-or-txt-file-here-or-click-to-select-a-file: Slipp en PDF-, EPUB- eller txt-fil her, eller klikk for å velge en fil
-      label-word-per-minute: 'Ord per minutt:'
-      label-chunk-size: 'Størrelse på biter:'
-      label-large-chunk-slowdown: Stor del av nedbremsingen (%)
-      title-pauses: Pauser (%)
-      label-sentence-end: Setningsslutt
-      label-paragraph-end: Avsnittsslutt
-      label-punctuation: Tegnsetting
-      title-appearance: Utseende
-      label-font-size: 'Skriftstørrelse:'
-      label-font-color: 'Skriftfarge:'
-      label-background: 'Bakgrunn:'
-      tag-no-text-to-read-please-input-some-text-in-text-tab: Ingen tekst å lese. Vennligst skriv inn litt tekst i Tekst-fanen.
-      tag-play-space: Lek (plass)
-      tag-pause-space: Pause (mellomrom)
-      tag-back: Tilbake (←)
-      tag-next: Neste (→)
-      tag-reset: Tilbakestill
-      tag-or: '- ELLER -'
-      tag-control-playback-and-navigation-without-touching-the-mouse: Styr avspilling og navigasjon uten å berøre musen.
-      tag-shortcut: Snarvei
-      tag-action: Handling
-      tag-space: Rom
-      tag-play-pause: Spill av / Pause
-      tag-right-arrow: (Høyre pil)
-      tag-skip-forward-one-chunk: Hopp fremover ett stykke
-      tag-left-arrow: (Venstrepil)
-      tag-skip-backward-one-chunk: Hopp bakover ett stykke
-      tag-up-arrow: (Pil opp)
-      tag-increase-wpm: Øk WPM
-      tag-down-arrow: (Pil ned)
-      tag-decrease-wpm: Reduser WPM
-      tag-home: Hjem
-      tag-jump-to-start: Hopp til start
-      tag-end: Slutt
-      tag-jump-to-end: Hopp til slutten
-    text:
-      please-provide-some-text-first: Vennligst legg inn litt tekst først.
-      unsupported-file-type: Filtype som ikke støttes.
-      display: Utstilling
-      text: Tekst
-      settings: Innstillinger
-      keyboard-shortcuts: Tastatursnarveier
-      ready: Ferdig
-      words: ord
-      wpm: WPM
   speed-converter:
     title: Hastighetsomformer
     description: Konverter verdier mellom hastighetsenheter
@@ -8168,24 +5870,6 @@ tools:
     title: Volumstrømningshastighetskonverter
     description: Konverter verdier mellom volumstrømningsenheter
     externalAccess: 'null'
-  tip-calculator:
-    title: Tipskalkulator
-    description: Beregn tipset for en regning og del det mellom flere personer.
-    texts:
-      title-bill-details: Fakturadetaljer
-      label-bill-amount: 'Fakturabeløp:'
-      placeholder-total-bill: Total regning
-      label-tip-percentage: 'Tipsprosent:'
-      placeholder-tip: Tips %
-      label-number-of-person: 'Antall personer:'
-      placeholder-people: Mennesker
-      title-results: Resultater
-      label-tip-amount: 'Tipsbeløp:'
-      label-total-bill: 'Total regning:'
-      label-amount-per-person: 'Beløp per person:'
-      title-quick-tip: Hurtigtips %
-      tag-const-billamount-ref: konstant fakturaBeløp = ref
-      tag-: '%'
   json-to-env:
     title: JSON til .env
     description: >-
@@ -8197,205 +5881,6 @@ tools:
       input-label-your-json: Din JSON
       input-placeholder-paste-your-json-here: Lim inn JSON-en din her ...
       output-label-env-from-your-json: .env fra JSON-en din
-  calendar-converter:
-    service:
-      text:
-        sunday: søndag
-        wednesday: onsdag
-        tuesday: tirsdag
-        monday: mandag
-        thursday: torsdag
-        friday: fredag
-        saturday: lørdag
-        invalid-year-length-hebrew_year_days-hebcal-0-days: 'Ugyldig årslengde: {0} dager.'
-        common-deficient-353-days: Vanlig mangel (353 dager)
-        common-regular-354-days: Vanlig regelmessig (354 dager)
-        common-complete-355-days: Felles komplett (355 dager)
-        embolismic-deficient-383-days: Embolisk mangel (383 dager)
-        embolismic-regular-384-days: Embolisk regelmessig (384 dager)
-        embolismic-complete-385-days: Fullstendig embolisme (385 dager)
-        normal-year: Normalt år
-        leap-year: Skuddår
-    title: Kalenderkonverterer
-    description: >-
-      Konverter datoer og klokkeslett mellom gregorianske, julianske, hebraiske,
-      islamske, persiske, maya-, indiske, fransk-republikanske, ISO-8601-,
-      Unix-tid og Excel-serieformater
-    externalAccess: 'null'
-    texts:
-      label-january: januar
-      label-february: februar
-      label-march: mars
-      label-april: april
-      label-may: mai
-      label-june: juni
-      label-july: juli
-      label-august: august
-      label-september: september
-      label-october: oktober
-      label-november: november
-      label-december: desember
-      label-nisan-נִיסָן: Nisan
-      label-iyyar-אִיָּר: Iyyar (Iyyar)
-      label-sivan-סִיוָן: Sivan
-      label-tammuz-תַּמּוּז: Tammuz
-      label-av-אָב: Gjennomsnitt (Gjennomsnitt)
-      label-elul-אֱלוּל: Elul
-      label-tishri-תִּשְׁרֵי: Tishri
-      label-heshvan-חֶשְׁוָן: Heshvan (Heshvan)
-      label-kislev-כִּסְלֵו: Kislev
-      label-teveth-טֵבֵת: Tevet
-      label-shevat-שְׁבָט: Shevat (שְׁבָט)
-      label-adar-adar-i-אֲדָר: Adar/Adar I (Adar)
-      label-veadar-adar-ii-אֲדָר-שֵׁנִי: Veadar/Adar II (Andre adar)
-      label-muharram-مُحَرَّم: Muharram (مُحَرَّم)
-      label-safar-صَفَر: Safar (صَفَر)
-      label-rabiʿ-al-awwal-رَبيع-الأوّل: Rabiʿ al-Awwal (رَبيع الأأول)
-      label-rabiʿ-ath-thani-رَبيع-الثاني: Rabiʿ ath-Thani (رَبي الثاني)
-      label-jumada-al-ula-جُمادى-الأولى: Jumada al-Ula (جُمادى الأولى)
-      label-jumada-ath-thania-جُمادى-الآخرة: Jumada ath-Thania (جُمادى الآخرة)
-      label-rajab-رَجَب: Rajab (رجب)
-      label-shaʿban-شَعْبان: Shaʿban (شَعْبان)
-      label-ramadan-رَمَضان: Ramadan
-      label-shawwal-شَوّال: Shawwal
-      label-dhu-al-qaʿda-ذو-القَعْدة: Dhu al-Qaʿda (ذو القَعْدة)
-      label-dhu-al-hijja-ذو-الحِجّة: Dhu al-Hijja (ذو الحِجّة)
-      label-farvardin-فروردین: Farvardin (Farvardin)
-      label-ordibehesht-اردیبهشت: Ordibehesht (Ordibehesht)
-      label-khordad-خرداد: Khordad (Khordad)
-      label-tir-تیر: Tir (Tir)
-      label-mordad-مرداد: Mordad (Mordad)
-      label-shahrivar-شهریور: Shahrivar (Shahrivar)
-      label-mehr-مهر: Mer (Mer)
-      label-aban-آبان: Aban (november)
-      label-azar-آذر: Azar (Azar)
-      label-dey-دی: Dey (The)
-      label-bahman-بهمن: Bahman (Bahman)
-      label-esfand-اسفند: Esfand (mars)
-      label-caitra-चैत्र: Caitra (Chaitra)
-      label-vaisakha-वैशाख: Vaisakha (Vaishakh)
-      label-jyaistha-ज्येष्ठ: Jyaistha (senior)
-      label-asadha-आषाढ़: Asadha
-      label-sravana-श्रावण: Sravana
-      label-bhadra-भाद्रपद: Bhadra (Bhadrapada)
-      label-asvina-आश्विन: Asvina (Ashwin)
-      label-kartika-कार्तिक: Kartika
-      label-agrahayana-अग्रहायण: Agrahayana (Agrahayana)
-      label-pausa-पौष: Pause
-      label-magha-माघ: Magha
-      label-phalguna-फाल्गुन: Phalguna
-      label-vendémiaire: Vendémiaire
-      label-brumaire: Brumaire
-      label-frimaire: Frimaire
-      label-nivôse: Nivôse
-      label-pluviôse: Pluviôse
-      label-ventôse: Ventôse
-      label-germinal: Germinal
-      label-floréal: Floréal
-      label-prairial: Prairial
-      label-messidor: Messidor
-      label-thermidor: Thermidor
-      label-fructidor: Fruktidor
-      label-sans-culottides: Sans-culottides
-      label-i: jeg
-      label-ii: II
-      label-iii: III
-      label-primidi-1: Primidi (1)
-      label-duodi-2: Gi (2)
-      label-tridi-3: Tre (3)
-      label-quartidi-4: Kvartaler (4)
-      label-quintidi-5: Quintidius (5)
-      label-sextidi-6: Sextidi (6)
-      label-septidi-7: Septidia (7)
-      label-octidi-8: Octidi (8)
-      label-nonidi-9: Ja, faktisk (9)
-      label-décadi-10: Dekadi (10)
-      label-vertu-1: Dyd (1)
-      label-génie-2: Geni (2)
-      label-travail-3: Arbeid (3)
-      label-opinion-4: Mening (4)
-      label-récompenses-5: Belønninger (5)
-      label-révolution-6: Revolusjon (6)
-      tab-gregorian: Gregoriansk
-      label-date: Dato
-      label-leap: 'Hoppe:'
-      label-time: 'Tid:'
-      label-weekday: 'Ukedag:'
-      tab-julian-day: Julian Day
-      label-julian-day: 'Julian Day:'
-      tab-modified-julian: Modifisert Julian
-      label-modified-julian-day: 'Modifisert Julian Day:'
-      tab-julian-calendar: den julianske kalenderen
-      tab-gregorian-serial: Gregoriansk serienummer
-      label-gregorian-serial-day: 'Gregoriansk seriedag:'
-      tab-hebrew: Hebraisk
-      tab-islamic: islamsk
-      tab-persian: Persisk
-      tab-persian-algorithmic: Persisk algoritmisk
-      tab-mayan: Mayaene
-      label-long-count: 'Langt antall:'
-      label-haab: Håp
-      label-tzolkin: Tzolkin
-      tab-indian-civil: Indisk sivil
-      tab-french-republican: Fransk republikaner
-      label-day: 'Dag:'
-      label-month: 'Måned:'
-      label-décade: 'Tiår:'
-      label-year: 'År:'
-      tab-iso-8601: ISO‑8601
-      label-day-of-week: 'Ukedag:'
-      label-week: 'Uke:'
-      label-day-of-year: 'Årets dag:'
-      tab-unix-time: Unix-tid()
-      label-unix-time: 'Unix-tid():'
-      tab-excel-1900-windows: Excel 1900 (Windows)
-      label-excel-serial-day-1900: 'Excel-seriens dag (1900):'
-      tab-excel-1904-macintosh: Excel 1904 (Macintosh)
-      label-excel-serial-day-1904: 'Excel-seriens dag (1904):'
-      tag-this-is-a-port-of-wonderful: Dette er en fantastisk havn
-      tag-fourmilab-ch-calendar-converter: Fourmilab.ch Kalenderkonverter
-      tag-by-john-walker: av John Walker
-      tag-xa0-xa0: '&#xa0;.&#xa0;'
-      tag-update-other-calendars: Oppdater andre kalendere
-      tag-today: I dag
-  bech32:
-    title: Bech32-koder/dekoder
-    description: Kode/dekode/validere betch32(m)
-    externalAccess: 'null'
-    texts:
-      label-bech32: Bech32
-      label-bech32m: Bech32m
-      tab-decode: Dekode
-      label-bech32-m-string: 'Bech32(m) streng:'
-      placeholder-bech32-bech32m-string: Bech32 / Bech32m streng
-      label-variant: 'Variant:'
-      label-hrp: 'HRP:'
-      placeholder-hrp: HRP
-      label-payload: 'Nyttelast:'
-      placeholder-hex-payload: Hex nyttelast
-      placeholder-variant: Variant
-      tab-encode: Kode
-      label-encoded-bech32-string: 'Kodet bech32-streng:'
-      placeholder-bech32-string: bech32 streng
-      tab-batch: Gruppe
-      label-bech32-strings-one-per-line: 'Bech32-strenger (én per linje):'
-      placeholder-one-bech32-string-per-line: Én Bech32-streng per linje
-      title-results: Resultater
-      tag-auto-detect: Automatisk oppdaging
-      tag-manual: Håndbok
-      tag-checksum-only: Kun sjekksum
-      tag-full-decode: Full dekoding
-      tag-checksum-valid: Gyldig kontrollsum
-      tag-checksum-invalid: Ugyldig sjekksum
-      tag-encode: Kode
-      tag-convert: Konvertere
-      tag-export-csv: Eksporter CSV
-      invalid-hex-payload: Ugyldig heksadesimal nyttelast
-      input: Inndata
-      variant: Variant
-      status: Status
-      hex: Heksagon
-      hrp: HRP
   docker-pangolin-labels:
     title: Docker Pangolin-etiketter
     description: Konverter Docker Compose Pangolin-etiketter til blåkopier og omvendt
@@ -8466,111 +5951,6 @@ tools:
     title: Matenergiomformer
     description: Konverter mellom mat (joule, kalorier)
     externalAccess: 'null'
-  iso-639-searcher:
-    title: ISO 639-søker
-    description: Søk i ISO 639-1/2T/2B/3 språkkoder
-    externalAccess: 'null'
-    texts:
-      placeholder-search-iso-639-language-code-by-iso-1-iso-2t-2b-iso-3-name: Søk etter iso-639 språkkode etter iso-1, iso-2T/2B, iso-3, navn...
-      label-max-results: 'Maks resultater:'
-      label-2b: '2B:'
-      label-2t: '2T:'
-      label-eng: 'ENGELSK:'
-      tag-no-results: Ingen resultater
-      tag-search-results: Søkeresultater
-      tag-iso-639-1: iso-639-1
-      tag-iso-639-2t-2b: iso-639-2T/2B
-      tag-iso-639-3: iso-639-3
-      tag-english-and-local-name: Engelsk og lokalt navn
-      loading-more-results: Laster inn flere resultater ...
-  jasypt-string-encryption:
-    title: Jasypt-strengkryptering
-    description: >-
-      Krypter og dekrypter strenger ved hjelp av Jasypt-standarden (Java
-      Simplified Encryption).
-    externalAccess: 'null'
-    texts:
-      label-mode: 'Modus:'
-      label-password-secret-key: 'Passord (hemmelig nøkkel):'
-      placeholder-enter-jasypt-password-salt-secret-key: Skriv inn Jasypt-passordet (salt / hemmelig nøkkel)
-      title-results: Resultater
-      label-decoded: 'Dekodet:'
-      label-raw: 'Rå:'
-      label-enc-form: 'ENC-skjema:'
-      tag-encrypt: Krypter
-      tag-decrypt: Dekrypter
-      plain-text: 'Vanlig tekst:'
-      jasypt-encrypted-string: 'Jasypt-kryptert streng:'
-      text-to-encrypt-e-g-db-password: Tekst som skal krypteres (f.eks. databasepassord)
-      encrypted-value-e-g-enc-or-raw-jasypt-string: Kryptert verdi (f.eks. ENC(...)) eller rå Jasypt-streng
-  k8s-rbac-generator:
-    title: Kubernetes RBAC-generator
-    description: Generer k8s RBAC-policy YAML
-    externalAccess: 'null'
-    texts:
-      label-user: Bruker
-      label-group: Gruppe
-      label-serviceaccount: Tjenestekonto
-      label-role-name: 'Rollenavn:'
-      label-role-type: Rolletype
-      label-namespace: Navnerom
-      title-rules: Regler
-      label-resources: Ressurser
-      placeholder-select-resources-supports: Velg ressurser (støtter *)
-      label-resource-names-optional: Ressursnavn (valgfritt)
-      placeholder-specific-resources-names: Navn på spesifikke ressurser
-      label-verbs: Verb
-      placeholder-select-verbs-supports: Velg verb (støtter *)
-      title-subjects: Emner
-      label-kind: Type
-      label-name: Navn
-      title-output-yaml: Utdata YAML
-      tab-role-yaml: Rolle YAML
-      tab-rolebinding-yaml: Rollebinding YAML
-      tag-clusterrole-global: Klyngerolle (global)
-      tag-role-namespaced: Rolle (navneområde)
-      tag-add-rule: + Legg til regel
-      tag-remove-rule: Fjern regel
-      tag-add-subject: + Legg til emne
-      tag-remove-subject: Fjern emne
-  objgen-html:
-    title: ObjGen til HTML
-    description: Generer xomplex HTML fra TOML-lignende syntaks
-    externalAccess: 'null'
-    texts:
-      input-label-objgen-html-definition: ObjGen HTML-definisjon
-      input-placeholder-put-your-objgen-html-definition-here: Sett inn ObjGen HTML-definisjonen din her...
-      output-label-generated-html: Generert HTML
-      tag-documentation: Dokumentasjon
-  objgen-json:
-    title: ObjGen til JSON
-    description: Generer xomplex JSON fra TOML-lignende syntaks
-    externalAccess: 'null'
-    texts:
-      input-label-objgen-json-definition: ObjGen JSON-definisjon
-      input-placeholder-put-your-objgen-json-definition-here: Sett inn ObjGen JSON-definisjonen din her ...
-      output-label-generated-json: Generert JSON
-      tag-documentation: Dokumentasjon
-  pgp-file-encryption:
-    title: PGP-filkryptering
-    description: Krypter og dekrypter filer med PGP
-    externalAccess: 'null'
-    texts:
-      title-1-select-a-file: 1. Velg en fil
-      title-drag-and-drop-a-file-or-click-to-select: Dra og slipp en fil eller klikk for å velge
-      title-2-public-key-for-encryption: 2. Offentlig nøkkel (for kryptering)
-      title-3-private-key-passphrase-for-decryption: 3. Privat nøkkel + passordfrase (for dekryptering)
-      label-passphrase: 'Passordfrase:'
-      placeholder-passphrase: Passordfrase
-      tag-selected-file: 'Valgt fil:'
-      tag-encrypt-stream: Krypter (strøm)
-      tag-decrypt-stream: Dekrypter (strøm)
-      tag-encrypting: Krypterer…
-      tag-decrypting: Dekrypterer…
-      tag-encrypted-file-ready: Kryptert fil klar.
-      tag-download-encrypted: Last ned kryptert
-      tag-decrypted-file-ready: Dekryptert fil klar.
-      tag-download-decrypted: Last ned dekryptert
   remove-background:
     title: Fjern bildebakgrunn
     description: Fjern bakgrunn fra et bilde ved hjelp av AI
@@ -8654,40 +6034,11 @@ tools:
       designet. Det fokuserer på å fremskynde arbeidet til
       nettverksadministratorer, ikke akademisk subnettmatematikk.
     externalAccess: 'null'
-  zalgo:
-    title: Zalgo-generator/banner
-    description: Generer Zalgo-tekst og rengjør zalgo-generert tekst
-    externalAccess: 'null'
-    texts:
-      text-zalgo-text-copied: Zalgo-tekst kopiert!
-      title-zalgo-text-generation: Zalgo tekstgenerering
-      placeholder-put-your-string-here: Legg strengen din her ...
-      label-text-to-decorate-with-zalgo: Tekst å dekorere med Zalgo
-      label-intensity: 'Intensitet:'
-      title-zalgo-text: Zalgo-tekst
-      title-zalgo-cleaner: Zalgo-rengjøringsmiddel
-      placeholder-put-zalgo-text-to-clean-here: Sett zalgo-tekst for å rydde her ...
-      label-zalgo-text-to-clean: Zalgo-tekst for å rense
-      label-cleaned-text: Renset tekst
-      placeholder-clean-zalgo-text-will-appear-here: Ren zalgo-tekst vil vises her ...
-      tag-generate: Generere
-      tag-copy: Kopiere
-      tag-clean: Rengjøre
   gpt-tokens:
     service:
       texts:
         must-set-one-of-messages-or-function: Må angi en av meldingene | funksjonen
         function-must-set-messages: Funksjonen må angi meldinger
-  dead-pixel-tester:
-    title: Død pikseltester
-  gif-to-mp4:
-    title: GIF til MP4
-    description: Konverter GIF til MP4 ved hjelp av ffmpeg
-    externalAccess: 'null'
-    texts:
-      label-stream-loop: 'Strømmeløkke:'
-      title-drag-and-drop-gif-here-or-click-to-select-a-file: Dra og slipp GIF-filen hit, eller klikk for å velge en fil
-      title-logs: Logger
   html-to-pdf:
     title: HTML til PDF
     description: >-

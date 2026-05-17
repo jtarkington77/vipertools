@@ -77,14 +77,14 @@ const signatureVerification = computedAsync(async () => {
             break;
           case 'base64':
             if (!Base64.isValid(secretOrPublicKeyValue)) {
-              throw new Error(t('tools.jwt-generator.texts.invalid-base64-string'));
+              throw new Error(t('tools.jwt-parser.texts.invalid-base64-string'));
             }
             secret = Base64.toUint8Array(secretOrPublicKeyValue);
             break;
         }
       }
       catch (parseError: any) {
-        throw new Error(t('tools.jwt-generator.texts.cannot-parse-secret-as-encoding', [secretOrPublicKeyValue, secretEncoding.value, parseError]));
+        throw new Error(t('tools.jwt-parser.texts.cannot-parse-secret-as-encoding', [secretOrPublicKeyValue, secretEncoding.value, parseError]));
       }
       await jose.jwtVerify(jwt, secret);
     }

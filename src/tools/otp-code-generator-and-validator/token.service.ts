@@ -1,5 +1,6 @@
 import { shuffleString } from '@/utils/random';
 
+// Local secret-token helper so this tool is self-contained.
 export function createToken({
   withUppercase = true,
   withLowercase = true,

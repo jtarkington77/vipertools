@@ -181,36 +181,6 @@ tools:
         hour: час
         minute: минута
         second: второй
-  chronometer:
-    title: Хронометр
-    description: >-
-      Следите за продолжительностью времени. В основном это хронометр с простыми
-      функциями хронометра.
-    button:
-      start: Начинать
-      stop: Останавливаться
-      reset: Перезагрузить
-  token-generator:
-    title: Генератор токенов
-    description: >-
-      Сгенерируйте случайную строку с нужными вам символами, заглавными и
-      строчными буквами, цифрами и/или символами.
-    uppercase: Заглавные буквы (ABC...)
-    lowercase: Строчные буквы (abc...)
-    numbers: Числа (123...)
-    symbols: Символы (!-;...)
-    length: Длина
-    tokenPlaceholder: Токен...
-    copied: Токен скопирован в буфер обмена
-    button:
-      copy: Копировать
-      refresh: Обновить
-    texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: >-
-        Запрещенные символы (т. е. визуально похожие { oO01lI } или знаки
-        препинания)
-      placeholder-put-characters-to-deny-from-token: Поместите символы, которые следует запретить, в токен
-      label-number-of-token-to-generate: Количество токенов для генерации
   percentage-calculator:
     title: Калькулятор процентов
     description: >-
@@ -654,18 +624,6 @@ tools:
       Git - это децентрализованное программное обеспечение для управления
       версиями. С помощью этой шпаргалки вы получите быстрый доступ к наиболее
       распространенным командам git.
-  slugify-string:
-    title: Преобразование строки (slug)
-    description: Сделайте строку безопасной для URL, имен файлов и идентификаторов.
-    texts:
-      text-slug-copied-to-clipboard: Слаг скопирован в буфер обмена
-      placeholder-put-your-string-here-ex-my-file-path: 'Введите здесь строку (например: Путь к моему файлу)'
-      label-your-string-to-slugify: Ваша строка для слизи
-      placeholder-put-separator-char-here: Поставьте здесь символ-разделитель
-      label-separator-character: Символ-разделитель
-      placeholder-you-slug-will-be-generated-here-ex-my-file-path: 'Ваш слаг будет сгенерирован здесь (например: my-file-path)'
-      label-your-slug: Ваш слизень
-      tag-copy-slug: Копировать слаг
   encryption:
     title: Шифрование / дешифрование текста
     description: >-
@@ -1139,21 +1097,6 @@ tools:
       tag-private-key: Закрытый ключ
     text:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: Количество бит должно быть 256 <= бит <= 16384 и кратно 8.
-  html-wysiwyg-editor:
-    title: HTML WYSIWYG редактор
-    description: >-
-      Онлайн, многофункциональный WYSIWYG HTML редактор, который генерирует
-      исходный HTML-код контента немедленно.
-    texts:
-      placeholder-your-html-content: Ваш HTML-контент...
-      label-your-html-to-convert-can-paste-from-clipboard: 'Ваш HTML-код для конвертации (можно вставить из буфера обмена):'
-      label-minify: 'Минифицировать:'
-      tag-hey: Привет!
-      tag-welcome-to-this-html-wysiwyg-editor: Добро пожаловать в этот HTML-редактор WYSIWYG
-      tag-click-here-to-paste-or-edit-raw-html: >-
-        Нажмите здесь, чтобы вставить или отредактировать необработанный
-        HTML-код.
-      label-xhtmlfy: 'XHtml:'
   yaml-to-toml:
     title: YAML в TOML
     description: Парсинг и конвертация YAML в TOML.
@@ -1195,6 +1138,8 @@ tools:
       Парсинг и декодирование вашего JSON Web Token (jwt) и отображение его
       содержимого.
     texts:
+      invalid-base64-string: Недопустимая строка Base64
+      cannot-parse-secret-as-encoding: 'Невозможно проанализировать «{0}» как «{1}»: {2}'
       message-invalid-jwt: Недействительный JWT
       label-jwt-to-decode: JWT для декодирования
       placeholder-put-your-token-here: Оставьте свой токен здесь...
@@ -1900,18 +1845,6 @@ tools:
       tag-tab: ВКЛАДКА
       tag-active-directory-field: Поле Active Directory
       tag-ldap-attribute: Атрибут LDAP
-  ai-prompt-splitter:
-    title: Разделитель подсказок ИИ
-    description: >-
-      Разделите длинный документ на несколько подсказок для чата (например,
-      ChatGPT)
-    texts:
-      message-prompt-must-not-be-empty: Подсказка не должна быть пустой
-      title-prompt-and-options: Подсказка и варианты
-      label-full-prompt: Полная подсказка
-      placeholder-put-your-full-prompt-here: Введите здесь полную подсказку...
-      label-character-length-for-each-chunk: Длина символа для каждого фрагмента
-      title-divided-prompts: Разделенные подсказки
   angle-converter:
     title: Конвертер углов
     description: Конвертируйте значения между единицами измерения углов
@@ -2078,77 +2011,6 @@ tools:
       tag-use-jokers: Используйте джокеров
       tag-copy-deck: Копировать колоду
       tag-refresh-deck: Обновить колоду
-  certificate-key-parser:
-    title: Парсер сертификатов/ключей
-    description: Разбирайте ключи и сертификаты
-    texts:
-      label-parsing-error: Ошибка анализа
-      label-file: Файл
-      label-content: Содержание
-      title-drag-and-drop-a-certificate-file-here-or-click-to-select-a-certificate-file: >-
-        Перетащите сюда файл сертификата или щелкните, чтобы выбрать файл
-        сертификата.
-      label-paste-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Вставьте свой открытый ключ / закрытый ключ / подпись / отпечаток пальца
-        / сертификат:
-      placeholder-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Ваш открытый ключ / закрытый ключ / подпись / отпечаток пальца /
-        сертификат...
-      label-passphrase-for-encrypted-keys: 'Парольная фраза (для зашифрованных ключей):'
-      placeholder-passphrase-for-encrypted-keys: Парольная фраза (для зашифрованных ключей)...
-      placeholder-not-set: Не установлено
-      tag-download-x509-der-certificate: Скачать сертификат X509 DER
-      label-key-type: 'Тип ключа:'
-      label-size: 'Размер:'
-      label-comment: 'Комментарий:'
-      label-curve: 'Изгиб:'
-      label-fingerprint-sha256: 'Отпечаток пальца (sha256):'
-      label-fingerprint-sha512: 'Отпечаток пальца (sha512):'
-      label-key-pem: 'Ключ (PEM):'
-      label-type: 'Тип:'
-      label-subjects: 'Предметы:'
-      label-valid-from: 'Действительно с:'
-      label-valid-until: 'Действительно до:'
-      label-issuer: 'Эмитент:'
-      label-subject-key: 'Ключ темы:'
-      label-subject-key-type: 'Тип ключа темы:'
-      label-subject-size: 'Размер предмета:'
-      label-subject-comment: 'Тема Комментария:'
-      label-subject-curve: 'Кривая предмета:'
-      label-issuer-key: 'Ключ эмитента:'
-      label-serial: 'Серийный номер:'
-      label-purposes: 'Цели:'
-      label-extensions-parsed: 'Расширения (разобранные):'
-      label-extensions-raw: 'Расширения (сырые):'
-      label-certificate-pem: 'Сертификат (pem):'
-      label-creation-time: 'Время создания:'
-      label-expiration-time: 'Срок действия:'
-      label-algorithm-info: 'Информация об алгоритме:'
-      label-fingerprint: 'Отпечаток пальца:'
-      label-user-id-s: 'Идентификатор(ы) пользователя:'
-      label-key-id-s: 'Идентификаторы ключей:'
-      label-subject: 'Предмет:'
-      label-request-info: 'Запрос информации:'
-      label-signature: 'Подпись:'
-      label-signature-oid: 'Подпись Oid:'
-      label-signature-parameters: 'Параметры подписи:'
-      label-signing-info: 'Информация о подписании:'
-      label-extensions: 'Расширения:'
-      label-public-key: 'Открытый ключ:'
-      label-public-key-fingerprint: 'Отпечаток открытого ключа:'
-      label-fingerprint-hex: 'Отпечаток пальца (шестнадцатеричный):'
-      label-fingerprint-base64: 'Отпечаток пальца (base64):'
-      label-fingerprint-asn1: 'Отпечаток пальца (asn1):'
-      label-fingerprint-ssh: 'Отпечаток пальца (ssh):'
-    service:
-      text:
-        type: 'Тип:'
-        unknown-format-or-invalid-passphrase: Неизвестный формат или неверная парольная фраза
-        error: 'Ошибка:'
-    infos:
-      text:
-        type: 'Тип:'
-        public-key: Открытый ключ
   cidr-in-cidr:
     title: IPv4-6/IPRange/CIDR в IPRange/CIDR/IPMask
     description: >-
@@ -2165,99 +2027,14 @@ tools:
       title-subnets: Подсети
       tag-included: Включено
       tag-not-included: Не включено
-  code-highlighter:
-    title: Подсветка кода/скриптов
-    description: Подсвечивайте фрагменты программного кода
-    texts:
-      label-language: Язык
-      label-theme: Тема
-      label-code-snippet-to-format: 'Фрагмент кода для форматирования:'
-      placeholder-put-your-code-snippet-here: Вставьте сюда фрагмент кода
-      label-show-line-numbers: Показать номера строк
-      tag-: '&#39;, &#39;'
-      tag-copy-html-formatted: Копировать в формате HTML
-      tag-copy-code-text: Скопировать текст кода
-      tag-copy-html-word: Скопировать в HTML/форматированный текст в Word
   coin-flipper:
     title: Монетка
     description: Подбросьте монетку
     texts:
       tag-re-flip: Повторный переворот
-  color-contrast-checker:
-    title: Проверка контраста цветов
-    description: Проверьте уровень контраста WCAG между двумя цветами
-    texts:
-      text-very-poor: Очень плохо
-      text-poor: Бедный
-      text-good: Хороший
-      text-very-good: Очень хороший
-      text-super: Супер
-      label-forecolor: 'Цвет текста:'
-      label-backcolor: 'Цвет фона:'
-      title-wcag-2-1: WCAG 2.1
-      label-wcag-constrast: 'Контраст WCAG:'
-      label-contrast-quality: 'Качество контрастности:'
-      label-small-texts: 'Небольшие тексты:'
-      label-large-texts: 'Большие тексты:'
-      title-normal-text: Обычный текст
-      label-wcag-2-1-aa: 'WCAG 2.1 АА:'
-      label-wcag-2-1-aaa: 'WCAG 2.1 ААА:'
-      title-large-text: Крупный текст
-      title-apca: АПКА
-      label-apca-constrast: 'Контраст APCA:'
-      tag-text-that-is-14pt-18-67px-and-bold-or-any-text-bigger-than-18pt-24px-is-defined-as-large-scale-text: >-
-        Текст размером 14 пунктов (18,67 пикселей) и полужирный, а также любой
-        текст размером более 18 пунктов (24 пикселей) определяется как крупный
-        текст.
-  color-wheel:
-    title: Цветовой круг
-    description: Выберите цветовую палитру/тему, используя круг и режим
-    texts:
-      label-monochromatic: Монохромный
-      label-complementary: Дополнительный
-      label-analogous: Аналогичный
-      label-triad: Триада
-      label-split: Расколоть
-      label-compound: Сложный
-      label-tetradic: Тетрадический
-      label-square: Квадрат
-      label-double-split: Двойной сплит
-      title-pick-a-color: Выберите цвет
-      title-pick-a-palette-type: Выберите тип палитры
-      title-wheel: Колесо
   common-regex-memo:
     title: Шпаргалка по регулярным выражениям
     description: Шпаргалка по общим шаблонам регулярных выражений
-  countdown:
-    title: Таймер обратного отсчета
-    description: Таймер обратного отсчета с сигналом по истечении времени
-    texts:
-      title-countdown-time: Обратный отсчет времени
-      title-timer-finished: Таймер закончился
-      title-history: История
-      tag-days: дней
-      tag-hours: часы
-      tag-minutes: минут
-      tag-seconds: секунды
-      tag-start: Начинать
-      tag-toggle-fullscreen: Переключить на полный экран
-      tag-timer-ellapsed: Прошло несколько часов!
-      tag-ok: ХОРОШО
-      tag-stop: Останавливаться
-  crc-calculator:
-    title: Калькулятор CRC
-    description: Вычисляйте CRC текста или файла (CRC1, CRC8, CRC16, CRC32 и другие)
-    texts:
-      label-binary-base-2: Двоичный (основание 2)
-      label-hexadecimal-base-16: Шестнадцатеричная система счисления (основание 16)
-      label-base64-base-64: Base64 (база 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (base 64 с безопасными символами URL)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: Перетащите файл сюда или щелкните, чтобы выбрать файл.
-      placeholder-paste-string-to-crc: Вставить строку в CRC...
-      label-your-text-to-crc: 'Ваш текст для CRC:'
-      label-digest-encoding: Кодирование дайджеста
-      tag-or: ИЛИ
-      tag-an-error-occured-hashing-file: Произошла ошибка хеширования файла.
   csr-generator:
     title: Генератор CSR
     description: Генератор запросов на подпись сертификата (PEM формат)
@@ -2287,30 +2064,6 @@ tools:
       tag-private-key: Закрытый ключ
       label-rsa-bits: 'RSA Bits:'
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: Количество бит должно быть 256 <= бит <= 16384 и кратно 8.
-  css-prettifier:
-    title: Форматирование CSS
-    description: Форматируйте CSS-код
-    texts:
-      placeholder-your-css-content: Ваш CSS-контент...
-      label-your-css-to-format-can-paste-from-clipboard: 'Ваш CSS для форматирования (можно вставить из буфера обмена):'
-      label-output-prettified-css: 'Вывод готового CSS:'
-  css-selectors-memo:
-    title: Шпаргалка по CSS-селекторам
-    description: Шпаргалка по синтаксису CSS-селекторов
-  css-xpath-converter:
-    title: Конвертер CSS XPath
-    description: Конвертируйте CSS-селекторы в XPath-выражения и обратно
-    texts:
-      title-css-to-xpath: CSS в XPath
-      placeholder-put-your-css-selector-here: Поместите сюда свой селектор CSS...
-      label-css-selector-to-convert: CSS-селектор для преобразования
-      label-xpath-expression: выражение XPath
-      title-xpath-to-css: XPath в CSS
-      placeholder-put-your-xpath-expression-here: Поместите здесь свое выражение XPath...
-      label-xpath-expression-to-convert: Выражение XPath для преобразования
-      label-css-selector: CSS-селектор
-      tag-see-css-selectors-cheatsheet: См. шпаргалку по селекторам CSS
-      tag-see-xpath-cheatsheet: См. шпаргалку по XPath
   curl-converter:
     title: Конвертер Curl
     description: Генерируйте версии команд curl для популярных языков программирования
@@ -2319,25 +2072,6 @@ tools:
       label-language: 'Язык:'
       label-curl-language-equivalent: 'Эквивалент языка Curl:'
       label-warnings: 'Предупреждения:'
-  currency-converter:
-    title: Конвертер валют
-    description: >-
-      Конвертируйте значения валют с использованием
-      https://github.com/fawazahmed0/exchange-api
-    texts:
-      title-currency-converter: Конвертер валют
-      label-from: От
-      label-amount: 'Количество:'
-      label-for-date: 'На дату:'
-      title-converted-currencies: Конвертированные валюты
-      placeholder-please-select-a-currency: Пожалуйста, выберите валюту
-      title-country-to-currencies: Страна в валютах
-      label-country: Страна
-      title-currencies-to-countries: Валюты в страны
-      label-currency: Валюта
-    externalAccess: >-
-      Этот инструмент загружает актуальные данные о валютах с сайта
-      https://cdn.jsdelivr.net/npm/{'@'}fawazahmed0/currency-api
   data-storage-unit-converter:
     title: Конвертер единиц хранения данных
     description: >-
@@ -2435,79 +2169,6 @@ tools:
       placeholder-amount-transferable-will-be-here: Сумма перевода будет здесь...
       tag-1mib-1024kib-1mb-1000kb-1gib-1024mib-1gb-1000mb: 1МиБ = 1024КБ; 1МБ = 1000КБ; 1ГиБ = 1024МиБ; 1ГБ = 1000МБ;
       tag-see-here-for-details: подробности смотрите здесь
-  date-duration-calculator:
-    title: Калькулятор дат и длительности
-    description: Добавляйте или вычитайте длительности из конкретной даты
-    texts:
-      title-date-duration-calculator: Калькулятор даты и продолжительности
-      label-reference-date: 'Дата обращения:'
-      label-duration-s: Продолжительность(и)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: >-
-        Пожалуйста, введите длительность, по одной в каждой строке с
-        необязательным знаком.
-      title-lines-errors: Ошибки строк
-      label-result-date: 'Дата результата:'
-      label-result-iso-date: 'Результат Дата ISO:'
-      label-duration-seconds: 'Продолжительность (секунды):'
-      label-duration: 'Продолжительность:'
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: >-
-        Поддерживает: комментарий (# строка), ЧЧ:ММ:СС.ФФФ, 3д 1ч 3с...,
-        P4DT12H20M20.3S..
-  days-calculator:
-    title: Калькулятор дней
-    description: Рассчитывайте интервал дней, праздники, разницу, рабочее время
-    texts:
-      title-dates-interval: Интервал дат
-      label-date-range: 'Диапазон дат:'
-      label-country: 'Страна:'
-      label-state: 'Состояние:'
-      placeholder-select-a-specific-state-or-let-empty-for-general-info: >-
-        Выберите конкретный штат или оставьте поле пустым для получения общей
-        информации
-      label-region: 'Область:'
-      label-timezone: 'Часовой пояс:'
-      label-business-start-hour: 'Час начала работы:'
-      label-business-end-hour: 'Час окончания рабочего дня:'
-      title-weekdays: Будни
-      label-monday: Понедельник
-      label-tuesday: Вторник
-      label-wednesday: Среда
-      label-thursday: Четверг
-      label-friday: Пятница
-      label-saturday: Суббота
-      label-sunday: Воскресенье
-      title-result: Результат
-      label-start-date: Дата начала
-      label-start-date-iso: Дата начала (ISO)
-      label-end-date: Дата окончания
-      label-end-date-iso: Дата окончания (ISO)
-      label-total-difference-seconds: Общая разница секунд
-      label-total-difference-minutes: Общая разница минут
-      label-total-difference-hours: Общая разница часов
-      label-total-difference-days: Общая разница дней
-      label-total-difference-weeks: Общая разница недель
-      label-total-difference-months: Общая разница в месяцах
-      label-total-difference-years: Общая разница лет
-      label-total-difference: Общая разница
-      label-difference-seconds: Разница секунд
-      label-difference: 'Разница '
-      label-business-seconds: Бизнес-секунды
-      label-business-time: Рабочее время
-      label-business-hours: Часы работы
-      label-business-days: Рабочие дни
-      placeholder-none: Никто
-      label-mondays: понедельники
-      label-tuesdays: вторники
-      label-wednesdays: по средам
-      label-thursdays: четверги
-      label-fridays: пятницы
-      label-saturdays: субботы
-      label-sundays: воскресеньям
-      label-weekend-days: Выходные дни
-      label-full-weekends: Полные выходные
-      title-holidays-in-period: Праздники в период
-      tag-include-holidays: Включить праздники
-      tag-include-end-date: Включить дату окончания
   dice-roller:
     title: Бросок кубика
     description: Бросайте кубики для RPG, используя нотацию кубиков
@@ -2614,13 +2275,6 @@ tools:
   docker-memo:
     title: Шпаргалка Docker
     description: Шпаргалка по командам Docker
-  docker-run-to-kubernetes:
-    title: Docker run в Kubernetes
-    description: Преобразуйте команды docker run в манифесты Kubernetes
-    texts:
-      label-your-docker-run-command-s: 'Ваши команды docker run:'
-      placeholder-your-docker-run-command-s-to-convert: Ваши команды docker run для конвертации...
-      title-the-following-errors-occured: Произошли следующие ошибки
   duplicate-line-finder:
     title: Поиск дублированных строк
     description: Найдите и перечислите дублированные строки
@@ -2631,77 +2285,6 @@ tools:
       placeholder-your-cleaning-regex: Ваше регулярное выражение очистки...
       label-cleaning-regex: 'Очищающее регулярное выражение: '
       label-duplicated-lines: 'Дублирующиеся строки:'
-  duration-calculator:
-    title: Калькулятор длительности
-    description: Рассчитывайте и анализируйте длительности
-    texts:
-      label-duration-s: Продолжительность(и)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: >-
-        Пожалуйста, введите длительность, по одной в каждой строке с
-        необязательным знаком.
-      title-total: Общий
-      label-prettified: Украшенный
-      label-prettified-full: Украшенный (полный)
-      label-prettified-colon: Претифицированный (двоеточие)
-      label-prettified-days: Украшенный (дней)
-      label-prettified-hours: Украшенный (часов)
-      label-prettified-iso8601: Облагороженный (ISO8601)
-      label-milliseconds: Миллисекунды
-      label-seconds: Секунды
-      label-minutes: Минуты
-      label-hours: Часы
-      label-days: Дни
-      label-weeks: Недели
-      label-years: Годы
-      title-lines-errors: Ошибки строк
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: >-
-        Поддерживает: комментарий (# строка), ЧЧ:ММ:СС.ФФФ, 3д 1ч 3с...,
-        P4DT12H20M20.3S..
-  ecdsa-key-pair-generator:
-    title: Генератор ключей ECDSA
-    description: >-
-      Генерируйте новые случайные приватные и публичные ключи ECDSA (с паролем
-      или без)
-    texts:
-      label-nistp256: nistp256
-      label-nistp384: nistp384
-      label-nistp521: nistp521
-      label-pem: ПЯТЬ
-      label-pkcs-8: ПККС#8
-      label-openssh-standard: Стандарт OpenSSH
-      label-openssh-new: OpenSSH Новый
-      label-putty: Шпатлевка
-      label-format: 'Формат:'
-      placeholder-select-a-key-format: Выберите формат ключа
-      label-curve: 'Изгиб:'
-      placeholder-select-a-curve-type: Выберите тип кривой
-      label-passphrase: 'Парольная фраза:'
-      placeholder-passphrase: Парольная фраза
-      label-comment: 'Комментарий:'
-      placeholder-comment: Комментарий
-      tag-refresh-key-pair: Обновить пару ключей
-      tag-public-key: Открытый ключ
-      tag-private-key: Закрытый ключ
-  ed25519-key-pair-generator:
-    title: Генератор ключей Ed25519
-    description: >-
-      Генерируйте новые случайные приватные и публичные ключи Ed25519 (с паролем
-      или без)
-    texts:
-      label-pem: ПЯТЬ
-      label-pkcs-8: ПККС#8
-      label-openssh-standard: Стандарт OpenSSH
-      label-openssh-new: OpenSSH Новый
-      label-putty: Шпатлевка
-      label-format: 'Формат:'
-      placeholder-select-a-key-format: Выберите формат ключа
-      label-passphrase: 'Парольная фраза:'
-      placeholder-passphrase: Парольная фраза
-      label-comment: 'Комментарий:'
-      placeholder-comment: Комментарий
-      tag-refresh-key-pair: Обновить пару ключей
-      tag-public-key: Открытый ключ
-      tag-private-key: Закрытый ключ
   email-normalizer:
     title: Нормализатор email
     description: >-
@@ -2760,40 +2343,6 @@ tools:
   energy-converter:
     title: Конвертер единиц энергии
     description: Конвертируйте значения между единицами энергии
-  file-hasher:
-    title: Хеширование файлов
-    description: Вычисляйте хеш файлов
-    texts:
-      label-binary-base-2: Двоичный (основание 2)
-      label-hexadecimal-base-16: Шестнадцатеричная система счисления (основание 16)
-      label-base64-base-64: Base64 (база 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (base 64 с безопасными символами URL)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: Перетащите файл сюда или щелкните, чтобы выбрать файл.
-      label-digest-encoding: Кодирование дайджеста
-      tag-createblake2b-bits-number-key-idatatype-promise: 'createBLAKE2b, // (биты?: число, ключ?: IDataType): Обещание'
-      tag-createmd5-promise: 'createMD5, // (): Обещание'
-      tag-createripemd160-promise: 'createRIPEMD160, // (): Обещание'
-      tag-createsha1-promise: 'createSHA1, // (): Обещание'
-      tag-createsha224-promise: 'createSHA224, // (): Обещание'
-      tag-createsha256-promise: 'createSHA256, // (): Обещание'
-      tag-createsha512-promise: 'createSHA512, // (): Обещание'
-      tag-createsm3-promise: 'createSM3, // (): Обещание'
-      tag-createwhirlpool-promise: 'createWhirlpool, // (): Обещание'
-      tag-createxxhash32-seed-number-promise: '// createXXHash32, //(seed: number): Обещание'
-      tag-createxxhash64-seedlow-number-seedhigh-number-promise: '// createXXHash64, //(seedLow: число, seedHigh: число): Обещание'
-      tag-createxxhash3-seedlow-number-seedhigh-number-promise: '// createXXHash3, //(seedLow: число, seedHigh: число): Обещание'
-      tag-createxxhash128-seedlow-number-seedhigh-number-promise: '// createXXHash128, //(seedLow: число, seedHigh: число): Обещание'
-      tag-blake2b-await-createblake2b-bits-number-key-idatatype-promise: >-
-        BLAKE2b: await createBLAKE2b(), // (биты?: число, ключ?: IDataType):
-        Обещание
-      tag-md5-await-createmd5-promise: 'MD5: ожидание createMD5(), // (): Обещание'
-      tag-ripemd160-await-createripemd160-promise: 'RIPEMD160: ожидание созданияRIPEMD160(), // (): Обещание'
-      tag-sha1-await-createsha1-promise: 'SHA1: ожидание createSHA1(), // (): Обещание'
-      tag-sha224-await-createsha224-promise: 'SHA224: ожидание createSHA224(), // (): Обещание'
-      tag-sha256-await-createsha256-promise: 'SHA256: ожидание createSHA256(), // (): Обещание'
-      tag-sha512-await-createsha512-promise: 'SHA512: ожидание createSHA512(), // (): Обещание'
-      tag-sm3-await-createsm3-promise: 'SM3: ожидание createSM3(), // (): Обещание'
-      tag-whirlpool-await-createwhirlpool-promise: 'Whirlpool: ожидание createWhirlpool(), // (): Обещание'
   file-type:
     title: Определение типа файла
     description: Определяйте тип файла
@@ -2837,30 +2386,6 @@ tools:
       label-heading: 'Заголовок:'
       label-speed: 'Скорость:'
       label-accuracy: 'Точность:'
-  gpt-token-estimator:
-    title: Оценщик токенов GPT
-    description: Оценщик токенов OpenAI GPT
-    texts:
-      message-invalid-messages-array: Неверный массив «messages»
-      message-invalid-tools-array: Неверный массив «tools»
-      label-model: 'Модель:'
-      placeholder-select-gpt-model: Выберите модель GPT
-      label-advanded-json-mode: Расширенный режим JSON
-      title-prompts: Подсказки
-      placeholder-your-messages-json-array: Ваш JSON-массив «сообщения»...
-      label-your-messages-json-array: 'Ваш JSON-массив «сообщения»:'
-      placeholder-your-tools-json-array: Ваш JSON-массив «инструментов»...
-      label-your-tools-json-array: 'Ваш JSON-массив «tools»:'
-      title-input-json-s: Входные JSON-данные
-      placeholder-your-system-prompt-content: Содержание системного запроса...
-      label-your-system-prompt-content: 'Содержание вашего системного запроса:'
-      placeholder-your-user-prompt-content: Содержание вашего пользовательского запроса...
-      label-your-user-prompt-content: 'Содержание вашего пользовательского запроса:'
-      label-used-tokens: 'Использованные токены:'
-      label-prompt-tokens: 'Токены подсказок:'
-      label-completion-tokens: 'Жетоны завершения:'
-      label-used-usd: 'Использованные доллары США:'
-      tag-see-openapi-pricings: Посмотреть цены на OpenAPI
   gzip-converter:
     title: Конвертер GZip/Deflate
     description: Конвертируйте текст в/из формата gzip/deflate
@@ -3059,51 +2584,6 @@ tools:
         md5-does-not-currently-support-non-ascii-characters: >-
           MD5 в настоящее время не поддерживает символы, не входящие в набор
           ASCII.
-  ical-generator:
-    title: Генератор ICAL
-    description: Генерируйте ICAL/ICS файлы из информации о событиях
-    texts:
-      placeholder-generated-if-empty: Генерируется, если пусто
-      label-output-filename: 'Имя выходного файла:'
-      label-title: 'Заголовок:'
-      label-dates-and-hours: 'Даты и часы:'
-      placeholder-put-a-description-here: Добавьте описание здесь.
-      label-url: 'URL-адрес:'
-      placeholder-put-an-url-here: Введите URL здесь
-      tag-download-ics: Загрузить ICS
-      tag-delete: Удалить
-      tag-add-event: Добавить событие
-      label-description: Описание
-  ical-merger:
-    title: Объединитель iCal
-    description: Объединяйте несколько iCal файлов в один
-    texts:
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: Перетащите сюда файл iCal или щелкните, чтобы выбрать файл.
-      label-title: 'Заголовок:'
-      placeholder-please-input-merge-calendar-title: Введите название календаря слияния...
-      label-description: 'Описание:'
-      placeholder-please-input-merged-calendar-description: Введите описание объединенного календаря...
-      label-merged-ical: Объединенный ICAL
-      tag-delete: Удалить
-      tag-merge-ical-files: Объединить файлы iCal
-      file-to-merge-file-name: 'Файл для слияния: {0}'
-      download-merged-ical: Скачать объединенный iCal
-    service:
-      text:
-        no-icals-parsed-successfully: Ни один icals не был успешно проанализирован
-        failed-to-merge-e-n-nwith-input-input: 'Не удалось объединить: {0}\n\nС вводом: {1}'
-    text:
-      regenerate-uids: Регенерировать UID
-  ical-parser:
-    title: Парсер ICAL файлов
-    description: Разбирайте ICAL/ICS файлы для отображения событий
-    texts:
-      label-file: Файл
-      label-content: Содержание
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: Перетащите файл iCal сюда или щелкните, чтобы выбрать файл.
-      label-ical-content: Контент iCal
-      placeholder-paste-your-ical-content-here: Вставьте сюда содержимое вашего iCal
-      label-parsed-ical: Разобранный iCal
   ico-converter:
     title: Конвертер ICO/PNG
     description: Конвертируйте из PNG/JPEG в ICO и обратно
@@ -3112,22 +2592,6 @@ tools:
       an-error-occured-processing: Произошла ошибка при обработке.
       invalid-ico-file: Недействительный файл ICO!
       invalid-png-file: Недействительный PNG-файл!
-  ies-lighting-guidelines:
-    title: Рекомендации по освещению IES
-    description: Поиск в рекомендациях по освещению Illuminating Engineering Society (IES)
-    texts:
-      placeholder-search-ies-recommendation-by-industry-or-application: Поиск рекомендаций IES по отраслям или сферам применения
-      tag-individual-applications-will-determine-exact-foot-candle-levels-please-refer-to-the: >-
-        Точные значения в фут-канделах будут определяться в каждом конкретном
-        случае. См.
-      tag-ies-lighting-handbook: Справочник по освещению IES
-      tag-for-a-more-detailed-evaluation: для более детальной оценки
-      tag-no-results: Нет результатов
-      tag-search-result: Результат поиска
-      tag-industry: Промышленность
-      tag-foot-candles: Свечи для ног
-      tag-lighting-type: Тип освещения
-      tag-application: Приложение
   illuminance-converter:
     title: Конвертер освещенности
     description: >-
@@ -3167,31 +2631,6 @@ tools:
       tag-no-gps-information: Нет информации GPS
       tag-made-with: Сделано с
       tag-exifreader: ExifReader
-  image-to-ascii-art:
-    title: Изображение в ASCII-арт
-    description: Генератор ASCII-арта из изображений
-    texts:
-      title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Перетащите сюда файл изображения или щелкните, чтобы выбрать файл.
-      label-output-scale: Выходная шкала
-      label-ascii-art-text: 'Текст Ascii Art:'
-      tag-processing: Обработка...
-      tag-current-settings-resulted-in-error: Текущие настройки привели к ошибке.
-  image-to-css:
-    title: Изображение в CSS
-    description: Конвертируйте изображение в CSS (url, фон и т.д.)
-    texts:
-      label-background: Фон
-      label-border: Граница
-      label-listitem-bullet: ListItem Bullet
-      label-css-data-url: URL-адрес данных CSS
-      label-file: Файл
-      label-content: Содержание
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: Перетащите изображение сюда или щелкните, чтобы выбрать файл.
-      label-svg-content: SVG-контент
-      placeholder-paste-your-svg-content-here: Вставьте сюда ваш SVG-контент
-      label-css-type: 'Тип CSS:'
-      placeholder-select-css-type: Выберите тип CSS
-      tag-css-code: CSS-код
   integers-to-ip:
     title: Целые числа в IPv4/IPv6
     description: Конвертируйте целые числа в IP-адреса
@@ -3314,59 +2753,6 @@ tools:
       label-type: Тип
       label-an-ipv6-address-with-or-without-mask: Адрес IPv6 с маской или без нее
       placeholder-the-ipv6-address: IPv6-адрес...
-  isbn-validator-and-parser:
-    title: Валидатор и парсер ISBN
-    description: Разбирайте, проверяйте, форматируйте и получайте информацию об ISBN
-    texts:
-      label-is-isbn-valid: Действителен ли ISBN?
-      label-country: Страна
-      label-isbn-13: ISBN 13
-      label-isbn-13-formatted: ISBN 13 в формате
-      label-isbn-10: ISBN 10
-      label-isbn-10-formatted: ISBN 10 в формате
-      placeholder-enter-an-isbn-to-check-for-validity: Введите ISBN для проверки его действительности...
-      label-probably-correct: Вероятно, верно.
-      title-isbn-infos: Информация ISBN
-      title-isbn-audit-infos: Информация об аудите ISBN
-      tag-invalid-isbn: Неверный ISBN.
-  iso-3166-searcher:
-    title: Поиск кодов стран ISO 3166
-    description: Поиск кодов стран (ISO 3166) и информации о них
-    texts:
-      placeholder-search-countries-by-name-iso2-iso3: Поиск стран по названию, iso2, iso3...
-      label-max-results: 'Максимальное количество результатов:'
-      label-name: Имя
-      label-official-name: Официальное название
-      label-domain: Домен
-      label-emoji: Эмодзи
-      label-iso-num: Номер ISO
-      label-continent: Континент
-      label-elevation-m: Высота (м)
-      label-population: Население
-      label-area-km²: Площадь (км²)
-      label-timezones: Часовые пояса
-      label-currency: Валюта
-      label-postal-code: Почтовый индекс
-      label-phone-code: Телефонный код
-      label-neighbor-countries: Соседние страны
-      label-languages: Языки
-      label-locales: Местные жители
-      tag-no-results: Нет результатов
-      tag-search-result: Результат поиска
-      tag-iso2-iso3: Изо2/Изо3
-      tag-name-and-info: Имя и информация
-      tag-gt-see-on-openstreetmap: '&gt; Посмотреть на OpenStreetMap'
-      loading-more-results: Загрузка дополнительных результатов...
-  javascript-prettifier:
-    title: Форматирование JavaScript
-    description: Форматируйте JavaScript-код
-    texts:
-      placeholder-your-js-content: Ваш JS-контент...
-      label-your-js-to-format-can-paste-from-clipboard: 'Ваш JS-код для форматирования (можно вставить из буфера обмена):'
-      label-output-prettified-js: 'Вывод готового JS-кода:'
-  jq-memo:
-    title: Шпаргалка JQ
-    description: Шпаргалка по командам JQ
   jq-tester:
     title: Тестер JQ/JSONPath
     description: Тестируйте выражения JQ/JSONPath на JSON-контенте
@@ -3384,18 +2770,6 @@ tools:
       tag-jq: jq
       tag-cheatsheet: Шпаргалка
       tag-see-jsonpath-cheatsheet: См. шпаргалку по JSONPath
-  js-unobfuscator:
-    title: Деобфускатор JavaScript
-    description: >-
-      Инструмент для обратной разработки JavaScript. Деобфусцирует,
-      деминифицирует и распаковывает код, чтобы максимально приблизить его к
-      исходному.
-    texts:
-      title-sandbox: песочница
-      placeholder-your-obfuscate-javascript-code: Ваш запутанный код Javascript
-      label-obfuscate-javascript-code: 'Скрыть код Javascript:'
-      label-deobfuscated-code: 'Деобфусцированный код:'
-      label-bundle: 'Пучок:'
   json-editor:
     title: Редактор JSON
     description: Редактируйте содержимое JSON
@@ -3459,26 +2833,6 @@ tools:
       placeholder-where-to-start-the-analyze-ie-a-0-b-c: С чего начать анализ (т.е. a[0].bc)
       title-analysis: Анализ
       placeholder-search-in-result: Поиск в результате
-  json-to-csharp:
-    title: JSON в C#
-    description: Конвертируйте данные JSON в определение типа C#
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      title-json-to-c: JSON в C#
-      placeholder-put-your-json-string-here: Вставьте сюда строку JSON...
-      label-json-to-c: JSON в C#
-      label-root-type-name: Имя корневого типа
-      placeholder-your-root-type-name: Имя вашего корневого типа...
-      title-your-c-code: Ваш код C#
-      tag-use-pascal-case: Использовать регистр Pascal
-      tag-use-record-types: Использовать типы записей
-      tag-generate-immutable-classes: Генерация неизменяемых классов
-      tag-use-fields: Использовать поля
-      tag-add-jsonproperty-attributes: Добавить атрибуты JsonProperty
-      tag-use-nullvaluehandling-ignore: Использовать NullValueHandling.Ignore
-      tag-add-jsonpropertyname-attributes: Добавить атрибуты JsonPropertyName
-      tag-use-nullable-types: Используйте типы, допускающие значение NULL
-      tag-use-readonly-lists: Использовать списки только для чтения
   json-to-go:
     title: JSON в Go
     description: Конвертируйте JSON в структуру Go
@@ -3495,44 +2849,6 @@ tools:
       tag-plain-types-with-package-only: Простые типы только с упаковкой
       tag-omit-empty: Пропустить пустое
       tag-make-all-properties-optional: Сделать все свойства необязательными
-  json-to-java:
-    title: JSON в Java
-    description: Конвертируйте JSON в сущности Java
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      title-json-to-java-entity: JSON в сущность Java
-      placeholder-custom-class-name: Имя пользовательского класса
-      label-classname: имя класса
-      placeholder-put-your-josn-string-here: Вставьте сюда строку josn...
-      label-json-to-java: JSON в Java
-      title-you-java-string: Вы Java String
-  json-to-php-array:
-    title: JSON в PHP-массив
-    description: Конвертируйте JSON в PHP-массив
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      input-label-your-json: Ваш JSON
-      input-placeholder-paste-your-json-here: Вставьте сюда JSON...
-      output-label-php-array-version: Версия PHP-массива
-  json-to-schema:
-    title: JSON в схему
-    description: >-
-      Конвертируйте данные JSON в JSON Schema, MySQL DDL, Mongoose Schema,
-      Google BigQuery Schema или ClickHouse Table Schema
-    texts:
-      label-generic: Общий
-      label-json-schema: Схема JSON
-      label-mysql-table-schema: Схема таблицы MySQL
-      label-mongoose-schema: Схема Mongoose
-      label-google-bigquery-schema: Схема Google BigQuery
-      label-clickhouse-table-schema: Схема таблицы ClickHouse
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      placeholder-target-schema-format: Формат целевой схемы
-      label-table-name: Название таблицы
-      placeholder-table-name: Название таблицы
-      input-label-your-json: Ваш JSON
-      input-placeholder-paste-your-json-here: Вставьте сюда JSON...
-      output-label-your-schema: Ваша схема
   json-to-xml:
     title: JSON в XML
     description: Конвертируйте JSON в XML
@@ -3540,36 +2856,6 @@ tools:
     input-placeholder: Вставьте сюда содержимое JSON...
     output: Конвертированный XML
     error: Указанный JSON недействителен.
-  jsonpath-memo:
-    title: Шпаргалка по JSONPath
-    description: Шпаргалка по синтаксису JSONPath
-  jwt-generator:
-    title: Генератор JWT
-    description: Генератор и редактор токенов JWT
-    texts:
-      message-invalid-json-string: Недопустимая строка JSON
-      placeholder-algorithms: Алгоритмы
-      label-description: 'Описание:'
-      title-token-content: Содержание токена
-      label-header: 'Заголовок:'
-      label-payload: 'Полезная нагрузка:'
-      placeholder-json-payload: полезная нагрузка JSON
-      label-public-key-pem: 'Открытый ключ (PEM):'
-      label-private-key-pem: 'Закрытый ключ (PEM):'
-      label-public-key-jwk: 'Открытый ключ (JWK):'
-      label-private-key-jwk: 'Закрытый ключ (JWK):'
-      title-generated-jwt-token: 'Сгенерированный токен JWT:'
-      label-secret-encoding: 'Секретное кодирование:'
-      label-raw-text: Необработанный текст
-      label-hex-array: Шестнадцатеричный массив
-      verify-description: '{0}: {1} (уточните у {2})'
-      token-secret: Секретный токен
-      token-keys: Ключи токенов
-      cannot-parse-secret-as-encoding: 'Невозможно проанализировать «{0}» как «{1}»: {2}'
-      invalid-base64-string: Недопустимая строка Base64
-      placeholder-input-token: Вставьте свой токен JWT для редактирования...
-      click-to-input-a-existing-jwt-token-to-modify: Нажмите, чтобы ввести существующий токен JWT для изменения.
-      label-base64: Base64
   length-converter:
     title: Конвертер единиц длины
     description: Конвертируйте значения между единицами длины
@@ -3586,19 +2872,6 @@ tools:
       title-items-in-both-lists: Элементы в обоих списках
       title-items-in-list-1-but-not-in-list-2: Элементы в списке 1, но не в списке 2
       title-items-in-list-2-but-not-in-list-1: Элементы в списке 2, но не в списке 1
-  luhn-validator:
-    title: Валидатор алгоритма Луна
-    description: >-
-      Проверяйте и генерируйте ключи для идентификаторов, валидируемых
-      алгоритмом Луна
-    texts:
-      label-is-valid: Действительно?
-      label-luhn-key: Лун-Ки
-      label-value-with-luhn-key: Ценность с Luhn Key
-      placeholder-enter-a-luhn-validated-value: Введите значение, «проверенное Лунном»...
-      label-probably-correct: Вероятно, верно.
-      title-infos: Информация
-      tag-invalid-luhn-key: Неверный ключ Луна.
   mac-address-converter:
     title: Конвертер MAC-адресов
     description: >-
@@ -3682,39 +2955,6 @@ tools:
   mass-converter:
     title: Конвертер единиц массы
     description: Конвертируйте значения между единицами массы
-  math-formats-converter:
-    title: Конвертер математических форматов
-    description: Конвертируйте математические выражения между форматами
-    texts:
-      label-asciimath: AsciiMath
-      label-latex: Латекс
-      label-mathml: MathML
-      label-html: HTML-код
-      label-ooml: OOML
-      label-typst: Типст
-      placeholder-put-your-math-expression-here: Введите сюда ваше математическое выражение...
-      label-mathematical-expression-to-convert: Математическое выражение для преобразования
-      label-source-format: 'Исходный формат:'
-      placeholder-source-format: Исходный формат
-      label-target-format: 'Целевой формат:'
-      placeholder-target-format: Целевой формат
-      title-converted-expression: 'Преобразованное выражение:'
-  math-ocr:
-    title: Математический OCR
-    description: Конвертируйте изображения формул в Latex
-    texts:
-      title-drag-and-drop-a-image-here-or-click-to-select-a-file: Перетащите изображение сюда или щелкните, чтобы выбрать файл.
-      tag-nb-processing-is-done-in-your-browser-so-be-patient-processing-can-take-a-while: >-
-        Примечание: обработка данных выполняется в вашем браузере, поэтому
-        будьте терпеливы, обработка может занять некоторое время.
-      tag-this-tool-required-internet-connection-to-access-models: >-
-        Для этого инструмента требуется подключение к Интернету (для доступа к
-        моделям)
-      tag-latex-result: Латексный результат
-    externalAccess: >-
-      Этот инструмент загружает MathJaX с сайта https://cdnjs.cloudflare.com и
-      модель распознавания текста LaTeX (Xenova/texify) с сайта
-      https://huggingface.co/.
   mermaid-exporter:
     title: Экспортер Mermaid
     description: >-
@@ -3747,30 +2987,6 @@ tools:
       tag-quotted-printable-encoded-string: Заключенная в кавычки печатная кодированная строка
       tag-base64-encoded-string: Строка в кодировке Base64
       tag-decoded-string: Расшифрованная строка
-  mongo-objectid-converter:
-    title: Конвертер MongoDB ObjectId
-    description: Конвертируйте между MongoDB ObjectId и внутренней временной меткой
-    texts:
-      placeholder-put-your-objectid-here: Введите здесь свой ObjectId...
-      label-objectid-to-encode: ObjectId для кодирования
-      label-date-and-time: Дата и время
-      placeholder-put-your-table-name-here: Введите здесь название вашей таблицы...
-      label-table-name: Название таблицы
-  morse-converter:
-    title: Конвертер азбуки Морзе
-    description: Кодируйте/декодируйте в азбуку Морзе
-    texts:
-      title-encode: Кодировать
-      label-your-text: 'Ваш текст:'
-      placeholder-the-string-to-encode: Строка для кодирования
-      label-your-text-encoded-to-morse-code: 'Ваш текст, закодированный азбукой Морзе:'
-      placeholder-your-string-encoded: Ваша строка закодирована
-      title-decode: Декодировать
-      label-your-morse-encoded-text: 'Ваш текст, закодированный азбукой Морзе:'
-      placeholder-the-string-to-decode: Строка для декодирования
-      title-error-while-decoding: Ошибка при декодировании
-      label-your-decoded-text: 'Ваш расшифрованный текст:'
-      placeholder-your-string-decoded: Ваша строка расшифрована
   my-ip:
     title: Мой IP-адрес
     description: >-
@@ -3790,9 +3006,6 @@ tools:
       Этот инструмент получает IPv4/6, используя API https://www.ipify.org/, и
       загружает данные IP Info с
       https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/
-  nano-memo:
-    title: Шпаргалка Nano
-    description: Шпаргалка по редактору Nano
   nginx-formatter:
     title: Форматирование Nginx
     description: Форматируйте/украшайте конфигурационные файлы Nginx
@@ -4023,78 +3236,6 @@ tools:
       input-label-your-php-array: Ваш PHP-массив
       input-placeholder-paste-your-php-array-here: Вставьте сюда ваш PHP-массив...
       output-label-json-version: JSON-версия
-  pin-code-generator:
-    title: Генератор PIN-кодов
-    description: Генерируйте уникальные PIN-коды (цифры)
-    texts:
-      text-pin-code-copied-to-clipboard: Пин-код скопирован в буфер обмена!
-      label-allow-repeated-digits: Разрешить повторяющиеся цифры
-      label-number-of-pin-codes-to-generate: Количество генерируемых PIN-кодов
-      placeholder-pin-codes: ПИН-коды...
-      tag-copy: Копировать
-      tag-refresh: Обновить
-  pomodoro-timer:
-    title: Таймер Pomodoro
-    description: Базовый таймер Pomodoro
-    texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: импортировать PomodoroApp из &#39;./app/PomodoroApp.vue&#39;;
-    SplashScreen:
-      text:
-        pomodoro-timer-0: Таймер Помодоро
-        loading-0: Загрузка...
-    PomodoroAbout:
-      text:
-        source-wikipedia: 'Источник: Википедия'
-        once-the-long-break-is-finished-return-to-step-1: После окончания длительного перерыва вернитесь к шагу 1.
-        keep-repeating-steps-1-3-but-after-your-4th-task-take-a-long-break-instead-of-a-short-break-20-30-minutes-is-common: >-
-          Продолжайте повторять шаги 1–3, но после четвертой задачи сделайте
-          длительный перерыв вместо короткого (обычно 20–30 минут).
-        when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: Когда таймер зазвонит, сделайте небольшой перерыв (обычно 5–10 минут).
-        work-on-the-task-during-that-time: Работайте над задачей в течение этого времени.
-        decide-on-a-task-and-set-the-timer-25-minutes-is-common: Определитесь с задачей и установите таймер (обычно 25 минут).
-        five-steps-of-the-pomodoro-technique: Пять шагов метода Помодоро
-        the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student: >-
-          Метод «Помодоро» — это метод управления временем, разработанный
-          Франческо Чирилло в 1980-х годах. Он использует таймер для разбиения
-          работы на интервалы, обычно продолжительностью 25 минут, разделенные
-          короткими перерывами. Каждый интервал называется «помидором» (от
-          итальянского слова «помидор»), которое Чирилло использовал в качестве
-          кухонного таймера в форме помидора, будучи студентом университета.
-        the-pomodoro-technique: Метод Помидора
-    Home:
-      text:
-        to-get-started: для начала.
-        go-to: Перейти к
-        welcome: Добро пожаловать!
-    Settings:
-      text:
-        restore-defaults: ВОССТАНОВИТЬ ЗНАЧЕНИЯ ПО УМОЛЧАНИЮ
-        lets-go: ПОЙДЕМ!
-        app-color: Цвет приложения
-        alarm-sound: Звук будильника
-        long-break: Долгий перерыв
-        short-break-count: Количество коротких перерывов
-        short-break: Короткий перерыв
-        work-interval: Рабочий интервал
-        min: мин
-        breaks: перерывы
-    ResetDropup:
-      text:
-        reset: ПЕРЕЗАГРУЗИТЬ
-        reset-current: Сбросить текущий
-        reset-all: Сбросить все
-    Header:
-      text:
-        picture-of-a-stopwatch: Изображение секундомера
-    FinishedPopup:
-      text:
-        timer-finished: Таймер закончился
-        ok: ХОРОШО
-    PomodoroApp:
-      text:
-        timer: Таймер
-        about: О
-        settings: Настройки
   port-numbers:
     title: Номера портов
     description: Найдите назначенное использование заданного порта и протокола
@@ -4106,13 +3247,6 @@ tools:
       label-protocol: Протокол
       label-type: Тип
       label-description: Описание
-  potrace:
-    title: Изображение в SVG (potrace)
-    description: Преобразуйте растровое изображение в векторный SVG
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: Перетащите изображение сюда или щелкните, чтобы выбрать файл.
-      tag-posterize: Постеризовать?
-      tag-potrace-result: Результат поиска
   power-converter:
     title: Конвертер мощности
     description: Конвертируйте значения между единицами мощности
@@ -4258,106 +3392,11 @@ tools:
       tag-v: в
       tag-xa0: '&#xa0;'
     groups: Группы
-  rem-px-converter:
-    title: Конвертер REM в пиксели
-    description: Конвертируйте px в rem и наоборот
-    texts:
-      title-px-to-rem: пикс в рем
-      label-pixel-value-px: 'Значение пикселя (px):'
-      label-corresponding-rem-value: 'Соответствующее значение rem:'
-      title-rem-to-px: rem в px
-      label-rem-value-rem: 'Значение Rem (rem):'
-      label-corresponding-px-value: 'Соответствующее значение px:'
   remove-exif:
     title: Удаление EXIF
     description: Удаляйте EXIF из JPEG-файлов
     texts:
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: Перетащите сюда файл изображения или щелкните, чтобы выбрать файл.
-  rmb-numbers:
-    title: Конвертер RMB в прописной формат
-    description: Инструмент преобразования чисел RMB/Юаней в прописной формат
-    texts:
-      title-lower-case-amount: Сумма строчными буквами
-      placeholder-enter-the-amount-in-lowercase-example-1314-52: 'Введите сумму строчными буквами (пример: 1314.52)'
-      title-amount-in-capital-letters: Сумма заглавными буквами
-  rsa-ecdsa-signing:
-    title: Подпись и проверка RSA/DSA/ECDSA
-    description: >-
-      Подписывайте данные и проверяйте подпись с использованием ключей
-      RSA/DSA/ECDSA
-    texts:
-      title-sign: Знак
-      label-your-text: 'Ваш текст:'
-      placeholder-the-string-to-sign: Строка для подписи
-      label-hash-type: 'Тип хеша:'
-      placeholder-select-the-hashing-algorithm: Выберите алгоритм хеширования
-      label-your-private-key: 'Ваш закрытый ключ:'
-      placeholder-the-private-key-to-use-to-sign-message: Закрытый ключ, используемый для подписи сообщения
-      label-your-private-key-password: 'Пароль вашего закрытого ключа:'
-      title-error-while-signing: Ошибка при подписании
-      label-asn1-signature: 'Подпись ASN1:'
-      placeholder-asn1-signature: Подпись ASN1
-      label-ssh-signature: 'Подпись SSH:'
-      placeholder-ssg-signature: Подпись SSG
-      title-verify: Проверять
-      label-your-text-to-verify: 'Ваш текст для проверки:'
-      placeholder-the-string-to-verify: Строка для проверки
-      label-associated-signature: 'Связанная подпись:'
-      placeholder-text-signature: Текстовая подпись
-      label-public-key: 'Открытый ключ:'
-      placeholder-public-key: Открытый ключ
-      title-error-while-verifying: Ошибка при проверке
-      title-signature-failed: Подпись не удалась
-      title-signature-verified: Подпись проверена
-      tag-signature-is-not-valid-for-the-given-text: Подпись НЕ действительна для данного текста
-      tag-signature-is-valid-for-the-given-text: Подпись действительна для данного текста
-  rsa-encryption:
-    title: Шифрование RSA
-    description: Шифруйте и дешифруйте текст с использованием RSA-ключей
-    texts:
-      label-rsaes-pkcs-1-v1-5: RSAES PKCS#1 v1.5
-      label-rsaes-oaep: RSAES-OAEP
-      label-rsaes-oaep-sha-256: RSAES-OAEP/SHA-256
-      label-rsaes-oaep-sha-256-mgf1-sha-1-rsa-ecb-oaepwithsha-256andmgf1padding: >-
-        RSAES-OAEP/SHA-256/MGF1-SHA-1 (RSA/ECB/OAEP с SHA-256 и дополнением
-        MGF1)
-      title-encrypt: Шифровать
-      label-your-text: 'Ваш текст:'
-      placeholder-the-string-to-encrypt: Строка для шифрования
-      label-scheme: 'Схема:'
-      placeholder-select-the-encryption-scheme: Выберите схему шифрования
-      label-target-public-key: 'Целевой открытый ключ:'
-      placeholder-target-public-key: Целевой открытый ключ
-      title-error-while-encrypting: Ошибка при шифровании
-      label-your-text-encrypted: 'Ваш текст зашифрован:'
-      placeholder-your-string-encrypted: Ваша строка зашифрована
-      title-decrypt: Расшифровать
-      label-your-pgp-message-to-decrypt: 'Ваше сообщение PGP для расшифровки:'
-      placeholder-the-string-to-decrypt: Строка для расшифровки
-      label-your-private-key: 'Ваш закрытый ключ:'
-      placeholder-the-private-key-to-use-to-decrypt-message: Закрытый ключ для расшифровки сообщения
-      label-your-private-key-password: 'Пароль вашего закрытого ключа:'
-      title-error-while-decrypting: Ошибка при расшифровке
-      label-your-text-decrypted: 'Ваш текст расшифрован:'
-      placeholder-your-string-decrypted: Ваша строка расшифрована
-  rune-converter:
-    title: Конвертер рун
-    description: Конвертируйте текст в руны и наоборот
-    texts:
-      label-rune-type: 'Тип руны:'
-      placeholder-rune-type: 'Тип руны:'
-      title-text-to-runes: Текст в руны
-      placeholder-e-g-hello-avengers: например «Привет, Мстители»
-      label-enter-text-to-convert-to-runes: Введите текст для преобразования в руны
-      label-runes-from-your-text: Руны из вашего текста
-      placeholder-the-runes-representation-of-your-text-will-be-here: Руническое представление вашего текста будет здесь.
-      title-runes-to-text: Руны в текст
-      placeholder-input-runes: Входные руны
-      label-enter-runes-to-convert-to-text: Введите руны для преобразования в текст
-      label-text-from-your-runes: Текст из ваших рун
-      placeholder-the-text-representation-of-your-runes-will-be-here: Текстовое представление ваших рун будет здесь.
-      tag-copy-runes-to-clipboard: Копировать руны в буфер обмена
-      tag-copy-text-to-clipboard: Копировать текст в буфер обмена
   safelink-decoder:
     title: Декодер Safelink
     description: Декодируйте ссылки SafeLink из Outlook
@@ -4387,34 +3426,6 @@ tools:
       label-output-decoded-url: 'Выходной декодированный URL:'
     text:
       invalid-sharepoint-url-provided: Указан неверный URL-адрес SharePoint
-  sla-calculator:
-    title: Калькулятор SLA
-    description: Калькулятор соглашений об уровне обслуживания (SLA)
-    texts:
-      message-invalid-duration: Неверная продолжительность
-      title-sla-to-downtimes: SLA к простоям
-      label-agreed-sla: Согласованное соглашение об уровне обслуживания
-      label-daily-downtime: Ежедневное время простоя
-      label-weekly-downtime: Еженедельное время простоя
-      label-monthly-downtime: Ежемесячное время простоя
-      label-quarterly-downtime: Ежеквартальный простой
-      label-yearly-downtime: Годовое время простоя
-      title-downtime-to-sla: Время простоя по SLA
-      label-downtime-duration: Продолжительность простоя
-      placeholder-put-downtime-duration-here: Укажите здесь продолжительность простоя...
-      label-daily-sla: Ежедневное соглашение об уровне обслуживания
-      label-weekly-sla: Еженедельное соглашение об уровне обслуживания
-      label-monthly-sla: Ежемесячное соглашение об уровне обслуживания
-      label-quarterly-sla: Ежеквартальное соглашение об уровне обслуживания
-      label-yearly-sla: Годовое соглашение об уровне обслуживания
-      title-weekdays-hours: Часы работы по будням
-      label-monday: Понедельник
-      label-tuesday: Вторник
-      label-wednesday: Среда
-      label-thursday: Четверг
-      label-friday: Пятница
-      label-saturday: Суббота
-      label-sunday: Воскресенье
   smart-raw-converter:
     title: Конвертер SMART Raw
     description: Преобразуйте значения SMART Raw в читаемый формат
@@ -4447,56 +3458,6 @@ tools:
       tag-replace-all: Заменить все
       tag-match-case: Соответствует регистру
       tag-keep-linebreaks: Сохраняйте переносы строк
-  snowflake-id-extractor:
-    title: Извлечение ID Snowflake
-    description: >-
-      Извлекайте временную метку, ID машины и номер последовательности из ID
-      Snowflake
-    texts:
-      label-snowflake-id: Идентификатор снежинки
-      placeholder-put-snowflake-id-here-eg-1263785187301658678: Введите здесь идентификатор Snowflake (например, 1263785187301658678)
-      label-epoch: Эпоха
-      placeholder-put-epoch-timestamp-here-optional-eg-1420070400000: >-
-        Введите здесь метку времени эпохи (необязательно, например,
-        1420070400000)
-      label-local-date: Местная дата
-      placeholder-epoch-timestamp-will-be-here: Метка времени эпохи будет здесь...
-      label-timestamp: Метка времени
-      label-machine-id: Идентификатор машины
-      placeholder-machine-id-will-be-here: Идентификатор машины будет здесь...
-      label-sequence: Последовательность
-      placeholder-sequence-number-will-be-here: Порядковый номер будет здесь...
-  software-licence-compatibility:
-    title: Совместимость лицензий ПО
-    description: >-
-      Проверка совместимости лицензий программного обеспечения и информация о
-      них
-    texts:
-      title-software-licences-compatibility: Совместимость лицензий на программное обеспечение
-      label-first-license-spdx: 'Первая лицензия (SPDX):'
-      placeholder-put-your-first-licence-spdx-licence: Поместите свою первую лицензию SPDX...
-      label-second-license-spdx: 'Вторая лицензия (SPDX):'
-      placeholder-put-your-second-licence-spdx-licence: Поставьте вторую лицензию SPDX...
-      label-licence-infos: Информация о лицензии
-      label-allowed-permission-s: 'Разрешенные разрешения:'
-      label-disallowed-permission-s: 'Запрещенные разрешения:'
-      label-allowed-condition-s: 'Допустимые условия:'
-      label-disallowed-condition-s: 'Запрещенные условия:'
-      label-allowed-limitation-s: 'Допустимые ограничения:'
-      label-disallowed-limitation-s: 'Недопустимые ограничения:'
-      label-select-a-licence: 'Выберите лицензию:'
-      placeholder-select-a-licence: Выберите лицензию
-      label-id: 'Идентификатор:'
-      label-title: 'Заголовок:'
-      label-description: 'Описание:'
-      label-how: 'Как:'
-      label-used-by: 'Используется:'
-      title-permissions: Разрешения
-      title-conditions: Условия
-      title-limitations: Ограничения
-      label-content: 'Содержание:'
-      tag-compatible: Совместимый
-      tag-not-compatible: Не совместимо
   ssl-cert-converter:
     title: Конвертер SSL-сертификатов
     description: Конвертируйте SSL-сертификаты из различных форматов
@@ -4562,18 +3523,6 @@ tools:
       placeholder-paste-your-torrent-magnet-content-here: Вставьте сюда содержимое Torrent/Magnet
       label-magnet-uri: Магнит URI
       placeholder-please-use-a-correct-torrent: Пожалуйста, используйте правильный торрент.
-  ttl-calculator:
-    title: Калькулятор TTL
-    description: Конвертируйте TTL в время
-    texts:
-      title-time-to-ttl: Время до TTL
-      label-days: Дни
-      label-hours: Часы
-      label-minutes: Минуты
-      label-seconds: Секунды
-      label-ttl: ТТЛ
-      title-ttl-to-time: TTL к времени
-      label-time: Время
   unicode-formatter:
     title: Форматировщик Unicode
     description: Форматируйте текст с использованием шрифтов Unicode
@@ -4666,83 +3615,6 @@ tools:
       placeholder-the-cleaned-url-will-be-here: Очищенный URL будет здесь
       tag-is-clean: Чистый
       tag-was-not-clean: Не был чистым
-  url-fanger:
-    title: URL Fanger
-    description: Дефангуйте/рефангуйте URL или адрес электронной почты
-    texts:
-      title-refang-string: Строка рефанга
-      placeholder-put-your-string-here: Положите сюда свою нить...
-      label-string-to-refang: Строка для рефанга
-      label-string-fanged: Струнный клыкастый
-      placeholder-the-refang-encoding-of-your-string-will-be-here: Здесь будет отображена кодировка вашей строки.
-      title-defang-string: Дефанг струна
-      placeholder-your-fanged-string: Твоя клыкастая струна...
-      label-fanged-string-to-decode: Клыкастая строка для расшифровки
-      label-defanged-string: Расстроенная строка
-      placeholder-the-defanged-string-will-be-here: Очищенная струна будет здесь
-  url-text-fragment-maker:
-    title: Создатель текстовых фрагментов URL
-    description: >-
-      Создавайте URL, которые позволяют ссылаться непосредственно на
-      определенную часть текста в веб-документе
-    texts:
-      label-base-url: 'Базовый URL:'
-      placeholder-base-url: Базовый URL...
-      label-start-search-es-comma-separated: Начать поиск (через запятую)
-      placeholder-start-search-es-comma-separated: Начать поиск (через запятую)...
-      label-stop-search: Остановить поиск
-      placeholder-stop-search-text: Остановить поиск текста...
-      label-prefix: Префикс
-      placeholder-prefix-search: Поиск префикса
-      label-suffix: Суффикс
-      placeholder-suffix-search: Поиск суффикса
-      label-searchable-url: 'URL для поиска:'
-      tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id: >-
-        URL с текстовыми фрагментами позволяет создать ссылку на контент, не
-        имеющий якоря или идентификатора {'@'}.
-      tag-see-mdn-for-more-info: Более подробную информацию смотрите на сайте MDN.
-      tag-test-searchable-url: Тестовый поисковый URL
-  utm-url-generator:
-    title: Генератор UTM URL
-    description: Генерируйте URL с параметрами utm_
-    texts:
-      message-invalid-url-string: Неверная строка URL
-      message-utm-medium-is-required: Требуется UTM Medium
-      message-utm-source-is-required: Требуется источник UTM
-      message-utm-campaign-is-required: Требуется кампания UTM
-      text-utmified-url-copied: UTM-адрес скопирован.
-      label-website-url: URL-адрес веб-сайта
-      placeholder-put-your-website-url-here: Укажите здесь URL вашего сайта...
-      label-utm-source-identifies-which-site-sent-the-traffic: Источник UTM (определяет, какой сайт отправил трафик)
-      placeholder-put-your-utm-source-here: Разместите здесь свой источник UTM...
-      label-utm-medium-identifies-what-type-of-link-was-used: UTM Medium (определяет, какой тип ссылки использовался)
-      placeholder-put-your-utm-medium-here: Разместите здесь свой UTM-метку...
-      label-utm-campaign-identifies-a-specific-product-promotion-or-strategic-campaign: >-
-        UTM-кампания (определяет конкретную кампанию по продвижению продукта или
-        стратегическую кампанию)
-      placeholder-put-your-utm-campaign-here: Разместите здесь свою UTM-кампанию...
-      label-utm-content-identifies-search-terms: UTM-контент (определяет поисковые термины)
-      placeholder-put-your-utm-content-here: Разместите здесь свой UTM-контент...
-      label-utm-term-identifies-what-specifically-was-clicked-to-bring-the-user-to-the-site: Термин UTM (определяет, какой именно клик привел пользователя на сайт)
-      placeholder-put-your-utm-term-here: Введите здесь свой UTM-термин...
-      tag-for-more-info-about-utm-see: Более подробную информацию о UTM см.
-      tag-utm-parameters: Параметры UTM
-      tag-your-url-with-utm-parameters-added: Ваш URL с добавленными параметрами UTM
-      tag-copy-url: Копировать URL
-  vat-validator:
-    title: Валидатор номеров НДС
-    description: Проверяйте номера НДС
-    texts:
-      label-is-vat-number-valid: Действителен ли номер плательщика НДС?
-      label-is-vat-number-valid-format: Действителен ли формат номера НДС?
-      label-cleaned-vat-number: Очищенный номер НДС
-      label-country-name: Страна (название)
-      label-country-iso2: Страна (ISO2)
-      label-country-iso3: Страна (ISO3)
-      label-country-iso-num: Страна (номер ISO)
-      placeholder-enter-a-vat-number-to-check-for-validity: Введите номер НДС для проверки его действительности...
-      title-vat-number-infos: Информация о номере НДС
-      tag-invalid-vat-number: Недействительный номер НДС.
   volume-converter:
     title: Конвертер объема
     description: Конвертируйте значения между единицами объема
@@ -4797,36 +3669,6 @@ tools:
       label-encoded-x-vr-spamcause: 'Закодированный X-VR-SPAMCAUSE:'
       placeholder-your-x-vr-spamcause-header-value: Значение вашего заголовка X-VR-SPAMCAUSE...
       label-decoded: Расшифровано
-  x509-certificate-generator:
-    title: Генератор сертификатов X509
-    description: Генерируйте самоподписанный SSL/x509 сертификат
-    texts:
-      message-common-name-domain-name-must-not-be-empty: Общее имя/доменное имя не должно быть пустым.
-      label-common-name-domain-name: 'Общее имя/Доменное имя:'
-      placeholder-common-domain-name: Общее/доменное имя
-      label-duration-days: 'Продолжительность (дней):'
-      placeholder-duration-days: Продолжительность (дни)
-      label-organization-name: 'Название организации:'
-      placeholder-organization-name: Название организации
-      label-organizational-unit: 'Организационная единица:'
-      placeholder-organization-unit: Организационная единица
-      label-state: 'Состояние:'
-      placeholder-state: Состояние
-      label-city: 'Город:'
-      placeholder-city: Город
-      label-country: 'Страна:'
-      placeholder-country: Страна
-      label-contact-email: 'Контактный адрес электронной почты:'
-      placeholder-contact-email: Контактный адрес электронной почты
-      label-subject-alternative-names: 'Альтернативные названия предметов:'
-      placeholder-dns-names-emails-ip-uri: DNS-имена, адреса электронной почты, IP, URI...
-      label-private-key-passphrase: 'Парольная фраза закрытого ключа:'
-      placeholder-passphrase: Парольная фраза
-      tag-refresh-certificate: Обновить сертификат
-      tag-certificate-pem: Сертификат (PEM)
-      tag-fingerprint: 'Отпечаток пальца:'
-      tag-public-key: Открытый ключ
-      tag-private-key: Закрытый ключ
   xml-to-json:
     title: XML в JSON
     description: Конвертируйте XML в JSON
@@ -4834,9 +3676,6 @@ tools:
     input-placeholder: Вставьте сюда ваш XML-контент...
     output: Преобразованный JSON
     error: Предоставленный XML недействителен.
-  xpath-memo:
-    title: Шпаргалка по XPath
-    description: Шпаргалка по синтаксису XPath
   xpath-tester:
     title: Тестер XPath
     description: Тестируйте выражения XPath на содержимом XML
@@ -4894,51 +3733,6 @@ tools:
       input-label-your-json: Ваш JSON
       input-placeholder-paste-your-json-here: Вставьте сюда JSON...
       output-label-ts-from-your-json: TS из вашего JSON
-  json-to-object:
-    title: JSON для объекта
-    description: Анализ и преобразование JSON в объект.
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      input-label-your-json: Ваш JSON
-      input-placeholder-paste-your-json-here: Вставьте сюда JSON...
-      output-label-object-from-your-json: Объект из вашего JSON
-  age-crypto:
-    title: AGE Криптография
-    description: >-
-      Предоставляет простой и удобный в использовании инструмент Age с открытым
-      исходным кодом для генерации ключей, шифрования и дешифрования сообщений.
-    texts:
-      title-private-key: Закрытый ключ
-      placeholder-your-private-key-will-be-generated-here: Ваш закрытый ключ будет сгенерирован здесь.
-      title-public-key: Открытый ключ
-      placeholder-your-public-key-will-be-generated-here: Ваш открытый ключ будет сгенерирован здесь.
-      title-public-keys: Открытые ключи
-      placeholder-recipient-key-or-keys-one-per-line: Ключ или ключи получателя (по одному в каждой строке)
-      title-message: Сообщение
-      placeholder-message-to-encrypt: Сообщение для шифрования
-      title-output: Выход
-      placeholder-encrypted-output-will-be-generated-here: Здесь будет сгенерирован зашифрованный вывод.
-      title-files: Файлы
-      title-drag-and-drop-files-here-or-click-to-select-some-files: Перетащите файлы сюда или щелкните, чтобы выбрать несколько файлов.
-      title-private-keys: Закрытые ключи
-      placeholder-identity-key-or-keys-one-per-line: Ключ или ключи идентификации (по одному на строку)
-      title-encrypted-text: Зашифрованный текст
-      placeholder-paste-here-encrypted-text: Вставьте сюда зашифрованный текст
-      placeholder-decrypted-output-will-be-generated-here: Здесь будут сгенерированы расшифрованные выходные данные.
-      title-encrypted-files: Зашифрованные файлы
-      tag-generate-keys: Генерировать ключи
-      tag-encrypt: Шифровать
-      tag-the-encrypted-files-will-be-downloaded: Зашифрованные файлы будут загружены.
-      tag-encrypt-binary: Зашифровать двоичный файл
-      tag-decrypt: Расшифровать
-      tag-the-decrypted-files-will-be-downloaded: Расшифрованные файлы будут загружены.
-      tag-decrypt-binary: Расшифровать двоичный файл
-    text:
-      generate-keys: Генерировать ключи
-      encrypt: Шифровать
-      encrypt-binary: Зашифровать двоичный файл
-      decrypt: Расшифровать
-      decrypt-binary: Расшифровать двоичный файл
   ansi-escape-tester:
     title: Тестер аварийного выхода ANSI
     description: Создание и тестирование управляющих последовательностей ANSI-консоли
@@ -4980,38 +3774,6 @@ tools:
       label-vmc-certificate-url: 'URL-адрес сертификата VMC:'
       placeholder-https-example-com-vmc-pem: https://example.com/vmc.pem
       title-generated-bimi-record: Сгенерированная запись BIMI
-  bmi-calculator:
-    title: Калькулятор ИМТ
-    description: Калькулятор индекса массы тела (в американских или метрических единицах)
-    texts:
-      label-metric-kg-m: Метрическая (кг, м)
-      label-us-lbs-in: США (фунты, дюймы)
-      title-bmi-calculator: Калькулятор ИМТ
-      label-select-units: 'Выберите единицы измерения:'
-      placeholder-enter-weight: Введите вес
-      placeholder-enter-height: Введите рост
-      title-result: Результат
-      label-bmi: 'ИМТ:'
-      label-category: 'Категория:'
-  citation-generator:
-    title: Генератор цитирований
-    description: Генерация цитирования статей/книг в формате MLA или APA
-    texts:
-      label-apa: ЧТО
-      label-mla: MLA
-      title-citation-generator: Генератор цитирований
-      label-authors-in-last-name-first-name-format: 'Авторы (в формате Фамилия, Имя):'
-      placeholder-enter-author-name: Введите имя автора
-      label-title: 'Заголовок:'
-      placeholder-e-g-introduction-to-vue-3: например, Введение в Vue 3
-      label-publisher: 'Издатель:'
-      placeholder-e-g-o-reilly-media: например, O&#39;Reilly Media
-      label-publication-year: 'Год публикации:'
-      label-url-optional: 'URL-адрес (необязательно):'
-      placeholder-e-g-https-example-com: например https://example.com
-      label-citation-style: Стиль цитирования
-      title-generated-citation: Сгенерированное цитирование
-      label-vancouver: Ванкувер
   cookies-parser:
     title: Анализатор файлов cookie
     description: Анализ HTTP-заголовка cookie
@@ -5029,26 +3791,6 @@ tools:
       tag-name: Имя
       tag-value: Ценить
       tag-no-cookies-found: Файлы cookie не найдены.
-  cron-alarm:
-    title: Cron/Будильник по будням
-    description: Сигнализация с учетом времени и дней недели
-    texts:
-      title-alarm: Тревога
-      label-alarm-at: 'Сигнализация в:'
-      label-monday: Понедельник
-      label-tuesday: Вторник
-      label-wednesday: Среда
-      label-thursday: Четверг
-      label-friday: Пятница
-      label-saturday: Суббота
-      label-sunday: Воскресенье
-      title-timer-finished: Таймер закончился
-      title-history: История
-      tag-start: Начинать
-      tag-toggle-fullscreen: Переключить на полный экран
-      tag-stop: Останавливаться
-      tag-timer-elapsed: Таймер истек!
-      tag-ok: ХОРОШО
   csv-to-data:
     title: CSV в данные
     description: >-
@@ -5280,9 +4022,6 @@ tools:
       placeholder-password: Пароль
       label-password: 'Пароль:'
       title-generated-etc-fstab-line: Сгенерированная строка /etc/fstab
-  git-semantic-commit-memo:
-    title: Шпаргалка по семантическим коммитам Git
-    description: Шпаргалка по коммиту с использованием семантических префиксов
   htaccess-generator:
     title: Генератор HTAccess
     description: Создать файл .htaccess
@@ -5403,30 +4142,6 @@ tools:
       placeholder-put-your-json-here: Поместите сюда ваш JSON...
       title-result: Результат
       tag-see-json-query-lang-documentation: См. документацию по языку запросов JSON.
-  json-to-php:
-    title: Json в PHP-код
-    description: Генерация классов PHP из JSON
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      title-json-to-php: JSON в PHP
-      placeholder-put-your-json-string-here: Вставьте сюда строку JSON...
-      label-your-json-object: 'Ваш JSON-объект:'
-      label-root-name: 'Корневое имя:'
-      title-your-php-code: Ваш PHP-код
-      tag-create-getter: Создать геттер
-      tag-getter-without-validation: Геттер без проверки
-      tag-create-setter: Создать сеттер
-      tag-php-closing-tag: Закрывающий тег PHP
-      tag-make-all-properties-optional: Сделать все свойства необязательными
-  json-to-protobuf:
-    title: Json в Protobuf
-    description: Генерация декларации Protobuf из объектов JSON
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      label-root-name: 'Корневое имя:'
-      input-label-your-json: Ваш JSON
-      input-placeholder-paste-your-json-here: Вставьте сюда JSON...
-      output-label-protobuf-version-of-your-json-objects: 'Версия ProtoBuf ваших JSON-объектов:'
   json-to-python:
     title: Json в Python
     description: Преобразование JSON в классы Python
@@ -5453,91 +4168,9 @@ tools:
       input-label-your-json: Ваш JSON
       input-placeholder-paste-your-json-here: Вставьте сюда JSON...
       output-label-your-sql-ddl: Ваш SQL DDL
-  json-to-sql-insert:
-    title: Json в SQL INSERT
-    description: Преобразовать массив JSON в INSERT INTO
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      title-json-to-sql-insert: JSON в SQL INSERT
-      label-table-name: 'Название таблицы:'
-      placeholder-put-your-json-string-here: Вставьте сюда строку JSON...
-      label-json: 'JSON-файл:'
-      title-your-sql-insert-code: Ваш код SQL INSERT
-  json-to-typescript:
-    title: Json в TypeScript
-    description: Преобразовать JSON в код TypeScript
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      title-json-to-typescript: JSON в TypeScript
-      placeholder-put-your-json-string-here: Вставьте сюда строку JSON...
-      label-json-to-typescript: JSON в TypeScript
-      label-root-name: Корневое имя
-      title-your-typescript-code: Ваш код TypeScript
-      tag-use-interfaces-only: Использовать только интерфейсы
-      tag-transform-property-names-to-javascripty: Преобразование имен свойств в JavaScript
-      tag-explicitly-name-unions: Явно называйте союзы
-      tag-verify-json-parse-results-at-runtime: Проверка результатов JSON.parse во время выполнения
-      tag-use-union-type-instead-of-enum: Используйте тип Union вместо Enum
-      tag-use-types-instead-of-interfaces: Используйте типы вместо интерфейсов
-      tag-use-string-instead-of-enum-for-single-value-enums: >-
-        Используйте строку вместо перечисления для перечислений с одним
-        значением
-      tag-use-readonly-type-members: Использовать члены типа «только для чтения»
-      tag-make-all-properties-optional: Сделать все свойства необязательными
-  k8s-memo:
-    title: Шпаргалка по K8s
-    description: Полезные команды Kubernetes
   nginx-memo:
     title: Шпаргалка по Nginx
     description: Конфигурация Nginx и полезные команды
-  paseto-encryption:
-    title: Пасето/ПАСЕРК Локальный
-    description: Генерация локальных ключей и шифрование/дешифрование полезных данных
-    texts:
-      message-invalid-json-string: Недопустимая строка JSON
-      title-local-key: Локальный ключ
-      label-local-key: 'Локальный ключ:'
-      placeholder-paserk-local-key-k4-local-xxxx: Локальный ключ PASERK k4.local.xxxx
-      title-encryption: Шифрование
-      label-payload: 'Полезная нагрузка:'
-      placeholder-json-payload: полезная нагрузка JSON
-      label-validate-payload: Проверить полезную нагрузку
-      label-add-exp: Добавить опыт
-      label-add-iat: Добавить IAT
-      label-footer: 'Нижний колонтитул:'
-      placeholder-json-footer: нижний колонтитул JSON
-      title-generated-paserk-token: 'Сгенерированный токен PASERK:'
-      title-decryption: Расшифровка
-      label-token: 'Токен:'
-      placeholder-paserk-token: токен PASERK
-      title-decoded-paserk: 'Расшифрованный PASERK:'
-      tag-refresh-key: Обновить ключ
-  paseto-signing:
-    title: Пасето/ПАСЕРК Публичный/Частный
-    description: >-
-      Генерация пар открытого и закрытого ключей и подпись/проверка полезной
-      нагрузки
-    texts:
-      message-invalid-json-string: Недопустимая строка JSON
-      title-key-pairs: Пары ключей
-      label-secret-key: 'Секретный ключ:'
-      placeholder-paserk-secret-key-k4-secret-xxxx: Секретный ключ PASERK k4.secret.xxxx
-      label-public-key: 'Открытый ключ:'
-      placeholder-paserk-public-key-k4-public-xxxx: Открытый ключ PASERK k4.public.xxxx
-      title-signing: Подписание
-      label-payload: 'Полезная нагрузка:'
-      placeholder-json-payload: полезная нагрузка JSON
-      label-validate-payload: Проверить полезную нагрузку
-      label-add-exp: Добавить опыт
-      label-add-iat: Добавить IAT
-      label-footer: 'Нижний колонтитул:'
-      placeholder-json-footer: нижний колонтитул JSON
-      title-signed-paserk-token: 'Подписанный токен PASERK:'
-      title-verifying: Проверка
-      label-token: 'Токен:'
-      placeholder-paserk-token: токен PASERK
-      title-verification-result: 'Результат проверки:'
-      tag-refresh-key: Обновить ключ
   pdf-concat:
     title: Конкатенатор PDF
     description: Объединить PDF-файлы в один
@@ -5577,32 +4210,6 @@ tools:
       label-text: 'Текст:'
       label-total-pages: 'Всего страниц:'
       tag-extract-text: Извлечь текст
-  pgp-keygen:
-    title: PGP-кейген
-    description: >-
-      Сгенерируйте новые случайные закрытые и открытые ключи PGP (с парольной
-      фразой или без нее).
-    texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Биты должны быть 256 &lt;= бит &lt;= 16384 и быть кратными 8
-      label-format: 'Формат:'
-      placeholder-select-a-key-format: Выберите формат ключа
-      label-rsa-bits: 'Биты RSA:'
-      label-user-name: 'Имя пользователя :'
-      placeholder-user-name: Имя пользователя
-      label-user-email: 'Электронная почта пользователя:'
-      placeholder-user-email: Электронная почта пользователя
-      label-passphrase: 'Парольная фраза:'
-      placeholder-passphrase: Парольная фраза
-      tag-256-value: '= 256 &amp;&amp; значение'
-      tag-your-browser-is-not-in: Ваш браузер не в
-      tag-secure-context-https: «Безопасный контекст» (HTTPS)
-      tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: >-
-        Этот инструмент может работать некорректно и для его полноценной работы
-        требуется HTTPS.
-      tag-refresh-key-pair: Обновить пару ключей
-      tag-public-key: Открытый ключ
-      tag-private-key: Закрытый ключ
-      tag-revocation-certificate: Сертификат отзыва
   properties-converter:
     title: Конвертер свойств
     description: Преобразование файла Java .properties из/в YAML
@@ -5630,18 +4237,6 @@ tools:
       title-international-to-punycode: Международный в Punycode
       placeholder-put-your-international-domain-or-email-name-here: Введите здесь свой международный домен или имя электронной почты...
       label-domain-name-or-email-to-encode: Доменное имя или адрес электронной почты для кодирования
-  quote-converter:
-    title: Конвертер цитат
-    description: Преобразовать строку в кавычках из/в \
-    texts:
-      title-single-quotes-to-double-quotes: Одинарные кавычки в двойные кавычки
-      input-label-single-quoted-string: Строка в одинарных кавычках
-      input-placeholder-paste-your-single-quoted-string-here: Вставьте сюда строку в одинарных кавычках...
-      output-label-double-quoted-string: Строка в двойных кавычках
-      title-double-quotes-to-single-quotes: Двойные кавычки в одинарные
-      input-label-double-quoted-string: Строка в двойных кавычках
-      input-placeholder-paste-your-double-quoted-string-here: Вставьте сюда строку в двойных кавычках...
-      output-label-single-quoted-string: Строка в одинарных кавычках
   rsync-generator:
     title: Генератор Rsync
     description: Генератор команд Rsync
@@ -5675,14 +4270,6 @@ tools:
       title-generated-rsync-command: Сгенерированная команда rsync
       tag-local: Местный
       tag-remote: Удаленный
-  sql-minifier:
-    title: SQL Minifier
-    description: Минимизировать SQL-запросы
-    texts:
-      title-sql-minifier: SQL Minifier
-      label-sql-query: 'SQL-запрос:'
-      placeholder-enter-sql-query: Введите SQL-запрос...
-      title-minified-sql-query: Минимизированный SQL-запрос
   string-escaper:
     title: Экранирование строк
     description: Escape-строка для кодирования версии языка
@@ -5784,47 +4371,6 @@ tools:
       label-enter-text-to-convert-to-unicode-names: Введите текст для преобразования в имена Unicode.
       label-unicode-names-from-your-text: Имена Unicode из вашего текста
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: Здесь будет отображено представление вашего текста в формате Unicode.
-  time-alarm:
-    title: Будильник времени
-    description: Будильник на определенную дату и время
-    texts:
-      title-alarm: Тревога
-      label-alarm-at: 'Сигнализация в:'
-      title-timer-finished: Таймер закончился
-      title-history: История
-      tag-start: Начинать
-      tag-toggle-fullscreen: Переключить на полный экран
-      tag-timer-ellapsed: Прошло несколько часов!
-      tag-ok: ХОРОШО
-      tag-stop: Останавливаться
-  traefik-compose-maker:
-    title: Traefik Docker Compose Maker
-    description: >-
-      Создайте Docker-композицию с метками Traefik, готовыми для заданной службы
-      и параметров.
-    texts:
-      title-traefik-docker-compose-generator: Генератор Docker-композиций Traefik
-      label-proxied-service-name: 'Имя прокси-службы:'
-      placeholder-enter-service-name: Введите название услуги
-      label-proxied-service-image: 'Изображение прокси-службы:'
-      placeholder-enter-image-name: Введите название изображения
-      label-proxied-service-host-name: 'Имя хоста прокси-службы:'
-      placeholder-enter-service-hostname: Введите имя хоста службы
-      label-proxied-service-load-balancer-port: 'Порт балансировщика нагрузки прокси-службы:'
-      placeholder-enter-port: Введите порт
-      label-enable-load-balancer: Включить балансировщик нагрузки
-      label-cert-resolver-name: 'Имя распознавателя сертификатов:'
-      placeholder-enter-cert-resolver-name: Введите имя распознавателя сертификатов
-      label-postmaster-email: 'Электронная почта почтмейстера:'
-      placeholder-enter-email: Введите адрес электронной почты
-      label-let-s-encrypt-test-mode: Тестовый режим Let&#39;s Encrypt
-      label-enable-dashboard: Включить панель инструментов
-      label-log-level-debug: Уровень журнала (DEBUG)
-      label-traefik-dashboard-host-name: 'Имя хоста панели управления Traefik:'
-      placeholder-enter-dashboard-host-name: Введите имя хоста панели мониторинга
-      label-dashboard-user-and-password: 'Пользователь и пароль панели управления:'
-      placeholder-user-password: Пользователь:Пароль
-      title-generated-compose-entry: Сгенерированная запись для написания
   vim-memo:
     title: Шпаргалка по VIM
     description: Команды текстового редактора Vim
@@ -5936,7 +4482,6 @@ tools:
         otpmigration: Миграция OTP
   SplashScreen:
     text:
-      pomodoro-timer: Таймер Помодоро
       loading: Загрузка...
   watermarker:
     title: Водяной маркер
@@ -6351,18 +4896,6 @@ tools:
       title-your-second-json-content: 'Ваш второй контент JSON:'
       title-merged-json: 'Объединенный JSON:'
       placeholder-your-merged-json-will-be-here: Ваш объединенный JSON будет здесь
-  levenshtein-calculator:
-    title: Калькулятор Левенштейна
-    description: Вычислить расстояние Левенштейна и оценки между строками
-    texts:
-      label-first-string: 'Первая строка:'
-      placeholder-enter-first-string: Введите первую строку
-      label-second-string: 'Вторая строка:'
-      placeholder-enter-second-string: Введите вторую строку
-      title-results: Результаты
-      label-distance: Расстояние
-      label-relative-distance: Относительное расстояние
-      label-similarity: Сходство
   swagger-ui-tester:
     title: Тестировщик пользовательского интерфейса Swagger
     description: Тестовый манифест Swagger
@@ -6402,23 +4935,6 @@ tools:
       placeholder-your-json: Ваш JSON
     title: JSON в данные
     description: Конвертируйте JSON в CSV, SQL Insert, YAML, Markdown, XML и XLSX
-  random-numbers-generator:
-    button:
-      refresh: Обновить
-      copy: Копировать
-    numberPlaceholder: Сгенерированные случайные числа...
-    texts:
-      label-number-of-number-to-generate: 'Количество чисел для генерации:'
-      placeholder-put-characters-to-deny-from-number: Поместите сюда запрещенные символы...
-      label-denied-characters: 'Запрещенные символы:'
-      label-toupper: К заглавным цифрам
-      tag-hexadecimal: Шестнадцатеричный
-      tag-decimal: Десятичная дробь
-    copied: Числа скопированы в буфер обмена!
-    title: Генератор случайных чисел
-    description: >-
-      Генерация случайных чисел (десятичных, шестнадцатеричных). С помощью
-      запрещённых символов можно генерировать другие системы счисления.
   charset-detector:
     title: Детектор/декодер текстовых кодировок
     description: >-
@@ -6437,17 +4953,6 @@ tools:
       tag-name: Имя
       tag-lang: Только
       tag-decode: Декодировать
-  django-secret-generator:
-    title: Генератор секретов Джанго
-    description: Сгенерировать секретный ключ Django
-    texts:
-      text-django-secret-key-copied-to-clipboard: Секретный ключ Django скопирован в буфер обмена
-      label-django-secret-key: 'Секретный ключ Django:'
-      tag-copy: Копировать
-      tag-regenerate: Регенерировать
-    service:
-      texts:
-        generating-range-is-too-large: Диапазон генерации слишком велик.
   dnsbl-checker:
     title: DNSBL-проверщик
     description: >-
@@ -6502,154 +5007,6 @@ tools:
       tag-upload-png-image: Загрузить PNG-изображение
       tag-download-zip: 📦 Скачать ZIP-архив
       invalid-png-file: Недействительный PNG-файл!
-  font-compare:
-    title: Сравнение шрифтов
-    description: Сравните со шрифтами в данном тексте
-    texts:
-      label-arial: Ариал
-      label-verdana: Вердана
-      label-helvetica: Гельветика
-      label-tahoma: Тахома
-      label-trebuchet-ms: Требушет МС
-      label-times-new-roman: Times New Roman
-      label-georgia: Джорджия
-      label-garamond: Гарамонд
-      label-courier-new: Курьер Новый
-      label-lucida-console: Консоль Lucida
-      label-lucida-sans-unicode: Lucida Sans Unicode
-      label-palatino-linotype: Палатино Линотип
-      label-segoe-ui: Segoe UI
-      label-impact: Влияние
-      label-comic-sans-ms: Comic Sans MS
-      label-century-gothic: Вековая готика
-      label-franklin-gothic-medium: Франклин Готический Медиум
-      label-candara: Чандара
-      label-calibri: Калибры
-      label-cambria: Камбрия
-      label-constantia: Констанция
-      label-corbel: Корбель
-      label-book-antiqua: Древняя книга
-      label-monaco: Монако
-      label-andale-mono: Политики здесь
-      label-optima: Оптима
-      label-futura: Будущее
-      label-rockwell: Роквелл
-      label-baskerville: Баскервиль
-      label-didot: Дидо
-      label-geneva: Женева
-      label-symbol: Символ
-      label-webdings: Вебдингс
-      label-wingdings: Крылышки
-      label-roboto: Робот
-      label-open-sans: Открытый Санс
-      label-lato: Сторона
-      label-montserrat: Монтсеррат
-      label-oswald: Освальд
-      label-raleway: Рейлвей
-      label-poppins: Поппинс
-      label-merriweather: Мерриуэзер
-      label-inter: Интер
-      label-noto-sans: Ното Санс
-      label-playfair-display: Дисплей Playfair
-      label-source-sans-pro: Источник Sans Pro
-      label-ubuntu: Убунту
-      label-nunito: Нунито
-      label-pt-sans: ПТ Санс
-      label-quicksand: Зыбучие пески
-      label-work-sans: Работа без
-      label-rubik: Рубик
-      label-dm-sans: ДМ Санс
-      placeholder-enter-sample-text: Введите пример текста...
-      placeholder-select-font-name: Выберите название шрифта
-      placeholder-enter-font-url: Введите URL шрифта
-      placeholder-paste-font-face-css-here: Вставьте {'@'}font-face CSS здесь
-      placeholder-font-family-name-from-css: Название семейства шрифтов из CSS
-      placeholder-enter-css-url-e-g-https-example-com-fonts-css: Введите URL-адрес CSS (например, https://example.com/fonts.css)
-      placeholder-font-family-name-from-imported-css: Имя семейства шрифтов из импортированного CSS
-      tag-upload-font-file: Загрузить файл шрифта
-      label-normal: Нормальный
-      label-bold: Смелый
-      label-lighter: Зажигалка
-      label-100: '100'
-      label-400: '400'
-      label-700: '700'
-      label-italic: Курсив
-      label-oblique: Косой
-      label-sans-serif: Sans-serif
-      label-serif: Засечки
-      label-monospace: Минивэн
-      label-cursive: Курсив
-      label-fantasy: Фантастика
-      label-weight: 'Масса:'
-      placeholder-font-weight: Насыщенность шрифта
-      label-style: 'Стиль:'
-      placeholder-font-style: Стиль шрифта
-      label-fallback: 'Отступать:'
-      placeholder-fallback-font: Резервный шрифт
-      tag-defineprops: defineProps
-    text:
-      by-font-name: По названию шрифта
-      by-font-url: По URL-адресу шрифта
-      by-font-file: Файл шрифта
-      by-inline-css: С помощью встроенного CSS
-      by-css-url: По URL-адресу CSS
-  gpt-token-encoder:
-    title: Кодер/декодер токенов GPT
-    description: Кодировать текст в токены GPT и декодировать токены GPT обратно в текст
-    texts:
-      label-gpt-ia-model: Модель GPT IA
-      title-encode-text-to-gpt-tokens: Кодировать текст в токены GPT
-      placeholder-put-your-text-to-encode-here: Введите сюда текст для кодирования...
-      label-text-to-encode: Текст для кодирования
-      label-encoded-tokens: Закодированные токены
-      title-decode-gpt-tokens-to-text: Декодировать токены GPT в текст
-      placeholder-put-your-encoded-tokens-here: Поместите ваши закодированные токены сюда...
-      label-tokens-to-decode: Токены для декодирования
-      label-decoded-text: Расшифрованный текст
-  image-color-inverter:
-    title: Инвертор цветов изображения
-    description: >-
-      Инвертируйте цвета изображения, чтобы создать эффект негатива. Загрузите
-      любое изображение и мгновенно получите версию с инвертированными цветами.
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select: Перетащите изображение сюда или щелкните, чтобы выбрать
-      label-original-image: Исходное изображение
-      label-inverted-image: Перевернутое изображение
-      tag-download-png: Скачать PNG
-      tag-copy-base64: Копировать Base64
-      tag-clear-and-upload-new: Очистить и загрузить новый
-      error-file-must-be-an-image: Файл должен быть изображением
-      error-image-file-size-must-be-less-than-10mb: Размер файла изображения должен быть меньше 10 МБ.
-      error-failed-to-get-canvas-context: Не удалось получить контекст холста
-      error-failed-to-process-image: Не удалось обработать изображение.
-      error-failed-to-load-image: Не удалось загрузить изображение.
-      error-failed-to-read-file: Не удалось прочитать файл
-      success-inverted-image-base64-copied-to-clipboard: Перевернутое изображение base64 скопировано в буфер обмена
-      text-inverted-image-base64-copied-to-clipboard: Перевернутое изображение base64 скопировано в буфер обмена
-      tag-original-image: Исходное изображение
-      tag-inverted-image: Перевернутое изображение
-      tag-clear-upload-new: Очистить и загрузить новый
-    service:
-      texts:
-        file-must-be-an-image: Файл должен быть изображением.
-        failed-to-process-image-err: 'Не удалось обработать изображение:'
-  image-comparer:
-    title: Сравнение изображений
-    description: Инструмент для визуального сравнения изображений
-    texts:
-      title-image-compare-viewer: Средство сравнения изображений
-      label-left-image-url: 'URL левого изображения:'
-      placeholder-enter-left-image-url: Введите URL-адрес левого изображения
-      label-right-image-url: 'URL-адрес правого изображения:'
-      placeholder-enter-right-image-url: Введите правильный URL-адрес изображения
-      label-upload-left-image: 'Загрузить левое изображение:'
-      label-upload-right-image: 'Загрузить правильное изображение:'
-      tag-compare: Сравнивать
-      tag-upload-left: Загрузить слева
-      tag-upload-right: Загрузить справа
-    text:
-      compare-by-url: Сравнить по URL
-      compare-by-upload: Сравнить по загрузке
   logrotate-generator:
     title: Генератор Apache LogRotate
     description: Генерация конфигурации ротации Apache .log
@@ -6723,23 +5080,6 @@ tools:
       preRotate: Скрипт, запускаемый перед ротацией каждого файла.
       postRotate: Скрипт, запускаемый после ротации каждого файла.
       lastAction: Скрипт, запускаемый после окончания ротации.
-  mailto-generator:
-    title: Генератор Mailto
-    description: 'Создать mailto: ссылка href'
-    texts:
-      title-mailto-link-generator: Генератор Mailto-ссылок
-      label-to: 'К:'
-      placeholder-recipient-example-com: получатель{'@'}example.com
-      label-cc: 'Копия:'
-      placeholder-cc-example-com: cc{'@'}example.com
-      label-bcc: 'BCC:'
-      placeholder-bcc-example-com: bcc{'@'}example.com
-      label-subject: 'Предмет:'
-      placeholder-email-subject: Тема письма
-      label-body: 'Тело:'
-      placeholder-email-body: Текст электронного письма
-      title-generated-link: Сгенерированная ссылка
-      tag-open-mail-client: Открытый почтовый клиент
   markdown-table-prettifier:
     title: Украшение таблиц Markdown
     description: Упрощение таблиц разметки
@@ -6887,61 +5227,6 @@ tools:
         Вероятность потери данных в RAID-системе в течение заданного периода
         времени (например, 5 лет). Рассчитывается с использованием MTTDL и
         экспоненциальной модели отказов.
-  pack-files-for-ai:
-    title: Файлы пакета для ИИ
-    description: >-
-      Упакуйте каталог файлов исходного кода в единую форму, пригодную для
-      анализа ИИ (например, repomix)
-    texts:
-      title-repomix-like-ai-pack-generator: Repomix как AI Pack Generator
-      label-directory-structure: 'Структура каталога:'
-      label-include-files-regexp: 'Включаемые файлы (RegExp):'
-      placeholder-include-pattern-regexp: Включить шаблон (RegExp)
-      label-exclude-files-regexp: 'Исключить файлы (RegExp):'
-      placeholder-exclude-pattern-regexp: Исключить шаблон (RegExp)
-      title-options: Параметры
-      label-output-format: 'Формат вывода:'
-      label-xml: XML
-      label-markdown: Уценка
-      label-output-preview: 'Предварительный просмотр вывода:'
-      tag-this-section-contains-a-summary-of-this-file: В этом разделе содержится краткое содержание этого файла.
-      tag-click-or-drag-code-source-files-or-folder-to-this-area-to-add-to-package: >-
-        Щелкните или перетащите исходные файлы кода или папку в эту область,
-        чтобы добавить в пакет.
-      tag-show-uploaded-files: Показать загруженные файлы
-      tag-include-file-summary: Включить сводку файла
-      tag-include-directory-structure: Включить структуру каталогов
-      tag-show-line-numbers: Показать номера строк
-      tag-remove-empty-lines: Удалить пустые строки
-      tag-remove-comments: Удалить комментарии
-  resistor-calculator:
-    title: Калькулятор резисторов
-    description: Вычислить значения резисторов из/в цвета полос
-    texts:
-      label-4-band: 4-полосный
-      label-5-band: 5-полосный
-      label-6-band: 6-полосный
-      label-1: ±1%
-      label-2: ±2%
-      label-5: ±5%
-      label-10: ±10%
-      title-resistor-converter: Резисторный преобразователь
-      label-band-count: Количество полос
-      placeholder-e-g-red-violet-brown-gold: например, красный, фиолетовый, коричневый, золотой
-      title-standard-notation: Стандартная нотация
-      placeholder-e-g-2k7ω-5-or-2k7-5: например, 2k7Ω ±5% или 2k7 5%
-      title-resistor-bands: Резисторные ленты
-      placeholder-e-g-2700: например 2700
-      label-tolerance: Толерантность
-      title-numeric-value: Числовое значение
-      tag-convert: Конвертировать
-      tag-axial: Осевой
-      tag-radial: Радиальный
-    text:
-      bands-notation: Полосы → Обозначение
-      notation-bands: Обозначения → Полосы
-      number-notation: Число → Обозначение
-      notation-number: Обозначение → Число
   sed-command-generator:
     title: Генератор команд Sed
     description: Генерация команд sed для Unix
@@ -6972,51 +5257,6 @@ tools:
       tag-in-place-editing-i: Редактирование на месте (-i)
       tag-extended-regex-e: Расширенное регулярное выражение (-E)
       tag-suppress-automatic-printing-n: Подавить автоматическую печать (-n)
-  sed-memo:
-    title: Шпаргалка по Sed
-    description: шпаргалка по командам sed unix
-  social-link-sharer:
-    title: Поделиться ссылкой в социальных сетях
-    description: Сгенерировать ссылку href для распространенных социальных сетей
-    texts:
-      label-facebook: Фейсбук
-      label-twitter: Твиттер
-      label-linkedin: LinkedIn
-      label-reddit: Реддит
-      label-whatsapp: WhatsApp
-      label-telegram: Телеграмма
-      label-email: Электронная почта
-      title-share-link-generator: 🔗 Генератор ссылок для публикации
-      label-page-url: URL-адрес страницы
-      placeholder-https-example-com: https://example.com
-      label-page-title: Заголовок страницы
-      placeholder-amazing-page-title: Удивительный заголовок страницы
-      label-page-description: Описание страницы
-      placeholder-brief-description-of-the-page: Краткое описание страницы
-      label-platform: Платформа
-      placeholder-choose-a-platform: Выберите платформу
-      label-generated-share-link: Сгенерированная ссылка для совместного использования
-      tag-copy-all-links: 📋 Копировать все ссылки
-      tag-all-platforms: 🔗 Все платформы
-  sql-parameters:
-    title: Генератор параметров SQL
-    description: >-
-      Подготовить SQL-оператор на основе заданного параметризованного
-      SQL-запроса и параметров
-    texts:
-      title-sql-generator: Генератор SQL
-      label-parameterized-sql-statement: 'Параметризованный оператор SQL:'
-      placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
-        например, SELECT * FROM users WHERE name = :name AND age &gt; ? AND type
-        = {'@'}type
-      title-parameters: Параметры
-      placeholder-name-e-g-name-or-type: Имя (например, имя или тип)
-      placeholder-value-e-g-alice-or-42-or-1-3: Значение (например, Alice или 42 или 1.3)
-      label-generated-sql: 'Сгенерированный SQL:'
-      tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix: >-
-        Для позиционных параметров оставьте поле «Имя» пустым. Для именованных
-        параметров введите имя без префикса «?» или «{'@'}».
-      tag-generate-sql: Сгенерировать SQL
   toml-linter:
     title: TOML Linter
     description: Lint и проверка содержимого TOML
@@ -7025,112 +5265,6 @@ tools:
       title-linting-error: Ошибка линтинга
       title-valid-toml: Действительный TOML
       tag-no-errors-found-your-toml-is-valid: Ошибок не обнаружено. Ваш TOML действителен!
-  translator:
-    title: Переводчик текстов
-    description: Перевести текст с одного языка на другой (используя opus-mt)
-    texts:
-      label-afrikaans: африканский
-      label-amharic: амхарский
-      label-arabic: арабский
-      label-azerbaijani: азербайджанский
-      label-basque: баскский
-      label-belarusian: белорусский
-      label-bengali: бенгальский
-      label-bulgarian: болгарский
-      label-catalan: каталонский
-      label-chinese: китайский
-      label-croatian: хорватский
-      label-czech: чешский
-      label-danish: датский
-      label-dutch: Голландский
-      label-english: Английский
-      label-estonian: эстонский
-      label-finnish: финский
-      label-french: Французский
-      label-galician: галисийский
-      label-georgian: грузинский
-      label-german: немецкий
-      label-greek: греческий
-      label-hebrew: иврит
-      label-hindi: Нет
-      label-hungarian: венгерский
-      label-icelandic: исландский
-      label-indonesian: индонезийский
-      label-irish: ирландский
-      label-italian: итальянский
-      label-japanese: японский
-      label-kazakh: казахский
-      label-korean: корейский
-      label-latvian: латышский
-      label-lithuanian: литовский
-      label-macedonian: македонский
-      label-malay: малайский
-      label-norwegian: норвежский
-      label-persian: персидский
-      label-polish: польский
-      label-portuguese: португальский
-      label-romanian: румынский
-      label-russian: Русский
-      label-serbian: сербский
-      label-slovak: словацкий
-      label-slovenian: словенский
-      label-spanish: испанский
-      label-swahili: суахили
-      label-swedish: шведский
-      label-tamil: тамильский
-      label-telugu: телугу
-      label-thai: тайский
-      label-turkish: турецкий
-      label-ukrainian: украинский
-      label-urdu: урду
-      label-vietnamese: вьетнамский
-      label-welsh: валлийский
-      title-text-translator: Переводчик текстов
-      placeholder-enter-text-to-translate: Введите текст для перевода...
-      label-from: 'От:'
-      placeholder-from: От
-      label-to: 'К:'
-      placeholder-to: К
-      placeholder-translation-will-appear-here: Перевод появится здесь...
-      tag-translate: Переводить
-    externalAccess: >-
-      Этот инструмент загружает модели перевода
-      (Xenova/opus-mt-[source]-[target]) с сайта https://huggingface.co/
-  unicode-to-gsm7:
-    title: Unicode в GSM-7
-    description: >-
-      Кодирует текст Unicode в кодировку SMS GSM-7 и отображает информацию об
-      отправленном SMS.
-    texts:
-      input-label-your-text-to-encode-to-gsm-7: Ваш текст для кодирования в GSM-7
-      input-placeholder-put-your-text-here: Введите текст здесь...
-      output-label-gsm-7-encoded-version: 'Версия в кодировке GSM-7:'
-      title-sms-info: СМС-информация
-      label-encoding: 'Кодировка:'
-      label-message-size: 'Размер сообщения:'
-      label-total-size: 'Общий размер:'
-      label-segments-count: 'Количество сегментов:'
-      label-non-gsm-7-characters: 'Символы, не относящиеся к GSM-7:'
-  which-day:
-    title: Какой день?
-    description: >-
-      Если заданы день, месяц и диапазон лет, перечислите все дни недели, когда
-      задана дата.
-    texts:
-      label-day-in-month: 'День в месяце:'
-      label-month: 'Месяц:'
-      label-start-year: Год начала
-      label-end-year: Конец года
-    text:
-      sunday: Воскресенье
-      monday: Понедельник
-      tuesday: Вторник
-      wednesday: Среда
-      thursday: Четверг
-      friday: Пятница
-      saturday: Суббота
-      year: Год
-      weekday: Будний день
   wireguard-config-generator:
     title: Генератор конфигураций Wireguard
     description: Генерация файлов конфигурации сервера и клиентов Wireguard
@@ -7268,20 +5402,6 @@ tools:
       tag-estimated-slow-offline-crack-time-1e4-s: 'Расчетное время медленного офлайн-взлома (1e4/с):'
       tag-estimated-online-throttling-crack-time-10-s: 'Расчетное время срабатывания онлайн-дросселирования (10/с):'
       tag-estimated-online-no-throttling-crack-time-10-s: 'Расчетное время взлома в режиме онлайн без дросселирования (10/с):'
-  credit-card-checker:
-    title: Проверка кредитной карты
-    description: Проверьте номер кредитной карты на действительность
-    texts:
-      label-credit-card-number: 'Номер кредитной карты:'
-      placeholder-e-g-4111-1111-1111-1111: например, 4111 1111 1111 1111
-      title-credit-card-number-info: Информация о номере кредитной карты
-      label-formatted: 'Отформатировано:'
-      label-pan-truncated: 'PAN усеченный:'
-      label-scheme: 'Схема:'
-      label-major-industry-identifier: 'Основной идентификатор отрасли:'
-      label-issuer-identifier-number: 'Идентификационный номер эмитента:'
-      label-cvv-length: 'Длина CVV:'
-      tag-invlid-credit-card-number: Неверный номер кредитной карты
   database-connection-string-builder:
     title: Конструктор строк подключения к базе данных
     description: Создание строки подключения для общей базы данных
@@ -7335,23 +5455,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Мощность в милливаттах должна быть больше 0.
-  diceware-generator:
-    title: Генератор паролей Diceware
-    description: Генерация случайного пароля с помощью метода Diceware
-    texts:
-      label-english: Английский
-      label-english-eff: Английский ЭФФ
-      label-spanish: испанский
-      label-japanese: японский
-      label-swedish: шведский
-      text-diceward-passwords-copied-to-clipboard: Пароли Diceward скопированы в буфер обмена!
-      label-number-of-diceware-passwords-to-generate: 'Количество паролей Diceware, которые нужно сгенерировать:'
-      label-languages: 'Языки:'
-      label-generated-passwords: 'Сгенерированные пароли:'
-      placeholder-diceware-passwords: Пароли Diceware...
-      tag-copy: Копировать
-      tag-refresh: Обновить
-      label-russian: Русский
   gtin-validator:
     title: Валидатор GTIN
     description: >-
@@ -7377,121 +5480,7 @@ tools:
     externalAccess: >-
       Этот инструмент открывает новую вкладку с доменом для проверки по адресу
       https://www.iana.org/whois
-  keyboard-layout-converter:
-    title: Конвертер раскладок клавиатуры
-    description: >-
-      Преобразование последовательности клавиш из одной раскладки клавиатуры в
-      другую
-    texts:
-      label-arabic-ar-arabic-keyboard: Арабский (ar) – арабская клавиатура
-      label-belarusian-by-cyrillic-qwerty: Белорусский (by) – кириллица QWERTY
-      label-colemak-colemak-colemak-layout: Colemak (colemak) – Colemak Layout
-      label-czech-cs-qwertz: Чешский (cs) – QWERTZ
-      label-dvorak-dvorak-dvorak-layout: Dvorak (dvorak) – Dvorak Layout
-      label-english-en-qwerty: Английский (en) – QWERTY
-      label-french-fr-azerty: Французский (fr) – AZERTY
-      label-german-de-qwertz: Немецкий (de) – QWERTZ
-      label-greek-gr-greek-keyboard: Греческий (gr) – Греческая клавиатура
-      label-hebrew-he-hebrew-keyboard: Иврит (he) – еврейская клавиатура
-      label-italian-it-qwerty: Итальянский (it) – QWERTY
-      label-kazakh-kk-cyrillic-qwerty: Казахский (kk) – кириллица QWERTY
-      label-korean-kr-hangul-keyboard: Корейский (kr) – клавиатура хангыль
-      label-persian-fa-persian-keyboard: Персидский (fa) – Персидская клавиатура
-      label-russian-ru-cyrillic-jcuken: Русский (ru) – кириллица JCUKEN
-      label-spanish-es-qwerty-spanish-iso: Испанский (es) – QWERTY (испанский ISO)
-      label-swedish-sv-qwerty-nordic: Шведский (sv) – QWERTY (скандинавский)
-      label-turkish-tr-turkish-qwerty-q: Турецкий (tr) – Турецкая QWERTY (Q)
-      label-ukrainian-uk-cyrillic-jcuken: Украинский (uk) – кириллица JCUKEN
-      title-keyboard-layout-converter: Конвертер раскладок клавиатуры
-      placeholder-source-layout: Исходный макет
-      placeholder-target-layout: Макет цели
-      placeholder-type-here: Введите здесь…
-      label-input-value: 'Входное значение:'
-      title-converted-to-target-keyboard-layout: Конвертировано в целевую раскладку клавиатуры
-      placeholder-converted-output: Конвертированный вывод
-  niceware-bytes-to-passphrase:
-    title: Niceware Bytes в парольную фразу
-    description: Преобразовать массив байтов в парольную фразу и наоборот
-    texts:
-      title-hex-array-to-niceware-passphrase: Шестнадцатеричный массив в парольную фразу Niceware
-      placeholder-put-your-hex-array-here: Поместите сюда свой шестнадцатеричный массив...
-      label-hex-array-to-encode: 'Шестнадцатеричный массив для кодирования:'
-      label-converted-niceware-passphrase: 'Конвертированная парольная фраза Niceware:'
-      title-niceware-passphrase-to-hex-array: Парольная фраза Niceware для шестнадцатеричного массива
-      label-uppercase: Заглавные буквы
-      label-group-by: Группировать по
-      label-split-as-row-by: Разделить по строкам
-      placeholder-put-your-niceware-passphrase-here: Введите здесь свою парольную фразу Niceware...
-      label-niceware-passphrase-to-decode: 'Парольная фраза Niceware для декодирования:'
-      label-converted-to-hex-array: 'Преобразовано в шестнадцатеричный массив:'
-      tag-digit-0-no-grouping: (Цифра 0 = Без группировки)
-      tag-digit-0-no-row: (Цифра 0 = Нет строки)
-  toon-to-json:
-    texts:
-      message-provided-json-is-not-valid: При условии, что TOON недействителен
-      output-label-json-version: 'JSON-версия вашего TOON-контента:'
-      input-placeholder-paste-your-raw-toon-here: Вставьте сюда необработанный контент TOON...
-      input-label-your-raw-toon: 'Ваш сырой контент TOON:'
-    title: TOON в JSON
-    description: Преобразовать представление TOON в объект JSON для использования LLM
-  json-to-toon:
-    texts:
-      message-provided-json-is-not-valid: Указанный JSON недействителен.
-      input-placeholder-paste-your-raw-json-here: Вставьте сюда необработанный JSON...
-      input-label-your-raw-json: 'Ваш необработанный JSON:'
-      output-label-toon-version-of-your-json: 'TOON-версия вашего JSON:'
-    title: JSON в TOON
-    description: Преобразовать объект JSON в представление TOON для использования LLM/GPT
   external-link-goto: 'Чтобы открыть этот инструмент, перейдите по этой ссылке:'
-  argon2-hash:
-    title: Argon2 Hasher
-    description: Вычислить хеши Argon2 с параметрами
-    texts:
-      label-argon2id: Argon2id
-      label-argon2i: Аргон2i
-      label-argon2d: Аргон2д
-      label-hex: Шестигранник
-      label-encoded: Закодировано
-      label-binary: Двоичный
-      label-algorithm: 'Алгоритм:'
-      label-password: 'Пароль:'
-      placeholder-enter-password: Введите пароль
-      label-salt-hex: 'Соль (гекс.):'
-      placeholder-optional-hex-salt: Необязательная гексагональная соль
-      label-iterations: 'Итерации:'
-      label-memory-kib: 'Память (КиБ):'
-      label-parallelism: 'Параллелизм:'
-      label-hash-length: 'Длина хеша:'
-      label-output-type: 'Тип вывода:'
-      title-argon2-hash: Argon2 Hash
-      tag-generate: Генерировать
-  binary-calculator:
-    title: Двоичный калькулятор
-    description: >-
-      Вычислить побитовые/бинарные операции (AND, OR, XOR, NOT, сдвиги) между
-      двумя числами
-    texts:
-      label-decimal: Десятичная дробь
-      label-hexadecimal: 'Шестнадцатеричный:'
-      label-octal: 'Восьмеричный:'
-      label-binary: 'Двоичный:'
-      label-a-and-b: А И Б
-      label-a-or-b: А ИЛИ Б
-      label-a-xor-b: A XOR B
-      label-not-a: НЕ А
-      label-a-b-left-shift: A << B (сдвиг влево)
-      label-a-b-right-shift: A >> B (сдвиг вправо)
-      message-number-is-invalid: Номер недействителен
-      label-a: А=
-      placeholder-enter-a: Введите А
-      label-b: Б=
-      placeholder-enter-b: Введите B
-      label-operation: 'Операция:'
-      placeholder-select-operation: Выберите операцию
-      title-result: Результат
-      label-decimal-signed: 'Десятичная дробь (со знаком):'
-      label-decimal-unigned: 'Десятичная дробь (без знака):'
-      title-bitmask: Битовая маска
   chmod-memo:
     title: Шпаргалка по команде chmod
     description: Шпаргалки по изменению разрешений в Linux
@@ -7508,26 +5497,6 @@ tools:
       tag-radial: Радиальный
       tag-remove: Удалять
       tag-add-color-stop: Добавить цветовую остановку
-  css-units-converter:
-    title: Конвертер единиц CSS
-    description: >-
-      Преобразование значений из общепринятых единиц CSS (em, rem, px, vw, vh,
-      %)
-    texts:
-      label-pixels-px: Пиксели (px)
-      label-ems-em: Эмс (эм)
-      label-rems-rem: Бэр (рем)
-      label-percent: Процент (%)
-      label-viewport-width-vw: Ширина области просмотра (vw)
-      label-viewport-height-vh: Высота области просмотра (vh)
-      label-value-to-convert: 'Значение для преобразования:'
-      label-from-unit: 'Из подразделения:'
-      label-to-unit: 'В подразделение:'
-      label-base-font-size-px: Базовый размер шрифта (px)
-      label-viewport-width-px: Ширина области просмотра (пикс.)
-      label-viewport-height-px: Высота области просмотра (пикс.)
-      title-conversion: Конверсия
-      label-converted-value: 'Конвертированное значение:'
   docker-compose-to-env-file:
     title: Docker Compose в файл .env
     description: Извлечь файл .env из существующего файла Docker Compose
@@ -7535,68 +5504,6 @@ tools:
       label-docker-compose-file: 'Файл Docker Compose:'
       placeholder-paste-your-docker-compose-yaml-here: Вставьте сюда ваш docker-compose YAML...
       title-extract-env: Извлечь .env
-  emv-tlv-decoder:
-    title: Декодер EMV TLV
-    description: >-
-      Декодирует данные EMV TLV (тег-длина-значение) и их отдельные теги,
-      имеющие расширенное значение (например, TVR (тег 95), возможности
-      терминала (тег 9F33) и т. д.)
-    texts:
-      tag-: —
-      tag-tag: Ярлык
-      tag-length: Длина
-      tag-value: Ценить
-      tag-description: Описание
-      tag-bit-level-interpretation: Интерпретация на битовом уровне
-      label-tlv-hex-input: Шестнадцатеричный вход TLV
-      placeholder-paste-emv-tlv-hex-string-e-g-6f1a8407a0000000031010a50f500b5649534120435245444954: >-
-        Вставьте шестнадцатеричную строку EMV TLV (например,
-        6F1A8407A0000000031010A50F500B5649534120435245444954)
-      label-kernel-type: 'Тип ядра:'
-      title-decoded-emv-tags: Декодированные теги EMV
-      tag-parse-tlv: Анализ TLV
-  eth-transaction-decoder:
-    title: Декодер транзакций ETH
-    description: Декодер транзакций Ethereum с ABI смарт-контракта
-    texts:
-      label-smart-contract-abi: 'ABI смарт-контракта:'
-      placeholder-paste-abi-json-here: Вставьте ABI JSON сюда
-      label-raw-transaction-0x-or-json-transaction: 'Необработанная транзакция (0x...) или транзакция JSON:'
-      title-decoded-transaction: Декодированная транзакция
-      label-from: От
-      label-to: К
-      label-value: Ценить
-      label-gas: Газ
-      label-gas-price: Цена на газ
-      label-nonce: Одноразовый номер
-      label-method: Метод
-      label-signature: Подпись
-      label-arguments: Аргументы
-      title-structured-output-json: Структурированный вывод JSON
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: >-
-        {'{'}&quot;to&quot;:&quot;0x...&quot;,&quot;data&quot;:&quot;0x...&quot;{'}'}
-        или необработанный 0x....
-    service:
-      texts:
-        transaction-data-must-start-with-0x: Данные транзакции должны начинаться с 0x.
-  file-splitter:
-    title: Разделитель файлов
-    description: Разделить JSON, XML или текстовый файл по группе узлов или по группе строк
-    texts:
-      placeholder-strategy-value: Стратегическая ценность...
-      title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: Перетащите сюда файл TXT, JSON или XML или щелкните, чтобы выбрать файл.
-      tag-split-by-lines: Разделить по линиям
-      tag-split-by-nodes: Разделить по узлам
-      tag-max-chunk-size-kb: 'Максимальный размер фрагмента (КБ):'
-      tag-fixed-count: 'Фиксированное количество:'
-      tag-chunk-count: 'Количество фрагментов:'
-      tag-preview-chunks: Предварительный просмотр фрагментов?
-      tag-process-chunks: Процессные фрагменты
-      tag-download-all: Скачать все
-      tag-download: Скачать
-    service:
-      texts:
-        unsupported-format-or-invalid-content: Неподдерживаемый формат или недопустимое содержимое
   gitignore-generator:
     title: Генератор GitIgnore
     description: Сгенерировать .gitignore для набора общих шаблонов
@@ -7607,23 +5514,6 @@ tools:
     externalAccess: >-
       Этот инструмент загружает файл .gitignore с
       https://github.com/github/gitignore, используя API Github.
-  i-and-l-checker:
-    title: Проверка I и L
-    description: Проверьте пароль или текст с подсветкой 1, l, I, 0, O
-    texts:
-      label-text-to-check: 'Текст для проверки:'
-      placeholder-paste-your-text-here: Вставьте свой текст сюда...
-      title-legend: Легенда
-      tag-i: я
-      tag-uppercase-letter-i: '- Заглавная буква i'
-      tag-l: л
-      tag-lowercase-letter-l: '- строчная буква L'
-      tag-1: '1'
-      tag-number-1: '- Номер 1'
-      tag-0: '0'
-      tag-number-0: '- Номер 0'
-      tag-o: ТО
-      tag-uppercase-letter-o: '- Заглавная буква О'
   ipv4-subnets-list:
     title: Список подсетей IPv4
     description: Перечислить все возможные подсети заданной CIDR
@@ -7637,59 +5527,6 @@ tools:
       tag-first-ip: Первый IP
       tag-last-ip: Последний IP
       tag-broadcast: Транслировать
-  json-to-msgpack:
-    title: JSON в MessagePack
-    description: Конвертировать JSON в MessagePack
-    texts:
-      message-json-is-invalid: JSON недействителен
-      label-output-filename: 'Имя выходного файла:'
-      placeholder-enter-output-filename: Введите имя выходного файла
-      label-json-to-convert: 'JSON для преобразования:'
-      placeholder-enter-json-to-convert: Введите JSON для конвертации...
-      title-msgpack-binary: 'Двоичный файл MsgPack:'
-      tag-convert: Конвертировать
-      tag-download-msgpack-file: Загрузить файл MsgPack
-  markdown-lorem-ipsum:
-    title: Markdown Lorem Ipsum
-    description: Создать Lorem Ipsum в уценке
-    texts:
-      label-atx: 'АТХ (#, ##, ###)'
-      label-setext: Setext (====, ----)
-      label-unordered: Неупорядоченный (-, *, +)
-      label-ordered-1-2-3: Заказано (1., 2., 3.)
-      label-language: 'Язык:'
-      label-blocks: 'Блоки:'
-      label-sentences-per-paragraph: 'Предложений в абзаце:'
-      title-styles: Стили
-      label-block-types: 'Типы блоков:'
-      label-inline-styles: Встроенные стили
-      label-header-style: 'Стиль заголовка:'
-      label-list-style: 'Стиль списка:'
-      title-block-frequencies: Частоты блоков
-      label-headers: 'Заголовки:'
-      label-lists: 'Списки:'
-      label-code: 'Код:'
-      label-quotes: 'Кавычки:'
-      title-generated-markdown: Сгенерированная разметка
-      tag-headers: Заголовки
-      tag-lists: Списки
-      tag-code: Код
-      tag-quotes: Кавычки
-      tag-emphasis: Акцент
-      tag-strong: Сильный
-      tag-links: Ссылки
-      tag-inline-code: Встроенный код
-      tag-generate: Генерировать
-      tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: Печать (т. е. использование PDF-принтера для получения PDF-файла)
-  msgpack-to-json:
-    title: Пакет сообщений в JSON
-    description: Конвертировать файл MessagePack в JSON
-    texts:
-      title-input-message-pack-file-or-content: Файл или содержимое входного пакета сообщений
-      label-file: Файл
-      label-hex-content: 'Содержание Hex:'
-      title-drag-and-drop-msgpack-file-here-or-click-to-select-a-file: Перетащите файл MsgPack сюда или щелкните, чтобы выбрать файл.
-      title-json-content: JSON-контент
   pdf-compressor:
     title: PDF-компрессор
     description: Оптимизируйте и сжимайте PDF с помощью Ghostscript
@@ -7731,26 +5568,6 @@ tools:
       tag-connect: Соединять
       tag-disconnect: Отключить
       tag-send: Отправлять
-  shamirs-secret-sharing:
-    title: Секретный обмен Шамира
-    description: Разрешить делиться и пересоставлять секрет с помощью Шамира\
-    texts:
-      label-text: Текст
-      label-hexadecimal: Шестнадцатеричный
-      label-base64: Base64
-      label-secret-mode: 'Секретный режим:'
-      title-share-a-secret-split: Поделиться секретом (разделить)
-      label-secret: 'Секрет:'
-      placeholder-enter-secret-text: Введите секретный текст
-      label-threshold-minimum-shares-to-recover: 'Порог (минимальное количество акций для восстановления):'
-      label-number-of-shares: 'Количество акций:'
-      title-generated-shares: Сгенерированные акции
-      title-recombine-a-secret: Восстановить секрет
-      label-your-shares: 'Ваши акции:'
-      placeholder-paste-your-shares-here: Вставьте свои акции сюда...
-      title-recombined-secret: Рекомбинированный секрет
-      tag-split-secret: Разделить секрет
-      tag-recombine: Рекомбинировать
   short-urls-expander:
     title: Расширитель коротких URL-адресов
     description: Расширьте короткие URL-адреса, чтобы использовать полные URL-адреса
@@ -7887,57 +5704,12 @@ tools:
     externalAccess: >-
       Этот инструмент загружает файлы .gitattributes с
       https://github.com/gitattributes/gitattributes, используя API Github.
-  html-to-xhtml:
-    title: HTML в XHTML
-    description: >-
-      Преобразование HTML в строгий XHTML (XML-парсируемый, самозакрывающиеся
-      теги...).
-    texts:
-      placeholder-your-html-content: Ваш HTML-контент...
-      label-your-html-to-convert-to-xhtml: 'Ваш HTML-код для преобразования в XHTML:'
-      label-add-xhtml-xmlns: 'Добавить XHTML xmlns:'
-      label-indentation: 'Отступ:'
-      title-output-xhtml: 'Вывод XHTML:'
-  javascript-obfuscator:
-    title: Обфускатор JavaScript
-    description: Обфускатор JavaScript-кода с использованием кодировки base64 или rot13
-    texts:
-      label-base-64: База 64
-      label-rot-13: РОТ 13
-      label-obfuscator-io: Obfuscator.io
-      label-your-javascript-code-to-obfuscate: 'Ваш JavaScript-код для обфускации:'
-      label-obfuscation-method: 'Метод обфускации:'
-      title-obfuscted-js-code: Зашифрованный код JavaScript
-      placeholder-enter-your-javascript-code-here: // Введите свой JavaScript-код здесь
-  online-wiktionary:
-    title: Онлайн-словарь
-    description: Поиск слов в Викисловаре
-    texts:
-      label-english: Английский
-      label-french: Французский
-      label-german: немецкий
-      label-spanish: испанский
-      label-italian: итальянского
-      label-russian: Русский
-      label-chinese: китайский
-      label-japanese: японский
-      label-arabic: арабский
-      placeholder-enter-a-word: Введите слово…
-      placeholder-select-a-language: Выберите язык
-      tag-search-on-wiktionary: Поиск в Викисловаре
-      tag-enter-a-word-and-select-a-language-to-load-wiktionary: Введите слово и выберите язык, чтобы загрузить Викисловарь.
-    externalAccess: >-
-      Этот инструмент осуществляет поиск определений слов на сайте
-      https://www.wiktionary.org/ (по языку) в iframe.
   ptr-dns-generator:
     title: Генератор DNS-запросов PTR
     description: Генерация записей DNS PTR
     texts:
       label-ip-address-ipv4-or-ipv6: 'IP-адрес (IPv4 или IPv6):'
       placeholder-e-g-192-168-1-10-or-2001-db8-1: например, 192.168.1.10 или 2001:db8::1
-  screen-memo:
-    title: Шпаргалка по командам экрана
-    description: Заметка о командах Linux для экрана
   svg-previewer:
     title: Предварительный просмотр SVG
     description: Предварительный просмотр SVG-файлов
@@ -7951,35 +5723,6 @@ tools:
   tmux-memo:
     title: Шпаргалка по командам Tmux
     description: Заметка о командах Tmux Linux
-  trigo-viewer:
-    title: Визуализатор тригонометрических уравнений/кривых
-    description: >-
-      Визуализируйте тригонометрические уравнения или уравнения в зависимости от
-      x.
-    texts:
-      text-degrees: Градусы (°)
-      text-value: Ценить
-      placeholder-enter-equation-in-terms-of-x-e-g-sin-x-cos-2-x: Введите уравнение в терминах x (например, sin(x) + cos(2*x)).
-      label-equation-in-term-of-x: 'Уравнение в терминах x:'
-      label-domain: 'Домен:'
-      tag-reset-zoom: Сбросить масштаб
-  zellij-memo:
-    title: Шпаргалка по командам Zellij
-    description: Заметка о команде Zellij Linux
-  dead-pixel:
-    texts:
-      title-dead-pixel-iframe: мертвый пиксель-iframe
-      tag-: '`;'
-      tag-keyboard-shortcuts: 'Клавиатурные сочетания:'
-      tag-arrow-right-arrow-down-space: Стрелка вправо, Стрелка вниз, Пробел
-      tag-next-color: ': Следующий цвет'
-      tag-arrow-left-arrow-up: Стрелка влево, стрелка вверх
-      tag-previous-color: ': Предыдущий цвет'
-      tag-esc: ESC
-      tag-exit-dead-pixel-mode: Выход из режима битых пикселей
-      tag-start-dead-pixel: Начало работы над мертвым пикселем
-    title: Тестер битых пикселей
-    description: Инструмент для проверки работоспособности пикселя на вашем экране.
   UnitsConverter:
     texts:
       exclude-si-prefixes: Исключить префиксы СИ
@@ -8094,28 +5837,6 @@ tools:
         См.:
       tag-docker-image-download-service-install: Установка службы загрузки образов Docker
       tag-download-image: Скачать изображение
-  epub-to-markdown:
-    title: Преобразование Epub в Markdown
-    description: >-
-      Преобразовать файл EPUB в контент, полностью отображаемый в формате
-      Markdown.
-    externalAccess: нулевой
-    texts:
-      label-markdown: Маркдаун
-      label-plain-text: Простой текст
-      label-format: 'Формат:'
-      title-drop-an-epub-file-here-or-click-to-select-a-file: >-
-        Перетащите файл EPUB сюда или выберите файл, нажав на соответствующую
-        кнопку.
-      title-metadata: Метаданные
-      label-title: 'Заголовок:'
-      label-creator: 'Создатель:'
-      label-language: 'Язык:'
-      label-publisher: 'Издатель:'
-      label-identifier: 'Идентификатор:'
-      label-rights: 'Права:'
-      label-description: 'Описание:'
-      title-epub-content: Содержимое EPUB
   explainshell:
     title: Объяснение команды оболочки
     description: >-
@@ -8152,64 +5873,6 @@ tools:
     title: Схема подключения кабеля RJ45 Cat6
     description: Полная шпаргалка по подключению кабеля RJ45 Cat6
     externalAccess: нулевой
-  rsvp-reader:
-    title: RSVP Reader
-    description: >-
-      Инструмент для быстрой последовательной визуальной презентации (RSVP),
-      позволяющий вставлять текст и отображать слова по одному с настраиваемой
-      скоростью в слова в минуту (WPM).
-    externalAccess: нулевой
-    texts:
-      label-text-to-read: 'Текст для чтения:'
-      placeholder-paste-or-type-your-text-here: Вставьте или введите свой текст здесь...
-      title-drop-an-pdf-epub-or-txt-file-here-or-click-to-select-a-file: >-
-        Перетащите сюда файл PDF, EPUB или TXT или выберите файл, нажав на
-        соответствующую кнопку.
-      label-word-per-minute: 'Количество слов в минуту:'
-      label-chunk-size: 'Размер фрагмента:'
-      label-large-chunk-slowdown: Замедление работы большого фрагмента (%)
-      title-pauses: Паузы (%)
-      label-sentence-end: Конец предложения
-      label-paragraph-end: Конец абзаца
-      label-punctuation: Пунктуация
-      title-appearance: Появление
-      label-font-size: 'Размер шрифта:'
-      label-font-color: 'Цвет шрифта:'
-      label-background: 'Фон:'
-      tag-no-text-to-read-please-input-some-text-in-text-tab: Текста для чтения нет. Пожалуйста, введите текст во вкладке «Текст».
-      tag-play-space: Игра (пробел)
-      tag-pause-space: Пауза (пробел)
-      tag-back: Назад (←)
-      tag-next: Далее (→)
-      tag-reset: Перезагрузить
-      tag-or: '- ИЛИ -'
-      tag-control-playback-and-navigation-without-touching-the-mouse: Управляйте воспроизведением и навигацией без использования мыши.
-      tag-shortcut: Быстрый доступ
-      tag-action: Действие
-      tag-space: Космос
-      tag-play-pause: Воспроизведение / Пауза
-      tag-right-arrow: (Стрелка вправо)
-      tag-skip-forward-one-chunk: Перемотать вперед на один фрагмент
-      tag-left-arrow: (Стрелка влево)
-      tag-skip-backward-one-chunk: Пропустить один фрагмент назад
-      tag-up-arrow: (Стрелка вверх)
-      tag-increase-wpm: Увеличьте скорость печати (Вт/мин).
-      tag-down-arrow: (Стрелка вниз)
-      tag-decrease-wpm: Снижение скорости передачи слов в минуту.
-      tag-home: Дом
-      tag-jump-to-start: Перейти к началу
-      tag-end: Конец
-      tag-jump-to-end: Перейти к концу
-    text:
-      please-provide-some-text-first: Пожалуйста, сначала предоставьте какой-нибудь текст.
-      unsupported-file-type: Неподдерживаемый тип файла.
-      display: Отображать
-      text: Текст
-      settings: Настройки
-      keyboard-shortcuts: Клавиатурные сочетания
-      ready: Готовый
-      words: слова
-      wpm: слов в минуту
   speed-converter:
     title: Преобразователь скорости
     description: Преобразование значений между единицами измерения скорости.
@@ -8281,24 +5944,6 @@ tools:
     title: Преобразователь объемного расхода
     description: Преобразование значений между единицами измерения объемного расхода
     externalAccess: нулевой
-  tip-calculator:
-    title: калькулятор чаевых
-    description: Рассчитайте сумму чаевых и разделите ее между несколькими людьми.
-    texts:
-      title-bill-details: Детали счета
-      label-bill-amount: 'Сумма счета:'
-      placeholder-total-bill: Общая сумма счета
-      label-tip-percentage: 'Процент чаевых:'
-      placeholder-tip: Кончик %
-      label-number-of-person: 'Количество человек:'
-      placeholder-people: Люди
-      title-results: Результаты
-      label-tip-amount: 'Сумма чаевых:'
-      label-total-bill: 'Общая сумма счета:'
-      label-amount-per-person: 'Сумма на человека:'
-      title-quick-tip: Быстрый совет %
-      tag-const-billamount-ref: const billAmount = ref
-      tag-: '%'
   json-to-env:
     title: JSON в .env
     description: >-
@@ -8310,205 +5955,6 @@ tools:
       input-label-your-json: Ваш JSON
       input-placeholder-paste-your-json-here: Вставьте сюда свой JSON-код...
       output-label-env-from-your-json: .env из вашего JSON
-  calendar-converter:
-    service:
-      text:
-        sunday: Воскресенье
-        wednesday: Среда
-        tuesday: Вторник
-        monday: Понедельник
-        thursday: Четверг
-        friday: Пятница
-        saturday: Суббота
-        invalid-year-length-hebrew_year_days-hebcal-0-days: 'Недопустимая продолжительность года: {0} дней.'
-        common-deficient-353-days: Обычный дефицит (353 дня)
-        common-regular-354-days: Обычный регулярный (354 дня)
-        common-complete-355-days: Полный рабочий день (355 дней)
-        embolismic-deficient-383-days: Эмболический дефицит (383 дня)
-        embolismic-regular-384-days: Эмболический регулярный (384 дня)
-        embolismic-complete-385-days: Эмболическая реакция завершена (385 дней)
-        normal-year: Нормальный год
-        leap-year: високосный год
-    title: Конвертер календарей
-    description: >-
-      Преобразование дат и времени между григорианским, юлианским, еврейским,
-      исламским, персидским, майянским, индийским, французским республиканским,
-      ISO-8601, Unix-форматом и форматом серийных чисел Excel.
-    externalAccess: нулевой
-    texts:
-      label-january: Январь
-      label-february: Февраль
-      label-march: Маршировать
-      label-april: Апрель
-      label-may: Может
-      label-june: Июнь
-      label-july: Июль
-      label-august: Август
-      label-september: Сентябрь
-      label-october: Октябрь
-      label-november: Ноябрь
-      label-december: Декабрь
-      label-nisan-נִיסָן: Нисан
-      label-iyyar-אִיָּר: Ийяр (Ийяр)
-      label-sivan-סִיוָן: Сиван
-      label-tammuz-תַּמּוּז: Таммуз
-      label-av-אָב: Ав (Ав)
-      label-elul-אֱלוּל: Элул
-      label-tishri-תִּשְׁרֵי: Тишри
-      label-heshvan-חֶשְׁוָן: Хешван (Хешван)
-      label-kislev-כִּסְלֵו: Кислев
-      label-teveth-טֵבֵת: Тевет
-      label-shevat-שְׁבָט: Шеват (שְׁבָט)
-      label-adar-adar-i-אֲדָר: Адар/Адар I (Адар)
-      label-veadar-adar-ii-אֲדָר-שֵׁנִי: Веадар/Адар II (Второй Адар)
-      label-muharram-مُحَرَّم: Мухаррам (مُحَرَّم)
-      label-safar-صَفَر: Сафар (صَفَر)
-      label-rabiʿ-al-awwal-رَبيع-الأوّل: Раби аль-Авваль (رَبيع الأأول)
-      label-rabiʿ-ath-thani-رَبيع-الثاني: Раби ас-Сани (رَبي الثاني)
-      label-jumada-al-ula-جُمادى-الأولى: Джумада аль-Ула (جُمادى الأولى)
-      label-jumada-ath-thania-جُمادى-الآخرة: Джумада ат-Сания (جُمادى الآخرة)
-      label-rajab-رَجَب: Раджаб (رَجَب)
-      label-shaʿban-شَعْبان: Шабан (شَعْبان)
-      label-ramadan-رَمَضان: Рамадан
-      label-shawwal-شَوّال: Шавваль
-      label-dhu-al-qaʿda-ذو-القَعْدة: Зу аль-Када (ذو القَعْدة)
-      label-dhu-al-hijja-ذو-الحِجّة: Зу аль-Хиджа (ذو الحِجّة)
-      label-farvardin-فروردین: Фарвардин (Фарвардин)
-      label-ordibehesht-اردیبهشت: Ордибехешт (Ordibehesht)
-      label-khordad-خرداد: Хордад (Khordad)
-      label-tir-تیر: Тир (Тир)
-      label-mordad-مرداد: Мордад (Мордад)
-      label-shahrivar-شهریور: Шахривар (Шахривар)
-      label-mehr-مهر: Мехр (Мехр)
-      label-aban-آبان: Абан (ноябрь)
-      label-azar-آذر: Азар (Азар)
-      label-dey-دی: Дей (The)
-      label-bahman-بهمن: Бахман (Бахман)
-      label-esfand-اسفند: Эсфанд (март)
-      label-caitra-चैत्र: Чайтра (Чайтра)
-      label-vaisakha-वैशाख: Вайшакха (Вайшакх)
-      label-jyaistha-ज्येष्ठ: Джайштха (старший)
-      label-asadha-आषाढ़: Асадха
-      label-sravana-श्रावण: Шравана
-      label-bhadra-भाद्रपद: Бхадра (Бхадрапада)
-      label-asvina-आश्विन: Асвина (Ашвин)
-      label-kartika-कार्तिक: Картика
-      label-agrahayana-अग्रहायण: Аграхаяна (Agrahayana)
-      label-pausa-पौष: Пауза
-      label-magha-माघ: Магха
-      label-phalguna-फाल्गुन: Фалгуна
-      label-vendémiaire: Вандемьер
-      label-brumaire: Брюмер
-      label-frimaire: Фример
-      label-nivôse: Нивозе
-      label-pluviôse: Плювиоз
-      label-ventôse: Вентозе
-      label-germinal: Зародышевый
-      label-floréal: Флореаль
-      label-prairial: Прерийный
-      label-messidor: Мессидор
-      label-thermidor: Термидор
-      label-fructidor: Фруктидор
-      label-sans-culottides: Санкюлоты
-      label-i: я
-      label-ii: II
-      label-iii: III
-      label-primidi-1: Примиди (1)
-      label-duodi-2: Дайте (2)
-      label-tridi-3: Три (3)
-      label-quartidi-4: Кварталы (4)
-      label-quintidi-5: Квинтидий (5)
-      label-sextidi-6: Секстиди (6)
-      label-septidi-7: Септиди (7)
-      label-octidi-8: Октиди (8)
-      label-nonidi-9: Действительно (9)
-      label-décadi-10: Декади (10)
-      label-vertu-1: Добродетель (1)
-      label-génie-2: Гений (2)
-      label-travail-3: Работа (3)
-      label-opinion-4: Мнение (4)
-      label-récompenses-5: Награды (5)
-      label-révolution-6: Революция (6)
-      tab-gregorian: григорианский
-      label-date: Дата
-      label-leap: 'Прыгнуть:'
-      label-time: 'Время:'
-      label-weekday: 'Будний день:'
-      tab-julian-day: Джулиан Дэй
-      label-julian-day: 'Джулиан Дэй:'
-      tab-modified-julian: Модифицированный Юлиан
-      label-modified-julian-day: 'Модифицированный юлианский день:'
-      tab-julian-calendar: Юлианский календарь
-      tab-gregorian-serial: Григорианский сериал
-      label-gregorian-serial-day: 'День Григорианского сериала:'
-      tab-hebrew: иврит
-      tab-islamic: исламский
-      tab-persian: персидский
-      tab-persian-algorithmic: Персидский алгоритмический
-      tab-mayan: майя
-      label-long-count: 'Длинный счёт:'
-      label-haab: Надеяться
-      label-tzolkin: Цолькин
-      tab-indian-civil: Индийская гражданская
-      tab-french-republican: Французская республиканская
-      label-day: 'День:'
-      label-month: 'Месяц:'
-      label-décade: 'Десятилетие:'
-      label-year: 'Год:'
-      tab-iso-8601: ISO-8601
-      label-day-of-week: 'День недели:'
-      label-week: 'Неделя:'
-      label-day-of-year: 'День года:'
-      tab-unix-time: Время Unix()
-      label-unix-time: 'Функция времени Unix (Time()):'
-      tab-excel-1900-windows: Excel 1900 (Windows)
-      label-excel-serial-day-1900: 'Порядковый номер в Excel (1900):'
-      tab-excel-1904-macintosh: Excel 1904 (Macintosh)
-      label-excel-serial-day-1904: 'Серия Excel, день (1904):'
-      tag-this-is-a-port-of-wonderful: Это замечательный порт
-      tag-fourmilab-ch-calendar-converter: Конвертер календарей Fourmilab.ch
-      tag-by-john-walker: Джон Уокер
-      tag-xa0-xa0: '&#xa0;.&#xa0;'
-      tag-update-other-calendars: Обновить другие календари
-      tag-today: Сегодня
-  bech32:
-    title: Кодировщик/декодер Bech32
-    description: Кодирование/декодирование/проверка betch32(m)
-    externalAccess: нулевой
-    texts:
-      label-bech32: Бех32
-      label-bech32m: Bech32m
-      tab-decode: Расшифровка
-      label-bech32-m-string: 'Строка Bech32(m):'
-      placeholder-bech32-bech32m-string: Bech32 / Bech32m string
-      label-variant: 'Вариант:'
-      label-hrp: 'HRP:'
-      placeholder-hrp: ХРП
-      label-payload: 'Полезная нагрузка:'
-      placeholder-hex-payload: Шестигранная полезная нагрузка
-      placeholder-variant: Вариант
-      tab-encode: Кодировать
-      label-encoded-bech32-string: 'Закодированная строка bech32:'
-      placeholder-bech32-string: bech32 string
-      tab-batch: Партия
-      label-bech32-strings-one-per-line: 'Строки Bech32 (по одной на строку):'
-      placeholder-one-bech32-string-per-line: Одна строка Bech32 на каждой строке
-      title-results: Результаты
-      tag-auto-detect: Автоматическое определение
-      tag-manual: Руководство
-      tag-checksum-only: Только контрольная сумма
-      tag-full-decode: Полное расшифровка
-      tag-checksum-valid: Контрольная сумма действительна
-      tag-checksum-invalid: Контрольная сумма неверна
-      tag-encode: Кодировать
-      tag-convert: Преобразовать
-      tag-export-csv: Экспорт CSV
-      invalid-hex-payload: Недопустимая шестнадцатеричная полезная нагрузка
-      input: Вход
-      variant: Вариант
-      status: Статус
-      hex: Шестиугольник
-      hrp: ХРП
   docker-pangolin-labels:
     title: Метки Docker Pangolin
     description: Преобразование меток Docker Compose Pangolin в шаблоны и наоборот.
@@ -8584,113 +6030,6 @@ tools:
     title: Преобразователь пищевой энергии
     description: Перевод единиц измерения (джоули, калории) между продуктами питания.
     externalAccess: нулевой
-  iso-639-searcher:
-    title: Поисковик ISO 639
-    description: Поиск по языковым кодам ISO 639-1/2T/2B/3
-    externalAccess: нулевой
-    texts:
-      placeholder-search-iso-639-language-code-by-iso-1-iso-2t-2b-iso-3-name: Поиск по коду языка ISO-639 по ISO-1, ISO-2T/2B, ISO-3, названию...
-      label-max-results: 'Максимальное количество результатов:'
-      label-2b: '2B:'
-      label-2t: '2Т:'
-      label-eng: 'АНГЛИЙСКИЙ:'
-      tag-no-results: Результаты отсутствуют
-      tag-search-results: Результаты поиска
-      tag-iso-639-1: изо-639-1
-      tag-iso-639-2t-2b: изо-639-2Т/2Б
-      tag-iso-639-3: изо-639-3
-      tag-english-and-local-name: Английское и местное название
-      loading-more-results: Загрузка дополнительных результатов...
-  jasypt-string-encryption:
-    title: Шифрование строк Jasypt
-    description: >-
-      Шифрование и расшифровка строк с использованием стандарта Jasypt (Java
-      Simplified Encryption).
-    externalAccess: нулевой
-    texts:
-      label-mode: 'Режим:'
-      label-password-secret-key: 'Пароль (секретный ключ):'
-      placeholder-enter-jasypt-password-salt-secret-key: Введите пароль Jasypt (соль / секретный ключ).
-      title-results: Результаты
-      label-decoded: 'Расшифровано:'
-      label-raw: 'Сырой:'
-      label-enc-form: 'Форма ENC:'
-      tag-encrypt: Шифрование
-      tag-decrypt: Расшифровка
-      plain-text: 'Простой текст:'
-      jasypt-encrypted-string: 'Зашифрованная строка Jasypt:'
-      text-to-encrypt-e-g-db-password: Текст для шифрования (например, пароль к базе данных)
-      encrypted-value-e-g-enc-or-raw-jasypt-string: >-
-        Зашифрованное значение (например, ENC(...)) или необработанная строка
-        Jasypt
-  k8s-rbac-generator:
-    title: Генератор RBAC для Kubernetes
-    description: Сгенерировать YAML-файл политики RBAC для Kubernetes
-    externalAccess: нулевой
-    texts:
-      label-user: Пользователь
-      label-group: Группа
-      label-serviceaccount: Учетная запись службы
-      label-role-name: 'Название должности:'
-      label-role-type: Тип роли
-      label-namespace: Пространство имен
-      title-rules: Правила
-      label-resources: Ресурсы
-      placeholder-select-resources-supports: Выберите ресурсы (поддерживают *)
-      label-resource-names-optional: Названия ресурсов (необязательно)
-      placeholder-specific-resources-names: Названия конкретных ресурсов
-      label-verbs: Глаголы
-      placeholder-select-verbs-supports: Выберите глаголы (поддерживает *)
-      title-subjects: Темы
-      label-kind: Добрый
-      label-name: Имя
-      title-output-yaml: Вывод в формате YAML
-      tab-role-yaml: Роль YAML
-      tab-rolebinding-yaml: RoleBinding YAML
-      tag-clusterrole-global: ClusterRole (Global)
-      tag-role-namespaced: Роль (с пространством имен)
-      tag-add-rule: + Добавить правило
-      tag-remove-rule: Удалить правило
-      tag-add-subject: + Добавить тему
-      tag-remove-subject: Удалить тему
-  objgen-html:
-    title: ObjGen в HTML
-    description: Генерация сложного HTML из TOML-подобного синтаксиса.
-    externalAccess: нулевой
-    texts:
-      input-label-objgen-html-definition: Определение ObjGen HTML
-      input-placeholder-put-your-objgen-html-definition-here: Вставьте сюда определение вашего объекта ObjGen HTML...
-      output-label-generated-html: Сгенерированный HTML
-      tag-documentation: Документация
-  objgen-json:
-    title: ObjGen в JSON
-    description: Генерация многослойного JSON из TOML-подобного синтаксиса.
-    externalAccess: нулевой
-    texts:
-      input-label-objgen-json-definition: Определение ObjGen в формате JSON
-      input-placeholder-put-your-objgen-json-definition-here: Вставьте сюда определение вашего объекта ObjGen в формате JSON...
-      output-label-generated-json: Сгенерированный JSON
-      tag-documentation: Документация
-  pgp-file-encryption:
-    title: Шифрование файлов PGP
-    description: Шифрование и расшифровка файлов с помощью PGP
-    externalAccess: нулевой
-    texts:
-      title-1-select-a-file: 1. Выберите файл
-      title-drag-and-drop-a-file-or-click-to-select: Перетащите файл или выберите его щелчком мыши.
-      title-2-public-key-for-encryption: 2. Открытый ключ (для шифрования)
-      title-3-private-key-passphrase-for-decryption: 3. Закрытый ключ + парольная фраза (для расшифровки)
-      label-passphrase: 'Кодовая фраза:'
-      placeholder-passphrase: Кодовая фраза
-      tag-selected-file: 'Выбранный файл:'
-      tag-encrypt-stream: Шифрование (потока)
-      tag-decrypt-stream: Расшифровка (потока)
-      tag-encrypting: Шифрование…
-      tag-decrypting: Расшифровка…
-      tag-encrypted-file-ready: Зашифрованный файл готов.
-      tag-download-encrypted: Скачать в зашифрованном виде
-      tag-decrypted-file-ready: Расшифрованный файл готов.
-      tag-download-decrypted: Скачать расшифрованный
   remove-background:
     title: Удалить фоновое изображение
     description: Удаление фона с изображения с помощью ИИ
@@ -8774,40 +6113,11 @@ tools:
       проектом с другими. Он ориентирован на ускорение работы сетевых
       администраторов, а не на академическую математику подсетей.
     externalAccess: нулевой
-  zalgo:
-    title: Генератор/баннер Zalgo
-    description: Сгенерировать текст Zalgo и очистить сгенерированный текст Zalgo.
-    externalAccess: нулевой
-    texts:
-      text-zalgo-text-copied: Текст Zalgo скопирован!
-      title-zalgo-text-generation: Генерация текста Zalgo
-      placeholder-put-your-string-here: Прикрепите сюда свою нить...
-      label-text-to-decorate-with-zalgo: Текст для оформления с помощью Zalgo
-      label-intensity: 'Интенсивность:'
-      title-zalgo-text: Залго Текст
-      title-zalgo-cleaner: Очиститель Залго
-      placeholder-put-zalgo-text-to-clean-here: Вставьте сюда текст Zalgo для очистки...
-      label-zalgo-text-to-clean: Текст Залго для очистки
-      label-cleaned-text: Очищенный текст
-      placeholder-clean-zalgo-text-will-appear-here: Здесь появится чистый текст на языке Zalgo...
-      tag-generate: Сгенерировать
-      tag-copy: Копия
-      tag-clean: Чистый
   gpt-tokens:
     service:
       texts:
         must-set-one-of-messages-or-function: Необходимо установить одно из сообщений | функцию
         function-must-set-messages: Функция должна устанавливать сообщения.
-  dead-pixel-tester:
-    title: Тестер битых пикселей
-  gif-to-mp4:
-    title: GIF в MP4
-    description: Преобразуйте GIF в MP4 с помощью ffmpeg
-    externalAccess: нулевой
-    texts:
-      label-stream-loop: 'Циклическая запись потока:'
-      title-drag-and-drop-gif-here-or-click-to-select-a-file: Перетащите GIF-файл сюда или выберите его, щелкнув мышью.
-      title-logs: Журналы
   html-to-pdf:
     title: HTML в PDF
     description: >-

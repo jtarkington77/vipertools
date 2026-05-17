@@ -67,14 +67,6 @@ const sedCommand = computed(() => {
 
 <template>
   <div>
-    <n-space justify="center" mb-1 mt-1>
-      <n-p>
-        {{ t('tools.sed-command-generator.texts.tag-for-more-information-about') }}<code>{{ t('tools.sed-command-generator.texts.tag-sed') }}</code>{{ t('tools.sed-command-generator.texts.tag-command-see') }}<c-link target="_blank" to="/sed-memo">
-          {{ t('tools.sed-command-generator.texts.tag-sed-command-cheatsheet') }}
-        </c-link>
-      </n-p>
-    </n-space>
-
     <n-form :model="form" label-placement="left" label-width="120px" mt-2>
       <n-space justify="center" mb-1 mt-1>
         <n-form-item :label="t('tools.sed-command-generator.texts.label-command-type')">

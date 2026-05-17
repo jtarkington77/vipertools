@@ -21,8 +21,6 @@ import App from './App.vue';
 import router from './router';
 import { i18nPlugin } from './plugins/i18n.plugin';
 
-import store from './tools/pomodoro-timer/app/store';
-
 window.addEventListener('vite:preloadError', (event: Event) => {
   console.error('Vite preload error, forcing page reload:', event);
   event.preventDefault(); // Prevent the original error from being thrown again
@@ -54,7 +52,6 @@ app.use(router);
 app.use(naive);
 app.use(plausible);
 app.use(shadow);
-app.use(store, 'pomodoro-store');
 
 app.mount('#app');
 

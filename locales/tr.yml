@@ -128,32 +128,6 @@ tools:
         hour: saat
         minute: dakika
         second: ikinci
-  chronometer:
-    title: Kronometre
-    description: Birşeyin ne kadar sürdüğünü öğren. Klasik Kronometre.
-    button:
-      start: Başlangıç
-      stop: Durmak
-      reset: Sıfırla
-  token-generator:
-    title: Token Oluşturucu
-    description: İstediğin karakterlerle rastgele bir Token oluştur.
-    uppercase: Büyük Harf (ABC...)
-    lowercase: Küçük Harf (abc...)
-    numbers: Numaralar (123...)
-    symbols: Semboller (!-;...)
-    length: Uzunluk
-    tokenPlaceholder: The token...
-    copied: Token panoya kopyalandı
-    button:
-      copy: Copyala
-      refresh: Yenile
-    texts:
-      label-denied-characters-ie-visually-similar-oo01li-or-punctuations: >-
-        Reddedilen Karakterler (yani görsel olarak benzer oO01lI veya noktalama
-        işaretleri)
-      placeholder-put-characters-to-deny-from-token: Jetondan reddedilecek karakterleri koy
-      label-number-of-token-to-generate: Üretilecek token sayısı
   percentage-calculator:
     title: Yüzdelik Hesaplayıcı
     description: Kolayca yüzdelikleri hesapla.
@@ -809,18 +783,6 @@ tools:
       input-label-your-raw-csv: Ham CSV'niz
       input-placeholder-paste-your-raw-csv-here: Ham CSV dosyanızı buraya yapıştırın...
       output-label-json-version-of-your-csv: CSV dosyanızın JSON sürümü
-  slugify-string:
-    title: Slugify dizesi
-    description: Bir dizeyi url, dosya adı ve id olarak güvenli hale getirin.
-    texts:
-      text-slug-copied-to-clipboard: Slug panoya kopyalandı
-      placeholder-put-your-string-here-ex-my-file-path: 'Dizinizi buraya koyun (örneğin: Dosya yolum)'
-      label-your-string-to-slugify: Yavaşlatmak için dizeniz
-      placeholder-put-separator-char-here: Ayırıcı karakteri buraya koy
-      label-separator-character: Ayırıcı karakter
-      placeholder-you-slug-will-be-generated-here-ex-my-file-path: 'Slug''ınız burada oluşturulacak (örn: my-file-path)'
-      label-your-slug: Senin sümüklüböceğin
-      tag-copy-slug: Kopyalama sümüklüböceği
   json-to-javascript:
     title: JSON'dan JS'ye dönüştürücü
     description: >-
@@ -1024,19 +986,6 @@ tools:
       tag-private-key: Özel anahtar
     text:
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: Bit sayısı 256 ile 16384 arasında olmalı ve 8'in katı olmalıdır.
-  html-wysiwyg-editor:
-    title: HTML WYSIWYG düzenleyici
-    description: >-
-      İçeriğin kaynak kodunu anında üreten, çevrimiçi, özelliklerle dolu WYSIWYG
-      HTML düzenleyicisi.
-    texts:
-      placeholder-your-html-content: HTML içeriğiniz...
-      label-your-html-to-convert-can-paste-from-clipboard: 'Dönüştürülecek Html''iniz (panodan yapıştırabilirsiniz):'
-      label-minify: 'Küçült:'
-      tag-hey: Hey!
-      tag-welcome-to-this-html-wysiwyg-editor: Bu HTML wysiwyg düzenleyicisine hoş geldiniz
-      tag-click-here-to-paste-or-edit-raw-html: Ham HTML'yi yapıştırmak veya düzenlemek için buraya tıklayın
-      label-xhtmlfy: 'XHTML:'
   yaml-to-toml:
     title: YAML'den TOML'ye
     description: YAML'yi ayrıştırın ve TOML'ye dönüştürün.
@@ -1465,14 +1414,6 @@ tools:
       tag-download-jpg: JPG'yi indir
       tag-download-png: PNG'yi indirin
       tag-download-webp: WebP'yi indirin
-  json-to-object:
-    title: JSON nesneye
-    description: JSON'u ayrıştırın ve nesneye dönüştürün.
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      input-label-your-json: JSON'unuz
-      input-placeholder-paste-your-json-here: JSON'unuzu buraya yapıştırın...
-      output-label-object-from-your-json: JSON'unuzdaki nesne
   unicode-to-java-entities:
     title: Unicode Karakterlerini Java Varlıklarına Dönüştürücü
     description: Unicode Karakterlerini Java Varlıklarına Dönüştürücü ve tersi
@@ -1500,16 +1441,6 @@ tools:
       tag-tab: SEKME
       tag-active-directory-field: Active Directory Alanı
       tag-ldap-attribute: LDAP Özniteliği
-  ai-prompt-splitter:
-    title: AI İstemi Ayırıcı
-    description: Uzun bir belgeyi birden fazla sohbet (yani ChatGPT) istemine bölün
-    texts:
-      message-prompt-must-not-be-empty: İstem boş bırakılmamalıdır
-      title-prompt-and-options: İstem ve seçenekler
-      label-full-prompt: Tam İstem
-      placeholder-put-your-full-prompt-here: Tam isteğinizi buraya yazın...
-      label-character-length-for-each-chunk: Her bölüm için karakter uzunluğu
-      title-divided-prompts: Bölünmüş istemler
   angle-converter:
     title: Açı Birimleri Dönüştürücü
     description: Açı birimleri arasında değerleri dönüştürün
@@ -1682,103 +1613,14 @@ tools:
       title-subnets: Alt ağlar
       tag-included: Dahil
       tag-not-included: Dahil değil
-  code-highlighter:
-    title: Kod/Komut Dosyası Vurgulayıcı
-    description: Programlama kodu parçalarını vurgula
-    texts:
-      label-language: Dil
-      label-theme: Tema
-      label-code-snippet-to-format: 'Biçimlendirilecek kod parçası:'
-      placeholder-put-your-code-snippet-here: Kod parçacığınızı buraya koyun
-      label-show-line-numbers: Satır numaralarını göster
-      tag-: ''', '''
-      tag-copy-html-formatted: HTML Biçimli Kopyala
-      tag-copy-code-text: Kod Metnini Kopyala
-      tag-copy-html-word: Word'de HTML/Zengin Metin Olarak Kopyala
   coin-flipper:
     title: Madeni Para Atma Makinesi
     description: Bir madeni parayı çevirin
     texts:
       tag-re-flip: Tekrar çevir
-  color-contrast-checker:
-    title: Renk Kontrast Denetleyicisi
-    description: İki renk arasındaki WCAG kontrast seviyesini kontrol edin
-    texts:
-      text-very-poor: Çok fakir
-      text-poor: Fakir
-      text-good: İyi
-      text-very-good: Çok güzel
-      text-super: Süper
-      label-forecolor: 'Ön renk:'
-      label-backcolor: 'Arka plan rengi:'
-      title-wcag-2-1: WCAG 2.1
-      label-wcag-constrast: 'WCAG Karşıtlığı:'
-      label-contrast-quality: 'Kontrast kalitesi:'
-      label-small-texts: 'Küçük metinler:'
-      label-large-texts: 'Büyük metinler:'
-      title-normal-text: Normal metin
-      label-wcag-2-1-aa: 'WCAG 2.1 AA:'
-      label-wcag-2-1-aaa: 'WCAG 2.1 AAA:'
-      title-large-text: Büyük metin
-      title-apca: APCA
-      label-apca-constrast: 'APCA Karşıtlığı:'
-      tag-text-that-is-14pt-18-67px-and-bold-or-any-text-bigger-than-18pt-24px-is-defined-as-large-scale-text: >-
-        14pt (18,67px) boyutunda ve kalın yazılmış metinler veya 18pt'den (24px)
-        büyük herhangi bir metin büyük ölçekli metin olarak tanımlanır.
-  color-wheel:
-    title: Renk Çemberi
-    description: Bir tekerlek ve mod kullanarak bir renk paleti/teması seçin
-    texts:
-      label-monochromatic: Tek renkli
-      label-complementary: Tamamlayıcı
-      label-analogous: Benzer
-      label-triad: Üçlü
-      label-split: Bölmek
-      label-compound: Birleştirmek
-      label-tetradic: Dörtlü
-      label-square: Kare
-      label-double-split: Çift Bölünme
-      title-pick-a-color: Bir renk seçin
-      title-pick-a-palette-type: Bir palet türü seçin
-      title-wheel: Teker
   common-regex-memo:
     title: Yaygın Regex Hile Sayfası
     description: Yaygın regex kalıpları için kısa bilgi sayfası
-  countdown:
-    title: Geri sayım
-    description: Geri sayım ve geçen süre sonunda alarm
-    texts:
-      title-countdown-time: Geri sayım zamanı
-      title-timer-finished: Zamanlayıcı bitti
-      title-history: Tarih
-      tag-days: günler
-      tag-hours: saat
-      tag-minutes: dakikalar
-      tag-seconds: saniyeler
-      tag-start: Başlangıç
-      tag-toggle-fullscreen: Tam Ekranı Aç/Kapat
-      tag-timer-ellapsed: Saatler geçti!
-      tag-ok: TAMAM
-      tag-stop: Durmak
-  crc-calculator:
-    title: CRC hesaplayıcısı
-    description: >-
-      Metin veya dosya CRC'sini hesaplayın (CRC1, CRC8, CRC8 1-Wire, CRC8
-      DVB-S2, CRC16, CRC16 CCITT, CRC16 Modbus, CRC16 Kermit, CRC16 XModem,
-      CRC24, CRC32, CRC32 MPEG-2, CRCJAM)
-    texts:
-      label-binary-base-2: İkili (taban 2)
-      label-hexadecimal-base-16: Onaltılık (taban 16)
-      label-base64-base-64: Base64 (taban 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (URL güvenli karakterlerine sahip base 64)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: >-
-        Bir dosyayı buraya sürükleyip bırakın veya bir dosyayı seçmek için
-        tıklayın
-      placeholder-paste-string-to-crc: Dizeyi CRC'ye yapıştır...
-      label-your-text-to-crc: 'CRC''ye göndereceğiniz metin:'
-      label-digest-encoding: Özet kodlama
-      tag-or: VEYA
-      tag-an-error-occured-hashing-file: Dosya karma işleminde bir hata oluştu.
   csr-generator:
     title: CSR Üreticisi
     description: Sertifika İmzalama İsteği oluşturucu (PEM formatı)
@@ -1808,30 +1650,6 @@ tools:
       tag-private-key: Özel anahtar
       label-rsa-bits: 'RSA Bitleri:'
       bits-should-be-256-less-than-bits-less-than-16384-and-be-a-multiple-of-8: Bit sayısı 256 ile 16384 arasında olmalı ve 8'in katı olmalıdır.
-  css-prettifier:
-    title: CSS güzelleştirici
-    description: CSS Güzelleştirme
-    texts:
-      placeholder-your-css-content: CSS içeriğiniz...
-      label-your-css-to-format-can-paste-from-clipboard: 'Biçimlendirmek için CSS''niz (panodan yapıştırabilirsiniz):'
-      label-output-prettified-css: 'Çıktı güzelleştirilmiş CSS:'
-  css-selectors-memo:
-    title: CSS Seçiciler Hile Sayfası
-    description: CSS Seçicileri Sözdizimi Hile Sayfası
-  css-xpath-converter:
-    title: CSS XPath Dönüştürücü
-    description: CSS seçicisini XPath ifadesine/Xpath ifadesinden dönüştürün
-    texts:
-      title-css-to-xpath: CSS'den XPath'e
-      placeholder-put-your-css-selector-here: CSS seçicinizi buraya koyun...
-      label-css-selector-to-convert: Dönüştürmek için CSS seçici
-      label-xpath-expression: XPath ifadesi
-      title-xpath-to-css: XPath'den CSS'ye
-      placeholder-put-your-xpath-expression-here: XPath ifadenizi buraya koyun...
-      label-xpath-expression-to-convert: Dönüştürülecek XPath ifadesi
-      label-css-selector: CSS Seçici
-      tag-see-css-selectors-cheatsheet: CSS Seçiciler Hile Sayfasına bakın
-      tag-see-xpath-cheatsheet: XPath Hile Sayfasına bakın
   curl-converter:
     title: Bukle Dönüştürücü
     description: Sağlanan curl komut satırının ortak kodlama dilleri sürümünü oluşturun
@@ -1840,25 +1658,6 @@ tools:
       label-language: 'Dil:'
       label-curl-language-equivalent: 'Curl dil karşılığı:'
       label-warnings: 'Uyarılar:'
-  currency-converter:
-    title: Döviz Dönüştürücü
-    description: >-
-      https://github.com/fawazahmed0/exchange-api kullanarak para birimi
-      değerlerini dönüştürün
-    texts:
-      title-currency-converter: Döviz Dönüştürücü
-      label-from: İtibaren
-      label-amount: 'Miktar:'
-      label-for-date: 'Tarih İçin:'
-      title-converted-currencies: Dönüştürülen para birimleri
-      placeholder-please-select-a-currency: Lütfen bir para birimi seçin
-      title-country-to-currencies: Ülkeden Para Birimlerine
-      label-country: Ülke
-      title-currencies-to-countries: Ülkelere Göre Para Birimleri
-      label-currency: Para birimi
-    externalAccess: >-
-      Bu araç, https://cdn.jsdelivr.net/npm/{'@'}fawazahmed0/currency-api
-      adresinden güncel döviz verilerini indirir.
   data-storage-unit-converter:
     title: Veri Depolama Birimi dönüştürücü
     description: >-
@@ -1956,73 +1755,6 @@ tools:
       placeholder-amount-transferable-will-be-here: Transfer edilecek tutar burada olacak...
       tag-1mib-1024kib-1mb-1000kb-1gib-1024mib-1gb-1000mb: 1MiB = 1024KiB; 1MB = 1000kB; 1GiB = 1024MiB; 1GB = 1000MB;
       tag-see-here-for-details: Ayrıntılar için buraya bakın
-  date-duration-calculator:
-    title: Tarih+Süre Hesaplayıcısı
-    description: Belirli bir tarihten süre ekleme/çıkarma
-    texts:
-      title-date-duration-calculator: Tarih + Süre Hesaplayıcısı
-      label-reference-date: 'Referans Tarihi:'
-      label-duration-s: Süre(ler)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: Lütfen her satıra bir süre girin ve isteğe bağlı işareti kullanın
-      title-lines-errors: Satır hataları
-      label-result-date: 'Sonuç Tarihi:'
-      label-result-iso-date: 'Sonuç ISO Tarihi:'
-      label-duration-seconds: 'Süre (saniye):'
-      label-duration: 'Süre:'
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: 'Destekler: yorum (# satır), SS:DD:SS.FFF, 3g 1s 3s..., P4DT12H20M20.3S..'
-  days-calculator:
-    title: Gün Hesaplayıcısı
-    description: Gün aralığını, tatilleri, farkları, iş saatlerini hesaplayın
-    texts:
-      title-dates-interval: Tarih Aralığı
-      label-date-range: 'Tarih Aralığı:'
-      label-country: 'Ülke:'
-      label-state: 'Durum:'
-      placeholder-select-a-specific-state-or-let-empty-for-general-info: Belirli bir eyalet seçin veya genel bilgi için boş bırakın
-      label-region: 'Bölge:'
-      label-timezone: 'Saat dilimi:'
-      label-business-start-hour: 'İş Başlangıç Saati:'
-      label-business-end-hour: 'İş Sonu Saati:'
-      title-weekdays: Hafta içi
-      label-monday: Pazartesi
-      label-tuesday: Salı
-      label-wednesday: Çarşamba
-      label-thursday: Perşembe
-      label-friday: Cuma
-      label-saturday: Cumartesi
-      label-sunday: Pazar
-      title-result: Sonuç
-      label-start-date: Başlangıç Tarihi
-      label-start-date-iso: Başlangıç Tarihi (ISO)
-      label-end-date: Bitiş Tarihi
-      label-end-date-iso: Bitiş Tarihi (ISO)
-      label-total-difference-seconds: Toplam Fark Saniye
-      label-total-difference-minutes: Toplam Fark Dakikaları
-      label-total-difference-hours: Toplam Fark Saatleri
-      label-total-difference-days: Toplam Fark Günleri
-      label-total-difference-weeks: Toplam Fark Haftaları
-      label-total-difference-months: Toplam Fark Ayları
-      label-total-difference-years: Toplam Fark Yılları
-      label-total-difference: Toplam Fark
-      label-difference-seconds: Fark Saniyeleri
-      label-difference: 'Fark '
-      label-business-seconds: İş Saniyeleri
-      label-business-time: İş Zamanı
-      label-business-hours: Çalışma Saatleri
-      label-business-days: İş Günleri
-      placeholder-none: Hiçbiri
-      label-mondays: Pazartesi günleri
-      label-tuesdays: Salı günleri
-      label-wednesdays: Çarşambaları
-      label-thursdays: Perşembe günleri
-      label-fridays: Cuma günleri
-      label-saturdays: Cumartesileri
-      label-sundays: Pazar günleri
-      label-weekend-days: Hafta Sonu Günleri
-      label-full-weekends: Tam Hafta Sonları
-      title-holidays-in-period: Dönemdeki tatiller
-      tag-include-holidays: Tatilleri Dahil Et
-      tag-include-end-date: Bitiş Tarihini Dahil Et
   dice-roller:
     title: Zar Atıcı
     description: Zar Notasyonu Kullanarak RPG Zar Atma
@@ -2131,13 +1863,6 @@ tools:
   docker-memo:
     title: Docker Hile Sayfası
     description: Docker komut notu
-  docker-run-to-kubernetes:
-    title: Docker, Kubernetes'e çalıştırılıyor
-    description: Docker komutlarını Kubernetes bildirimlerine çalıştırma
-    texts:
-      label-your-docker-run-command-s: 'Docker çalıştırma komutunuz(larınız):'
-      placeholder-your-docker-run-command-s-to-convert: Dönüştürülecek docker çalıştırma komutunuz(larınız)...
-      title-the-following-errors-occured: Aşağıdaki hatalar oluştu
   duplicate-line-finder:
     title: Yinelenen Satır Bulucu
     description: Yinelenen satırları bul ve listele
@@ -2148,73 +1873,6 @@ tools:
       placeholder-your-cleaning-regex: Temizleme regex'iniz...
       label-cleaning-regex: 'Regex''i temizleme:'
       label-duplicated-lines: 'Tekrarlanan satırlar:'
-  duration-calculator:
-    title: Süre Hesaplayıcısı
-    description: Süreleri hesapla/ayrıştır
-    texts:
-      label-duration-s: Süre(ler)
-      placeholder-please-enter-duration-one-per-line-with-optional-sign: Lütfen her satıra bir süre girin ve isteğe bağlı işareti kullanın
-      title-total: Toplam
-      label-prettified: Güzelleştirilmiş
-      label-prettified-full: Güzelleştirilmiş (tam)
-      label-prettified-colon: Güzelleştirilmiş (iki nokta üst üste)
-      label-prettified-days: Güzelleştirilmiş (günler)
-      label-prettified-hours: Güzelleştirilmiş (saat)
-      label-prettified-iso8601: Güzelleştirilmiş (ISO8601)
-      label-milliseconds: Milisaniyeler
-      label-seconds: Saniyeler
-      label-minutes: Dakikalar
-      label-hours: Saat
-      label-days: Günler
-      label-weeks: Haftalar
-      label-years: Yıllar
-      title-lines-errors: Satır hataları
-      tag-supports-comment-line-hh-mm-ss-fff-3d-1h-3s-p4dt12h20m20-3s: 'Destekler: yorum (# satır), SS:DD:SS.FFF, 3g 1s 3s..., P4DT12H20M20.3S..'
-  ecdsa-key-pair-generator:
-    title: ECDSA anahtar çifti oluşturucu
-    description: >-
-      Yeni rastgele ECDSA özel ve genel anahtarları (şifreli veya şifresiz)
-      oluşturun.
-    texts:
-      label-nistp256: nistp256
-      label-nistp384: nistp384
-      label-nistp521: nistp521
-      label-pem: BEŞ
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH Standard
-      label-openssh-new: OpenSSH Yeni
-      label-putty: Macun
-      label-format: 'Biçim:'
-      placeholder-select-a-key-format: Bir anahtar biçimi seçin
-      label-curve: 'Eğri:'
-      placeholder-select-a-curve-type: Bir eğri türü seçin
-      label-passphrase: 'Parola :'
-      placeholder-passphrase: Parola
-      label-comment: 'Yorum :'
-      placeholder-comment: Yorum
-      tag-refresh-key-pair: Anahtar çiftini yenile
-      tag-public-key: Genel anahtar
-      tag-private-key: Özel anahtar
-  ed25519-key-pair-generator:
-    title: Ed25519 anahtar çifti üreteci
-    description: >-
-      Yeni rastgele Ed25519 özel ve genel anahtarları (şifreli veya şifresiz)
-      üretin.
-    texts:
-      label-pem: BEŞ
-      label-pkcs-8: PKCS#8
-      label-openssh-standard: OpenSSH Standard
-      label-openssh-new: OpenSSH Yeni
-      label-putty: Macun
-      label-format: 'Biçim:'
-      placeholder-select-a-key-format: Bir anahtar biçimi seçin
-      label-passphrase: 'Parola :'
-      placeholder-passphrase: Parola
-      label-comment: 'Yorum :'
-      placeholder-comment: Yorum
-      tag-refresh-key-pair: Anahtar çiftini yenile
-      tag-public-key: Genel anahtar
-      tag-private-key: Özel anahtar
   energy-computer:
     title: Enerji Tüketimi ve Gider Bilgisayarı
     description: Enerji tüketimini ve giderini hesaplayın
@@ -2226,42 +1884,6 @@ tools:
   energy-converter:
     title: Enerji Birimleri Dönüştürücü
     description: Enerji birimleri arasındaki değerleri dönüştürün
-  file-hasher:
-    title: Dosya Karıştırıcı
-    description: Dosyaların Hash'ini Hesapla
-    texts:
-      label-binary-base-2: İkili (taban 2)
-      label-hexadecimal-base-16: Onaltılık (taban 16)
-      label-base64-base-64: Base64 (taban 64)
-      label-base64url-base-64-with-url-safe-chars: Base64url (URL güvenli karakterlerine sahip base 64)
-      title-drag-and-drop-a-file-here-or-click-to-select-a-file: >-
-        Bir dosyayı buraya sürükleyip bırakın veya bir dosyayı seçmek için
-        tıklayın
-      label-digest-encoding: Özet kodlama
-      tag-createblake2b-bits-number-key-idatatype-promise: 'createBLAKE2b, // (bitler?: sayı, anahtar?: IDataType): Promise'
-      tag-createmd5-promise: 'createMD5, // (): Söz'
-      tag-createripemd160-promise: 'createRIPEMD160, // (): Söz'
-      tag-createsha1-promise: 'createSHA1, // (): Söz'
-      tag-createsha224-promise: 'createSHA224, // (): Söz'
-      tag-createsha256-promise: 'createSHA256, // (): Söz'
-      tag-createsha512-promise: 'createSHA512, // (): Söz'
-      tag-createsm3-promise: 'createSM3, // (): Söz'
-      tag-createwhirlpool-promise: 'createWhirlpool, // (): Söz'
-      tag-createxxhash32-seed-number-promise: '// createXXHash32, //(tohum: sayı): Söz'
-      tag-createxxhash64-seedlow-number-seedhigh-number-promise: '// createXXHash64, //(seedLow: sayı, seedHigh: sayı): Söz'
-      tag-createxxhash3-seedlow-number-seedhigh-number-promise: '// createXXHash3, //(seedLow: sayı, seedHigh: sayı): Söz'
-      tag-createxxhash128-seedlow-number-seedhigh-number-promise: '// createXXHash128, //(seedLow: sayı, seedHigh: sayı): Söz'
-      tag-blake2b-await-createblake2b-bits-number-key-idatatype-promise: >-
-        BLAKE2b: createBLAKE2b()'yi bekle, // (bitler?: sayı, anahtar?:
-        IDataType): Söz
-      tag-md5-await-createmd5-promise: 'MD5: createMD5()''i bekle, // (): Söz ver'
-      tag-ripemd160-await-createripemd160-promise: 'RIPEMD160: createRIPEMD160()''ı bekle, // (): Söz ver'
-      tag-sha1-await-createsha1-promise: 'SHA1: createSHA1()''i bekle, // (): Söz ver'
-      tag-sha224-await-createsha224-promise: 'SHA224: createSHA224()''ü bekle, // (): Söz ver'
-      tag-sha256-await-createsha256-promise: 'SHA256: await createSHA256(), // (): Söz'
-      tag-sha512-await-createsha512-promise: 'SHA512: await createSHA512(), // (): Söz'
-      tag-sm3-await-createsm3-promise: 'SM3: createSM3()''ü bekle, // (): Söz ver'
-      tag-whirlpool-await-createwhirlpool-promise: 'Whirlpool: await createWhirlpool(), // (): Söz'
   file-type:
     title: Dosya Türü Algılayıcı
     description: Bir dosyanın türünü tanımlayın
@@ -2309,30 +1931,6 @@ tools:
       label-heading: 'Başlık:'
       label-speed: 'Hız:'
       label-accuracy: 'Kesinlik:'
-  gpt-token-estimator:
-    title: GPT Token Tahmincisi
-    description: OpenAI GPT Token Tahmincisi
-    texts:
-      message-invalid-messages-array: Geçersiz "mesajlar" dizisi
-      message-invalid-tools-array: Geçersiz "araçlar" dizisi
-      label-model: 'Modeli:'
-      placeholder-select-gpt-model: GPT modelini seçin
-      label-advanded-json-mode: Gelişmiş JSON Modu
-      title-prompts: İstemler
-      placeholder-your-messages-json-array: '''Mesajlarınız'' JSON dizisi...'
-      label-your-messages-json-array: '''Mesajlarınız'' JSON dizisi:'
-      placeholder-your-tools-json-array: '''Araçlar'' JSON diziniz...'
-      label-your-tools-json-array: '''Araçlar'' JSON diziniz:'
-      title-input-json-s: Giriş JSON(lar)ı
-      placeholder-your-system-prompt-content: Sisteminiz İstem içeriği...
-      label-your-system-prompt-content: 'Sistem İstemi içeriğiniz:'
-      placeholder-your-user-prompt-content: Kullanıcı İstemi içeriğiniz...
-      label-your-user-prompt-content: 'Kullanıcı İstemi içeriğiniz:'
-      label-used-tokens: 'Kullanılan Jetonlar:'
-      label-prompt-tokens: 'İstem Jetonları:'
-      label-completion-tokens: 'Tamamlama Jetonları:'
-      label-used-usd: 'Kullanılmış USD:'
-      tag-see-openapi-pricings: OpenAPI Fiyatlandırmalarını Görün
   gzip-converter:
     title: GZip/Deflate dönüştürücü
     description: Metni gzip/deflate'den/gzip/deflate'e dönüştür
@@ -2446,18 +2044,6 @@ tools:
       label-asterisk: Yıldız işareti (*)
       label-underscore: Alt çizgi (_)
       label-tilde: Tilde (~)
-  ical-parser:
-    title: ICAL Dosya Ayrıştırıcısı
-    description: ICAL/ICS dosyasını olay görüntüsüne ayrıştır
-    texts:
-      label-file: Dosya
-      label-content: İçerik
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: >-
-        iCal dosyasını buraya sürükleyip bırakın veya bir dosya seçmek için
-        tıklayın
-      label-ical-content: iCal İçeriği
-      placeholder-paste-your-ical-content-here: iCal içeriğinizi buraya yapıştırın
-      label-parsed-ical: Ayrıştırılmış iCal
   ico-converter:
     title: ICO/PNG dönüştürücü
     description: PNG/JPEG'den ICO'ya/ICO'dan dönüştürme
@@ -2507,33 +2093,6 @@ tools:
       tag-no-gps-information: GPS Bilgisi Yok
       tag-made-with: İle yapıldı
       tag-exifreader: ExifReader
-  image-to-ascii-art:
-    title: Görüntüden ASCII Sanatına
-    description: Görüntüden ASCII Sanat Oluşturucu
-    texts:
-      title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: >-
-        Bir Görüntü dosyasını buraya sürükleyip bırakın veya bir dosya seçmek
-        için tıklayın
-      label-output-scale: Çıktı ölçeği
-      label-ascii-art-text: 'Ascii Art metni:'
-      tag-processing: İşleme...
-      tag-current-settings-resulted-in-error: Mevcut ayarlar hatayla sonuçlandı.
-  image-to-css:
-    title: Görüntüden CSS'ye
-    description: Resmi CSS'ye dönüştür (url, arka plan, ...)
-    texts:
-      label-background: Arka plan
-      label-border: Sınır
-      label-listitem-bullet: Liste Öğesi Madde İşareti
-      label-css-data-url: CSS Veri URL'si
-      label-file: Dosya
-      label-content: İçerik
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: Bir resmi buraya sürükleyip bırakın veya bir dosya seçmek için tıklayın
-      label-svg-content: SVG İçeriği
-      placeholder-paste-your-svg-content-here: SVG içeriğinizi buraya yapıştırın
-      label-css-type: 'CSS Türü:'
-      placeholder-select-css-type: CSS Türünü Seçin
-      tag-css-code: CSS Kodu
   integers-to-ip:
     title: Tam Sayılardan IPv4/IPv6'ya
     description: Tam sayıları IP'ye dönüştür
@@ -2656,59 +2215,6 @@ tools:
       label-type: Tip
       label-an-ipv6-address-with-or-without-mask: Maskeli veya maskesiz bir IPv6 adresi
       placeholder-the-ipv6-address: ipv6 adresi...
-  isbn-validator-and-parser:
-    title: ISBN Doğrulayıcı ve Ayrıştırıcı
-    description: Bir ISBN için ayrıştırın, doğrulayın, biçimlendirin ve bilgi alın
-    texts:
-      label-is-isbn-valid: ISBN geçerli mi?
-      label-country: Ülke
-      label-isbn-13: ISBN 13
-      label-isbn-13-formatted: ISBN 13 Biçimlendirilmiş
-      label-isbn-10: ISBN 10
-      label-isbn-10-formatted: ISBN 10 Biçimlendirilmiş
-      placeholder-enter-an-isbn-to-check-for-validity: Geçerliliğini kontrol etmek için bir ISBN girin...
-      label-probably-correct: Muhtemelen doğru
-      title-isbn-infos: ISBN bilgisi
-      title-isbn-audit-infos: ISBN Denetim Bilgileri
-      tag-invalid-isbn: Geçersiz ISBN.
-  iso-3166-searcher:
-    title: ISO 3166 Ülke Kodları Arama Aracı
-    description: Ülke Kodu (ISO 3166) ve bilgi aramasına izin ver
-    texts:
-      placeholder-search-countries-by-name-iso2-iso3: Ülkeleri isme, iso2'ye, iso3'e göre arayın...
-      label-max-results: 'Maksimum sonuçlar:'
-      label-name: İsim
-      label-official-name: Resmi Adı
-      label-domain: İhtisas
-      label-emoji: Emoji
-      label-iso-num: ISO No.
-      label-continent: Kıta
-      label-elevation-m: Yükseklik (m)
-      label-population: Nüfus
-      label-area-km²: Alan (km²)
-      label-timezones: Zaman dilimleri
-      label-currency: Para birimi
-      label-postal-code: Posta Kodu
-      label-phone-code: Telefon Kodu
-      label-neighbor-countries: Komşu Ülkeler
-      label-languages: Diller
-      label-locales: Yerliler
-      tag-no-results: Sonuç yok
-      tag-search-result: Arama sonucu
-      tag-iso2-iso3: İzo2/İzo3
-      tag-name-and-info: İsim ve Bilgi
-      tag-gt-see-on-openstreetmap: '&gt; OpenStreetMap''te görün'
-      loading-more-results: Daha fazla sonuç yükleniyor...
-  javascript-prettifier:
-    title: Javascript Güzelleştirici
-    description: JS/Javascript Güzelleştirici
-    texts:
-      placeholder-your-js-content: JS içeriğiniz...
-      label-your-js-to-format-can-paste-from-clipboard: 'Biçimlendirilecek JS''niz (panodan yapıştırabilirsiniz):'
-      label-output-prettified-js: 'Çıktı güzelleştirilmiş JS:'
-  jq-memo:
-    title: Jq Hile Sayfası
-    description: JQ komut hile sayfası
   jq-tester:
     title: Jq/JSONPath Test Cihazı
     description: jq/JSONPath ifadesini bir JSON içeriğine karşı test edin
@@ -2726,19 +2232,6 @@ tools:
       tag-jq: jq
       tag-cheatsheet: Hile sayfası
       tag-see-jsonpath-cheatsheet: JSONPath Hile Sayfasına bakın
-  js-unobfuscator:
-    title: Javascript Unobfuscator/Unpacker
-    description: >-
-      webcrack, JavaScript'in tersine mühendisliğini sağlayan bir araçtır.
-      obfuscator.io'yu gizleyebilir, küçültebilir, derleyebilir ve
-      webpack/browserify'ı açarak orijinal kaynak koduna olabildiğince
-      benzemesini sağlayabilir.
-    texts:
-      title-sandbox: kum havuzu
-      placeholder-your-obfuscate-javascript-code: Karmaşık Javascript kodunuz
-      label-obfuscate-javascript-code: 'Javascript kodunu gizle:'
-      label-deobfuscated-code: 'Gizlenmiş kod:'
-      label-bundle: 'Paket:'
   json-editor:
     title: JSON Editörü
     description: JSON içeriğini düzenle
@@ -2802,26 +2295,6 @@ tools:
       placeholder-where-to-start-the-analyze-ie-a-0-b-c: Analize nereden başlamalıyız (yani, a[0].b.c)
       title-analysis: Analiz
       placeholder-search-in-result: Sonuçta arama
-  json-to-csharp:
-    title: JSON'dan C#'a
-    description: JSON verilerini C# tür tanımına dönüştürün
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      title-json-to-c: JSON'dan C#'a
-      placeholder-put-your-json-string-here: Json dizinizi buraya koyun...
-      label-json-to-c: JSON'dan C#'a
-      label-root-type-name: Kök türü adı
-      placeholder-your-root-type-name: Kök türünüzün adı...
-      title-your-c-code: C# kodunuz
-      tag-use-pascal-case: Pascal durumunu kullan
-      tag-use-record-types: Kayıt türlerini kullan
-      tag-generate-immutable-classes: Değiştirilemez sınıflar oluşturun
-      tag-use-fields: Alanları kullan
-      tag-add-jsonproperty-attributes: JsonProperty niteliklerini ekleyin
-      tag-use-nullvaluehandling-ignore: NullValueHandling.Ignore'u kullanın
-      tag-add-jsonpropertyname-attributes: JsonPropertyName özniteliklerini ekleyin
-      tag-use-nullable-types: Boş bırakılabilir türleri kullanın
-      tag-use-readonly-lists: Salt okunur listeleri kullan
   json-to-go:
     title: JSON to Go
     description: JSON'u Go yapısına dönüştürün
@@ -2838,74 +2311,6 @@ tools:
       tag-plain-types-with-package-only: Sadece paketli düz tipler
       tag-omit-empty: Boşluğu atla
       tag-make-all-properties-optional: Tüm özellikleri isteğe bağlı yapın
-  json-to-java:
-    title: JSON'dan Java Varlığına
-    description: JSON'u Java varlıklarına dönüştürün
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      title-json-to-java-entity: JSON'dan Java Varlığına
-      placeholder-custom-class-name: Özel sınıf adı
-      label-classname: sınıf adı
-      placeholder-put-your-josn-string-here: Josn stringinizi buraya koyun...
-      label-json-to-java: JSON'dan Java'ya
-      title-you-java-string: Java Dizisi
-  json-to-php-array:
-    title: Json'dan PHP Dizisine
-    description: JSON'u PHP Dizisine Dönüştür
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      input-label-your-json: JSON'unuz
-      input-placeholder-paste-your-json-here: JSON'unuzu buraya yapıştırın...
-      output-label-php-array-version: PHP Dizi sürümü
-  json-to-schema:
-    title: Json'dan Şemaya
-    description: >-
-      JSON verilerini JSON Şeması, MySQL DDL, Mongoose Şeması, Google BigQuery
-      şeması veya ClickHouse Tablo Şeması'na dönüştürün
-    texts:
-      label-generic: Genel
-      label-json-schema: JSON Şeması
-      label-mysql-table-schema: MySQL Tablo Şeması
-      label-mongoose-schema: Mongoose Şeması
-      label-google-bigquery-schema: Google BigQuery şeması
-      label-clickhouse-table-schema: ClickHouse Tablo Şeması
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      placeholder-target-schema-format: Hedef Şema biçimi
-      label-table-name: Tablo Adı
-      placeholder-table-name: Tablo Adı
-      input-label-your-json: JSON'unuz
-      input-placeholder-paste-your-json-here: JSON'unuzu buraya yapıştırın...
-      output-label-your-schema: Şemanız
-  jsonpath-memo:
-    title: JSONPath Sözdizimi Hile Sayfası
-    description: JSONPath Sözdizimi Hile Sayfası
-  jwt-generator:
-    title: JWT Jeneratörü
-    description: JWT Token oluşturucu ve düzenleyici
-    texts:
-      message-invalid-json-string: Geçersiz JSON dizesi
-      placeholder-algorithms: Algoritmalar
-      label-description: 'Tanım:'
-      title-token-content: Jeton İçeriği
-      label-header: 'Başlık:'
-      label-payload: 'Faydalı yük:'
-      placeholder-json-payload: JSON yükü
-      label-public-key-pem: 'Genel Anahtar (PEM):'
-      label-private-key-pem: 'Özel Anahtar (PEM):'
-      label-public-key-jwk: 'Genel Anahtar (JWK):'
-      label-private-key-jwk: 'Özel Anahtar (JWK):'
-      title-generated-jwt-token: 'Oluşturulan JWT Token:'
-      label-secret-encoding: 'Gizli Kodlama:'
-      label-raw-text: Ham Metin
-      label-hex-array: Hex Dizisi
-      verify-description: '{0}: {1} ({2} ile doğrulayın)'
-      token-secret: Jeton Sırrı
-      token-keys: Jeton Anahtarları
-      cannot-parse-secret-as-encoding: '''{0}'' ''{1}'' olarak ayrıştırılamıyor: {2}'
-      invalid-base64-string: Geçersiz Base64 dizesi
-      placeholder-input-token: Düzenlemek için JWT token'ınızı yapıştırın...
-      click-to-input-a-existing-jwt-token-to-modify: Mevcut bir JWT belirtecini değiştirmek için girmek üzere tıklayın
-      label-base64: Base64
   length-converter:
     title: Uzunluk Birimleri Dönüştürücü
     description: Uzunluk birimlerinden değerleri dönüştürün
@@ -2922,19 +2327,6 @@ tools:
       title-items-in-both-lists: Her iki listedeki öğeler
       title-items-in-list-1-but-not-in-list-2: Liste 1'deki ancak Liste 2'de olmayan öğeler
       title-items-in-list-2-but-not-in-list-1: Liste 2'deki ancak Liste 1'de olmayan öğeler
-  luhn-validator:
-    title: Luhn Doğrulayıcı
-    description: >-
-      Luhn kontrol numarasıyla doğrulanan tanımlayıcı için anahtarı kontrol edin
-      ve oluşturun
-    texts:
-      label-is-valid: Geçerli mi?
-      label-luhn-key: Luhn Anahtarı
-      label-value-with-luhn-key: Luhn Anahtarı ile Değer
-      placeholder-enter-a-luhn-validated-value: '''Luhn validated'' değerini girin...'
-      label-probably-correct: Muhtemelen doğru
-      title-infos: Bilgi
-      tag-invalid-luhn-key: Geçersiz Luhn Anahtarı.
   mac-address-converter:
     title: MAC Adresi Dönüştürücü
     description: >-
@@ -3002,39 +2394,6 @@ tools:
   mass-converter:
     title: Kütle Birimleri Dönüştürücü
     description: Kütle birimleri arasındaki değerleri dönüştürün
-  math-formats-converter:
-    title: Matematik Formatları Dönüştürücü
-    description: Matematiksel ifadeleri formatlar arasında dönüştürün
-    texts:
-      label-asciimath: AsciiMath
-      label-latex: Lateks
-      label-mathml: MatematikML
-      label-html: HTML
-      label-ooml: OOML
-      label-typst: Daktilo
-      placeholder-put-your-math-expression-here: Matematiksel ifadenizi buraya yazın...
-      label-mathematical-expression-to-convert: Dönüştürülecek matematiksel ifade
-      label-source-format: 'Kaynak biçimi:'
-      placeholder-source-format: Kaynak biçimi
-      label-target-format: 'Hedef biçimi:'
-      placeholder-target-format: Hedef biçimi
-      title-converted-expression: 'Dönüştürülen ifade:'
-  math-ocr:
-    title: Matematik OCR
-    description: Matematik Formülü resimlerini Latex'e dönüştürün
-    texts:
-      title-drag-and-drop-a-image-here-or-click-to-select-a-file: >-
-        Bir Görüntüyü buraya sürükleyip bırakın veya bir dosya seçmek için
-        tıklayın
-      tag-nb-processing-is-done-in-your-browser-so-be-patient-processing-can-take-a-while: >-
-        Not: İşlem tarayıcınızda yapılır, bu yüzden sabırlı olun, işlem biraz
-        zaman alabilir.
-      tag-this-tool-required-internet-connection-to-access-models: Bu araç internet bağlantısı gerektiriyordu (modellere erişmek için)
-      tag-latex-result: Lateks Sonucu
-    externalAccess: >-
-      Bu araç, https://cdnjs.cloudflare.com adresinden MathJaX'i ve
-      https://huggingface.co/ adresinden Latex OCR tanıma modelini
-      (Xenova/texify) indirir.
   mermaid-exporter:
     title: Denizkızı ihracatçısı
     description: >-
@@ -3065,30 +2424,6 @@ tools:
       tag-quotted-printable-encoded-string: Alıntılanan Yazdırılabilir kodlanmış dize
       tag-base64-encoded-string: Base64 kodlu dize
       tag-decoded-string: Kodlanmış dize
-  mongo-objectid-converter:
-    title: MongoDB ObjectId Dönüştürücü
-    description: MongoDB ObjectId ile dahili zaman damgası arasında dönüştürme
-    texts:
-      placeholder-put-your-objectid-here: ObjectId'nizi buraya yazın...
-      label-objectid-to-encode: Kodlanacak ObjectId
-      label-date-and-time: Tarih ve saat
-      placeholder-put-your-table-name-here: Tablo Adınızı buraya yazın...
-      label-table-name: Tablo Adı
-  morse-converter:
-    title: Mors Kodu Dönüştürücü
-    description: Morse koduna kodlama/kod çözme
-    texts:
-      title-encode: Kodlamak
-      label-your-text: 'Metniniz:'
-      placeholder-the-string-to-encode: Kodlanacak dize
-      label-your-text-encoded-to-morse-code: 'Metninizin Morse alfabesine çevrilmiş hali:'
-      placeholder-your-string-encoded: Dizeniz kodlandı
-      title-decode: Kod çözme
-      label-your-morse-encoded-text: 'Morse kodlu metniniz:'
-      placeholder-the-string-to-decode: Kod çözülecek dize
-      title-error-while-decoding: Kod çözme sırasında hata oluştu
-      label-your-decoded-text: 'Şifrelenmiş metniniz:'
-      placeholder-your-string-decoded: Diziniz çözüldü
   my-ip:
     title: IP Adresim
     description: >-
@@ -3109,9 +2444,6 @@ tools:
       adreslerini alır ve
       https://cdn.jsdelivr.net/npm/{'@'}iplookup/country-extra/ adresinden IP
       bilgisi verilerini indirir.
-  nano-memo:
-    title: Nano Hile Sayfası
-    description: Nano Editör Hile Sayfası
   nginx-formatter:
     title: Nginx biçimlendirici
     description: Nginx yapılandırma dosyalarını biçimlendirin/güzelleştirin
@@ -3352,16 +2684,6 @@ tools:
       input-label-your-php-array: PHP Diziniz
       input-placeholder-paste-your-php-array-here: PHP Dizisini buraya yapıştırın...
       output-label-json-version: JSON sürümü
-  pin-code-generator:
-    title: Pin Kodu Üreticisi
-    description: Benzersiz PIN (rakam) kodları oluşturun
-    texts:
-      text-pin-code-copied-to-clipboard: Pin kodu panoya kopyalandı!
-      label-allow-repeated-digits: Tekrarlanan rakamlara izin ver
-      label-number-of-pin-codes-to-generate: Oluşturulacak PIN kodu sayısı
-      placeholder-pin-codes: PIN kodları...
-      tag-copy: Kopyala
-      tag-refresh: Yenile
   port-numbers:
     title: Port Numaraları
     description: Belirli bir port ve protokolün atanmış kullanımını arayın
@@ -3373,13 +2695,6 @@ tools:
       label-protocol: Protokol
       label-type: Tip
       label-description: Tanım
-  potrace:
-    title: Görüntüden SVG'ye (potrace)
-    description: Bir raster görüntüyü vektörel SVG'ye dönüştürme
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select-a-file: Bir resmi buraya sürükleyip bırakın veya bir dosya seçmek için tıklayın
-      tag-posterize: Posterleştir?
-      tag-potrace-result: Arama sonucu
   power-converter:
     title: Güç Dönüştürücü
     description: Güç birimleri arasında değerleri dönüştürün
@@ -3389,16 +2704,6 @@ tools:
   properties-to-yaml:
     title: Özellikler YAML'ye
     description: Java .properties içeriğini Yaml'ye dönüştürün
-  rem-px-converter:
-    title: REM Piksel dönüştürücü
-    description: Px'i rem'e ve tam tersine dönüştürün
-    texts:
-      title-px-to-rem: px'ten rem'e
-      label-pixel-value-px: 'Piksel değeri (px):'
-      label-corresponding-rem-value: 'Karşılık gelen rem değeri:'
-      title-rem-to-px: rem'den px'e
-      label-rem-value-rem: 'Rem değeri (rem):'
-      label-corresponding-px-value: 'Karşılık gelen px değeri:'
   remove-exif:
     title: EXIF'i kaldır
     description: JPEG Dosyalarından Exif'i Kaldırın
@@ -3406,89 +2711,6 @@ tools:
       title-drag-and-drop-a-image-file-here-or-click-to-select-a-file: >-
         Bir Görüntü dosyasını buraya sürükleyip bırakın veya bir dosya seçmek
         için tıklayın
-  rmb-numbers:
-    title: RMB Büyük Harf Dönüştürücü
-    description: RMB/Renminbi Sermaye Dönüşüm Aracı
-    texts:
-      title-lower-case-amount: Küçük Harf Miktarı
-      placeholder-enter-the-amount-in-lowercase-example-1314-52: 'Tutarı küçük harflerle girin (örneğin: 1314.52)'
-      title-amount-in-capital-letters: Büyük Harflerle Tutar
-  rsa-ecdsa-signing:
-    title: RSA/DSA/ECDSA İmzalayan ve Doğrulayan
-    description: >-
-      RSA/DSA/ECDSA Anahtarlarını kullanarak verileri imzalayın ve imzayı
-      doğrulayın
-    texts:
-      title-sign: İmza
-      label-your-text: 'Metniniz:'
-      placeholder-the-string-to-sign: İmzalanacak dize
-      label-hash-type: 'Karma Türü:'
-      placeholder-select-the-hashing-algorithm: Karma algoritmasını seçin
-      label-your-private-key: 'Özel anahtarınız:'
-      placeholder-the-private-key-to-use-to-sign-message: Mesajı imzalamak için kullanılacak özel anahtar
-      label-your-private-key-password: 'Özel anahtar şifreniz:'
-      title-error-while-signing: İmzalama sırasında hata oluştu
-      label-asn1-signature: 'ASN1 İmzası:'
-      placeholder-asn1-signature: ASN1 İmzası
-      label-ssh-signature: 'SSH İmzası:'
-      placeholder-ssg-signature: SSG İmzası
-      title-verify: Doğrulamak
-      label-your-text-to-verify: 'Doğrulamak istediğiniz metniniz:'
-      placeholder-the-string-to-verify: Doğrulanacak dize
-      label-associated-signature: 'İlgili imza:'
-      placeholder-text-signature: Metin imzası
-      label-public-key: 'Genel anahtar:'
-      placeholder-public-key: Genel anahtar
-      title-error-while-verifying: Doğrulama sırasında hata oluştu
-      title-signature-failed: İmza başarısız oldu
-      title-signature-verified: İmza doğrulandı
-      tag-signature-is-not-valid-for-the-given-text: İmza verilen metin için GEÇERLİ DEĞİLDİR
-      tag-signature-is-valid-for-the-given-text: İmza verilen metin için geçerlidir
-  rsa-encryption:
-    title: RSA şifrelemesi
-    description: RSA Anahtarlarını kullanarak metni şifreleyin ve şifresini çözün.
-    texts:
-      label-rsaes-pkcs-1-v1-5: RSAES PKCS#1 v1.5
-      label-rsaes-oaep: RSAES-OAEP
-      label-rsaes-oaep-sha-256: RSAES-OAEP/SHA-256
-      label-rsaes-oaep-sha-256-mgf1-sha-1-rsa-ecb-oaepwithsha-256andmgf1padding: RSAES-OAEP/SHA-256/MGF1-SHA-1 (RSA/ECB/OAEPWithSHA-256AndMGF1Doldurma)
-      title-encrypt: Şifrele
-      label-your-text: 'Metniniz:'
-      placeholder-the-string-to-encrypt: Şifrelenecek dize
-      label-scheme: 'Şema:'
-      placeholder-select-the-encryption-scheme: Şifreleme şemasını seçin
-      label-target-public-key: 'Hedef ortak anahtar:'
-      placeholder-target-public-key: Hedef ortak anahtar
-      title-error-while-encrypting: Şifreleme sırasında hata oluştu
-      label-your-text-encrypted: 'Metniniz şifrelendi:'
-      placeholder-your-string-encrypted: Diziniz şifrelendi
-      title-decrypt: Şifresini çöz
-      label-your-pgp-message-to-decrypt: 'Şifresini çözmek istediğiniz PGP Mesajınız:'
-      placeholder-the-string-to-decrypt: Şifresi çözülecek dize
-      label-your-private-key: 'Özel anahtarınız:'
-      placeholder-the-private-key-to-use-to-decrypt-message: Mesajı şifresini çözmek için kullanılacak özel anahtar
-      label-your-private-key-password: 'Özel anahtar şifreniz:'
-      title-error-while-decrypting: Şifre çözme sırasında hata oluştu
-      label-your-text-decrypted: 'Metniniz şifrelendi:'
-      placeholder-your-string-decrypted: Diziniz şifresi çözüldü
-  rune-converter:
-    title: Rün dönüştürücü
-    description: Metni Rünlere ve tersi şekilde dönüştürün
-    texts:
-      label-rune-type: 'Rün Türü:'
-      placeholder-rune-type: 'Rün Türü:'
-      title-text-to-runes: Metinden Rünlere
-      placeholder-e-g-hello-avengers: örneğin 'Merhaba Yenilmezler'
-      label-enter-text-to-convert-to-runes: Rünlere dönüştürülecek metni girin
-      label-runes-from-your-text: Metninizdeki rünler
-      placeholder-the-runes-representation-of-your-text-will-be-here: Metninizin runik gösterimi burada olacak
-      title-runes-to-text: Rünlerden Metne
-      placeholder-input-runes: Giriş Rünleri
-      label-enter-runes-to-convert-to-text: Metne dönüştürmek için rünleri girin
-      label-text-from-your-runes: Rünlerinizden metin
-      placeholder-the-text-representation-of-your-runes-will-be-here: Rünlerinizin metin gösterimi burada olacak
-      tag-copy-runes-to-clipboard: Rünleri panoya kopyala
-      tag-copy-text-to-clipboard: Metni panoya kopyala
   sensitive-data-masker:
     title: Hassas veri maskeleyici
     description: Metinsel içerikten hassas verileri temizleyin (örneğin günlükler)
@@ -3499,34 +2721,6 @@ tools:
       input-label-your-log-textual-data: 'Logunuz/metinsel verileriniz:'
       input-placeholder-paste-your-log-textual-data-here: Logunuzu/metinsel verilerinizi buraya yapıştırın...
       output-label-cleaned-version: 'Temizlenmiş versiyon:'
-  sla-calculator:
-    title: SLA hesaplayıcısı
-    description: Hizmet Seviyesi Anlaşması Hesaplayıcısı
-    texts:
-      message-invalid-duration: Geçersiz süre
-      title-sla-to-downtimes: Kesinti sürelerine ilişkin SLA
-      label-agreed-sla: Kabul Edilen SLA
-      label-daily-downtime: Günlük kesinti
-      label-weekly-downtime: Haftalık kesinti
-      label-monthly-downtime: Aylık kesinti
-      label-quarterly-downtime: Üç aylık kesinti
-      label-yearly-downtime: Yıllık kesinti
-      title-downtime-to-sla: SLA'ya ilişkin kesinti
-      label-downtime-duration: Kesinti süresi
-      placeholder-put-downtime-duration-here: Kesinti süresini buraya yazın...
-      label-daily-sla: Günlük SLA
-      label-weekly-sla: Haftalık SLA
-      label-monthly-sla: Aylık SLA
-      label-quarterly-sla: Üç Aylık SLA
-      label-yearly-sla: Yıllık SLA
-      title-weekdays-hours: Hafta içi saatleri
-      label-monday: Pazartesi
-      label-tuesday: Salı
-      label-wednesday: Çarşamba
-      label-thursday: Perşembe
-      label-friday: Cuma
-      label-saturday: Cumartesi
-      label-sunday: Pazar
   smart-raw-converter:
     title: SMART Raw Dönüştürücü
     description: SMART Raw değerlerini insan tarafından okunabilir değerlere dönüştürün
@@ -3558,54 +2752,6 @@ tools:
       tag-replace-all: Tümünü Değiştir
       tag-match-case: Kibrit kutusu
       tag-keep-linebreaks: Satır sonlarını koru
-  snowflake-id-extractor:
-    title: Kar Tanesi Kimlik Çıkarıcı
-    description: >-
-      Bir Snowflake ID'sinden zaman damgasını, makine kimliğini ve sıra
-      numarasını çıkarın
-    texts:
-      label-snowflake-id: Kar Tanesi Kimliği
-      placeholder-put-snowflake-id-here-eg-1263785187301658678: Snowflake ID'nizi buraya yazın (örn. 1263785187301658678)
-      label-epoch: Dönem
-      placeholder-put-epoch-timestamp-here-optional-eg-1420070400000: >-
-        Buraya Epoch Zaman Damgası'nı koyun (isteğe bağlı, örneğin
-        1420070400000)
-      label-local-date: Yerel tarih
-      placeholder-epoch-timestamp-will-be-here: Epoch Zaman Damgası burada olacak...
-      label-timestamp: Zaman damgası
-      label-machine-id: Makine Kimliği
-      placeholder-machine-id-will-be-here: Makine ID'si burada olacak...
-      label-sequence: Sekans
-      placeholder-sequence-number-will-be-here: Sıra numarası burada olacak...
-  software-licence-compatibility:
-    title: Yazılım lisans uyumluluğu
-    description: Yazılım Lisansı uyumluluk denetleyicisi ve bilgileri
-    texts:
-      title-software-licences-compatibility: Yazılım lisanslarının uyumluluğu
-      label-first-license-spdx: 'İlk Lisans (SPDX):'
-      placeholder-put-your-first-licence-spdx-licence: İlk lisansınızı SPDX lisansınıza koyun...
-      label-second-license-spdx: 'İkinci Lisans (SPDX):'
-      placeholder-put-your-second-licence-spdx-licence: İkinci lisansınızı SPDX lisansınıza koyun...
-      label-licence-infos: Lisans bilgileri
-      label-allowed-permission-s: 'İzin verilen izin(ler):'
-      label-disallowed-permission-s: 'Reddedilen izin(ler):'
-      label-allowed-condition-s: 'İzin verilen koşul(lar):'
-      label-disallowed-condition-s: 'İzin verilmeyen durum(lar):'
-      label-allowed-limitation-s: 'İzin verilen sınırlama(lar):'
-      label-disallowed-limitation-s: 'İzin verilmeyen sınırlama(lar):'
-      label-select-a-licence: 'Bir lisans seçin:'
-      placeholder-select-a-licence: Bir lisans seçin
-      label-id: 'İD:'
-      label-title: 'Başlık:'
-      label-description: 'Tanım:'
-      label-how: 'Nasıl:'
-      label-used-by: 'Kullanan:'
-      title-permissions: İzinler
-      title-conditions: Koşullar
-      title-limitations: Sınırlamalar
-      label-content: 'İçerik:'
-      tag-compatible: Uyumlu
-      tag-not-compatible: Uyumlu değil
   stacktrace-prettier:
     title: Stacktrace daha güzel
     description: .Net ve JS yığın izlerini vurgulayın
@@ -3652,18 +2798,6 @@ tools:
       placeholder-paste-your-torrent-magnet-content-here: Torrent/Magnet içeriğinizi buraya yapıştırın
       label-magnet-uri: Mıknatıs URI
       placeholder-please-use-a-correct-torrent: Lütfen doğru torrent kullanın
-  ttl-calculator:
-    title: TTL hesaplayıcısı
-    description: TTL'den Zamana Dönüştürücü
-    texts:
-      title-time-to-ttl: TTL'ye kadar geçen süre
-      label-days: Günler
-      label-hours: Saat
-      label-minutes: Dakikalar
-      label-seconds: Saniyeler
-      label-ttl: TTL
-      title-ttl-to-time: TTL - Zaman
-      label-time: Zaman
   unicode-search:
     title: Unicode Arama
     description: Unicode Karakterlerinde Arama
@@ -3693,85 +2827,6 @@ tools:
       placeholder-the-cleaned-url-will-be-here: Temizlenen URL burada olacak
       tag-is-clean: Temizdir
       tag-was-not-clean: Temiz değildi
-  url-fanger:
-    title: URL Yakalayıcı
-    description: Bir URL veya e-posta adresinin dişlerini temizleyin/yeniden temizleyin
-    texts:
-      title-refang-string: Refang dizesi
-      placeholder-put-your-string-here: İpinizi buraya koyun...
-      label-string-to-refang: Yeniden bağlamak için dize
-      label-string-fanged: İp dişli
-      placeholder-the-refang-encoding-of-your-string-will-be-here: Dizenizin refang kodlaması burada olacak
-      title-defang-string: Defang dizesi
-      placeholder-your-fanged-string: Dişlek ipin...
-      label-fanged-string-to-decode: Çözülmesi gereken dişli dize
-      label-defanged-string: Dişleri alınmış ip
-      placeholder-the-defanged-string-will-be-here: Dişleri alınmış ip burada olacak
-  url-text-fragment-maker:
-    title: URL Metin Arama Parçası Oluşturucu
-    description: >-
-      Bir web belgesindeki metnin belirli bir bölümüne doğrudan bağlantı
-      sağlayan bir URL oluşturun
-    texts:
-      label-base-url: 'Temel URL:'
-      placeholder-base-url: Temel url...
-      label-start-search-es-comma-separated: Aramayı Başlat (virgülle ayrılmış)
-      placeholder-start-search-es-comma-separated: Aramayı Başlat (virgülle ayrılmış)...
-      label-stop-search: Aramayı Durdur
-      placeholder-stop-search-text: Arama metnini durdur...
-      label-prefix: Önek
-      placeholder-prefix-search: Önek araması
-      label-suffix: Sonek
-      placeholder-suffix-search: Sonek araması
-      label-searchable-url: 'Aranabilir URL:'
-      tag-url-with-text-fragments-allows-to-make-link-to-content-that-has-no-anchor-or-id: >-
-        Metin Parçalı URL, herhangi bir bağlantısı veya {'@'}id'si olmayan
-        içeriklere bağlantı yapmanıza olanak tanır.
-      tag-see-mdn-for-more-info: Daha fazla bilgi için MDN'ye bakın
-      tag-test-searchable-url: Aranabilir URL'yi test edin
-  utm-url-generator:
-    title: UTM URL Oluşturucu
-    description: utm_ parametreleriyle bir URL oluşturun
-    texts:
-      message-invalid-url-string: Geçersiz URL dizesi
-      message-utm-medium-is-required: UTM Ortamı gereklidir
-      message-utm-source-is-required: UTM Kaynağı gereklidir
-      message-utm-campaign-is-required: UTM Kampanyası gereklidir
-      text-utmified-url-copied: UTM'lenmiş url kopyalandı.
-      label-website-url: Web sitesi URL'si
-      placeholder-put-your-website-url-here: Web sitenizin adresini buraya yazın...
-      label-utm-source-identifies-which-site-sent-the-traffic: UTM Kaynağı (Trafiği hangi sitenin gönderdiğini belirler)
-      placeholder-put-your-utm-source-here: UTM Kaynağınızı buraya yazın...
-      label-utm-medium-identifies-what-type-of-link-was-used: UTM Ortamı (Kullanılan bağlantı türünü belirler)
-      placeholder-put-your-utm-medium-here: UTM Medium'unuzu buraya koyun...
-      label-utm-campaign-identifies-a-specific-product-promotion-or-strategic-campaign: >-
-        UTM Kampanyası (Belirli bir ürün tanıtımını veya stratejik kampanyayı
-        tanımlar)
-      placeholder-put-your-utm-campaign-here: UTM Kampanyanızı buraya koyun...
-      label-utm-content-identifies-search-terms: UTM İçeriği (Arama terimlerini tanımlar)
-      placeholder-put-your-utm-content-here: UTM İçeriğinizi buraya koyun...
-      label-utm-term-identifies-what-specifically-was-clicked-to-bring-the-user-to-the-site: >-
-        UTM Terimi (Kullanıcının siteye gelmesini sağlayan özel olarak neyin
-        tıklandığını belirtir)
-      placeholder-put-your-utm-term-here: UTM Teriminizi buraya yazın...
-      tag-for-more-info-about-utm-see: UTM hakkında daha fazla bilgi için bkz.
-      tag-utm-parameters: UTM Parametreleri
-      tag-your-url-with-utm-parameters-added: UTM parametreleri eklenmiş URL'niz
-      tag-copy-url: URL'yi kopyala
-  vat-validator:
-    title: KDV Numaraları Doğrulayıcı
-    description: KDV Numaralarını Doğrula
-    texts:
-      label-is-vat-number-valid: KDV Numarası geçerli mi?
-      label-is-vat-number-valid-format: KDV Numarası geçerli formatta mı?
-      label-cleaned-vat-number: Temizlenmiş KDV Numarası
-      label-country-name: Ülke (isim)
-      label-country-iso2: Ülke (ISO2)
-      label-country-iso3: Ülke (ISO3)
-      label-country-iso-num: Ülke (ISO Numarası)
-      placeholder-enter-a-vat-number-to-check-for-validity: Geçerliliğini kontrol etmek için bir KDV numarası girin...
-      title-vat-number-infos: KDV Numarası Bilgileri
-      tag-invalid-vat-number: Geçersiz KDV Numarası.
   volume-converter:
     title: Hacim Birimleri Dönüştürücü
     description: Hacim birimlerinden değerleri dönüştürün
@@ -3811,39 +2866,6 @@ tools:
       label-encoded-x-vr-spamcause: 'Kodlanmış X-VR-SPAMCAUSE:'
       placeholder-your-x-vr-spamcause-header-value: X-VR-SPAMCAUSE başlık değeriniz...
       label-decoded: Kod çözüldü
-  x509-certificate-generator:
-    title: X509 sertifika oluşturucu
-    description: Kendi kendine imzalanmış bir SSL/x509 sertifikası oluşturun
-    texts:
-      message-common-name-domain-name-must-not-be-empty: Ortak Ad/Alan Adı boş bırakılamaz
-      label-common-name-domain-name: 'Ortak Ad/Alan Adı:'
-      placeholder-common-domain-name: Ortak/Alan Adı
-      label-duration-days: 'Süre (gün):'
-      placeholder-duration-days: Süre (gün)
-      label-organization-name: 'Kuruluş Adı:'
-      placeholder-organization-name: Kuruluş Adı
-      label-organizational-unit: 'Organizasyon Birimi:'
-      placeholder-organization-unit: Organizasyon Birimi
-      label-state: 'Durum:'
-      placeholder-state: Durum
-      label-city: 'Şehir:'
-      placeholder-city: Şehir
-      label-country: 'Ülke:'
-      placeholder-country: Ülke
-      label-contact-email: 'İletişim E-postası:'
-      placeholder-contact-email: İletişim E-postası
-      label-subject-alternative-names: 'Konu Alternatif İsimleri:'
-      placeholder-dns-names-emails-ip-uri: DNS Adları, e-postalar, IP, URI...
-      label-private-key-passphrase: 'Özel Anahtar şifresi:'
-      placeholder-passphrase: Parola
-      tag-refresh-certificate: Sertifikayı Yenile
-      tag-certificate-pem: Sertifika (PEM)
-      tag-fingerprint: 'Parmak izi:'
-      tag-public-key: Genel anahtar
-      tag-private-key: Özel anahtar
-  xpath-memo:
-    title: XPath Sözdizimi Hile Sayfası
-    description: XPath Sözdizimi Hile Sayfası
   xpath-tester:
     title: XPath Test Cihazı
     description: XPath ifadesini XML içeriğine karşı test edin
@@ -3929,45 +2951,6 @@ tools:
   regex-memo:
     title: Regex hile sayfası
     description: Javascript Regex/Düzenli İfade Hile Sayfası
-  age-crypto:
-    title: AGE Kriptografisi
-    description: >-
-      Anahtar üretmek, mesajları şifrelemek ve şifresini çözmek için basit ve
-      kullanımı kolay, açık kaynaklı bir Age aracı sağlar.
-    texts:
-      title-private-key: Özel Anahtar
-      placeholder-your-private-key-will-be-generated-here: Özel anahtarınız burada üretilecektir.
-      title-public-key: Genel Anahtar
-      placeholder-your-public-key-will-be-generated-here: Genel anahtarınız burada oluşturulacaktır.
-      title-public-keys: Genel Anahtarlar
-      placeholder-recipient-key-or-keys-one-per-line: Alıcı anahtarı veya anahtarları satır başına bir tane
-      title-message: Mesaj
-      placeholder-message-to-encrypt: Şifrelenecek mesaj
-      title-output: Çıktı
-      placeholder-encrypted-output-will-be-generated-here: Burada şifreli çıktı üretilecektir.
-      title-files: Dosyalar
-      title-drag-and-drop-files-here-or-click-to-select-some-files: >-
-        Dosyaları buraya sürükleyip bırakın veya bazı dosyaları seçmek için
-        tıklayın
-      title-private-keys: Özel Anahtarlar
-      placeholder-identity-key-or-keys-one-per-line: Kimlik anahtarı veya anahtarları satır başına bir tane
-      title-encrypted-text: Şifrelenmiş Metin
-      placeholder-paste-here-encrypted-text: Şifrelenmiş metni buraya yapıştırın
-      placeholder-decrypted-output-will-be-generated-here: Şifresi çözülmüş çıktı burada üretilecektir.
-      title-encrypted-files: Şifrelenmiş Dosyalar
-      tag-generate-keys: Anahtarları Oluştur
-      tag-encrypt: Şifrele
-      tag-the-encrypted-files-will-be-downloaded: Şifrelenmiş dosyalar indirilecektir.
-      tag-encrypt-binary: İkiliyi Şifrele
-      tag-decrypt: Şifresini çöz
-      tag-the-decrypted-files-will-be-downloaded: Şifresi çözülen dosyalar indirilecektir.
-      tag-decrypt-binary: İkiliyi Şifresini Çöz
-    text:
-      generate-keys: Anahtarları Oluştur
-      encrypt: Şifrele
-      encrypt-binary: İkiliyi Şifrele
-      decrypt: Şifresini çöz
-      decrypt-binary: İkiliyi Şifresini Çöz
   ansi-escape-tester:
     title: ANSI Kaçış Test Cihazı
     description: ANSI konsol kaçış dizileri oluşturun ve test edin
@@ -4009,38 +2992,6 @@ tools:
       label-vmc-certificate-url: 'VMC Sertifika URL''si:'
       placeholder-https-example-com-vmc-pem: https://example.com/vmc.pem
       title-generated-bimi-record: Oluşturulan BIMI kaydı
-  bmi-calculator:
-    title: BMI Hesaplayıcı
-    description: Vücut Kitle İndeksi Hesaplayıcısı (ABD veya metrik birimler)
-    texts:
-      label-metric-kg-m: Metrik (kg, m)
-      label-us-lbs-in: ABD (lbs, inç)
-      title-bmi-calculator: BMI Hesaplayıcı
-      label-select-units: 'Birimleri Seçin:'
-      placeholder-enter-weight: Ağırlığı girin
-      placeholder-enter-height: Boyunuzu girin
-      title-result: Sonuç
-      label-bmi: 'Vücut Kitle İndeksi:'
-      label-category: 'Kategori:'
-  citation-generator:
-    title: Alıntı Oluşturucu
-    description: Makalelerin/kitapların MLA veya APA formatında alıntılarını oluşturun
-    texts:
-      label-apa: NE
-      label-mla: MLA
-      title-citation-generator: Alıntı Oluşturucu
-      label-authors-in-last-name-first-name-format: 'Yazarlar (Soyadı, Adı formatında):'
-      placeholder-enter-author-name: Yazar adını girin
-      label-title: 'Başlık:'
-      placeholder-e-g-introduction-to-vue-3: Örn. Vue 3'e Giriş
-      label-publisher: 'Yayımcı:'
-      placeholder-e-g-o-reilly-media: örneğin O'Reilly Media
-      label-publication-year: 'Yayın Yılı:'
-      label-url-optional: 'URL (isteğe bağlı):'
-      placeholder-e-g-https-example-com: örneğin https://example.com
-      label-citation-style: Alıntı Stili
-      title-generated-citation: Oluşturulan Alıntı
-      label-vancouver: Vancouver
   cookies-parser:
     title: Çerez Ayrıştırıcısı
     description: Çerez HTTP Başlığını Ayrıştırma
@@ -4058,26 +3009,6 @@ tools:
       tag-name: İsim
       tag-value: Değer
       tag-no-cookies-found: Hiçbir çerez bulunamadı
-  cron-alarm:
-    title: Cron/Hafta İçi Alarmı
-    description: Zaman ve hafta içi ifadesine dayalı alarm
-    texts:
-      title-alarm: Alarm
-      label-alarm-at: 'Alarm:'
-      label-monday: Pazartesi
-      label-tuesday: Salı
-      label-wednesday: Çarşamba
-      label-thursday: Perşembe
-      label-friday: Cuma
-      label-saturday: Cumartesi
-      label-sunday: Pazar
-      title-timer-finished: Zamanlayıcı bitti
-      title-history: Tarih
-      tag-start: Başlangıç
-      tag-toggle-fullscreen: Tam Ekranı Aç/Kapat
-      tag-stop: Durmak
-      tag-timer-elapsed: Zamanlayıcı doldu!
-      tag-ok: TAMAM
   csv-to-data:
     title: CSV'den Veriye
     description: >-
@@ -4307,9 +3238,6 @@ tools:
       placeholder-password: Şifre
       label-password: 'Şifre:'
       title-generated-etc-fstab-line: /etc/fstab satırı oluşturuldu
-  git-semantic-commit-memo:
-    title: Git Semantik Commit Hile Sayfası
-    description: Anlamsal önekleri kullanarak taahhütte bulunmak için kısa yol
   htaccess-generator:
     title: HTAccess oluşturucu
     description: .htaccess dosyası oluşturun
@@ -4430,30 +3358,6 @@ tools:
       placeholder-put-your-json-here: JSON'unuzu buraya koyun...
       title-result: Sonuç
       tag-see-json-query-lang-documentation: JSON Sorgu dili belgelerine bakın
-  json-to-php:
-    title: Json'dan PHP Koduna
-    description: JSON'dan PHP Sınıfları Oluşturun
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      title-json-to-php: JSON'dan PHP'ye
-      placeholder-put-your-json-string-here: Json dizinizi buraya koyun...
-      label-your-json-object: 'JSON nesneniz:'
-      label-root-name: 'Kök Adı:'
-      title-your-php-code: PHP kodunuz
-      tag-create-getter: Getter Oluştur
-      tag-getter-without-validation: Doğrulama olmadan getter
-      tag-create-setter: Ayarlayıcı Oluştur
-      tag-php-closing-tag: PHP Kapanış Etiketi
-      tag-make-all-properties-optional: Tüm özellikleri isteğe bağlı yapın
-  json-to-protobuf:
-    title: Json'dan Protobuf'a
-    description: JSON nesnelerinden Protobuf bildirimi oluşturun
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      label-root-name: 'Kök Adı:'
-      input-label-your-json: JSON'unuz
-      input-placeholder-paste-your-json-here: JSON'unuzu buraya yapıştırın...
-      output-label-protobuf-version-of-your-json-objects: 'JSON nesnelerinizin ProtoBuf sürümü:'
   json-to-python:
     title: Json'dan Python'a
     description: JSON'u Python sınıflarına dönüştürün
@@ -4480,87 +3384,9 @@ tools:
       input-label-your-json: JSON'unuz
       input-placeholder-paste-your-json-here: JSON'unuzu buraya yapıştırın...
       output-label-your-sql-ddl: SQL DDL'niz
-  json-to-sql-insert:
-    title: Json'dan SQL'e INSERT
-    description: JSON dizisini INSERT INTO'ya dönüştür
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      title-json-to-sql-insert: JSON'dan SQL'e EKLEME
-      label-table-name: 'Tablo Adı:'
-      placeholder-put-your-json-string-here: Json dizinizi buraya koyun...
-      label-json: 'JSON:'
-      title-your-sql-insert-code: SQL INSERT kodunuz
-  json-to-typescript:
-    title: Json'dan Typescript'e
-    description: JSON'u TypeScript koduna dönüştürün
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      title-json-to-typescript: JSON'dan Typescript'e
-      placeholder-put-your-json-string-here: Json dizinizi buraya koyun...
-      label-json-to-typescript: JSON'dan Typescript'e
-      label-root-name: Kök Adı
-      title-your-typescript-code: Typescript kodunuz
-      tag-use-interfaces-only: Yalnızca Arayüzleri Kullan
-      tag-transform-property-names-to-javascripty: Özellik Adlarını JavaScript'e Dönüştür
-      tag-explicitly-name-unions: Sendikaları Açıkça Adlandırın
-      tag-verify-json-parse-results-at-runtime: JSON.parse sonuçlarını çalışma zamanında doğrulayın
-      tag-use-union-type-instead-of-enum: Enum Yerine Birlik Türünü Kullanın
-      tag-use-types-instead-of-interfaces: Arayüzler Yerine Türleri Kullanın
-      tag-use-string-instead-of-enum-for-single-value-enums: Tek Değerli Enumlar için Enum Yerine Dize Kullanın
-      tag-use-readonly-type-members: Salt Okunur Tür Üyelerini Kullan
-      tag-make-all-properties-optional: Tüm Özellikleri İsteğe Bağlı Hale Getir
-  k8s-memo:
-    title: K8s Hile Sayfası
-    description: Kubernetes'te faydalı komutlar
   nginx-memo:
     title: Nginx Hile Sayfası
     description: Nginx yapılandırması ve faydalı komutlar
-  paseto-encryption:
-    title: Paseto/PASERK Yerel
-    description: Yerel anahtarlar oluşturun ve yükleri şifreleyin/şifresini çözün
-    texts:
-      message-invalid-json-string: Geçersiz JSON dizesi
-      title-local-key: Yerel Anahtar
-      label-local-key: 'Yerel Anahtar:'
-      placeholder-paserk-local-key-k4-local-xxxx: PASERK yerel anahtarı k4.local.xxxx
-      title-encryption: Şifreleme
-      label-payload: 'Faydalı yük:'
-      placeholder-json-payload: JSON yükü
-      label-validate-payload: Yükü Doğrula
-      label-add-exp: Exp Ekle
-      label-add-iat: IAT ekle
-      label-footer: 'Altbilgi:'
-      placeholder-json-footer: JSON alt bilgisi
-      title-generated-paserk-token: 'Oluşturulan PASERK Token:'
-      title-decryption: Şifre çözme
-      label-token: 'Jeton:'
-      placeholder-paserk-token: PASERK belirteci
-      title-decoded-paserk: 'PASERK''in kodu çözüldü:'
-      tag-refresh-key: Yenileme Anahtarı
-  paseto-signing:
-    title: Paseto/PASERK Kamu/Özel
-    description: Genel/özel anahtar çiftleri oluşturun ve yükü imzalayın/doğrulayın
-    texts:
-      message-invalid-json-string: Geçersiz JSON dizesi
-      title-key-pairs: Anahtar Çiftleri
-      label-secret-key: 'Gizli Anahtar:'
-      placeholder-paserk-secret-key-k4-secret-xxxx: PASERK gizli anahtarı k4.secret.xxxx
-      label-public-key: 'Genel Anahtar:'
-      placeholder-paserk-public-key-k4-public-xxxx: PASERK genel anahtarı k4.public.xxxx
-      title-signing: İmzalama
-      label-payload: 'Faydalı yük:'
-      placeholder-json-payload: JSON yükü
-      label-validate-payload: Yükü Doğrula
-      label-add-exp: Exp Ekle
-      label-add-iat: IAT ekle
-      label-footer: 'Altbilgi:'
-      placeholder-json-footer: JSON alt bilgisi
-      title-signed-paserk-token: 'İmzalı PASERK Token:'
-      title-verifying: Doğrulama
-      label-token: 'Jeton:'
-      placeholder-paserk-token: PASERK belirteci
-      title-verification-result: 'Doğrulama sonucu:'
-      tag-refresh-key: Yenileme Anahtarı
   pdf-concat:
     title: PDF Birleştirici
     description: PDF'yi tek bir PDF'ye birleştirin
@@ -4606,32 +3432,6 @@ tools:
       label-text: 'Metin:'
       label-total-pages: 'Toplam Sayfa:'
       tag-extract-text: Metni çıkar
-  pgp-keygen:
-    title: PGP anahtar üreticisi
-    description: >-
-      Yeni rastgele PGP özel ve genel anahtarları (şifreli veya şifresiz)
-      üretin.
-    texts:
-      message-bits-should-be-256-bits-16384-and-be-a-multiple-of-8: Bitler 256 <= bitler <= 16384 olmalı ve 8'in katı olmalıdır
-      label-format: 'Biçim:'
-      placeholder-select-a-key-format: Bir anahtar biçimi seçin
-      label-rsa-bits: 'RSA Bitleri :'
-      label-user-name: 'Kullanıcı Adı :'
-      placeholder-user-name: Kullanıcı adı
-      label-user-email: 'Kullanıcı E-postası :'
-      placeholder-user-email: Kullanıcı E-postası
-      label-passphrase: 'Parola :'
-      placeholder-passphrase: Parola
-      tag-256-value: '= 256 && değer'
-      tag-your-browser-is-not-in: Tarayıcınız şu anda kapalı
-      tag-secure-context-https: '"Güvenli Bağlam" (HTTPS)'
-      tag-this-tool-may-not-work-correctly-and-require-https-to-work-fully: >-
-        Bu araç düzgün çalışmayabilir ve tam olarak çalışması için HTTPS'ye
-        ihtiyaç duyabilir.
-      tag-refresh-key-pair: Anahtar çiftini yenile
-      tag-public-key: Genel anahtar
-      tag-private-key: Özel anahtar
-      tag-revocation-certificate: İptal Sertifikası
   properties-converter:
     title: Özellikler dönüştürücü
     description: Java .properties dosyasını YAML'den/YAML'ye dönüştürme
@@ -4657,18 +3457,6 @@ tools:
       title-international-to-punycode: Uluslararası Punycode'a
       placeholder-put-your-international-domain-or-email-name-here: Uluslararası alan adınızı veya e-posta adınızı buraya yazın...
       label-domain-name-or-email-to-encode: Kodlanacak alan adı veya e-posta
-  quote-converter:
-    title: Teklif Dönüştürücü
-    description: Alıntılanan dizgiyi \'den/\'e dönüştür
-    texts:
-      title-single-quotes-to-double-quotes: Tek tırnak işaretlerini çift tırnak işaretlerine dönüştürme
-      input-label-single-quoted-string: Tek tırnaklı dize
-      input-placeholder-paste-your-single-quoted-string-here: Tek tırnak içindeki dizenizi buraya yapıştırın...
-      output-label-double-quoted-string: Çift tırnaklı dize
-      title-double-quotes-to-single-quotes: Çift tırnak işaretlerini tek tırnak işaretlerine dönüştürme
-      input-label-double-quoted-string: Çift tırnaklı dize
-      input-placeholder-paste-your-double-quoted-string-here: Çift tırnak içindeki dizenizi buraya yapıştırın...
-      output-label-single-quoted-string: Tek tırnaklı dize
   rsync-generator:
     title: Rsync Üreticisi
     description: Rsync komut üreteci
@@ -4702,14 +3490,6 @@ tools:
       title-generated-rsync-command: Oluşturulan rsync komutu
       tag-local: Yerel
       tag-remote: Uzak
-  sql-minifier:
-    title: SQL Küçültücü
-    description: SQL sorgularını küçültün
-    texts:
-      title-sql-minifier: SQL Küçültücü
-      label-sql-query: 'SQL Sorgusu:'
-      placeholder-enter-sql-query: SQL sorgusunu girin...
-      title-minified-sql-query: Küçültülmüş SQL Sorgusu
   string-escaper:
     title: İp Kaçışı
     description: Kaçış dizesini kod dili sürümüne dönüştür
@@ -4811,47 +3591,6 @@ tools:
       label-enter-text-to-convert-to-unicode-names: Unicode Adlarına dönüştürülecek metni girin
       label-unicode-names-from-your-text: Metninizdeki Unicode Adları
       placeholder-the-unicode-names-representation-of-your-text-will-be-here: Metninizin Unicode Adları gösterimi burada olacak
-  time-alarm:
-    title: Zaman Alarmı
-    description: Belirli bir tarih ve saatte alarm
-    texts:
-      title-alarm: Alarm
-      label-alarm-at: 'Alarm:'
-      title-timer-finished: Zamanlayıcı bitti
-      title-history: Tarih
-      tag-start: Başlangıç
-      tag-toggle-fullscreen: Tam Ekranı Aç/Kapat
-      tag-timer-ellapsed: Saatler geçti!
-      tag-ok: TAMAM
-      tag-stop: Durmak
-  traefik-compose-maker:
-    title: Traefik Docker Compose Maker
-    description: >-
-      Belirli bir hizmet ve seçenekler için Traefik etiketleriyle hazırlanmış
-      bir docker compose oluşturun
-    texts:
-      title-traefik-docker-compose-generator: Traefik Docker Compose Generator
-      label-proxied-service-name: 'Proxy Hizmet Adı:'
-      placeholder-enter-service-name: Hizmet adını girin
-      label-proxied-service-image: 'Proxy Hizmet Görüntüsü:'
-      placeholder-enter-image-name: Resim adını girin
-      label-proxied-service-host-name: 'Proxy Hizmeti Ana Bilgisayar Adı:'
-      placeholder-enter-service-hostname: Hizmet ana bilgisayar adını girin
-      label-proxied-service-load-balancer-port: 'Proxy Hizmet Yük Dengeleyici Bağlantı Noktası:'
-      placeholder-enter-port: Bağlantı noktasına girin
-      label-enable-load-balancer: Yük Dengeleyiciyi Etkinleştir
-      label-cert-resolver-name: 'Sertifika Çözücü Adı:'
-      placeholder-enter-cert-resolver-name: Sertifika çözücü adını girin
-      label-postmaster-email: 'Posta Müdürü E-postası:'
-      placeholder-enter-email: E-posta girin
-      label-let-s-encrypt-test-mode: Let's Encrypt Test Modu
-      label-enable-dashboard: Pano'yu Etkinleştir
-      label-log-level-debug: Günlük Düzeyi (HATA AYIKLAMA)
-      label-traefik-dashboard-host-name: 'Traefik Kontrol Paneli Ana Bilgisayar Adı:'
-      placeholder-enter-dashboard-host-name: Pano ana bilgisayar adını girin
-      label-dashboard-user-and-password: 'Pano Kullanıcı Adı ve Şifresi:'
-      placeholder-user-password: Kullanıcı:Şifre
-      title-generated-compose-entry: Oluşturulan Oluşturma Girişi
   vim-memo:
     title: VIM Hile Sayfası
     description: Vim metin düzenleyici komutları
@@ -5167,7 +3906,6 @@ tools:
         otpmigration: OTP Göçü
   SplashScreen:
     text:
-      pomodoro-timer: Pomodoro Zamanlayıcısı
       loading: Yükleniyor...
   watermarker:
     title: Filigran
@@ -5200,70 +3938,6 @@ tools:
       tag-png: PNG
       tag-jpeg: JPEG
       title-settings: Ayarlar
-  pomodoro-timer:
-    title: Pomodoro Zamanlayıcısı
-    description: Temel Pomodoro Zamanlayıcısı
-    texts:
-      tag-import-pomodoroapp-from-app-pomodoroapp-vue: PomodoroApp'i './app/PomodoroApp.vue' konumundan içe aktarın;
-    SplashScreen:
-      text:
-        pomodoro-timer-0: Pomodoro Zamanlayıcısı
-        loading-0: Yükleniyor...
-    PomodoroAbout:
-      text:
-        source-wikipedia: 'Kaynak: Wikipedia'
-        once-the-long-break-is-finished-return-to-step-1: Uzun mola bittikten sonra 1. Adıma geri dönün.
-        keep-repeating-steps-1-3-but-after-your-4th-task-take-a-long-break-instead-of-a-short-break-20-30-minutes-is-common: >-
-          1-3. Adımları tekrarlamaya devam edin, ancak 4. görevinizden sonra
-          kısa bir mola yerine uzun bir mola verin (genellikle 20-30 dakika).
-        when-the-timer-rings-take-a-short-break-5-10-minutes-is-common: Zamanlayıcı çaldığında kısa bir mola verin (genelde 5-10 dakika).
-        work-on-the-task-during-that-time: Bu süre zarfında görev üzerinde çalışın.
-        decide-on-a-task-and-set-the-timer-25-minutes-is-common: >-
-          Bir görev belirleyin ve zamanlayıcıyı ayarlayın (genellikle 25
-          dakika).
-        five-steps-of-the-pomodoro-technique: Pomodoro Tekniğinin Beş Adımı
-        the-pomodoro-technique-is-a-time-management-method-developed-by-francesco-cirillo-in-the-1980s-it-uses-a-timer-to-break-work-into-intervals-typically-25-minutes-in-length-separated-by-short-breaks-each-interval-is-known-as-a-pomodoro-from-the-italian-word-for-tomato-after-the-tomato-shaped-kitchen-timer-cirillo-used-as-a-university-student: >-
-          Pomodoro Tekniği, 1980'lerde Francesco Cirillo tarafından geliştirilen
-          bir zaman yönetimi yöntemidir. Çalışmayı genellikle 25 dakika
-          uzunluğunda ve kısa molalarla ayrılmış aralıklara bölmek için bir
-          zamanlayıcı kullanır. Her aralığa, Cirillo'nun üniversite
-          öğrencisiyken kullandığı domates şeklindeki mutfak zamanlayıcısından
-          esinlenerek, İtalyanca domates kelimesinden türetilen pomodoro denir.
-        the-pomodoro-technique: Pomodoro Tekniği
-    Home:
-      text:
-        to-get-started: Başlamak için.
-        go-to: Git
-        welcome: Hoş geldin!
-    Settings:
-      text:
-        restore-defaults: Varsayılanları geri yükle
-        lets-go: HAYDİ GİDELİM!
-        app-color: Uygulama rengi
-        alarm-sound: Alarm Sesi
-        long-break: Uzun bir ara
-        short-break-count: Kısa mola sayısı
-        short-break: Kısa bir mola
-        work-interval: Çalışma Aralığı
-        min: dakika
-        breaks: molalar
-    ResetDropup:
-      text:
-        reset: SIFIRLAMA
-        reset-current: Akımı Sıfırla
-        reset-all: Tümünü Sıfırla
-    Header:
-      text:
-        picture-of-a-stopwatch: Bir kronometrenin resmi
-    FinishedPopup:
-      text:
-        timer-finished: Zamanlayıcı bitti
-        ok: TAMAM
-    PomodoroApp:
-      text:
-        timer: Zamanlayıcı
-        about: Hakkında
-        settings: Ayarlar
   phone-parser-and-formatter:
     title: Telefon ayrıştırıcı ve biçimlendirici
     description: >-
@@ -5303,21 +3977,6 @@ tools:
         fixed-line-or-mobile: Sabit hat veya mobil
         fixed-line: Sabit hat
         mobile: Mobil
-  ical-generator:
-    title: ICAL Jeneratörü
-    description: Olay bilgilerinden ICAL/ICS dosyası oluşturun
-    texts:
-      placeholder-generated-if-empty: Boşsa oluşturulur
-      label-output-filename: 'Çıktı dosya adı:'
-      label-title: 'Başlık:'
-      label-dates-and-hours: 'Tarihler ve saatler:'
-      placeholder-put-a-description-here: Buraya bir açıklama yazın
-      label-url: 'Url:'
-      placeholder-put-an-url-here: Buraya bir URL koyun
-      tag-download-ics: ICS'yi indirin
-      tag-delete: Silmek
-      tag-add-event: Etkinlik Ekle
-      label-description: Tanım
   xslt-tester:
     title: XSLT test cihazı
     description: XSLT Stil Sayfalarını kullanarak XML dönüşümünü test etmenize olanak tanır
@@ -5494,24 +4153,6 @@ tools:
     texts:
       label-authorization-header: 'Yetkilendirme başlığı:'
     username: Kullanıcı adı
-  ies-lighting-guidelines:
-    title: IES Aydınlatma Yönergeleri
-    description: >-
-      Aydınlatma Mühendisliği Derneği'nin (IES) güncel aydınlatma önerilerini
-      arayın.
-    texts:
-      placeholder-search-ies-recommendation-by-industry-or-application: IES tavsiyesini sektöre veya uygulamaya göre arayın
-      tag-individual-applications-will-determine-exact-foot-candle-levels-please-refer-to-the: >-
-        Bireysel uygulamalar, kesin ayak-mum seviyelerini belirleyecektir.
-        Lütfen aşağıdakilere bakın:
-      tag-ies-lighting-handbook: IES Aydınlatma El Kitabı
-      tag-for-a-more-detailed-evaluation: daha detaylı bir değerlendirme için
-      tag-no-results: Sonuç yok
-      tag-search-result: Arama sonucu
-      tag-industry: Sanayi
-      tag-foot-candles: Ayak Mumları
-      tag-lighting-type: Aydınlatma türü
-      tag-application: Başvuru
   meta-tag-generator:
     texts:
       label-your-meta-tags: Meta etiketleriniz
@@ -5713,6 +4354,8 @@ tools:
       JSON Web Token'ınızı (jwt) ayrıştırın, kodunu çözün ve içeriğini
       görüntüleyin.
     texts:
+      invalid-base64-string: Geçersiz Base64 dizesi
+      cannot-parse-secret-as-encoding: '''{0}'' ''{1}'' olarak ayrıştırılamıyor: {2}'
       message-invalid-jwt: Geçersiz JWT
       label-jwt-to-decode: JWT'yi kod çözmek için
       placeholder-put-your-token-here: Jetonunuzu buraya koyun...
@@ -5861,28 +4504,6 @@ tools:
         wrong-bban-length: Yanlış BBAN uzunluğu
         no-iban-country: IBAN ülkesi yok
         no-iban-provided: IBAN sağlanmadı
-  ical-merger:
-    title: iCal Birleşmesi
-    description: Birçok iCal dosyasını tek bir dosyada birleştirin
-    texts:
-      title-drag-and-drop-ical-file-here-or-click-to-select-a-file: >-
-        iCal dosyasını buraya sürükleyip bırakın veya bir dosya seçmek için
-        tıklayın
-      label-title: 'Başlık:'
-      placeholder-please-input-merge-calendar-title: Lütfen birleştirme takvimi başlığını girin...
-      label-description: 'Tanım:'
-      placeholder-please-input-merged-calendar-description: Lütfen birleştirilmiş takvim açıklamasını girin...
-      label-merged-ical: Birleştirilmiş ICAL
-      tag-delete: Silmek
-      tag-merge-ical-files: iCal dosyalarını birleştir
-      file-to-merge-file-name: 'Birleştirilecek dosya: {0}'
-      download-merged-ical: Birleştirilmiş iCal'ı indirin
-    service:
-      text:
-        no-icals-parsed-successfully: Hiçbir ical başarıyla ayrıştırılamadı
-        failed-to-merge-e-n-nwith-input-input: 'Birleştirme başarısız oldu: {0}\n\nGirişle: {1}'
-    text:
-      regenerate-uids: UID'leri yeniden oluştur
   integer-base-converter:
     texts:
       label-input-number: Giriş numarası
@@ -6171,77 +4792,6 @@ tools:
       label-allowed-ipv4s: 'İzin verilen IPv4''ler:'
       label-allowed-domains: 'İzin Verilen Alan Adları:'
       title-spf-record-generator: SPF Kayıt Oluşturucu
-  certificate-key-parser:
-    title: Sertifika/Anahtar ayrıştırıcısı
-    description: Anahtarı ve Sertifikayı Ayrıştır
-    texts:
-      label-parsing-error: Ayrıştırma Hatası
-      label-file: Dosya
-      label-content: İçerik
-      title-drag-and-drop-a-certificate-file-here-or-click-to-select-a-certificate-file: >-
-        Bir Sertifika dosyasını buraya sürükleyip bırakın veya bir Sertifika
-        dosyası seçmek için tıklayın
-      label-paste-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Açık Anahtarınızı / Özel Anahtarınızı / İmzanızı / Parmak İzinizi /
-        Sertifikanızı yapıştırın:
-      placeholder-your-public-key-private-key-signature-fingerprint-certificate: >-
-        Açık Anahtarınız / Özel Anahtarınız / İmzanız / Parmak İziniz /
-        Sertifikanız...
-      label-passphrase-for-encrypted-keys: 'Parola (şifrelenmiş anahtarlar için):'
-      placeholder-passphrase-for-encrypted-keys: Parola (şifrelenmiş anahtarlar için)...
-      placeholder-not-set: Ayarlanmamış
-      tag-download-x509-der-certificate: X509 DER sertifikasını indirin
-      label-key-type: 'Anahtar Türü:'
-      label-size: 'Boyut:'
-      label-comment: 'Yorum:'
-      label-curve: 'Eğri:'
-      label-fingerprint-sha256: 'Parmak izi (sha256):'
-      label-fingerprint-sha512: 'Parmak izi (sha512):'
-      label-key-pem: 'Anahtar (PEM):'
-      label-type: 'Tip:'
-      label-subjects: 'Konular:'
-      label-valid-from: 'Geçerlilik Tarihi:'
-      label-valid-until: 'Geçerlilik Tarihi:'
-      label-issuer: 'Yayıncı:'
-      label-subject-key: 'Konu Anahtarı:'
-      label-subject-key-type: 'Konu Anahtarı Türü:'
-      label-subject-size: 'Konu Boyutu:'
-      label-subject-comment: 'Konu Yorumu:'
-      label-subject-curve: 'Konu Eğrisi:'
-      label-issuer-key: 'Veren Anahtarı:'
-      label-serial: 'Seri:'
-      label-purposes: 'Amaçlar:'
-      label-extensions-parsed: 'Uzantılar (ayrıştırılmış):'
-      label-extensions-raw: 'Uzantılar (ham):'
-      label-certificate-pem: 'Sertifika (pem):'
-      label-creation-time: 'Oluşturulma Zamanı:'
-      label-expiration-time: 'Son Kullanma Tarihi:'
-      label-algorithm-info: 'Algoritma Bilgisi:'
-      label-fingerprint: 'Parmak izi:'
-      label-user-id-s: 'Kullanıcı Kimliği(leri):'
-      label-key-id-s: 'Anahtar Kimliği(leri):'
-      label-subject: 'Ders:'
-      label-request-info: 'Bilgi İsteği:'
-      label-signature: 'İmza:'
-      label-signature-oid: 'İmza Kimliği:'
-      label-signature-parameters: 'İmza parametreleri:'
-      label-signing-info: 'İmza bilgileri:'
-      label-extensions: 'Uzantılar:'
-      label-public-key: 'Genel Anahtar:'
-      label-public-key-fingerprint: 'Açık Anahtar Parmak İzi:'
-      label-fingerprint-hex: 'Parmak izi (onaltılık):'
-      label-fingerprint-base64: 'Parmak izi (base64):'
-      label-fingerprint-asn1: 'Parmak izi (asn1):'
-      label-fingerprint-ssh: 'Parmak izi (ssh):'
-    service:
-      text:
-        type: 'Tip:'
-        unknown-format-or-invalid-passphrase: Bilinmeyen biçim veya geçersiz parola
-        error: 'Hata:'
-    infos:
-      text:
-        type: 'Tip:'
-        public-key: Genel Anahtar
   docker-compose-to-quadlets:
     title: Docker Compose'dan Quadlet'lere
     description: Docker compose dosya içeriğini Podman Quadlet'lerine dönüştürün
@@ -6297,18 +4847,6 @@ tools:
       title-your-second-json-content: 'İkinci JSON İçeriğiniz:'
       title-merged-json: 'Birleştirilmiş JSON:'
       placeholder-your-merged-json-will-be-here: Birleştirilmiş JSON'unuz burada olacak
-  levenshtein-calculator:
-    title: Levenshtein Hesap Makinesi
-    description: Levenshtein uzaklığını ve iki dize arasındaki puanları hesaplayın
-    texts:
-      label-first-string: 'Birinci dize:'
-      placeholder-enter-first-string: İlk dizeyi girin
-      label-second-string: 'İkinci dize:'
-      placeholder-enter-second-string: İkinci dizeyi girin
-      title-results: Sonuçlar
-      label-distance: Mesafe
-      label-relative-distance: Göreceli Mesafe
-      label-similarity: Benzerlik
   swagger-ui-tester:
     title: Swagger kullanıcı arayüzü test kullanıcısı
     description: Test Swagger Manifest
@@ -6350,23 +4888,6 @@ tools:
       placeholder-your-json: JSON'unuz
     title: JSON'dan Verilere
     description: JSON'u CSV, SQL Ekleme, YAML, Markdown, XML ve XLSX'e dönüştürün
-  random-numbers-generator:
-    button:
-      refresh: Yenile
-      copy: Kopyala
-    numberPlaceholder: Rastgele sayılar üretildi...
-    texts:
-      label-number-of-number-to-generate: 'Üretilecek sayının sayısı:'
-      placeholder-put-characters-to-deny-from-number: Reddedilen karakterleri buraya koyun...
-      label-denied-characters: 'Reddedilen karakterler:'
-      label-toupper: Büyük harflere
-      tag-hexadecimal: Onaltılık
-      tag-decimal: Ondalık
-    copied: Numaralar panoya kopyalandı!
-    title: Rastgele sayı üreteci
-    description: >-
-      Rastgele sayılar (ondalık, onaltılık) üretin. Reddedilen karakterlerle
-      başka tabanlar üretebilirsiniz.
   charset-detector:
     title: Metin Karakter Seti Algılayıcı/Kod Çözücü
     description: >-
@@ -6387,17 +4908,6 @@ tools:
       tag-name: İsim
       tag-lang: Sadece
       tag-decode: Kod çözme
-  django-secret-generator:
-    title: Django Gizli Üreticisi
-    description: Django gizli anahtarını oluşturun
-    texts:
-      text-django-secret-key-copied-to-clipboard: Django gizli anahtarı panoya kopyalandı
-      label-django-secret-key: 'Django gizli anahtarı:'
-      tag-copy: Kopyala
-      tag-regenerate: Yeniden oluşturmak
-    service:
-      texts:
-        generating-range-is-too-large: Üretim aralığı çok geniş.
   dnsbl-checker:
     title: DNSBL Denetleyicisi
     description: >-
@@ -6450,157 +4960,6 @@ tools:
       tag-upload-png-image: PNG Resmini Yükle
       tag-download-zip: 📦 ZIP'i indirin
       invalid-png-file: Geçersiz PNG dosyası!
-  font-compare:
-    title: Yazı Tipi Karşılaştır
-    description: Belirli bir metindeki yazı tipleriyle karşılaştırın
-    texts:
-      label-arial: Arial
-      label-verdana: Verdana
-      label-helvetica: Helvetica
-      label-tahoma: Tahoma
-      label-trebuchet-ms: Mancınık MS
-      label-times-new-roman: Times New Roman
-      label-georgia: Georgia
-      label-garamond: Garamond
-      label-courier-new: Kurye Yeni
-      label-lucida-console: Lucida Konsolu
-      label-lucida-sans-unicode: Lucida Sans Unicode
-      label-palatino-linotype: Palatino Linotipi
-      label-segoe-ui: Segoe kullanıcı arayüzü
-      label-impact: Darbe
-      label-comic-sans-ms: Comic Sans MS
-      label-century-gothic: Yüzyıl Gotik
-      label-franklin-gothic-medium: Franklin Gotik Orta
-      label-candara: Candara
-      label-calibri: Kalibreler
-      label-cambria: Cambria
-      label-constantia: Constantia
-      label-corbel: Konsol
-      label-book-antiqua: Antik Kitap
-      label-monaco: Monako
-      label-andale-mono: Politikacılar Burada
-      label-optima: Optima
-      label-futura: Gelecek
-      label-rockwell: Rockwell
-      label-baskerville: Baskerville
-      label-didot: Didot
-      label-geneva: Cenevre
-      label-symbol: Sembol
-      label-webdings: Webdings
-      label-wingdings: Wingdings
-      label-roboto: Robot
-      label-open-sans: Açık Sans
-      label-lato: Taraf
-      label-montserrat: Montserrat
-      label-oswald: Oswald
-      label-raleway: Demiryolu
-      label-poppins: Poppins
-      label-merriweather: Merriweather
-      label-inter: Inter
-      label-noto-sans: Noto Sans
-      label-playfair-display: Playfair Ekranı
-      label-source-sans-pro: Kaynak Sans Pro
-      label-ubuntu: Ubuntu
-      label-nunito: Nunito
-      label-pt-sans: PT Sans
-      label-quicksand: Bataklık
-      label-work-sans: Çalışma Sans
-      label-rubik: Rubik
-      label-dm-sans: DM Sans
-      placeholder-enter-sample-text: Örnek metni girin...
-      placeholder-select-font-name: Yazı tipi adını seçin
-      placeholder-enter-font-url: Yazı tipi URL'sini girin
-      placeholder-paste-font-face-css-here: '{''@''}font-face CSS''sini buraya yapıştırın'
-      placeholder-font-family-name-from-css: CSS'den font-family adı
-      placeholder-enter-css-url-e-g-https-example-com-fonts-css: CSS URL'sini girin (örneğin https://example.com/fonts.css)
-      placeholder-font-family-name-from-imported-css: İçe aktarılan CSS'den font-family adı
-      tag-upload-font-file: Yazı Tipi Dosyasını Yükle
-      label-normal: Normal
-      label-bold: Gözü pek
-      label-lighter: Daha hafif
-      label-100: '100'
-      label-400: '400'
-      label-700: '700'
-      label-italic: İtalik
-      label-oblique: Eğik
-      label-sans-serif: Sans-serif
-      label-serif: Serif
-      label-monospace: Minivan
-      label-cursive: El yazısı
-      label-fantasy: Fantezi
-      label-weight: 'Ağırlık:'
-      placeholder-font-weight: Yazı Tipi Ağırlığı
-      label-style: 'Stil:'
-      placeholder-font-style: Yazı Tipi Stili
-      label-fallback: 'Geri çekilmek:'
-      placeholder-fallback-font: Yedek Yazı Tipi
-      tag-defineprops: defineProps
-    text:
-      by-font-name: Yazı Tipi Adına Göre
-      by-font-url: Yazı Tipi URL'si ile
-      by-font-file: Yazı Tipi Dosyası Tarafından
-      by-inline-css: Satır İçi CSS ile
-      by-css-url: CSS URL'si ile
-  gpt-token-encoder:
-    title: GPT Token Kodlayıcı/Kod Çözücü
-    description: >-
-      Metni GPT belirteçlerine kodlayın ve GPT belirteçlerini tekrar metne
-      dönüştürün
-    texts:
-      label-gpt-ia-model: GPT IA Modeli
-      title-encode-text-to-gpt-tokens: Metni GPT Jetonlarına Kodla
-      placeholder-put-your-text-to-encode-here: Kodlamak istediğiniz metni buraya yazın...
-      label-text-to-encode: Kodlanacak metin
-      label-encoded-tokens: Kodlanmış belirteçler
-      title-decode-gpt-tokens-to-text: GPT Jetonlarını metne dönüştürün
-      placeholder-put-your-encoded-tokens-here: Kodladığınız tokenları buraya koyun...
-      label-tokens-to-decode: Kodunu çözmek için tokenler
-      label-decoded-text: Kodlanmış metin
-  image-color-inverter:
-    title: Görüntü Renk Çeviricisi
-    description: >-
-      Negatif bir etki yaratmak için bir görselin renklerini tersine çevirin.
-      Herhangi bir görseli yükleyin ve anında renk tersine çevrilmiş halini
-      edinin.
-    texts:
-      title-drag-and-drop-an-image-here-or-click-to-select: Bir resmi buraya sürükleyip bırakın veya seçmek için tıklayın
-      label-original-image: Orijinal Görüntü
-      label-inverted-image: Ters Görüntü
-      tag-download-png: PNG'yi indirin
-      tag-copy-base64: Base64'ü kopyala
-      tag-clear-and-upload-new: Temizle ve Yeni Yükle
-      error-file-must-be-an-image: Dosya bir resim olmalıdır
-      error-image-file-size-must-be-less-than-10mb: Resim dosyasının boyutu 10 MB'den az olmalıdır
-      error-failed-to-get-canvas-context: Tuval bağlamı alınamadı
-      error-failed-to-process-image: Görüntü işlenemedi
-      error-failed-to-load-image: Görüntü yüklenemedi
-      error-failed-to-read-file: Dosya okunamadı
-      success-inverted-image-base64-copied-to-clipboard: Ters çevrilmiş görüntü base64 panoya kopyalandı
-      text-inverted-image-base64-copied-to-clipboard: Ters çevrilmiş görüntü base64 panoya kopyalandı
-      tag-original-image: Orijinal Görüntü
-      tag-inverted-image: Ters Görüntü
-      tag-clear-upload-new: Temizle ve Yeni Yükle
-    service:
-      texts:
-        file-must-be-an-image: Dosya bir resim dosyası olmalıdır.
-        failed-to-process-image-err: 'Görüntü işleme başarısız oldu:'
-  image-comparer:
-    title: Görüntü Karşılaştır
-    description: Görüntüleri görsel olarak karşılaştırmak için bir araç
-    texts:
-      title-image-compare-viewer: Görüntü Karşılaştırma Görüntüleyicisi
-      label-left-image-url: 'Sol Resim URL''si:'
-      placeholder-enter-left-image-url: Sol resim URL'sini girin
-      label-right-image-url: 'Sağ Resim URL''si:'
-      placeholder-enter-right-image-url: Doğru resim URL'sini girin
-      label-upload-left-image: 'Soldaki Resmi Yükle:'
-      label-upload-right-image: 'Sağdaki Resmi Yükle:'
-      tag-compare: Karşılaştırmak
-      tag-upload-left: Soldan Yükle
-      tag-upload-right: Sağa Yükle
-    text:
-      compare-by-url: URL ile karşılaştır
-      compare-by-upload: Yüklemeye Göre Karşılaştır
   logrotate-generator:
     title: Apache LogRotate Oluşturucu
     description: Apache .log rotasyon yapılandırmasını oluşturun
@@ -6676,23 +5035,6 @@ tools:
       preRotate: Her dosyayı döndürmeden önce çalıştırılacak komut dosyası.
       postRotate: Her dosyayı döndürdükten sonra çalıştırılacak komut dosyası.
       lastAction: Döndürme bittikten sonra çalıştırılacak komut dosyası.
-  mailto-generator:
-    title: Mailto Oluşturucu
-    description: 'Bir mailto oluşturun: bağlantı href'
-    texts:
-      title-mailto-link-generator: Mailto Bağlantı Oluşturucu
-      label-to: 'İle:'
-      placeholder-recipient-example-com: alıcı{'@'}example.com
-      label-cc: 'KK:'
-      placeholder-cc-example-com: cc{'@'}example.com
-      label-bcc: 'Gizli Bilgi:'
-      placeholder-bcc-example-com: bcc{'@'}example.com
-      label-subject: 'Ders:'
-      placeholder-email-subject: E-posta konusu
-      label-body: 'Vücut:'
-      placeholder-email-body: E-posta gövdesi
-      title-generated-link: Oluşturulan Bağlantı
-      tag-open-mail-client: Açık Posta İstemcisi
   markdown-table-prettifier:
     title: Markdown Tablo Güzelleştirici
     description: Markdown tablolarını güzelleştirin
@@ -6833,61 +5175,6 @@ tools:
         RAID sisteminin belirli bir zaman diliminde (örneğin 5 yıl) veri kaybı
         yaşama olasılığı. MTTDL ve üstel arıza modelleri kullanılarak
         hesaplanır.
-  pack-files-for-ai:
-    title: AI için dosyaları paketle
-    description: >-
-      Kod kaynak dosyalarının bir dizinini tek bir AI ayrıştırılabilir forma
-      (repomix gibi) paketleyin
-    texts:
-      title-repomix-like-ai-pack-generator: Repomix benzeri AI Paket Üreticisi
-      label-directory-structure: 'Dizin Yapısı:'
-      label-include-files-regexp: 'Dosyaları Dahil Et (RegExp):'
-      placeholder-include-pattern-regexp: Deseni dahil et (RegExp)
-      label-exclude-files-regexp: 'Dosyaları Hariç Tut (RegExp):'
-      placeholder-exclude-pattern-regexp: Deseni hariç tut (RegExp)
-      title-options: Seçenekler
-      label-output-format: 'Çıktı Biçimi:'
-      label-xml: XML
-      label-markdown: İndirim
-      label-output-preview: 'Çıktı Önizlemesi:'
-      tag-this-section-contains-a-summary-of-this-file: Bu bölüm bu dosyanın özetini içermektedir.
-      tag-click-or-drag-code-source-files-or-folder-to-this-area-to-add-to-package: >-
-        Pakete eklemek için kod kaynak dosyalarını veya klasörünü bu alana
-        tıklayın veya sürükleyin
-      tag-show-uploaded-files: Yüklenen dosyaları göster
-      tag-include-file-summary: Dosya özetini ekle
-      tag-include-directory-structure: Dizin yapısını dahil et
-      tag-show-line-numbers: Satır numaralarını göster
-      tag-remove-empty-lines: Boş Satırları Kaldır
-      tag-remove-comments: Yorumları kaldır
-  resistor-calculator:
-    title: Direnç Hesaplayıcısı
-    description: Bant renklerinden/renklerine Direnç değerlerini hesaplayın
-    texts:
-      label-4-band: 4 bantlı
-      label-5-band: 5 bantlı
-      label-6-band: 6 bantlı
-      label-1: ±%1
-      label-2: ±2%
-      label-5: ±%5
-      label-10: ±%10
-      title-resistor-converter: Direnç Dönüştürücü
-      label-band-count: Bant Sayısı
-      placeholder-e-g-red-violet-brown-gold: örneğin kırmızı, mor, kahverengi, altın
-      title-standard-notation: Standart Notasyon
-      placeholder-e-g-2k7ω-5-or-2k7-5: örneğin 2k7Ω ±5% veya 2k7 5%
-      title-resistor-bands: Direnç Bantları
-      placeholder-e-g-2700: örneğin 2700
-      label-tolerance: Hoşgörü
-      title-numeric-value: Sayısal Değer
-      tag-convert: Dönüştürmek
-      tag-axial: Eksenel
-      tag-radial: Radyal
-    text:
-      bands-notation: Gruplar → Nota
-      notation-bands: Nota → Bantlar
-      number-notation: Sayı → Gösterim
-      notation-number: Gösterim → Sayı
   sed-command-generator:
     title: Sed Komut üreteci
     description: Unix sed komutları oluşturun
@@ -6918,51 +5205,6 @@ tools:
       tag-in-place-editing-i: Yerinde Düzenleme (-i)
       tag-extended-regex-e: Genişletilmiş Regex (-E)
       tag-suppress-automatic-printing-n: Otomatik Yazdırmayı Bastır (-n)
-  sed-memo:
-    title: Sed hile sayfası
-    description: sed unix komut hile sayfası
-  social-link-sharer:
-    title: Sosyal Bağlantı Paylaşıcısı
-    description: Ortak Sosyal Ağlar için paylaşım bağlantısı href'i oluşturun
-    texts:
-      label-facebook: Facebook
-      label-twitter: Twitter
-      label-linkedin: LinkedIn
-      label-reddit: Reddit
-      label-whatsapp: WhatsApp
-      label-telegram: Telgraf
-      label-email: E-posta
-      title-share-link-generator: 🔗 Paylaşım Bağlantısı Oluşturucu
-      label-page-url: Sayfa URL'si
-      placeholder-https-example-com: https://example.com
-      label-page-title: Sayfa Başlığı
-      placeholder-amazing-page-title: Muhteşem Sayfa Başlığı
-      label-page-description: Sayfa Açıklaması
-      placeholder-brief-description-of-the-page: Sayfanın kısa açıklaması
-      label-platform: Platform
-      placeholder-choose-a-platform: Bir platform seçin
-      label-generated-share-link: Oluşturulan Paylaşım Bağlantısı
-      tag-copy-all-links: 📋 Tüm Bağlantıları Kopyala
-      tag-all-platforms: 🔗 Tüm Platformlar
-  sql-parameters:
-    title: SQL Parametreleri Oluşturucu
-    description: >-
-      Verilen parametreli SQL sorgusu ve parametrelerinden SQL ifadesi
-      hazırlayın
-    texts:
-      title-sql-generator: SQL Oluşturucu
-      label-parameterized-sql-statement: 'Parametreli SQL ifadesi:'
-      placeholder-e-g-select-from-users-where-name-name-and-age-and-type-type: >-
-        örneğin SELECT * FROM users WHERE name = :name AND age > ? AND type =
-        {'@'}type
-      title-parameters: Parametreler
-      placeholder-name-e-g-name-or-type: Ad (örneğin ad veya tür)
-      placeholder-value-e-g-alice-or-42-or-1-3: Değer (örn. Alice veya 42 veya 1.3)
-      label-generated-sql: 'Oluşturulan SQL:'
-      tag-for-positional-parameters-leave-name-empty-for-named-parameters-enter-name-without-or-prefix: >-
-        Konumsal parametreler için Ad alanını boş bırakın. Adlandırılmış
-        parametreler için adı '?' veya '{'@'}' öneki olmadan girin.
-      tag-generate-sql: SQL oluştur
   toml-linter:
     title: TOML Linter
     description: TOML içeriğini tarayın ve kontrol edin
@@ -6971,112 +5213,6 @@ tools:
       title-linting-error: Linting Hatası
       title-valid-toml: Geçerli TOML
       tag-no-errors-found-your-toml-is-valid: Hata bulunamadı. TOML'niz geçerli!
-  translator:
-    title: Metin Çevirmeni
-    description: Metni bir dilden diğerine çevirin (opus-mt kullanarak)
-    texts:
-      label-afrikaans: Afrika
-      label-amharic: Amharca
-      label-arabic: Arapça
-      label-azerbaijani: Azerbaycan
-      label-basque: Bask
-      label-belarusian: Belarusça
-      label-bengali: Bengalce
-      label-bulgarian: Bulgarca
-      label-catalan: Katalanca
-      label-chinese: Çince
-      label-croatian: Hırvat
-      label-czech: Çek
-      label-danish: Danimarkalı
-      label-dutch: Flemenkçe
-      label-english: İngilizce
-      label-estonian: Estonyalı
-      label-finnish: Fince
-      label-french: Fransızca
-      label-galician: Galiçyaca
-      label-georgian: Gürcü
-      label-german: Almanca
-      label-greek: Yunan
-      label-hebrew: İbranice
-      label-hindi: HAYIR
-      label-hungarian: Macarca
-      label-icelandic: İzlandaca
-      label-indonesian: Endonezyaca
-      label-irish: İrlandalı
-      label-italian: İtalyan
-      label-japanese: Japonca
-      label-kazakh: Kazak
-      label-korean: Korece
-      label-latvian: Letonyalı
-      label-lithuanian: Litvanyalı
-      label-macedonian: Makedonca
-      label-malay: Malay
-      label-norwegian: Norveççe
-      label-persian: Farsça
-      label-polish: Lehçe
-      label-portuguese: Portekizce
-      label-romanian: Rumen
-      label-russian: Rusça
-      label-serbian: Sırpça
-      label-slovak: Slovak
-      label-slovenian: Slovence
-      label-spanish: İspanyol
-      label-swahili: Svahili
-      label-swedish: İsveççe
-      label-tamil: Tamil
-      label-telugu: Telugu
-      label-thai: Tayca
-      label-turkish: Türkçe
-      label-ukrainian: Ukrayna
-      label-urdu: Urdu
-      label-vietnamese: Vietnam
-      label-welsh: Galce
-      title-text-translator: Metin Çevirmeni
-      placeholder-enter-text-to-translate: Çevirilecek metni girin...
-      label-from: 'İtibaren:'
-      placeholder-from: İtibaren
-      label-to: 'İle:'
-      placeholder-to: İle
-      placeholder-translation-will-appear-here: Çeviri burada görünecek...
-      tag-translate: Çevir
-    externalAccess: >-
-      Bu araç, https://huggingface.co/ adresinden çeviri modellerini
-      (Xenova/opus-mt-[source]-[target]) indirir.
-  unicode-to-gsm7:
-    title: Unicode'dan GSM-7'ye
-    description: >-
-      Unicode metnini SMS'e kodlayın GSM-7 kodlaması ve ilgili SMS gönderme
-      bilgilerini görüntüleyin
-    texts:
-      input-label-your-text-to-encode-to-gsm-7: GSM-7'ye kodlanacak metniniz
-      input-placeholder-put-your-text-here: Metninizi buraya koyun...
-      output-label-gsm-7-encoded-version: 'GSM-7 kodlu versiyonu:'
-      title-sms-info: SMS Bilgisi
-      label-encoding: 'Kodlama:'
-      label-message-size: 'Mesaj boyutu:'
-      label-total-size: 'Toplam boyut:'
-      label-segments-count: 'Segment sayısı:'
-      label-non-gsm-7-characters: 'GSM-7 dışı karakterler:'
-  which-day:
-    title: Hangi Gün?
-    description: >-
-      Verilen bir gün, ay ve yıl aralığı için, verilen tarihin tüm hafta
-      günlerini listeleyin
-    texts:
-      label-day-in-month: 'Ayın günü:'
-      label-month: 'Ay:'
-      label-start-year: Başlangıç Yılı
-      label-end-year: Yıl Sonu
-    text:
-      sunday: Pazar
-      monday: Pazartesi
-      tuesday: Salı
-      wednesday: Çarşamba
-      thursday: Perşembe
-      friday: Cuma
-      saturday: Cumartesi
-      year: Yıl
-      weekday: Hafta içi
   wireguard-config-generator:
     title: Wireguard Yapılandırma Oluşturucu
     description: Wireguard Sunucusu ve İstemcileri yapılandırma dosyalarını oluşturun
@@ -7213,20 +5349,6 @@ tools:
       tag-estimated-slow-offline-crack-time-1e4-s: 'Tahmini yavaş çevrimdışı çatlama süresi (1e4/s):'
       tag-estimated-online-throttling-crack-time-10-s: 'Tahmini çevrimiçi kısıtlama çatlama süresi (10/s):'
       tag-estimated-online-no-throttling-crack-time-10-s: 'Tahmini çevrimiçi kısıtlamasız çatlak süresi (10/s):'
-  credit-card-checker:
-    title: Kredi Kartı Denetleyicisi
-    description: Kredi Kartı numarasının geçerliliğini kontrol edin
-    texts:
-      label-credit-card-number: 'Kredi Kartı Numarası:'
-      placeholder-e-g-4111-1111-1111-1111: örneğin 4111 1111 1111 1111
-      title-credit-card-number-info: Kredi Kartı Numarası Bilgileri
-      label-formatted: 'Biçimlendirildi:'
-      label-pan-truncated: 'PAN Kısaltılmış:'
-      label-scheme: 'Şema:'
-      label-major-industry-identifier: 'Ana Sanayi Tanımlayıcısı:'
-      label-issuer-identifier-number: 'Veren Kuruluş Tanımlayıcı Numarası:'
-      label-cvv-length: 'CVV Uzunluğu:'
-      tag-invlid-credit-card-number: Geçersiz Kredi Kartı Numarası
   database-connection-string-builder:
     title: Veritabanı Bağlantı Dizesi Oluşturucu
     description: Ortak veritabanı için bağlantı dizesi oluşturun
@@ -7280,23 +5402,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Milivat cinsinden güç 0'dan büyük olmalıdır.
-  diceware-generator:
-    title: Diceware Şifre Oluşturucu
-    description: Diceware yöntemini kullanarak rastgele parola oluşturun
-    texts:
-      label-english: İngilizce
-      label-english-eff: İngilizce EFF
-      label-spanish: İspanyol
-      label-japanese: Japonca
-      label-swedish: İsveççe
-      text-diceward-passwords-copied-to-clipboard: Diceward Şifreleri panoya kopyalandı!
-      label-number-of-diceware-passwords-to-generate: 'Oluşturulacak Diceware şifresi sayısı:'
-      label-languages: 'Diller:'
-      label-generated-passwords: 'Oluşturulan şifreler:'
-      placeholder-diceware-passwords: Zar yazılımı şifreleri...
-      tag-copy: Kopyala
-      tag-refresh: Yenile
-      label-russian: Rusça
   gtin-validator:
     title: GTIN Doğrulayıcı
     description: >-
@@ -7321,119 +5426,7 @@ tools:
     externalAccess: >-
       Bu araç, https://www.iana.org/whois adresinden kontrol edilecek alan
       adıyla yeni bir sekme açar.
-  keyboard-layout-converter:
-    title: Klavye Düzeni Dönüştürücü
-    description: Tuş sırasını bir klavye düzeninden diğerine dönüştürün
-    texts:
-      label-arabic-ar-arabic-keyboard: Arapça (ar) – Arapça Klavye
-      label-belarusian-by-cyrillic-qwerty: Belarusça (by) – Kiril QWERTY
-      label-colemak-colemak-colemak-layout: Colemak (colemak) – Colemak Düzeni
-      label-czech-cs-qwertz: Çek (cs) – QWERTZ
-      label-dvorak-dvorak-dvorak-layout: Dvorak (dvorak) – Dvorak Düzeni
-      label-english-en-qwerty: İngilizce (en) – QWERTY
-      label-french-fr-azerty: Fransızca (fr) – AZERTY
-      label-german-de-qwertz: Almanca (de) – QWERTZ
-      label-greek-gr-greek-keyboard: Yunanca (gr) – Yunanca Klavye
-      label-hebrew-he-hebrew-keyboard: İbranice (he) – İbranice Klavye
-      label-italian-it-qwerty: İtalyanca (it) – QWERTY
-      label-kazakh-kk-cyrillic-qwerty: Kazakça (kk) – Kiril QWERTY
-      label-korean-kr-hangul-keyboard: Korece (kr) – Hangul Klavye
-      label-persian-fa-persian-keyboard: Farsça (fa) – Farsça Klavye
-      label-russian-ru-cyrillic-jcuken: Rusça (ru) – Kiril JCUKEN
-      label-spanish-es-qwerty-spanish-iso: İspanyolca (es) – QWERTY (İspanyolca ISO)
-      label-swedish-sv-qwerty-nordic: İsveççe (sv) – QWERTY (İskandinav)
-      label-turkish-tr-turkish-qwerty-q: Türkçe (tr) – Türkçe QWERTY (Q)
-      label-ukrainian-uk-cyrillic-jcuken: Ukraynaca (İngiltere) – Kiril JCUKEN
-      title-keyboard-layout-converter: Klavye Düzeni Dönüştürücü
-      placeholder-source-layout: Kaynak düzeni
-      placeholder-target-layout: Hedef düzeni
-      placeholder-type-here: Buraya yazın…
-      label-input-value: 'Giriş değeri:'
-      title-converted-to-target-keyboard-layout: Hedef klavye düzenine dönüştürüldü
-      placeholder-converted-output: Dönüştürülen çıktı
-  niceware-bytes-to-passphrase:
-    title: Niceware Baytlarını Parolaya Dönüştürme
-    description: Bayt dizisini parola ifadesine ve tersine dönüştürün
-    texts:
-      title-hex-array-to-niceware-passphrase: Hex Dizisinden Niceware Parolasına
-      placeholder-put-your-hex-array-here: Hex dizinizi buraya koyun...
-      label-hex-array-to-encode: 'Kodlanacak hex dizisi:'
-      label-converted-niceware-passphrase: 'Dönüştürülmüş Niceware parolası:'
-      title-niceware-passphrase-to-hex-array: Niceware parolasını onaltılık diziye dönüştürme
-      label-uppercase: Büyük harf
-      label-group-by: Grupla
-      label-split-as-row-by: Satır olarak böl
-      placeholder-put-your-niceware-passphrase-here: Güzel yazılım şifrenizi buraya yazın...
-      label-niceware-passphrase-to-decode: 'Niceware şifresini çözmek için:'
-      label-converted-to-hex-array: 'Hex dizisine dönüştürüldü:'
-      tag-digit-0-no-grouping: (Rakam 0 = Gruplama yok)
-      tag-digit-0-no-row: (0. Basamak = Satır yok)
-  toon-to-json:
-    texts:
-      message-provided-json-is-not-valid: TOON geçerli değilse
-      output-label-json-version: 'TOON içeriğinizin JSON sürümü:'
-      input-placeholder-paste-your-raw-toon-here: Ham TOON içeriğinizi buraya yapıştırın...
-      input-label-your-raw-toon: 'Ham TOON içeriğiniz:'
-    title: TOON'dan JSON'a
-    description: TOON gösterimini LLM kullanımı için JSON nesnesine dönüştürün
-  json-to-toon:
-    texts:
-      message-provided-json-is-not-valid: JSON geçerli değilse.
-      input-placeholder-paste-your-raw-json-here: Ham JSON'unuzu buraya yapıştırın...
-      input-label-your-raw-json: 'Ham JSON''unuz:'
-      output-label-toon-version-of-your-json: 'JSON''unuzun TOON versiyonu:'
-    title: JSON'dan TOON'a
-    description: LLM/GPT kullanımı için JSON nesnesini TOON gösterimine dönüştürün
   external-link-goto: 'Bu aracı açmak için şu bağlantıyı takip edin:'
-  argon2-hash:
-    title: Argon2 Karıştırıcı
-    description: Parametrelerle Argon2 karmalarını hesaplayın
-    texts:
-      label-argon2id: Argon2id
-      label-argon2i: Argon2i
-      label-argon2d: Argon2d
-      label-hex: Altıgen
-      label-encoded: Kodlanmış
-      label-binary: İkili
-      label-algorithm: 'Algoritma:'
-      label-password: 'Şifre:'
-      placeholder-enter-password: Şifreyi girin
-      label-salt-hex: 'Tuz (altıgen):'
-      placeholder-optional-hex-salt: İsteğe bağlı altıgen tuz
-      label-iterations: 'Tekrarlar:'
-      label-memory-kib: 'Bellek (KiB):'
-      label-parallelism: 'Paralellik:'
-      label-hash-length: 'Karma uzunluğu:'
-      label-output-type: 'Çıktı türü:'
-      title-argon2-hash: Argon2 Karma
-      tag-generate: Oluştur
-  binary-calculator:
-    title: İkili Hesap Makinesi
-    description: >-
-      İki sayı arasındaki bitsel/ikili işlemleri (VE, VEYA, XOR, DEĞİL,
-      kaydırmalar) hesaplayın
-    texts:
-      label-decimal: Ondalık
-      label-hexadecimal: 'Onaltılık:'
-      label-octal: 'Sekizli:'
-      label-binary: 'İkili:'
-      label-a-and-b: A VE B
-      label-a-or-b: A VEYA B
-      label-a-xor-b: A XOR B
-      label-not-a: DEĞİL
-      label-a-b-left-shift: A << B (Sol Shift)
-      label-a-b-right-shift: A >> B (Sağa Kaydırma)
-      message-number-is-invalid: Numara geçersiz
-      label-a: A=
-      placeholder-enter-a: A'ya girin
-      label-b: B=
-      placeholder-enter-b: B'ye girin
-      label-operation: 'İşlem:'
-      placeholder-select-operation: İşlemi Seçin
-      title-result: Sonuç
-      label-decimal-signed: 'Ondalık (İmzalı):'
-      label-decimal-unigned: 'Ondalık (İmzasız):'
-      title-bitmask: Bit maskesi
   chmod-memo:
     title: chmod Komut Hile Sayfası
     description: Linux izin değişiklikleri için kısa bilgi sayfaları
@@ -7450,24 +5443,6 @@ tools:
       tag-radial: Radyal
       tag-remove: Kaldırmak
       tag-add-color-stop: Renk Durağı Ekle
-  css-units-converter:
-    title: CSS Birim Dönüştürücü
-    description: Yaygın CSS birimlerinden (em, rem, px, vw, vh, %) değerleri dönüştürün
-    texts:
-      label-pixels-px: Pikseller (px)
-      label-ems-em: Ems (em)
-      label-rems-rem: Remler (rem)
-      label-percent: Yüzde (%)
-      label-viewport-width-vw: Görünüm Alanı Genişliği (vw)
-      label-viewport-height-vh: Görüntüleme Alanı Yüksekliği (vh)
-      label-value-to-convert: 'Dönüştürülecek değer:'
-      label-from-unit: 'Üniteden:'
-      label-to-unit: 'Birime:'
-      label-base-font-size-px: Temel Yazı Tipi Boyutu (px)
-      label-viewport-width-px: Görünüm Alanı Genişliği (px)
-      label-viewport-height-px: Görünüm Alanı Yüksekliği (px)
-      title-conversion: Dönüşüm
-      label-converted-value: 'Dönüştürülen değer:'
   docker-compose-to-env-file:
     title: Docker Compose'u .env dosyasına dönüştürme
     description: Mevcut bir Docker Compose dosyasından .env dosyasını çıkarın
@@ -7475,70 +5450,6 @@ tools:
       label-docker-compose-file: 'Docker Compose dosyası:'
       placeholder-paste-your-docker-compose-yaml-here: docker-compose YAML'ınızı buraya yapıştırın...
       title-extract-env: .env'yi çıkar
-  emv-tlv-decoder:
-    title: EMV TLV kod çözücü
-    description: >-
-      EMV TLV (etiket-uzunluk-değer) verilerini ve genişletilmiş anlam taşıyan
-      bireysel etiketlerini (örneğin TVR (Etiket 95), Terminal Yetenekleri
-      (Etiket 9F33) vb.) çözer.
-    texts:
-      tag-: —
-      tag-tag: Etiket
-      tag-length: Uzunluk
-      tag-value: Değer
-      tag-description: Tanım
-      tag-bit-level-interpretation: Bit Düzeyinde Yorumlama
-      label-tlv-hex-input: TLV Hex Girişi
-      placeholder-paste-emv-tlv-hex-string-e-g-6f1a8407a0000000031010a50f500b5649534120435245444954: >-
-        EMV TLV onaltılık dizesini yapıştırın (örneğin
-        6F1A8407A0000000031010A50F500B5649534120435245444954)
-      label-kernel-type: 'Çekirdek Türü:'
-      title-decoded-emv-tags: Kodlanmış EMV Etiketleri
-      tag-parse-tlv: TLV'yi ayrıştır
-  eth-transaction-decoder:
-    title: ETH İşlem Kod Çözücü
-    description: Akıllı Sözleşme ABI'lı Ethereum işlem kod çözücü
-    texts:
-      label-smart-contract-abi: 'Akıllı Sözleşme ABI:'
-      placeholder-paste-abi-json-here: ABI JSON'u buraya yapıştırın
-      label-raw-transaction-0x-or-json-transaction: 'Ham İşlem (0x...) veya JSON İşlemi:'
-      title-decoded-transaction: Kodlanmış İşlem
-      label-from: İtibaren
-      label-to: İle
-      label-value: Değer
-      label-gas: Gaz
-      label-gas-price: Gaz Fiyatı
-      label-nonce: Tek seferlik
-      label-method: Yöntem
-      label-signature: İmza
-      label-arguments: Argümanlar
-      title-structured-output-json: Yapılandırılmış Çıktı JSON
-      placeholder-quot-to-quot-quot-0x-quot-quot-data-quot-quot-0x-quot-or-raw-0x: '{''{''}"to":"0x...","data":"0x..."{''}''} veya ham 0x....'
-    service:
-      texts:
-        transaction-data-must-start-with-0x: İşlem verileri 0x ile başlamalıdır.
-  file-splitter:
-    title: Dosya Bölücü
-    description: >-
-      JSON, XML veya metin dosyasını düğüm gruplarına veya satır gruplarına göre
-      bölün
-    texts:
-      placeholder-strategy-value: Strateji değeri...
-      title-drag-and-drop-a-txt-json-or-xml-file-here-or-click-to-select-a-file: >-
-        Buraya bir TXT, JSON veya XML dosyası sürükleyip bırakın veya bir dosya
-        seçmek için tıklayın
-      tag-split-by-lines: Çizgilerle Böl
-      tag-split-by-nodes: Düğümlere Göre Böl
-      tag-max-chunk-size-kb: 'Maksimum Parça boyutu (KB):'
-      tag-fixed-count: 'Sabit Sayım:'
-      tag-chunk-count: 'Parça Sayısı:'
-      tag-preview-chunks: Parçaların önizlemesi?
-      tag-process-chunks: İşlem parçaları
-      tag-download-all: Tümünü indir
-      tag-download: İndirmek
-    service:
-      texts:
-        unsupported-format-or-invalid-content: Desteklenmeyen format veya geçersiz içerik
   gitignore-generator:
     title: GitIgnore Oluşturucu
     description: Ortak şablonlar kümesi için .gitignore oluşturun
@@ -7549,23 +5460,6 @@ tools:
     externalAccess: >-
       Bu araç, Github API'sini kullanarak https://github.com/github/gitignore
       adresinden .gitignore dosyasını indirir.
-  i-and-l-checker:
-    title: I ve L Denetleyicisi
-    description: 1, l, I, 0, O vurgulanarak bir şifre veya metin kontrol edilir
-    texts:
-      label-text-to-check: 'Kontrol edilecek metin:'
-      placeholder-paste-your-text-here: Metninizi buraya yapıştırın...
-      title-legend: Efsane
-      tag-i: BEN
-      tag-uppercase-letter-i: '- Büyük harf i'
-      tag-l: ben
-      tag-lowercase-letter-l: '- Küçük harf L'
-      tag-1: '1'
-      tag-number-1: '- 1 numara'
-      tag-0: '0'
-      tag-number-0: '- Sayı 0'
-      tag-o: O
-      tag-uppercase-letter-o: '- Büyük harf O'
   ipv4-subnets-list:
     title: IPv4 Alt Ağ Listeleyicisi
     description: Belirli bir CIDR'nin tüm olası alt ağlarını listeleyin
@@ -7579,61 +5473,6 @@ tools:
       tag-first-ip: İlk IP
       tag-last-ip: Son IP
       tag-broadcast: Yayın
-  json-to-msgpack:
-    title: JSON'dan MessagePack'e
-    description: JSON'u MessagePack'e dönüştürün
-    texts:
-      message-json-is-invalid: JSON geçersiz
-      label-output-filename: 'Çıktı dosya adı:'
-      placeholder-enter-output-filename: Çıktı dosya adını girin
-      label-json-to-convert: 'Dönüştürülecek JSON:'
-      placeholder-enter-json-to-convert: Dönüştürülecek JSON'u girin...
-      title-msgpack-binary: 'MsgPack İkilisi:'
-      tag-convert: Dönüştürmek
-      tag-download-msgpack-file: MsgPack dosyasını indirin
-  markdown-lorem-ipsum:
-    title: Markdown Lorem Ipsum
-    description: Markdown'da Lorem Ipsum oluşturun
-    texts:
-      label-atx: 'ATX (#, ##, ###)'
-      label-setext: Settext (====, ----)
-      label-unordered: Sıralanmamış (-, *, +)
-      label-ordered-1-2-3: Sıralı (1., 2., 3.)
-      label-language: 'Dil:'
-      label-blocks: 'Bloklar:'
-      label-sentences-per-paragraph: 'Paragraf başına cümle sayısı:'
-      title-styles: Stiller
-      label-block-types: 'Blok tipleri:'
-      label-inline-styles: Satır içi stiller
-      label-header-style: 'Başlık stili:'
-      label-list-style: 'Liste stili:'
-      title-block-frequencies: Blok frekansları
-      label-headers: 'Başlıklar:'
-      label-lists: 'Listeler:'
-      label-code: 'Kod:'
-      label-quotes: 'Alıntılar:'
-      title-generated-markdown: Oluşturulan Markdown
-      tag-headers: Başlıklar
-      tag-lists: Listeler
-      tag-code: Kod
-      tag-quotes: Alıntılar
-      tag-emphasis: Vurgu
-      tag-strong: Güçlü
-      tag-links: Bağlantılar
-      tag-inline-code: Satır içi kod
-      tag-generate: Oluştur
-      tag-print-ie-use-a-pdf-printer-to-get-a-pdf-file: Yazdır (yani, bir PDF dosyası almak için bir PDF Yazıcısı kullanın)
-  msgpack-to-json:
-    title: Mesaj Paketini JSON'a Dönüştür
-    description: MessagePack dosyasını JSON'a dönüştürün
-    texts:
-      title-input-message-pack-file-or-content: Giriş Mesaj Paketi dosyası veya içeriği
-      label-file: Dosya
-      label-hex-content: 'Hex İçeriği:'
-      title-drag-and-drop-msgpack-file-here-or-click-to-select-a-file: >-
-        MsgPack dosyasını buraya sürükleyip bırakın veya bir dosya seçmek için
-        tıklayın
-      title-json-content: JSON İçeriği
   pdf-compressor:
     title: PDF Sıkıştırıcı
     description: Ghostscript kullanarak PDF'yi optimize edin ve sıkıştırın
@@ -7677,28 +5516,6 @@ tools:
       tag-connect: Bağlamak
       tag-disconnect: Bağlantıyı kes
       tag-send: Göndermek
-  shamirs-secret-sharing:
-    title: Shamir'in Gizli Paylaşımı
-    description: >-
-      Shamir\ kullanarak bir sırrın paylaşılmasına ve yeniden oluşturulmasına
-      izin verin
-    texts:
-      label-text: Metin
-      label-hexadecimal: Onaltılık
-      label-base64: Base64
-      label-secret-mode: 'Gizli Mod:'
-      title-share-a-secret-split: Bir sırrı paylaşmak (bölmek)
-      label-secret: 'Gizli:'
-      placeholder-enter-secret-text: Gizli metni girin
-      label-threshold-minimum-shares-to-recover: 'Eşik (geri kazanılacak minimum hisse sayısı):'
-      label-number-of-shares: 'Hisse sayısı:'
-      title-generated-shares: Oluşturulan Hisse Senetleri
-      title-recombine-a-secret: Bir sırrı yeniden birleştirin
-      label-your-shares: 'Hisseleriniz:'
-      placeholder-paste-your-shares-here: Paylaşımlarınızı buraya yapıştırın...
-      title-recombined-secret: Yeniden birleştirilmiş sır
-      tag-split-secret: Bölünmüş Sır
-      tag-recombine: Yeniden birleştirmek
   short-urls-expander:
     title: Kısa URL Genişletici
     description: Kısa URL'leri tam URL'leri hedefleyecek şekilde genişletin
@@ -7834,57 +5651,12 @@ tools:
       Bu araç, Github API'sini kullanarak
       https://github.com/gitattributes/gitattributes adresinden .gitattributes
       dosyasını indirir.
-  html-to-xhtml:
-    title: HTML'den XHTML'e
-    description: >-
-      HTML'i katı XHTML'e dönüştürün (XML ayrıştırılabilir, kendi kendini
-      kapatan etiketler...).
-    texts:
-      placeholder-your-html-content: HTML içeriğiniz...
-      label-your-html-to-convert-to-xhtml: 'XHTML''e dönüştürmek istediğiniz HTML kodunuz:'
-      label-add-xhtml-xmlns: 'XHTML xmlns ekleyin:'
-      label-indentation: 'Girinti:'
-      title-output-xhtml: 'Çıktı XHTML:'
-  javascript-obfuscator:
-    title: Javascript Gizleyici
-    description: Base64 veya rot13 kodlaması kullanan JavaScript kod gizleyici
-    texts:
-      label-base-64: Base 64
-      label-rot-13: ROT 13
-      label-obfuscator-io: Obfuscator.io
-      label-your-javascript-code-to-obfuscate: 'Gizlemek istediğiniz JavaScript kodunuz:'
-      label-obfuscation-method: 'Gizleme yöntemi:'
-      title-obfuscted-js-code: Gizlenmiş JS Kodu
-      placeholder-enter-your-javascript-code-here: // JavaScript kodunuzu buraya girin
-  online-wiktionary:
-    title: Çevrimiçi Sözlük
-    description: Wiktionary'de kelime arama
-    texts:
-      label-english: İngilizce
-      label-french: Fransızca
-      label-german: Almanca
-      label-spanish: İspanyol
-      label-italian: İtalyan
-      label-russian: Rusça
-      label-chinese: Çince
-      label-japanese: Japonca
-      label-arabic: Arapça
-      placeholder-enter-a-word: Bir kelime girin…
-      placeholder-select-a-language: Bir dil seçin
-      tag-search-on-wiktionary: Wiktionary'de arama yapın
-      tag-enter-a-word-and-select-a-language-to-load-wiktionary: Bir kelime girin ve Wiktionary'yi yüklemek için bir dil seçin.
-    externalAccess: >-
-      Bu araç, https://www.wiktionary.org/ adresindeki kelimelerin tanımlarını
-      (dile göre) bir iframe içinde arar.
   ptr-dns-generator:
     title: PTR DNS Oluşturucu
     description: DNS PTR kayıtları oluşturun
     texts:
       label-ip-address-ipv4-or-ipv6: 'IP Adresi (IPv4 veya IPv6):'
       placeholder-e-g-192-168-1-10-or-2001-db8-1: örneğin 192.168.1.10 veya 2001:db8::1
-  screen-memo:
-    title: Ekran Komutları Hızlı Referans Kılavuzu
-    description: Screen Linux komut notu
   svg-previewer:
     title: SVG Önizleyici
     description: SVG dosyalarının önizlemesi
@@ -7898,33 +5670,6 @@ tools:
   tmux-memo:
     title: Tmux Komutları Hızlı Referans Kılavuzu
     description: Tmux Linux komut notu
-  trigo-viewer:
-    title: Trigonometrik/Denklem Eğrisi Görselleştirici
-    description: x'e bağlı olarak trigonometrik veya denklemleri görselleştirin.
-    texts:
-      text-degrees: Derece (°)
-      text-value: Değer
-      placeholder-enter-equation-in-terms-of-x-e-g-sin-x-cos-2-x: Denklemi x cinsinden girin (örneğin sin(x) + cos(2*x))
-      label-equation-in-term-of-x: 'x cinsinden denklem:'
-      label-domain: 'İhtisas:'
-      tag-reset-zoom: Yakınlaştırmayı Sıfırla
-  zellij-memo:
-    title: Zellij Komut Hile Sayfası
-    description: Zellij Linux komut notu
-  dead-pixel:
-    texts:
-      title-dead-pixel-iframe: ölü piksel çerçevesi
-      tag-: '`;'
-      tag-keyboard-shortcuts: 'Klavye kısayolları:'
-      tag-arrow-right-arrow-down-space: Sağ Ok, Aşağı Ok, Boşluk
-      tag-next-color: Sonraki renk
-      tag-arrow-left-arrow-up: Sol Ok, Yukarı Ok
-      tag-previous-color: Önceki renk
-      tag-esc: ESC
-      tag-exit-dead-pixel-mode: Ölü Piksel Modundan Çıkış
-      tag-start-dead-pixel: Ölü Piksel Başlatma
-    title: Ölü Piksel Test Cihazı
-    description: Ekranınızdaki bir pikselin ölü olup olmadığını kontrol eden araç.
   UnitsConverter:
     texts:
       exclude-si-prefixes: SI Öneklerini Hariç Tut
@@ -8041,24 +5786,6 @@ tools:
       tag-you-must-self-host-docker-image-download-service-see: 'Docker Görüntü İndirme Hizmetini kendiniz barındırmalısınız. Bkz:'
       tag-docker-image-download-service-install: Docker Görüntü İndirme Servisi Kurulumu
       tag-download-image: Resmi İndir
-  epub-to-markdown:
-    title: Epub'dan Markdown'a
-    description: EPUB dosyasını tam Markdown içeriğine dönüştürün
-    externalAccess: hükümsüz
-    texts:
-      label-markdown: Markdown
-      label-plain-text: Düz Metin
-      label-format: 'Biçim:'
-      title-drop-an-epub-file-here-or-click-to-select-a-file: EPUB dosyasını buraya sürükleyin veya dosya seçmek için tıklayın.
-      title-metadata: Meta Veriler
-      label-title: 'Başlık:'
-      label-creator: 'Oluşturan:'
-      label-language: 'Dil:'
-      label-publisher: 'Yayıncı:'
-      label-identifier: 'Tanımlayıcı:'
-      label-rights: 'Haklar:'
-      label-description: 'Tanım:'
-      title-epub-content: Epub İçeriği
   explainshell:
     title: Kabuk Komutlarını Açıklayın
     description: >-
@@ -8095,64 +5822,6 @@ tools:
     title: RJ45 Cat6 Kablolama Hızlı Referans Kılavuzu
     description: RJ45 Cat6 Kablolama Kılavuzu
     externalAccess: hükümsüz
-  rsvp-reader:
-    title: RSVP Okuyucusu
-    description: >-
-      Hızlı Seri Görsel Sunum (RSVP) aracı; metni yapıştırmanıza ve kelimelerin
-      yapılandırılabilir bir dakikada kelime (WPM) değerinde tek tek
-      görüntülenmesine olanak tanır.
-    externalAccess: hükümsüz
-    texts:
-      label-text-to-read: 'Okunacak metin:'
-      placeholder-paste-or-type-your-text-here: Metninizi buraya yapıştırın veya yazın...
-      title-drop-an-pdf-epub-or-txt-file-here-or-click-to-select-a-file: >-
-        PDF, EPUB veya TXT dosyasını buraya sürükleyip bırakın veya dosya seçmek
-        için tıklayın.
-      label-word-per-minute: 'Dakikada kelime sayısı:'
-      label-chunk-size: 'Parça boyutu:'
-      label-large-chunk-slowdown: Büyük dilim yavaşlaması (%)
-      title-pauses: Duraklamalar (%)
-      label-sentence-end: Cümle sonu
-      label-paragraph-end: Paragraf sonu
-      label-punctuation: Noktalama
-      title-appearance: Dış görünüş
-      label-font-size: 'Yazı tipi boyutu:'
-      label-font-color: 'Yazı rengi:'
-      label-background: 'Arka plan:'
-      tag-no-text-to-read-please-input-some-text-in-text-tab: Okunacak metin yok. Lütfen Metin sekmesine bir metin girin.
-      tag-play-space: Oyun (alanı)
-      tag-pause-space: Duraklat (boşluk)
-      tag-back: Geri (←)
-      tag-next: Sonraki (→)
-      tag-reset: Sıfırla
-      tag-or: '- VEYA -'
-      tag-control-playback-and-navigation-without-touching-the-mouse: Fareye dokunmadan oynatma ve gezinmeyi kontrol edin.
-      tag-shortcut: Kısayol
-      tag-action: Aksiyon
-      tag-space: Uzay
-      tag-play-pause: Oynat / Duraklat
-      tag-right-arrow: (Sağ Ok)
-      tag-skip-forward-one-chunk: Bir sonraki bölüme geçelim
-      tag-left-arrow: (Sol Ok)
-      tag-skip-backward-one-chunk: Bir adım geriye atla
-      tag-up-arrow: (Yukarı Ok)
-      tag-increase-wpm: Dakikadaki kelime sayısını artırın
-      tag-down-arrow: (Aşağı Ok)
-      tag-decrease-wpm: Dakikadaki kelime sayısını azaltın
-      tag-home: Ev
-      tag-jump-to-start: Başlamak için atla
-      tag-end: Son
-      tag-jump-to-end: Sonuna atla
-    text:
-      please-provide-some-text-first: Lütfen önce biraz metin sağlayın.
-      unsupported-file-type: Desteklenmeyen dosya türü.
-      display: Görüntülemek
-      text: Metin
-      settings: Ayarlar
-      keyboard-shortcuts: Klavye Kısayolları
-      ready: Hazır
-      words: kelimeler
-      wpm: WPM
   speed-converter:
     title: Hız Dönüştürücü
     description: Hız birimleri arasında değer dönüştürme
@@ -8224,26 +5893,6 @@ tools:
     title: Hacim Akış Hızı Dönüştürücü
     description: Hacimsel akış hızı birimleri arasında değerleri dönüştürün.
     externalAccess: hükümsüz
-  tip-calculator:
-    title: Bahşiş hesaplayıcı
-    description: >-
-      Bir hesap için bahşişi hesaplayın ve birden fazla kişi arasında
-      paylaştırın.
-    texts:
-      title-bill-details: Fatura Detayları
-      label-bill-amount: 'Fatura Tutarı:'
-      placeholder-total-bill: Toplam Fatura
-      label-tip-percentage: 'Bahşiş Oranı:'
-      placeholder-tip: Uç %
-      label-number-of-person: 'Kişi sayısı:'
-      placeholder-people: İnsanlar
-      title-results: Sonuçlar
-      label-tip-amount: 'Bahşiş Miktarı:'
-      label-total-bill: 'Toplam Fatura:'
-      label-amount-per-person: 'Kişi Başı Miktar:'
-      title-quick-tip: Hızlı İpucu %
-      tag-const-billamount-ref: sabit fatura tutarı = referans
-      tag-: '%'
   json-to-env:
     title: JSON'dan .env'ye
     description: >-
@@ -8255,205 +5904,6 @@ tools:
       input-label-your-json: JSON verileriniz
       input-placeholder-paste-your-json-here: JSON kodunuzu buraya yapıştırın...
       output-label-env-from-your-json: JSON dosyanızdaki .env dosyasını alın.
-  calendar-converter:
-    service:
-      text:
-        sunday: Pazar
-        wednesday: Çarşamba
-        tuesday: Salı
-        monday: Pazartesi
-        thursday: Perşembe
-        friday: Cuma
-        saturday: Cumartesi
-        invalid-year-length-hebrew_year_days-hebcal-0-days: 'Geçersiz yıl uzunluğu: {0} gün.'
-        common-deficient-353-days: Yaygın eksiklik (353 gün)
-        common-regular-354-days: Normal (354 gün)
-        common-complete-355-days: Ortak tam süre (355 gün)
-        embolismic-deficient-383-days: Embolizis yetersizliği (383 gün)
-        embolismic-regular-384-days: Embolimik düzenli (384 gün)
-        embolismic-complete-385-days: Embolizi tamamen atlattık (385 gün)
-        normal-year: Normal yıl
-        leap-year: Artık yıl
-    title: Takvim Dönüştürücü
-    description: >-
-      Gregoryen, Jülyen, İbrani, İslami, Fars, Maya, Hint, Fransız Cumhuriyet,
-      ISO-8601, Unix zamanı ve Excel seri formatları arasında tarih ve saat
-      dönüştürme.
-    externalAccess: hükümsüz
-    texts:
-      label-january: Ocak
-      label-february: Şubat
-      label-march: Mart
-      label-april: Nisan
-      label-may: Mayıs
-      label-june: Haziran
-      label-july: Temmuz
-      label-august: Ağustos
-      label-september: Eylül
-      label-october: Ekim
-      label-november: Kasım
-      label-december: Aralık
-      label-nisan-נִיסָן: Nisan
-      label-iyyar-אִיָּר: İyyar (İyyar)
-      label-sivan-סִיוָן: Sivan
-      label-tammuz-תַּמּוּז: Tammuz
-      label-av-אָב: Av (Av)
-      label-elul-אֱלוּל: Elul
-      label-tishri-תִּשְׁרֵי: Tishri
-      label-heshvan-חֶשְׁוָן: Heshvan (Heshvan)
-      label-kislev-כִּסְלֵו: Kislev
-      label-teveth-טֵבֵת: Teveth
-      label-shevat-שְׁבָט: Şevat (שְׁבָט)
-      label-adar-adar-i-אֲדָר: Adar/Adar I (Adar)
-      label-veadar-adar-ii-אֲדָר-שֵׁנִי: Veadar/Adar II (İkinci Adar)
-      label-muharram-مُحَرَّم: Muharram (مُحَرَّم)
-      label-safar-صَفَر: Safar (صَفَر)
-      label-rabiʿ-al-awwal-رَبيع-الأوّل: Rabiʿ al-Awwal (رَبيع الأأول)
-      label-rabiʿ-ath-thani-رَبيع-الثاني: Rabi'ath-Thani (رَبي الثاني)
-      label-jumada-al-ula-جُمادى-الأولى: Jumada el-Ula (جُمادى الأولى)
-      label-jumada-ath-thania-جُمادى-الآخرة: Jumada ath-Thania (جُمادى الآخرة)
-      label-rajab-رَجَب: Receb (رَجَب)
-      label-shaʿban-شَعْبان: Şaban (شَعْبان)
-      label-ramadan-رَمَضان: Ramazan
-      label-shawwal-شَوّال: Şevval
-      label-dhu-al-qaʿda-ذو-القَعْدة: Zilkade (ذو القَعْدة)
-      label-dhu-al-hijja-ذو-الحِجّة: Zilhicce (ذو الحِجّة)
-      label-farvardin-فروردین: Farvardin (Farvardin)
-      label-ordibehesht-اردیبهشت: Ordibehesht (Ordibehesht)
-      label-khordad-خرداد: Khordad (Khordad)
-      label-tir-تیر: Tir (Tir)
-      label-mordad-مرداد: Mordad (Mordad)
-      label-shahrivar-شهریور: Şahrivar (Şahrivar)
-      label-mehr-مهر: Mehr (Mehr)
-      label-aban-آبان: Aban (Kasım)
-      label-azar-آذر: Azar (Azar)
-      label-dey-دی: Dey (O)
-      label-bahman-بهمن: Bahman (Bahman)
-      label-esfand-اسفند: Esfand (Mart)
-      label-caitra-चैत्र: Caitra (Chaitra)
-      label-vaisakha-वैशाख: Vaisakha (Vaishakh)
-      label-jyaistha-ज्येष्ठ: Jyaistha (Kıdemli)
-      label-asadha-आषाढ़: Asadha
-      label-sravana-श्रावण: Şravana
-      label-bhadra-भाद्रपद: Bhadra (Bhadrapada)
-      label-asvina-आश्विन: Asvina (Ashwin)
-      label-kartika-कार्तिक: Kartika
-      label-agrahayana-अग्रहायण: Agrahayana (Agrahayana)
-      label-pausa-पौष: Duraklat
-      label-magha-माघ: Magha
-      label-phalguna-फाल्गुन: Phalguna
-      label-vendémiaire: Vendémiaire
-      label-brumaire: Brumaire
-      label-frimaire: Frimaire
-      label-nivôse: Nivôse
-      label-pluviôse: Yağmur
-      label-ventôse: Ventôse
-      label-germinal: Germinal
-      label-floréal: Floréal
-      label-prairial: Çayır
-      label-messidor: Messidor
-      label-thermidor: Termidor
-      label-fructidor: Meyve
-      label-sans-culottides: Sans-culottides
-      label-i: BEN
-      label-ii: II
-      label-iii: III
-      label-primidi-1: Primidi (1)
-      label-duodi-2: (2) verin
-      label-tridi-3: Üç (3)
-      label-quartidi-4: Çeyrekler (4)
-      label-quintidi-5: Quintidius (5)
-      label-sextidi-6: Sextidi (6)
-      label-septidi-7: Septidi (7)
-      label-octidi-8: Sekiz (8)
-      label-nonidi-9: Gerçekten (9)
-      label-décadi-10: Décadi (10)
-      label-vertu-1: Erdem (1)
-      label-génie-2: Dahi (2)
-      label-travail-3: Çalışma (3)
-      label-opinion-4: Görüş (4)
-      label-récompenses-5: Ödüller (5)
-      label-révolution-6: Devrim (6)
-      tab-gregorian: Gregoryen
-      label-date: Tarih
-      label-leap: 'Sıçramak:'
-      label-time: 'Zaman:'
-      label-weekday: 'Hafta içi:'
-      tab-julian-day: Julian Günü
-      label-julian-day: 'Julian Day:'
-      tab-modified-julian: Değiştirilmiş Julian
-      label-modified-julian-day: 'Değiştirilmiş Jülyen Günü:'
-      tab-julian-calendar: Jülyen takvimi
-      tab-gregorian-serial: Gregoryen Seri
-      label-gregorian-serial-day: 'Gregoryen Seri Günü:'
-      tab-hebrew: İbranice
-      tab-islamic: İslami
-      tab-persian: Farsça
-      tab-persian-algorithmic: Farsça Algoritmik
-      tab-mayan: Maya
-      label-long-count: 'Uzun Sayım:'
-      label-haab: Umut
-      label-tzolkin: Tzolkin
-      tab-indian-civil: Hint İç Savaşı
-      tab-french-republican: Fransız Cumhuriyetçi
-      label-day: 'Gün:'
-      label-month: 'Ay:'
-      label-décade: 'On yıl:'
-      label-year: 'Yıl:'
-      tab-iso-8601: ISO-8601
-      label-day-of-week: 'Haftanın Günü:'
-      label-week: 'Hafta:'
-      label-day-of-year: 'Yılın Günü:'
-      tab-unix-time: Unix zamanı()
-      label-unix-time: 'Unix zamanı():'
-      tab-excel-1900-windows: Excel 1900 (Windows)
-      label-excel-serial-day-1900: 'Excel Seri Numarasının Yayınlanma Tarihi (1900):'
-      tab-excel-1904-macintosh: Excel 1904 (Macintosh)
-      label-excel-serial-day-1904: 'Excel Seri Yayın Günü (1904):'
-      tag-this-is-a-port-of-wonderful: Burası harika bir liman.
-      tag-fourmilab-ch-calendar-converter: Fourmilab.ch Takvim dönüştürücü
-      tag-by-john-walker: John Walker tarafından
-      tag-xa0-xa0: '&#xa0;.&#xa0;'
-      tag-update-other-calendars: Diğer takvimleri güncelleyin
-      tag-today: Bugün
-  bech32:
-    title: Bech32 Kodlayıcı/Kod Çözücü
-    description: Kodla/Kod Çöz/Doğrula betch32(m)
-    externalAccess: hükümsüz
-    texts:
-      label-bech32: Bech32
-      label-bech32m: Bech32m
-      tab-decode: Kodu çöz
-      label-bech32-m-string: 'Bech32(m) teli:'
-      placeholder-bech32-bech32m-string: Bech32 / Bech32m ipi
-      label-variant: 'Varyant:'
-      label-hrp: 'İnsan Kaynakları Planı (HRP):'
-      placeholder-hrp: HRP
-      label-payload: 'Yük:'
-      placeholder-hex-payload: Hex yükü
-      placeholder-variant: Varyant
-      tab-encode: Kodla
-      label-encoded-bech32-string: 'Kodlanmış bech32 dizesi:'
-      placeholder-bech32-string: bech32 teli
-      tab-batch: Grup
-      label-bech32-strings-one-per-line: 'Bech32 telleri (her satırda bir tane):'
-      placeholder-one-bech32-string-per-line: Her satırda bir adet Bech32 teli.
-      title-results: Sonuçlar
-      tag-auto-detect: Otomatik algılama
-      tag-manual: Manuel
-      tag-checksum-only: Yalnızca sağlama toplamı
-      tag-full-decode: Tam kod çözme
-      tag-checksum-valid: Sağlama toplamı geçerli
-      tag-checksum-invalid: Sağlama toplamı geçersiz
-      tag-encode: Kodla
-      tag-convert: Dönüştürmek
-      tag-export-csv: CSV olarak dışa aktar
-      invalid-hex-payload: Geçersiz onaltılık veri yükü
-      input: Giriş
-      variant: Varyant
-      status: Durum
-      hex: Altıgen
-      hrp: HRP
   docker-pangolin-labels:
     title: Docker Pangolin Etiketleri
     description: >-
@@ -8527,113 +5977,6 @@ tools:
     title: Gıda Enerji Dönüştürücü
     description: Besinler arasında (joule, kalori) dönüşüm yapın.
     externalAccess: hükümsüz
-  iso-639-searcher:
-    title: ISO 639 Arama Aracı
-    description: ISO 639-1/2T/2B/3 dil kodlarında arama yapın
-    externalAccess: hükümsüz
-    texts:
-      placeholder-search-iso-639-language-code-by-iso-1-iso-2t-2b-iso-3-name: >-
-        ISO-1, ISO-2T/2B, ISO-3, isim vb. kriterlere göre ISO-639 dil kodunu
-        arayın...
-      label-max-results: 'Maksimum sonuçlar:'
-      label-2b: '2B:'
-      label-2t: '2T:'
-      label-eng: 'İNGİLİZCE:'
-      tag-no-results: Sonuç bulunamadı.
-      tag-search-results: Arama Sonuçları
-      tag-iso-639-1: iso-639-1
-      tag-iso-639-2t-2b: iso-639-2T/2B
-      tag-iso-639-3: iso-639-3
-      tag-english-and-local-name: İngilizce ve yerel isim
-      loading-more-results: Daha fazla sonuç yükleniyor...
-  jasypt-string-encryption:
-    title: Jasypt Dize Şifrelemesi
-    description: >-
-      Dizeleri Jasypt (Java Basitleştirilmiş Şifreleme) standardını kullanarak
-      şifreleyin ve şifresini çözün.
-    externalAccess: hükümsüz
-    texts:
-      label-mode: 'Mod:'
-      label-password-secret-key: 'Parola (Gizli Anahtar):'
-      placeholder-enter-jasypt-password-salt-secret-key: Jasypt şifresini (tuz/gizli anahtar) girin.
-      title-results: Sonuçlar
-      label-decoded: 'Çözümlendi:'
-      label-raw: 'Çiğ:'
-      label-enc-form: 'ENC Formu:'
-      tag-encrypt: Şifrele
-      tag-decrypt: Şifreyi çöz
-      plain-text: 'Düz Metin:'
-      jasypt-encrypted-string: 'Jasypt Şifrelenmiş Dize:'
-      text-to-encrypt-e-g-db-password: Şifrelenecek metin (örneğin, veritabanı şifresi)
-      encrypted-value-e-g-enc-or-raw-jasypt-string: Şifrelenmiş değer (ör. ENC(...)) veya ham Jasypt dizesi
-  k8s-rbac-generator:
-    title: Kubernetes RBAC Oluşturucu
-    description: Kubernetes RBAC politikası YAML dosyasını oluşturun.
-    externalAccess: hükümsüz
-    texts:
-      label-user: Kullanıcı
-      label-group: Grup
-      label-serviceaccount: Hizmet Hesabı
-      label-role-name: 'Görev Adı:'
-      label-role-type: Rol Türü
-      label-namespace: Ad alanı
-      title-rules: Tüzük
-      label-resources: Kaynaklar
-      placeholder-select-resources-supports: Kaynakları seçin (destekler *)
-      label-resource-names-optional: Kaynak Adları (isteğe bağlı)
-      placeholder-specific-resources-names: Belirli Kaynak Adları
-      label-verbs: Fiiller
-      placeholder-select-verbs-supports: Fiilleri seçin (destekler *)
-      title-subjects: Konular
-      label-kind: Tür
-      label-name: İsim
-      title-output-yaml: Çıktı YAML
-      tab-role-yaml: Rol YAML
-      tab-rolebinding-yaml: Rol Bağlama YAML
-      tag-clusterrole-global: KümeRolü (Küresel)
-      tag-role-namespaced: Rol (Adlandırılmış)
-      tag-add-rule: + Kural Ekle
-      tag-remove-rule: Kuralı Kaldır
-      tag-add-subject: + Konu Ekle
-      tag-remove-subject: Konuyu Kaldır
-  objgen-html:
-    title: ObjGen'den HTML'ye
-    description: TOML benzeri sözdiziminden karmaşık HTML oluşturun.
-    externalAccess: hükümsüz
-    texts:
-      input-label-objgen-html-definition: ObjGen HTML tanımı
-      input-placeholder-put-your-objgen-html-definition-here: ObjGen HTML tanımınızı buraya yazın...
-      output-label-generated-html: Oluşturulan HTML
-      tag-documentation: Dokümantasyon
-  objgen-json:
-    title: ObjGen'den JSON'a
-    description: TOML benzeri sözdiziminden karmaşık JSON oluşturun.
-    externalAccess: hükümsüz
-    texts:
-      input-label-objgen-json-definition: ObjGen JSON tanımı
-      input-placeholder-put-your-objgen-json-definition-here: ObjGen JSON tanımınızı buraya yazın...
-      output-label-generated-json: Oluşturulan JSON
-      tag-documentation: Dokümantasyon
-  pgp-file-encryption:
-    title: PGP Dosya Şifrelemesi
-    description: PGP kullanarak dosyaları şifreleyin ve şifresini çözün.
-    externalAccess: hükümsüz
-    texts:
-      title-1-select-a-file: 1. Bir dosya seçin
-      title-drag-and-drop-a-file-or-click-to-select: Dosyayı sürükleyip bırakın veya seçmek için tıklayın.
-      title-2-public-key-for-encryption: 2. Açık anahtar (şifreleme için)
-      title-3-private-key-passphrase-for-decryption: 3. Özel anahtar + parola (şifre çözme için)
-      label-passphrase: 'Parola:'
-      placeholder-passphrase: Parola
-      tag-selected-file: 'Seçilen dosya:'
-      tag-encrypt-stream: Şifrele (akış)
-      tag-decrypt-stream: Şifreyi çöz (akış)
-      tag-encrypting: Şifreleniyor…
-      tag-decrypting: Şifre çözülüyor…
-      tag-encrypted-file-ready: Şifrelenmiş dosya hazır.
-      tag-download-encrypted: Şifrelenmiş olarak indir
-      tag-decrypted-file-ready: Şifresi çözülmüş dosya hazır.
-      tag-download-decrypted: Şifresi çözülmüş dosyayı indir
   remove-background:
     title: Görüntü Arka Planını Kaldır
     description: Yapay zeka kullanarak bir görüntünün arka planını kaldırma
@@ -8717,40 +6060,11 @@ tools:
       işbirliği yapmak için bir araçtır. Akademik alt ağ matematiğine değil, ağ
       yöneticilerinin işini hızlandırmaya odaklanır.
     externalAccess: hükümsüz
-  zalgo:
-    title: Zalgo Jeneratörü/Banner
-    description: Zalgo metni oluşturun ve Zalgo tarafından oluşturulan metni temizleyin.
-    externalAccess: hükümsüz
-    texts:
-      text-zalgo-text-copied: Zalgo metni kopyalandı!
-      title-zalgo-text-generation: Zalgo Metin Üretimi
-      placeholder-put-your-string-here: İpinizi buraya koyun...
-      label-text-to-decorate-with-zalgo: Zalgo ile süslenecek metin
-      label-intensity: 'Yoğunluk:'
-      title-zalgo-text: Zalgo Metni
-      title-zalgo-cleaner: Zalgo temizleyici
-      placeholder-put-zalgo-text-to-clean-here: Zalgo metnini buraya temizlenecek şekilde yerleştirin...
-      label-zalgo-text-to-clean: Zalgo metni temizleme
-      label-cleaned-text: Temizlenmiş metin
-      placeholder-clean-zalgo-text-will-appear-here: Temizlenmiş Zalgo metni burada görünecektir...
-      tag-generate: Oluştur
-      tag-copy: Kopyala
-      tag-clean: Temiz
   gpt-tokens:
     service:
       texts:
         must-set-one-of-messages-or-function: Mesajlardan birini veya işlevi ayarlamanız gerekir.
         function-must-set-messages: İşlev mesajları ayarlamalıdır.
-  dead-pixel-tester:
-    title: Ölü Piksel Test Cihazı
-  gif-to-mp4:
-    title: GIF'ten MP4'e
-    description: ffmpeg kullanarak GIF'i MP4'e dönüştürün
-    externalAccess: hükümsüz
-    texts:
-      label-stream-loop: 'Akış Döngüsü:'
-      title-drag-and-drop-gif-here-or-click-to-select-a-file: GIF dosyasını buraya sürükleyip bırakın veya dosya seçmek için tıklayın.
-      title-logs: Günlükler
   html-to-pdf:
     title: HTML'den PDF'ye
     description: >-

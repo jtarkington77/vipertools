@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./markdown-to-docx.vue'),
   icon: Markdown,
   createdAt: new Date('2025-08-15'),
-  category: 'Data',
+  category: 'Text',
 });
