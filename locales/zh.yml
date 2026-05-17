@@ -1445,18 +1445,6 @@ tools:
       tag-dkim-policy: DKIM策略
       tag-spf-policy: SPF策略
       tag-identifiers: 标识符
-  dns-queries:
-    title: DNS查询
-    description: 执行DNS查询（通过HTTPS）。
-    texts:
-      label-name: 名称
-      placeholder-name-to-query: 要查询的名称
-      label-dns-record-type: DNS记录类型：
-      title-query-results: 查询结果
-      tag-send-dns-query: 发送DNS查询
-    externalAccess: >-
-      此工具通过以下列表中的响应式 DOH 端点发送 DNS
-      查询：https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Docker Compose格式转换器
     description: |
@@ -4992,17 +4980,6 @@ tools:
   zpool-memo:
     title: ZPool 备忘单
     description: OpenZFS/ZPool 使用命令和信息
-  zxcvbn-password-strength:
-    title: Zxcvbn 密码强度
-    description: 使用 zxcvbn 计算给定的密码强度
-    texts:
-      placeholder-enter-your-password: 输入您的密码
-      title-warning: 警告
-      title-suggestions: 建议
-      tag-estimated-fast-offline-crack-time-1e10-s: 预计快速离线破解时间（1e10/s）：
-      tag-estimated-slow-offline-crack-time-1e4-s: 预计慢速离线破解时间（1e4/s）：
-      tag-estimated-online-throttling-crack-time-10-s: 预计在线节流破解时间（10/s）：
-      tag-estimated-online-no-throttling-crack-time-10-s: 预计在线无节流破解时间（10/s）：
   database-connection-string-builder:
     title: 数据库连接字符串生成器
     description: 为常用数据库建立连接字符串

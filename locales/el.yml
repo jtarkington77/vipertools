@@ -1631,19 +1631,6 @@ tools:
       tag-dkim-policy: Πολιτική DKIM
       tag-spf-policy: Πολιτική SPF
       tag-identifiers: Αναγνωριστικά
-  dns-queries:
-    title: Ερωτήματα DNS
-    description: Εκτέλεση ερωτημάτων DNS (μέσω HTTPS)
-    texts:
-      label-name: Ονομα
-      placeholder-name-to-query: Όνομα στο ερώτημα
-      label-dns-record-type: 'Τύπος εγγραφής DNS:'
-      title-query-results: Αποτελέσματα ερωτήματος
-      tag-send-dns-query: Αποστολή ερωτήματος DNS
-    externalAccess: >-
-      Αυτό το εργαλείο στέλνει ερώτημα DNS μέσω ενός τελικού σημείου DOH που
-      απαντά στην ακόλουθη λίστα:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Μετατροπέας μορφής Docker Compose
     description: >-
@@ -5627,17 +5614,6 @@ tools:
   zpool-memo:
     title: Φύλλο οδηγιών χρήσης ZPool
     description: Εντολές και πληροφορίες χρήσης OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: Ισχύς κωδικού πρόσβασης Zxcvbn
-    description: Υπολογίστε μια δεδομένη ισχύ κωδικού πρόσβασης χρησιμοποιώντας το zxcvbn
-    texts:
-      placeholder-enter-your-password: Εισαγάγετε τον κωδικό πρόσβασής σας
-      title-warning: Προειδοποίηση
-      title-suggestions: Προτάσεις
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Εκτιμώμενος γρήγορος χρόνος crack εκτός σύνδεσης (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Εκτιμώμενος αργός χρόνος crack εκτός σύνδεσης (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Εκτιμώμενος χρόνος ρωγμής online περιορισμού (10/δευτ.):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Εκτιμώμενος χρόνος ρωγμής χωρίς στραγγαλισμό στο διαδίκτυο (10/s):'
   database-connection-string-builder:
     title: Εργαλείο δημιουργίας συμβολοσειρών σύνδεσης βάσης δεδομένων
     description: Δημιουργία συμβολοσειράς σύνδεσης για κοινή βάση δεδομένων

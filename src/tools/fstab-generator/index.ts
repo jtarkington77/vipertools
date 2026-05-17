@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./fstab-generator.vue'),
   icon: DeviceFloppy,
   createdAt: new Date('2025-04-21'),
-  category: 'Network',
+  category: 'Development',
 });

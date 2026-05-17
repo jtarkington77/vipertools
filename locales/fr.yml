@@ -1031,16 +1031,6 @@ tools:
       title-output: Sortir
       title-policy-published: "Politique publiée\_:"
     title: Analyseur de rapport DMARC
-  dns-queries:
-    description: Effectuer des requêtes DNS (sur HTTPS)
-    texts:
-      label-dns-record-type: "Type d'enregistrement DNS\_:"
-      label-name: Nom
-      placeholder-name-to-query: Nom à la question
-      tag-send-dns-query: Envoyer une requête DNS
-      title-query-results: Résultats de la requête
-    title: Requêtes DNS
-    externalAccess: "Cet outil envoie une requête DNS via un point de terminaison DoH répondant, figurant dans la liste suivante\_: https://martinheidegger.github.io/dns-query/resolvers.json"
   dnsbl-checker:
     description: >-
       Vérifiez si une IP donnée se trouve dans l'un des serveurs de liste noire
@@ -5562,17 +5552,6 @@ tools:
   zpool-memo:
     description: Commandes et informations d'utilisation OpenZFS / Zpool
     title: Zpool Cheatheet
-  zxcvbn-password-strength:
-    description: Calculez une résistance au mot de passe donné à l'aide de ZXCVBN
-    texts:
-      placeholder-enter-your-password: Entrez votre mot de passe
-      tag-estimated-fast-offline-crack-time-1e10-s: "Temps de fissure rapide estimé (1E10 / S)\_:"
-      tag-estimated-online-no-throttling-crack-time-10-s: "Estimé en ligne sans effondrer le temps de crack (10 / s)\_:"
-      tag-estimated-online-throttling-crack-time-10-s: "Temps de fissure en ligne estimé en ligne (10 / s)\_:"
-      tag-estimated-slow-offline-crack-time-1e4-s: "Temps de fissure lent estimé (1E4 / S)\_:"
-      title-suggestions: Suggestions
-      title-warning: Avertissement
-    title: Force de mot de passe zxcvbn
   SplashScreen:
     text:
       loading: Chargement...

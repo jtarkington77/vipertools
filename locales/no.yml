@@ -2135,19 +2135,6 @@ tools:
       tag-dkim-policy: DKIM-policy
       tag-spf-policy: SPF-policy
       tag-identifiers: Identifikatorer
-  dns-queries:
-    title: DNS-spørringer
-    description: Utfør DNS-spørringer (over HTTPS)
-    texts:
-      label-name: Navn
-      placeholder-name-to-query: Navn å spørre
-      label-dns-record-type: 'DNS-oppføringstype:'
-      title-query-results: Søkeresultater
-      tag-send-dns-query: Send DNS-forespørsel
-    externalAccess: >-
-      Dette verktøyet sender DNS-spørringer gjennom et responderende
-      DOH-endepunkt i følgende liste:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Docker Compose Format Converter
     description: >-
@@ -5320,17 +5307,6 @@ tools:
   zpool-memo:
     title: ZPool-jukseark
     description: Brukskommandoer og informasjon om OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: Zxcvbn Passordstyrke
-    description: Beregn en gitt passordstyrke ved hjelp av zxcvbn
-    texts:
-      placeholder-enter-your-password: Skriv inn passordet ditt
-      title-warning: Advarsel
-      title-suggestions: Forslag
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Estimert rask offline cracktid (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Beregnet langsom offline sprekktid (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Estimert online struplingstid (10/s):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Estimert online sprekktid uten struping (10/s):'
   database-connection-string-builder:
     title: Strengbygger for databasetilkobling
     description: Bygg tilkoblingsstreng for felles database

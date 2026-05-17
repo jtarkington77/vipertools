@@ -1802,19 +1802,6 @@ tools:
       tag-dkim-policy: DKIM Politikası
       tag-spf-policy: SPF Politikası
       tag-identifiers: Tanımlayıcılar
-  dns-queries:
-    title: DNS Sorguları
-    description: DNS Sorgularını Gerçekleştirin (HTTPS üzerinden)
-    texts:
-      label-name: İsim
-      placeholder-name-to-query: Sorgulanacak isim
-      label-dns-record-type: 'DNS kayıt türü:'
-      title-query-results: Sorgu sonuçları
-      tag-send-dns-query: DNS sorgusu gönder
-    externalAccess: >-
-      Bu araç, aşağıdaki listede yer alan yanıt veren bir DOH uç noktası
-      üzerinden DNS sorgusu gönderir:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Docker Compose Format Dönüştürücü
     description: >-
@@ -5338,17 +5325,6 @@ tools:
   zpool-memo:
     title: ZPool Hile Sayfası
     description: OpenZFS/ZPool kullanım komutları ve bilgileri
-  zxcvbn-password-strength:
-    title: Zxcvbn Şifre Gücü
-    description: Zxcvbn kullanarak verilen parola gücünü hesaplayın
-    texts:
-      placeholder-enter-your-password: Şifrenizi girin
-      title-warning: Uyarı
-      title-suggestions: Öneriler
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Tahmini hızlı çevrimdışı kırılma süresi (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Tahmini yavaş çevrimdışı çatlama süresi (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Tahmini çevrimiçi kısıtlama çatlama süresi (10/s):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Tahmini çevrimiçi kısıtlamasız çatlak süresi (10/s):'
   database-connection-string-builder:
     title: Veritabanı Bağlantı Dizesi Oluşturucu
     description: Ortak veritabanı için bağlantı dizesi oluşturun

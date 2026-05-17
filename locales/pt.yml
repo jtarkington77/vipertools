@@ -1575,19 +1575,6 @@ tools:
       tag-dkim-policy: Política DKIM
       tag-spf-policy: Política de FPS
       tag-identifiers: Identificadores
-  dns-queries:
-    title: Consultas DNS
-    description: Executar consultas DNS (por HTTPS)
-    texts:
-      label-name: Nome
-      placeholder-name-to-query: Nome para consulta
-      label-dns-record-type: 'Tipo de registro DNS:'
-      title-query-results: Resultados da consulta
-      tag-send-dns-query: Enviar consulta DNS
-    externalAccess: >-
-      Esta ferramenta envia consultas DNS através de um endpoint DoH
-      correspondente na seguinte lista:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Conversor de formato Docker Compose
     description: >-
@@ -5409,17 +5396,6 @@ tools:
   zpool-memo:
     title: Folha de dicas do ZPool
     description: Comandos e informações de uso do OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: Força da senha Zxcvbn
-    description: Calcular a força de uma senha fornecida usando zxcvbn
-    texts:
-      placeholder-enter-your-password: Digite sua senha
-      title-warning: Aviso
-      title-suggestions: Sugestões
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Tempo estimado de crack rápido offline (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Tempo estimado de crack lento offline (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Tempo estimado de interrupção da limitação on-line (10/s):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Tempo estimado de crack sem limitação on-line (10/s):'
   database-connection-string-builder:
     title: Construtor de string de conexão de banco de dados
     description: Construir string de conexão para banco de dados comum

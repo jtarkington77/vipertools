@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./curl-generator.vue'),
   icon: Download,
   createdAt: new Date('2025-04-21'),
-  category: 'Network',
+  category: 'Development',
 });

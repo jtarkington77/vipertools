@@ -2125,18 +2125,6 @@ tools:
       tag-dkim-policy: سياسة DKIM
       tag-spf-policy: سياسة SPF
       tag-identifiers: المعرفات
-  dns-queries:
-    title: استعلامات DNS
-    description: تنفيذ استعلامات DNS (عبر HTTPS)
-    texts:
-      label-name: اسم
-      placeholder-name-to-query: الاسم للاستعلام
-      label-dns-record-type: 'نوع سجل DNS:'
-      title-query-results: نتائج الاستعلام
-      tag-send-dns-query: إرسال استعلام DNS
-    externalAccess: >-
-      تقوم هذه الأداة بإرسال استعلام DNS عبر نقطة نهاية DOH مستجيبة من القائمة
-      التالية: https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: محول تنسيق Docker Compose
     description: >-
@@ -5214,17 +5202,6 @@ tools:
   zpool-memo:
     title: ورقة الغش ZPool
     description: أوامر ومعلومات استخدام OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: قوة كلمة المرور Zxcvbn
-    description: حساب قوة كلمة المرور المعطاة باستخدام zxcvbn
-    texts:
-      placeholder-enter-your-password: أدخل كلمة المرور الخاصة بك
-      title-warning: تحذير
-      title-suggestions: اقتراحات
-      tag-estimated-fast-offline-crack-time-1e10-s: 'تقدير وقت الكسر السريع غير المتصل بالإنترنت (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'تقدير وقت التصدع البطيء غير المتصل بالإنترنت (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'الوقت المقدر لخنق الإنترنت (10/ثانية):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'تقدير وقت التشقق عبر الإنترنت بدون خنق (10/ثانية):'
   database-connection-string-builder:
     title: منشئ سلسلة اتصال قاعدة البيانات
     description: إنشاء سلسلة اتصال لقاعدة بيانات مشتركة

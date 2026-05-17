@@ -2095,18 +2095,6 @@ tools:
       tag-dkim-policy: DKIM-beleid
       tag-spf-policy: SPF-beleid
       tag-identifiers: Identificatiegegevens
-  dns-queries:
-    title: DNS-query's
-    description: DNS-query's uitvoeren (via HTTPS)
-    texts:
-      label-name: Naam
-      placeholder-name-to-query: Naam om te bevragen
-      label-dns-record-type: 'DNS-recordtype:'
-      title-query-results: Zoekresultaten
-      tag-send-dns-query: DNS-query verzenden
-    externalAccess: >-
-      Deze tool verstuurt DNS-query's via een reagerend DOH-eindpunt in de
-      volgende lijst: https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Docker Compose-formaatconverter
     description: >-
@@ -5361,17 +5349,6 @@ tools:
   zpool-memo:
     title: ZPool Spiekbriefje
     description: OpenZFS/ZPool-gebruiksopdrachten en -info
-  zxcvbn-password-strength:
-    title: Zxcvbn Wachtwoordsterkte
-    description: Bereken een gegeven wachtwoordsterkte met behulp van zxcvbn
-    texts:
-      placeholder-enter-your-password: Voer uw wachtwoord in
-      title-warning: Waarschuwing
-      title-suggestions: Suggesties
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Geschatte snelle offline kraaktijd (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Geschatte langzame offline kraaktijd (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Geschatte online throttling cracktijd (10/s):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Geschatte online cracktijd zonder throttling (10/s):'
   database-connection-string-builder:
     title: Databaseverbindingsreeksbouwer
     description: Verbindingsreeks voor algemene database maken

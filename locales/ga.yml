@@ -2151,19 +2151,6 @@ tools:
       tag-dkim-policy: Polasaí DKIM
       tag-spf-policy: Polasaí SPF
       tag-identifiers: Aitheantóirí
-  dns-queries:
-    title: Fiosrúcháin DNS
-    description: Déan Fiosrúcháin DNS (thar HTTPS)
-    texts:
-      label-name: Ainm
-      placeholder-name-to-query: Ainm le fiosrú
-      label-dns-record-type: 'Cineál taifead DNS:'
-      title-query-results: Torthaí fiosrúcháin
-      tag-send-dns-query: Seol fiosrúchán DNS
-    externalAccess: >-
-      Seolann an uirlis seo fiosrúchán DNS trí chríochphointe DOH freagartha sa
-      liosta seo a leanas:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Tiontaire Formáide Docker Compose
     description: >-
@@ -5453,17 +5440,6 @@ tools:
   zpool-memo:
     title: Bileog Cheat ZPool
     description: Orduithe agus eolas úsáide OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: Neart Pasfhocal Zxcvbn
-    description: Ríomh neart pasfhocail ar leith ag baint úsáide as zxcvbn
-    texts:
-      placeholder-enter-your-password: Cuir isteach do phasfhocal
-      title-warning: Rabhadh
-      title-suggestions: Moltaí
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Am scoilte tapa measta as líne (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Am scoilte mall measta as líne (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Am scoilte measta le haghaidh scoitheadh ar líne (10/s):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Am scoilte measta gan srianadh ar líne (10/s):'
   database-connection-string-builder:
     title: Tógálaí Teaghrán Ceangail Bunachar Sonraí
     description: Tóg teaghrán nasc le haghaidh bunachar sonraí coiteann

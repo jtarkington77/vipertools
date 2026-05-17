@@ -2139,18 +2139,6 @@ tools:
       tag-dkim-policy: Chính sách DKIM
       tag-spf-policy: Chính sách SPF
       tag-identifiers: Mã định danh
-  dns-queries:
-    title: Truy vấn DNS
-    description: Thực hiện truy vấn DNS (qua HTTPS)
-    texts:
-      label-name: Tên
-      placeholder-name-to-query: Tên để truy vấn
-      label-dns-record-type: 'Loại bản ghi DNS:'
-      title-query-results: Kết quả truy vấn
-      tag-send-dns-query: Gửi truy vấn DNS
-    externalAccess: >-
-      Công cụ này gửi truy vấn DNS thông qua điểm cuối DOH phản hồi trong danh
-      sách sau: https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Bộ chuyển đổi định dạng Docker Compose
     description: >-
@@ -5328,17 +5316,6 @@ tools:
   zpool-memo:
     title: Bảng gian lận ZPool
     description: Lệnh sử dụng OpenZFS/ZPool và thông tin
-  zxcvbn-password-strength:
-    title: Độ mạnh của mật khẩu Zxcvbn
-    description: Tính toán độ mạnh của mật khẩu đã cho bằng cách sử dụng zxcvbn
-    texts:
-      placeholder-enter-your-password: Nhập mật khẩu của bạn
-      title-warning: Cảnh báo
-      title-suggestions: Gợi ý
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Thời gian crack nhanh ngoại tuyến ước tính (1e10/giây):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Thời gian crack chậm ngoại tuyến ước tính (1e4/giây):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Thời gian crack điều tiết trực tuyến ước tính (10/giây):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Thời gian crack trực tuyến không bị hạn chế ước tính (10/giây):'
   database-connection-string-builder:
     title: Trình tạo chuỗi kết nối cơ sở dữ liệu
     description: Xây dựng chuỗi kết nối cho cơ sở dữ liệu chung

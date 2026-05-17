@@ -58,6 +58,21 @@ const sections: CheatSection[] = [
     ],
   },
   {
+    id: 'proxyjump',
+    title: 'ProxyJump / Bastion Host',
+    entries: [
+      { command: 'ssh -J bastion user@target', description: 'Basic ProxyJump — transparently hop through one bastion to reach the target.', example: 'ssh -J jump.example.com web01.internal' },
+      { command: 'ssh -J bastion1,bastion2 user@target', description: 'Multi-hop ProxyJump — chain through several bastions in order.', example: 'ssh -J edge.dmz,jump.internal db01.internal' },
+      { command: 'Host target\n  HostName 10.0.0.10\n  User deploy\n  ProxyJump bastion', description: 'SSH config ProxyJump entry — make every connection to the alias hop automatically.', example: 'ssh target' },
+      { command: 'ssh -D 1080 -J bastion user@target', description: 'Dynamic SOCKS5 tunnel established through the bastion (proxy browsers/tools via 127.0.0.1:1080).' },
+      { command: 'scp -o ProxyJump=bastion file user@target:/path/', description: 'SCP a file to an internal host through the bastion.' },
+      { command: 'rsync -avz -e "ssh -J bastion" src/ user@target:/dst/', description: 'rsync through a bastion using a custom SSH transport.' },
+      { command: 'ssh -o ProxyJump=user@bastion:2222 user@target', description: 'ProxyJump with an explicit bastion user and non-standard port.' },
+      { command: 'Match Host *.internal\n  ProxyJump bastion\n  ForwardAgent no', description: 'Scope ProxyJump to a host pattern and keep agent forwarding off through the bastion.' },
+      { command: '# Bastion hardening checklist', description: 'Bastion host hardening: PermitRootLogin no; PasswordAuthentication no (keys only); AllowTcpForwarding yes but PermitTunnel no; AllowUsers/AllowGroups allow-list; ForceCommand /usr/sbin/nologin for jump-only accounts; MFA (e.g. pam_google_authenticator); short ClientAliveInterval; full session logging/auditd; minimal packages; dedicated VLAN/security group; fail2ban on sshd.' },
+    ],
+  },
+  {
     id: 'scp',
     title: 'SCP / SFTP',
     entries: [

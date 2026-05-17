@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./shutdown-command-generator.vue'),
   icon: SunOff,
   createdAt: new Date('2026-04-07'),
-  category: 'Network',
+  category: 'Development',
 });

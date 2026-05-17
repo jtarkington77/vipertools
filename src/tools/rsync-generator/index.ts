@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./rsync-generator.vue'),
   icon: TransferIn,
   createdAt: new Date('2024-04-20'),
-  category: 'Network',
+  category: 'Development',
 });

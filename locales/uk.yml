@@ -2191,19 +2191,6 @@ tools:
       tag-dkim-policy: Політика DKIM
       tag-spf-policy: Політика SPF
       tag-identifiers: Ідентифікатори
-  dns-queries:
-    title: DNS запити
-    description: Виконуйте DNS запити (через HTTPS)
-    texts:
-      label-name: Ім&#39;я
-      placeholder-name-to-query: Ім&#39;я для запиту
-      label-dns-record-type: 'Тип DNS-запису:'
-      title-query-results: Результати запиту
-      tag-send-dns-query: Надіслати DNS-запит
-    externalAccess: >-
-      Цей інструмент надсилає DNS-запит через кінцеву точку DOH, що відповідає,
-      зі списку нижче:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Конвертер формату Docker Compose
     description: >-
@@ -5348,17 +5335,6 @@ tools:
   zpool-memo:
     title: Шпаргалка ZPool
     description: Команди та інформація про використання OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: Надійність пароля Zxcvbn
-    description: Обчисліть задану надійність пароля за допомогою zxcvbn
-    texts:
-      placeholder-enter-your-password: Введіть свій пароль
-      title-warning: УВАГА
-      title-suggestions: Пропозиції
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Орієнтовний час швидкого офлайн-злому (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Орієнтовний час повільного офлайн-злому (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Орієнтовний час відновлення дроселювання в режимі реального часу (10/с):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Орієнтовний час роботи в режимі реального часу без дроселювання (10/с):'
   database-connection-string-builder:
     title: Конструктор рядків підключення до бази даних
     description: Створення рядка підключення для загальної бази даних

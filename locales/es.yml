@@ -1596,19 +1596,6 @@ tools:
       tag-dkim-policy: Política DKIM
       tag-spf-policy: Política del SPF
       tag-identifiers: Identificadores
-  dns-queries:
-    title: Consultas DNS
-    description: Realizar consultas DNS (a través de HTTPS)
-    texts:
-      label-name: Nombre
-      placeholder-name-to-query: Nombre a consultar
-      label-dns-record-type: 'Tipo de registro DNS:'
-      title-query-results: Resultados de la consulta
-      tag-send-dns-query: Enviar consulta DNS
-    externalAccess: >-
-      Esta herramienta envía una consulta DNS a través de un punto final DOH que
-      responde en la siguiente lista:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Conversor de formato de Docker Compose
     description: >-
@@ -5503,17 +5490,6 @@ tools:
   zpool-memo:
     title: Hoja de trucos de ZPool
     description: Comandos e información de uso de OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: Fuerza de la contraseña de Zxcvbn
-    description: Calcular la fortaleza de una contraseña dada usando zxcvbn
-    texts:
-      placeholder-enter-your-password: Ingrese su contraseña
-      title-warning: Advertencia
-      title-suggestions: Sugerencias
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Tiempo estimado de crack rápido sin conexión (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Tiempo estimado de crack lento sin conexión (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Tiempo estimado de crack de limitación en línea (10/s):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Tiempo estimado de crack sin limitación en línea (10/s):'
   database-connection-string-builder:
     title: Generador de cadenas de conexión a bases de datos
     description: Crear una cadena de conexión para una base de datos común

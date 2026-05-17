@@ -19,5 +19,5 @@ export const tool = defineTool({
   ],
   component: () => import('./basic-auth-generator.vue'),
   icon: PasswordRound,
-  category: 'Network',
+  category: 'Crypto/Security',
 });

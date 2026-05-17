@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./logrotate-generator.vue'),
   icon: FileExport,
   createdAt: new Date('2025-05-08'),
-  category: 'Network',
+  category: 'Development',
 });

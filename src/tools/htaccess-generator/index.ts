@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./htaccess-generator.vue'),
   icon: ShieldLock,
   createdAt: new Date('2025-04-21'),
-  category: 'Network',
+  category: 'Web',
 });

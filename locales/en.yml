@@ -1526,18 +1526,6 @@ tools:
       tag-dkim-policy: DKIM Policy
       tag-spf-policy: SPF Policy
       tag-identifiers: Identifiers
-  dns-queries:
-    title: DNS Queries
-    description: Perform DNS Queries (over HTTPS)
-    texts:
-      label-name: Name
-      placeholder-name-to-query: Name to query
-      label-dns-record-type: 'DNS record type:'
-      title-query-results: Query results
-      tag-send-dns-query: Send DNS query
-    externalAccess: >-
-      This tool send DNS query throught a responding DOH endpoint in the
-      following list: https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Docker Compose Format Converter
     description: >-
@@ -5286,17 +5274,6 @@ tools:
   zpool-memo:
     title: ZPool Cheatsheet
     description: OpenZFS/ZPool usage commands and info
-  zxcvbn-password-strength:
-    title: Zxcvbn Password Strength
-    description: Compute a given password strength using zxcvbn
-    texts:
-      placeholder-enter-your-password: Enter your password
-      title-warning: Warning
-      title-suggestions: Suggestions
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Estimated fast offline crack time (1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Estimated slow offline crack time (1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Estimated online throttling crack time (10/s):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Estimated online no throttling crack time (10/s):'
   database-connection-string-builder:
     title: Database Connection String Builder
     description: Build connection string for common database

@@ -13,6 +13,7 @@ export interface CheatEntry {
   description?: string
   example?: string
   tag?: string
+  tagColor?: string
   meta?: CheatMeta[]
 }
 export interface CheatSection {
@@ -117,7 +118,11 @@ function copyText(text: string) {
         <div v-for="(entry, i) in section.entries" :key="i" class="entry">
           <div class="entry-top">
             <code class="entry-command">{{ entry.command }}</code>
-            <span v-if="entry.tag" class="entry-tag">{{ entry.tag }}</span>
+            <span
+              v-if="entry.tag"
+              class="entry-tag"
+              :style="entry.tagColor ? { color: entry.tagColor, borderColor: entry.tagColor } : undefined"
+            >{{ entry.tag }}</span>
             <button class="copy-btn" type="button" title="Copy to clipboard" @click="copyText(entry.command)">
               <icon-mdi-content-copy />
             </button>

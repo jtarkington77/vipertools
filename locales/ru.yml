@@ -2214,19 +2214,6 @@ tools:
       tag-dkim-policy: Политика DKIM
       tag-spf-policy: Политика SPF
       tag-identifiers: Идентификаторы
-  dns-queries:
-    title: DNS-запросы
-    description: Выполняйте DNS-запросы (через HTTPS)
-    texts:
-      label-name: Имя
-      placeholder-name-to-query: Имя для запроса
-      label-dns-record-type: 'Тип записи DNS:'
-      title-query-results: Результаты запроса
-      tag-send-dns-query: Отправить DNS-запрос
-    externalAccess: >-
-      Этот инструмент отправляет DNS-запрос через соответствующий DOH-интерфейс
-      из следующего списка:
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Конвертер Docker Compose
     description: >-
@@ -5391,17 +5378,6 @@ tools:
   zpool-memo:
     title: Шпаргалка по ZPool
     description: Команды и информация об использовании OpenZFS/ZPool
-  zxcvbn-password-strength:
-    title: Надежность пароля Zxcvbn
-    description: Вычислите заданную надежность пароля с помощью zxcvbn
-    texts:
-      placeholder-enter-your-password: Введите ваш пароль
-      title-warning: Предупреждение
-      title-suggestions: Предложения
-      tag-estimated-fast-offline-crack-time-1e10-s: 'Расчетное время быстрого взлома в автономном режиме (1e10/с):'
-      tag-estimated-slow-offline-crack-time-1e4-s: 'Расчетное время медленного офлайн-взлома (1e4/с):'
-      tag-estimated-online-throttling-crack-time-10-s: 'Расчетное время срабатывания онлайн-дросселирования (10/с):'
-      tag-estimated-online-no-throttling-crack-time-10-s: 'Расчетное время взлома в режиме онлайн без дросселирования (10/с):'
   database-connection-string-builder:
     title: Конструктор строк подключения к базе данных
     description: Создание строки подключения для общей базы данных

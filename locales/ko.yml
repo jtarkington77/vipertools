@@ -1863,18 +1863,6 @@ tools:
       tag-dkim-policy: DKIM 정책
       tag-spf-policy: SPF 정책
       tag-identifiers: 식별자
-  dns-queries:
-    title: DNS 쿼리
-    description: DNS 쿼리 수행(HTTPS를 통해)
-    texts:
-      label-name: 이름
-      placeholder-name-to-query: 질의할 이름
-      label-dns-record-type: 'DNS 레코드 유형:'
-      title-query-results: 쿼리 결과
-      tag-send-dns-query: DNS 쿼리 보내기
-    externalAccess: >-
-      이 도구는 다음 목록에 있는 응답 DOH 엔드포인트를 통해 DNS 쿼리를 전송합니다.
-      https://martinheidegger.github.io/dns-query/resolvers.json
   docker-compose-converter:
     title: Docker Compose 형식 변환기
     description: >-
@@ -4908,17 +4896,6 @@ tools:
   zpool-memo:
     title: ZPool 치트시트
     description: OpenZFS/ZPool 사용 명령 및 정보
-  zxcvbn-password-strength:
-    title: Zxcvbn 비밀번호 강도
-    description: zxcvbn을 사용하여 주어진 비밀번호 강도를 계산합니다.
-    texts:
-      placeholder-enter-your-password: 비밀번호를 입력하세요
-      title-warning: 경고
-      title-suggestions: 제안
-      tag-estimated-fast-offline-crack-time-1e10-s: '예상 빠른 오프라인 크랙 시간(1e10/s):'
-      tag-estimated-slow-offline-crack-time-1e4-s: '추정된 느린 오프라인 크랙 시간(1e4/s):'
-      tag-estimated-online-throttling-crack-time-10-s: '추정 온라인 조절 크랙 시간(10/초):'
-      tag-estimated-online-no-throttling-crack-time-10-s: '추정 온라인 조절 불가 크랙 시간(10/초):'
   database-connection-string-builder:
     title: 데이터베이스 연결 문자열 작성기
     description: 공통 데이터베이스에 대한 연결 문자열 빌드

@@ -39,6 +39,39 @@ const chain = computed(() => {
       if (next && issuerMatches === false) {
         issues.push("Issuer does not match the next certificate's subject (broken chain order)");
       }
+
+      // --- Cryptographic signature verification (node-forge) ---
+      // caCert.verify(childCert) checks the child's signature against the CA's
+      // public key. Per link: this cert must be signed by the NEXT cert; the
+      // root must be self-signed.
+      let sig: { state: string; label: string; color: string };
+      try {
+        if (next) {
+          const ok = next.verify(c);
+          sig = ok
+            ? { state: 'valid', label: 'VALID SIGNATURE — signed by the next certificate', color: '#1fbf75' }
+            : { state: 'invalid', label: 'INVALID SIGNATURE — not signed by the next certificate', color: '#ff5c7c' };
+          if (!ok) {
+            issues.push('Cryptographic signature does not verify against the next certificate');
+          }
+        }
+        else if (selfSigned) {
+          const ok = c.verify(c);
+          sig = ok
+            ? { state: 'valid', label: 'VALID SIGNATURE — self-signed root verifies', color: '#1fbf75' }
+            : { state: 'invalid', label: 'INVALID SIGNATURE — self-signed root does not verify', color: '#ff5c7c' };
+          if (!ok) {
+            issues.push('Root self-signature does not verify');
+          }
+        }
+        else {
+          sig = { state: 'noissuer', label: 'Issuer certificate not present in the provided chain — cannot verify signature', color: '#f5a623' };
+        }
+      }
+      catch (e: any) {
+        sig = { state: 'unsupported', label: `Signature not verifiable by node-forge (${e?.message ?? 'unsupported key/algorithm, e.g. ECDSA/EdDSA'})`, color: '#f5a623' };
+      }
+
       return {
         idx: i,
         role: i === 0 ? (selfSigned ? 'Leaf (self-signed)' : 'Leaf') : (next ? 'Intermediate' : (selfSigned ? 'Root (self-signed)' : 'Top')),
@@ -46,6 +79,8 @@ const chain = computed(() => {
         issuer: dn(c.issuer.attributes),
         from: c.validity.notBefore.toISOString().slice(0, 10),
         to: c.validity.notAfter.toISOString().slice(0, 10),
+        issuerMatches,
+        sig,
         issues,
         ok: issues.length === 0,
       };
@@ -84,6 +119,13 @@ const allOk = computed(() => chain.value?.every(c => c.ok) ?? false);
         <div class="meta">
           Valid: <span class="mono">{{ c.from }} → {{ c.to }}</span>
         </div>
+        <div class="meta">
+          DN linkage:
+          <span class="mono">{{ c.issuerMatches === null ? 'n/a (top of chain)' : c.issuerMatches ? 'issuer matches next subject' : 'MISMATCH' }}</span>
+        </div>
+        <div class="sig" :style="{ color: c.sig.color, borderColor: c.sig.color }">
+          🔏 {{ c.sig.label }}
+        </div>
         <ul v-if="c.issues.length" class="iss">
           <li v-for="(x, i) in c.issues" :key="i">
             {{ x }}
@@ -108,6 +150,7 @@ const allOk = computed(() => chain.value?.every(c => c.ok) ?? false);
 .meta { color: #6f9f9b; font-size: 13px; margin-top: 5px; }
 .mono { font-family: 'Courier New', monospace; }
 .meta .mono { color: #e0f0f0; word-break: break-all; }
+.sig { margin-top: 10px; font-family: 'Courier New', monospace; font-size: 13px; padding: 6px 10px; border: 1px solid; border-radius: 4px; display: inline-block; }
 .iss { margin: 8px 0 0; padding-left: 18px; }
 .iss li { color: #ff5c7c; }
 .arrow { color: #6f9f9b; font-family: 'Courier New', monospace; margin-top: 10px; }

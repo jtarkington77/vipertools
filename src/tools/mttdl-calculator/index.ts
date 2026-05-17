@@ -10,5 +10,5 @@ export const tool = defineTool({
   component: () => import('./mttdl-calculator.vue'),
   icon: SpeedFilled,
   createdAt: new Date('2025-08-15'),
-  category: 'Network',
+  category: 'Data',
 });

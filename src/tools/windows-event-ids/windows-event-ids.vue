@@ -4,6 +4,18 @@ import { CATEGORIES, WIN_EVENTS } from './windows-event-ids.data';
 import CheatsheetMemo from '../_cheatsheet/CheatsheetMemo.vue';
 import type { CheatMeta, CheatSection } from '../_cheatsheet/CheatsheetMemo.vue';
 
+const CAT_COLORS: Record<string, string> = {
+  'Authentication': '#00d4c8',
+  'Account Management': '#5ad1ff',
+  'Process Execution': '#ffb020',
+  'Lateral Movement': '#ff8a3d',
+  'Persistence': '#ff5c7c',
+  'Privilege Escalation': '#ff4d9d',
+  'Object Access': '#9b8cff',
+  'Policy Change': '#7ed957',
+  'System': '#8aa6a3',
+};
+
 const categoryFilter = ref('All');
 const categoryOpts = [
   { label: `All categories (${WIN_EVENTS.length})`, value: 'All' },
@@ -31,13 +43,15 @@ const sections = computed<CheatSection[]>(() =>
               copyable: true,
             },
           ];
+          meta.push({ label: 'log', value: `${e.log} log`, mono: true });
           if (e.wazuh) {
             meta.push({ label: 'wazuh rule', value: e.wazuh, mono: true });
           }
           return {
             command: String(e.id),
             description: `${e.title} — ${e.description}`,
-            tag: `${e.log} log`,
+            tag: e.category,
+            tagColor: CAT_COLORS[e.category] ?? '#00d4c8',
             meta,
           };
         }),
