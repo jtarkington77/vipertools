@@ -1,37 +1,46 @@
 # ViperTools
 
-**VenomousViper Labs** | IT & Security Toolkit
+> A self-hosted IT & security toolkit for professionals, MSPs, and homelab enthusiasts.
 
-A self-hosted web toolkit built for IT professionals, MSPs, and security
-practitioners. Forked from
-[sharevb/it-tools](https://github.com/sharevb/it-tools) and extended with a
-focus on network analysis, security operations, digital forensics, and IT
-field work.
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 
-353 tools across 16 categories, 100% client-side except where a clearly
-labelled companion backend is required.
+ViperTools is a fork of [sharevb/it-tools](https://github.com/sharevb/it-tools) (itself forked from [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools)) extended and focused for IT professionals, security practitioners, and MSP field work.
 
-## Categories & Tool Count
-- Network — 63 tools
-- Crypto/Security — 23 tools
-- Development — 35 tools
-- Docker — 16 tools
-- Cheatsheets — 28 tools
-- Forensic — 30 tools
-- OSINT — 7 tools
-- AI — 9 tools
-- Data — 56 tools
-- Date/Time — 8 tools
-- Text — 30 tools
-- Images — 13 tools
-- Web — 13 tools
-- PDF — 9 tools
-- Barcodes — 8 tools
-- Generators — 5 tools
+## Features
+
+- **353 tools** across 16 categories
+- Network analysis and diagnostics
+- Cryptography and security tools
+- Digital forensics and OSINT
+- IT cheatsheets (Nmap, Wireshark, Active Directory, Windows Event IDs, Linux commands, Docker, and more)
+- AI toolkit (prompt builder, token counter, MCP server builder)
+- Self-hosted, dark teal VenomousViper Labs theme
+
+## Categories
+
+| Category | Tools |
+|----------|-------|
+| Network | 63 |
+| Data | 56 |
+| Development | 35 |
+| Text | 30 |
+| Forensic | 30 |
+| Cheatsheets | 28 |
+| Crypto/Security | 23 |
+| Docker | 16 |
+| Images | 13 |
+| Web | 13 |
+| Date/Time | 8 |
+| PDF | 9 |
+| AI | 9 |
+| Barcodes | 8 |
+| OSINT | 7 |
+| Generators | 5 |
 
 ## Self-Hosting
 
-### Docker Compose
+### Quick start with Docker
+
 ```yaml
 services:
   vipertools:
@@ -39,28 +48,41 @@ services:
     container_name: vipertools
     restart: unless-stopped
     ports:
-      - "127.0.0.1:8083:8080"
+      - "8083:8080"
 ```
 
 ### Build from source
+
 ```bash
-git clone https://gitea.jtark77.xyz/jtark/ViperTools
-cd ViperTools
+git clone https://github.com/jtarkington77/vipertools.git
+cd vipertools
 pnpm install
 pnpm build
 docker build -t vipertools:latest .
 ```
 
-## Backend Services
-Some tools require companion backend services:
-- network-utils-ws — DNS, WHOIS, SSL, reverse DNS lookups
-- network-extra — Ping, traceroute, banner grabbing, HTTP header inspection
+### Full stack (with backend services)
 
-See docker-compose for full stack configuration.
+Some network tools require companion backend services for ping, traceroute, DNS lookups, WHOIS, and SSL checks.
+See `network-extra/` for the companion FastAPI service.
+
+```bash
+docker compose up -d
+```
+
+## Backend Services
+
+| Service | Purpose |
+|---------|---------|
+| network-utils-ws | DNS, WHOIS, SSL, reverse DNS |
+| network-extra | Ping, traceroute, banner grabbing, HTTP headers |
+| ws-tcp-udp-bridge | TCP/UDP port testing |
 
 ## License
-GPL-3.0 (inherited from upstream)
+
+GPL-3.0 — inherited from upstream.
 
 ## Credits
-Built on [sharevb/it-tools](https://github.com/sharevb/it-tools) which is
-forked from [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools)
+
+- [sharevb/it-tools](https://github.com/sharevb/it-tools)
+- [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools)
