@@ -63,7 +63,6 @@ tools:
     images and videos: Resim & Videolar
     development: Geliştirme
     network: Ağ
-    math: Matematik
     measurement: Ölçü
     text: Yazı
     data: Veri
@@ -5378,20 +5377,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Milivat cinsinden güç 0'dan büyük olmalıdır.
-  gtin-validator:
-    title: GTIN Doğrulayıcı
-    description: >-
-      GTIN (Küresel Ticaret Tanımlayıcı Numarası, eski adıyla EAN Numarası), UPC
-      ve diğer ürün kodu biçimleri hakkında bilgileri doğrulayın ve görüntüleyin
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: GTIN'i girin (örneğin, 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Doğrulama
-      label-format: 'Biçim:'
-      label-minified: 'Küçültülmüş:'
-      label-minified-format: 'Küçültülmüş Format:'
-      label-check-digit: 'Kontrol Basamağı:'
-      tag-gtin-is-valid: GTIN geçerlidir
   iana-whois-checker:
     title: Whois Denetleyicisi
     description: IANA Web Sitesini kullanarak bir alan adı için whois'i kontrol edin
@@ -5402,7 +5387,6 @@ tools:
     externalAccess: >-
       Bu araç, https://www.iana.org/whois adresinden kontrol edilecek alan
       adıyla yeni bir sekme açar.
-  external-link-goto: 'Bu aracı açmak için şu bağlantıyı takip edin:'
   chmod-memo:
     title: chmod Komut Hile Sayfası
     description: Linux izin değişiklikleri için kısa bilgi sayfaları

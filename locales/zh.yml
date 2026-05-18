@@ -3324,7 +3324,6 @@ tools:
     images and videos: 图像与视频
     development: 开发工具
     network: 网络工具
-    math: 数学计算
     measurement: 测量工具
     data: 数据处理
     text: 文本工具
@@ -5033,18 +5032,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: 功率（单位为毫瓦）必须大于 0
-  gtin-validator:
-    title: GTIN验证器
-    description: 验证并显示有关 GTIN（全球贸易识别码，以前称为 EAN 编号）、UPC 和其他产品代码格式的信息
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: 输入 GTIN（例如 4006381333931）
-      label-gtin: GTIN：
-      title-validation: 验证
-      label-format: 格式：
-      label-minified: 最小化：
-      label-minified-format: 最小化格式：
-      label-check-digit: 校验位：
-      tag-gtin-is-valid: GTIN 有效
   iana-whois-checker:
     title: Whois 检查器
     description: 使用 IANA 网站检查域名的 whois
@@ -5053,7 +5040,6 @@ tools:
       placeholder-enter-a-domain-e-g-example-com: 输入域名（例如 example.com）
       tag-lookup-whois: 查询 WHOIS
     externalAccess: 此工具会打开一个新标签页，显示要查询的域名，网址为 https://www.iana.org/whois
-  external-link-goto: 要打开此工具，请点击此链接：
   chmod-memo:
     title: chmod 命令速查表
     description: Linux 权限变更速查表

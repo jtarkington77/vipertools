@@ -116,7 +116,6 @@ tools:
     images and videos: Изображения и видео
     development: Разработка
     network: Сеть
-    math: Математика
     measurement: Измерение
     text: Текст
     data: Данные
@@ -5431,21 +5430,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Мощность в милливаттах должна быть больше 0.
-  gtin-validator:
-    title: Валидатор GTIN
-    description: >-
-      Проверка и отображение информации о GTIN (глобальный торговый
-      идентификационный номер, ранее номер EAN), UPC и других форматах кодов
-      продуктов
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Введите GTIN (например, 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Проверка
-      label-format: 'Формат:'
-      label-minified: 'Уменьшено:'
-      label-minified-format: 'Минимизированный формат:'
-      label-check-digit: 'Контрольная цифра:'
-      tag-gtin-is-valid: GTIN действителен
   iana-whois-checker:
     title: Проверка Whois
     description: Проверьте whois для домена с помощью веб-сайта IANA
@@ -5456,7 +5440,6 @@ tools:
     externalAccess: >-
       Этот инструмент открывает новую вкладку с доменом для проверки по адресу
       https://www.iana.org/whois
-  external-link-goto: 'Чтобы открыть этот инструмент, перейдите по этой ссылке:'
   chmod-memo:
     title: Шпаргалка по команде chmod
     description: Шпаргалки по изменению разрешений в Linux

@@ -112,7 +112,6 @@ tools:
     images and videos: الصور والفيديو
     development: التطوير
     network: الشبكة
-    math: الرياضيات
     measurement: القياس
     text: النصوص
     data: البيانات
@@ -5255,20 +5254,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: يجب أن تكون القدرة بالمللي واط أكبر من 0
-  gtin-validator:
-    title: مُتحقق GTIN
-    description: >-
-      التحقق من صحة وعرض المعلومات حول GTIN (رقم معرف التجارة العالمي سابقًا رقم
-      EAN) وUPC وتنسيقات رموز المنتجات الأخرى
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: أدخل رقم GTIN (على سبيل المثال، 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: تصديق
-      label-format: 'شكل:'
-      label-minified: 'مُصغّر:'
-      label-minified-format: 'التنسيق المصغر:'
-      label-check-digit: 'رقم التحقق:'
-      tag-gtin-is-valid: GTIN صالح
   iana-whois-checker:
     title: مدقق Whois
     description: التحقق من whois للنطاق باستخدام موقع IANA
@@ -5279,7 +5264,6 @@ tools:
     externalAccess: >-
       تفتح هذه الأداة علامة تبويب جديدة تحتوي على اسم النطاق المراد التحقق منه
       على الرابط التالي: https://www.iana.org/whois
-  external-link-goto: 'لفتح هذه الأداة، اتبع هذا الرابط:'
   chmod-memo:
     title: ورقة غش لأمر chmod
     description: أوراق الغش لتغييرات أذونات Linux

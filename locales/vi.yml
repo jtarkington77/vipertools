@@ -114,7 +114,6 @@ tools:
     images and videos: Hình ảnh & Video
     development: Phát triển
     network: Mạng
-    math: Toán học
     measurement: Đo lường
     text: Văn bản
     data: Dữ liệu
@@ -5369,20 +5368,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Công suất tính bằng miliwatt phải lớn hơn 0.
-  gtin-validator:
-    title: Trình xác thực GTIN
-    description: >-
-      Xác thực và hiển thị thông tin về GTIN (Mã số nhận dạng thương mại toàn
-      cầu trước đây là Mã số EAN), UPC và các định dạng mã sản phẩm khác
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: 'Nhập GTIN (ví dụ: 4006381333931)'
-      label-gtin: 'GTIN:'
-      title-validation: Xác thực
-      label-format: 'Định dạng:'
-      label-minified: 'Thu nhỏ:'
-      label-minified-format: 'Định dạng thu nhỏ:'
-      label-check-digit: 'Kiểm tra chữ số:'
-      tag-gtin-is-valid: GTIN hợp lệ
   iana-whois-checker:
     title: Kiểm tra Whois
     description: Kiểm tra whois cho một tên miền bằng cách sử dụng trang web IANA
@@ -5393,7 +5378,6 @@ tools:
     externalAccess: >-
       Công cụ này sẽ mở một tab mới với tên miền cần kiểm tra tại
       https://www.iana.org/whois
-  external-link-goto: 'Để mở công cụ này, hãy nhấp vào liên kết này:'
   chmod-memo:
     title: Bảng hướng dẫn lệnh chmod
     description: Tài liệu hướng dẫn thay đổi quyền trên Linux

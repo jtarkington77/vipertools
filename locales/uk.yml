@@ -115,7 +115,6 @@ tools:
     images and videos: Зображення та відео
     development: Розробка
     network: Мережа
-    math: Математика
     measurement: Вимірювання
     text: Текст
     data: Дані
@@ -5388,20 +5387,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Потужність у міліватах має бути більшою за 0
-  gtin-validator:
-    title: Валідатор GTIN
-    description: >-
-      Перевіряти та відображати інформацію про GTIN (глобальний торговий
-      ідентифікатор, раніше EAN), UPC та інші формати кодів товарів
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Введіть GTIN (наприклад, 4006381333931)
-      label-gtin: 'ГТІН:'
-      title-validation: Перевірка
-      label-format: 'Формат:'
-      label-minified: 'Мінімізовано:'
-      label-minified-format: 'Мінімізований формат:'
-      label-check-digit: 'Контрольна цифра:'
-      tag-gtin-is-valid: GTIN дійсний
   iana-whois-checker:
     title: Перевірка Whois
     description: Перевірте whois для домену за допомогою веб-сайту IANA
@@ -5412,7 +5397,6 @@ tools:
     externalAccess: >-
       Цей інструмент відкриває нову вкладку з доменом для перевірки за адресою
       https://www.iana.org/whois
-  external-link-goto: 'Щоб відкрити цей інструмент, перейдіть за цим посиланням:'
   chmod-memo:
     title: Шпаргалка по команді chmod
     description: Шпаргалки для змін дозволів Linux

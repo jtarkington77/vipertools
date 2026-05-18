@@ -3742,7 +3742,6 @@ tools:
     images and videos: Εικόνες & Βίντεο
     development: Ανάπτυξη
     network: Δίκτυο
-    math: Μαθηματικά
     measurement: Μέτρηση
     data: Δεδομένα
     text: Κείμενο
@@ -5667,21 +5666,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Η ισχύς σε milliwatt πρέπει να είναι μεγαλύτερη από 0
-  gtin-validator:
-    title: Επικυρωτής GTIN
-    description: >-
-      Επικύρωση και εμφάνιση πληροφοριών σχετικά με το GTIN (Παγκόσμιος Αριθμός
-      Αναγνώρισης Εμπορίου, παλαιότερα γνωστός ως Αριθμός EAN), το UPC και άλλες
-      μορφές κωδικών προϊόντων
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Εισαγάγετε το GTIN (π.χ., 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Νομιμοποίηση
-      label-format: 'Σχήμα και διάταξις βιβλίου:'
-      label-minified: 'Σμίκρυνση:'
-      label-minified-format: 'Μικροποιημένη μορφή:'
-      label-check-digit: 'Αριθμός ελέγχου:'
-      tag-gtin-is-valid: Το GTIN είναι έγκυρο
   iana-whois-checker:
     title: Έλεγχος Whois
     description: Ελέγξτε το whois για ένα domain χρησιμοποιώντας τον ιστότοπο IANA
@@ -5692,7 +5676,6 @@ tools:
     externalAccess: >-
       Αυτό το εργαλείο ανοίγει μια νέα καρτέλα με τομέα για έλεγχο στη διεύθυνση
       https://www.iana.org/whois
-  external-link-goto: 'Για να ανοίξετε αυτό το εργαλείο, ακολουθήστε αυτόν τον σύνδεσμο:'
   chmod-memo:
     title: Φύλλο οδηγιών για την εντολή chmod
     description: Αλλαγές στα Cheatsheets για δικαιώματα Linux

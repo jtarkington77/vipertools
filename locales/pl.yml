@@ -110,7 +110,6 @@ tools:
     images and videos: Obrazy i wideo
     development: Programowanie
     network: Sieć
-    math: Matematyka
     measurement: Pomiary
     text: Tekst
     data: Dane
@@ -5396,20 +5395,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Moc w miliwatach musi być większa niż 0
-  gtin-validator:
-    title: Walidator GTIN
-    description: >-
-      Sprawdzanie i wyświetlanie informacji o GTIN (Global Trade Identifier
-      Number, dawniej EAN), UPC i innych formatach kodów produktów
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Wpisz numer GTIN (np. 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Walidacja
-      label-format: 'Format:'
-      label-minified: 'Zminimalizowane:'
-      label-minified-format: 'Format zminimalizowany:'
-      label-check-digit: 'Cyfra kontrolna:'
-      tag-gtin-is-valid: GTIN jest ważny
   iana-whois-checker:
     title: Sprawdzanie Whois
     description: Sprawdź whois dla domeny za pomocą witryny IANA
@@ -5420,7 +5405,6 @@ tools:
     externalAccess: >-
       To narzędzie uruchamia nową kartę z domeną do sprawdzenia pod adresem
       https://www.iana.org/whois
-  external-link-goto: 'Aby otworzyć to narzędzie, kliknij poniższy link:'
   chmod-memo:
     title: ściągawka do polecenia chmod
     description: Arkusze ściągawek dotyczące zmian uprawnień w systemie Linux

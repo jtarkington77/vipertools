@@ -135,7 +135,6 @@ tools:
     images and videos: Íomhánna & Físeáin
     development: Forbairt
     network: Líonra
-    math: Mata
     measurement: Tomhas
     text: Téacs
     data: Sonraí
@@ -5493,21 +5492,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Ní mór don chumhacht i milleavataí a bheith níos mó ná 0
-  gtin-validator:
-    title: Bailíochtóir GTIN
-    description: >-
-      Faisnéis faoi GTIN (Uimhir Aitheantais Trádála Domhanda ar a dtugtaí
-      Uimhir EAN roimhe seo), UPC agus formáidí cóid táirgí eile a bhailíochtú
-      agus a thaispeáint
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Cuir isteach GTIN (m.sh., 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Bailíochtú
-      label-format: 'Formáid:'
-      label-minified: 'Laghdaithe:'
-      label-minified-format: 'Formáid Laghdaithe:'
-      label-check-digit: 'Digit Seiceála:'
-      tag-gtin-is-valid: Tá an GTIN bailí
   iana-whois-checker:
     title: Seiceálaí Whois
     description: >-
@@ -5520,7 +5504,6 @@ tools:
     externalAccess: >-
       Seolann an uirlis seo cluaisín nua le fearann le seiceáil ag
       https://www.iana.org/whois
-  external-link-goto: 'Chun an uirlis seo a oscailt, lean an nasc seo:'
   chmod-memo:
     title: Bileog Cheat Ordú chmod
     description: Bileoga meabhlaireachta le haghaidh athruithe ceadanna Linux

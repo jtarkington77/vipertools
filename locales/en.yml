@@ -3510,7 +3510,6 @@ tools:
     web: Web
     development: Development
     network: Network
-    math: Math
     data: Data
     text: Text
     pdf: PDF
@@ -5327,20 +5326,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Power in milliwatts must be greater than 0
-  gtin-validator:
-    title: GTIN Validator
-    description: >-
-      Validate and display information about GTIN (Global Trade Identifier
-      Number formerly EAN Number), UPC and other product codes formats
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Enter GTIN (e.g., 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Validation
-      label-format: 'Format:'
-      label-minified: 'Minified:'
-      label-minified-format: 'Minified Format:'
-      label-check-digit: 'Check Digit:'
-      tag-gtin-is-valid: GTIN is valid
   iana-whois-checker:
     title: Whois Checker
     description: Check whois for a domain using IANA Website

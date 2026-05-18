@@ -60,7 +60,6 @@ tools:
     images and videos: Afbeeldingen & Video’s
     development: Ontwikkeling
     network: Netwerk
-    math: Wiskunde
     measurement: Metingen
     text: Tekst
     data: Data
@@ -5402,20 +5401,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Het vermogen in milliwatt moet groter zijn dan 0.
-  gtin-validator:
-    title: GTIN-validator
-    description: >-
-      Valideer en toon informatie over GTIN (Global Trade Identifier Number,
-      voorheen EAN-nummer), UPC en andere productcodeformaten
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Voer de GTIN in (bijv. 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Geldigmaking
-      label-format: 'Formaat:'
-      label-minified: 'Geminimaliseerd:'
-      label-minified-format: 'Geminimaliseerd formaat:'
-      label-check-digit: 'Controlecijfer:'
-      tag-gtin-is-valid: GTIN is geldig
   iana-whois-checker:
     title: Whois-controle
     description: Controleer whois voor een domein met behulp van de IANA-website
@@ -5426,7 +5411,6 @@ tools:
     externalAccess: >-
       Deze tool opent een nieuw tabblad met het domein dat u kunt controleren op
       https://www.iana.org/whois
-  external-link-goto: 'Om deze tool te openen, volgt u deze link:'
   chmod-memo:
     title: chmod Commando Spiekbriefje
     description: Spiekbriefjes voor wijzigingen in Linux-machtigingen

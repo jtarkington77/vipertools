@@ -61,7 +61,6 @@ tools:
     images and videos: Billeder & Videoer
     development: Udvikling
     network: Netværk
-    math: Matematik
     measurement: Måling
     text: Tekst
     data: Data
@@ -5302,20 +5301,6 @@ tools:
     service:
       texts:
         power-in-milliwatts-must-be-greater-than-0: Effekt i milliwatt skal være større end 0
-  gtin-validator:
-    title: GTIN-validator
-    description: >-
-      Valider og vis information om GTIN (Global Trade Identifier Number,
-      tidligere EAN-nummer), UPC og andre produktkodeformater
-    texts:
-      placeholder-enter-gtin-e-g-4006381333931: Indtast GTIN'et (f.eks. 4006381333931)
-      label-gtin: 'GTIN:'
-      title-validation: Validering
-      label-format: 'Format:'
-      label-minified: 'Minimeret:'
-      label-minified-format: 'Minimeret format:'
-      label-check-digit: 'Kontrolciffer:'
-      tag-gtin-is-valid: GTIN er gyldigt
   iana-whois-checker:
     title: Whois-tjekker
     description: Tjek whois for et domæne ved hjælp af IANA-webstedet
@@ -5326,7 +5311,6 @@ tools:
     externalAccess: >-
       Dette værktøj åbner en ny fane med domænet, som skal kontrolleres på
       https://www.iana.org/whois
-  external-link-goto: 'For at åbne dette værktøj skal du følge dette link:'
   chmod-memo:
     title: chmod-kommando-snydeark
     description: Cheatsheets til ændringer i Linux-tilladelser
