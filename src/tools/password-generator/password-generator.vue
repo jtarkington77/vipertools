@@ -77,7 +77,7 @@ function generate() {
 }
 
 // ---- Strengthen mode ----
-const base = ref('LakeCharles');
+const base = ref('');
 const SUBS: Record<string, string> = { a: '@', e: '3', s: '$', o: '0', i: '!', l: '1' };
 const SYMS = ['!', '#', '$', '%', '&', '*', '@'];
 
@@ -144,7 +144,7 @@ const baseRating = computed(() => rate(entropyBits(base.value)));
 
       <n-tab-pane name="str" tab="Strengthen">
         <c-card>
-          <c-input-text v-model:value="base" label="Word or existing password" placeholder="e.g. LakeCharles" />
+          <c-input-text v-model:value="base" label="Word or existing password" placeholder="e.g. MyPassword123" />
           <div v-if="base" class="orig">
             Original strength: <span :style="{ color: baseRating.c }">{{ entropyBits(base) }} bits · {{ baseRating.t }}</span>
           </div>
